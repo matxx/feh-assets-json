@@ -36557,7 +36557,7 @@
   },
   {
     "key": "MSID_H_神祖竜のブレス",
-    "value": "Accelerates Special trigger (cooldown count-1).\nIf foe's Range = 2, calculates damage using the\nlower of foe's Def or Res. If foe initiates combat\nor if foe's HP = 100% at start of combat, grants\nAtk/Spd/Def/Res+5 to unit and grants unit\nSpecial cooldown charge +1 per unit's attack.\n(Only highest value applied. Does not stack.)"
+    "value": "Accelerates Special trigger (cooldown count-1).\nIf foe's Range = 2, calculates damage using the\nlower of foe's Def or Res. If foe initiates combat\nor if foe's HP = 100% at start of combat, grants\nAtk/Spd/Def/Res+5 and Special cooldown\ncharge +1 per unit's attack to unit during\ncombat. (Only highest value applied. Does\nnot stack.)"
   },
   {
     "key": "MSID_H_反竜穿",
@@ -41049,7 +41049,7 @@
   },
   {
     "key": "MSID_H_無惨",
-    "value": "At start of combat, if foe's HP ≥ 50%, deals\ndamage = 25% of unit's Atk, and after combat,\ninflicts Atk/Spd/Def/Res-5 and Special\ncooldown count+1 on target and foes within\n2 spaces of target through their next actions.\n(No effect on Special cooldown counts already\nat maximum.)"
+    "value": "At start of combat, if foe's HP ≥ 50%, deals\ndamage = 25% of unit's Atk, and after combat,\ninflicts Atk/Spd/Def/Res-5 on target and foes\nwithin 2 spaces of target through their next\nactions and inflicts Special cooldown count+1\non those foes. (No effect on Special cooldown\ncounts already at maximum.)"
   },
   {
     "key": "MSID_H_迅雷風烈・奇数1",
@@ -50497,7 +50497,7 @@
   },
   {
     "key": "MSID_H_氷の聖鏡・承",
-    "value": "If foe is 2 spaces from unit, reduces damage\nfrom foe's attacks by 40%. After triggering,\nboosts damage for unit's next attack by 40% of\nunit's Res. (Boost resets at the end of combat.)"
+    "value": "If foe is 2 spaces from unit, reduces damage\nfrom foe's attacks by 40%. After Special\ntriggers, unit's next attack deals damage = 40%\nof unit's Res. (Resets at the end of combat.)"
   },
   {
     "key": "MSID_H_第43迷宮の覇者1",
@@ -63173,7 +63173,7 @@
   },
   {
     "key": "MSID_H_ギンヌンガガプ",
-    "value": "Grants Spd+3. At start of combat, if unit's\nHP ≥ 25%, grants Atk/Spd+6 to unit during\ncombat, and also, if unit initiates combat or\nfoe initiates combat and uses magic or staff,\nreduces damage from foe's first attack by 40%\nand boosts unit's next attack by total damage\nreduced (by any source, including other skills).\nResets at end of combat."
+    "value": "Grants Spd+3. At start of combat, if unit's\nHP ≥ 25%, grants Atk/Spd+6 to unit during\ncombat, and also, if unit initiates combat or\nfoe initiates combat and uses magic or staff,\nreduces damage from foe's first attack by 40%\nand unit's next attack deals damage = total\ndamage reduced (by any source, including\nother skills). Resets at end of combat."
   },
   {
     "key": "MSID_H_ラウアラビット",
@@ -74385,7 +74385,7 @@
   },
   {
     "key": "MSID_H_それは興味深いね",
-    "value": "At start of combat, if foe's HP ≥ 50%, inflicts\nAtk/Spd/Def/Res-4 on foe during combat,\nreduces damage from foe's first attack during\ncombat by 30%, and boosts unit's next attack\nby total damage reduced (by any source,\nincluding other skills). Resets at end of combat."
+    "value": "At start of combat, if foe's HP ≥ 50%, inflicts\nAtk/Spd/Def/Res-4 on foe during combat,\nreduces damage from foe's first attack during\ncombat by 30%, and unit's next attack deals\ndamage = total damage reduced (by any\nsource, including other skills). Resets at end\nof combat."
   },
   {
     "key": "MSID_H_怒涛・キャンセル1",
@@ -86325,7 +86325,7 @@
   },
   {
     "key": "MSID_H_氷の聖鏡",
-    "value": "If foe is 2 spaces from unit, reduces damage\nfrom foe's attacks by 30%. Boosts unit's next\nattack by total damage reduced (by any\nsource, including other skills) when Special\ntriggers. Resets at end of combat. (Skill\ncannot be inherited.)"
+    "value": "If foe is 2 spaces from unit, reduces damage\nfrom foe's attacks by 30%. Unit's next attack\ndeals damage = total damage reduced (by any\nsource, including other skills) when Special\ntriggers. Resets at end of combat. (Skill\ncannot be inherited.)"
   },
   {
     "key": "MSID_H_攻撃守備の絆1",
@@ -114837,7 +114837,7 @@
   },
   {
     "key": "MSID_H_清冷の法具",
-    "value": "Grants Spd+3. If a skill like Sing or Dance is\nused, grants bonus to target's Atk/Spd/Def/Res\n= highest bonus on target ally for 1 turn.\n(Example: if target has a +6 bonus to Atk,\ngrants Atk/Spd/Def/Res+6.)"
+    "value": "Grants Spd+3. If Sing or Dance is used, grants\nbonus to target's Atk/Spd/Def/Res = highest\nbonus on target ally for 1 turn. (Example: if\ntarget has a +6 bonus to Atk, grants\nAtk/Spd/Def/Res+6.)"
   },
   {
     "key": "MSID_H_ユラリユルレリ",
@@ -158309,7 +158309,7 @@
   },
   {
     "key": "MSID_H_鎧好きの堅槍R",
-    "value": "If foe initiates combat or foe's HP ≥ 75% at\nstart of combat, inflicts Atk/Def-5 on foe during\ncombat and reduces foe's Atk during combat by\nX% of foe's Atk at start of combat (X = number\nof unit's base HP/Atk/Spd/Def/Res stats that\nare greater than foe's stats at start of\ncombat × 5, + 10)."
+    "value": "If foe initiates combat or foe's HP ≥ 75% at\nstart of combat, inflicts Atk/Def-5 on foe during\ncombat and reduces foe's Atk during combat by\nX% of foe's Atk at start of combat (X = number\nof unit's max HP/Atk/Spd/Def/Res stats that\nare greater than foe's stats at start of\ncombat × 5, + 10)."
   },
   {
     "key": "MSID_H_魔竜封印の剣R",
@@ -162801,7 +162801,7 @@
   },
   {
     "key": "MSID_H_聖神と暗黒神の冠",
-    "value": "Boosts Special damage by 40% of unit's Res.\nIf unit's HP > 1, foe would reduce unit's HP\nto 0, and both following conditions apply, unit\nsurvives with 1 HP:\n  - Unit or foe's Special is ready, or unit or\n    foe's Special triggered during this combat.\n  - Unit initiates combat or foe's Range = 2.\n(Once per map. Considered a non-Special\neffect. Does not stack with non-Special\neffects that allow unit to survive with 1 HP\nif foe's attack would reduce HP to 0.)"
+    "value": "Boosts Special damage by 40% of unit's Res.\nIf unit's HP > 1, foe would reduce unit's HP\nto 0, and both following conditions apply, unit\nsurvives with 1 HP:\n  - Unit's or foe's Special is ready, or unit's or\n    foe's Special triggered before or during this\n    combat.\n  - Unit initiates combat or foe's Range = 2.\n(Once per map. Considered a non-Special\neffect. Does not stack with non-Special\neffects that allow unit to survive with 1 HP\nif foe's attack would reduce HP to 0.)"
   },
   {
     "key": "MSID_H_攻撃魔防の拍節1",
@@ -169513,7 +169513,7 @@
   },
   {
     "key": "MSID_H_ずっとみんなと一緒",
-    "value": "Grants Atk/Spd/Def/Res+4 to allies within\n2 spaces during combat. If unit is within\n2 spaces of an ally, reduces damage from\narea-of-effect Specials (excluding Røkkr\narea-of-effect Specials) by X% (X = number\nof allies within 2 spaces of unit × 40; max 80%),\ngrants unit Atk/Spd/Def/Res+4 during combat,\nand reduces damage from foe's first attack\nby X% (X = number of allies within 2 spaces\nof unit × 20; max 40%)."
+    "value": "Grants Atk/Spd/Def/Res+4 to allies within\n2 spaces during combat. If unit is within\n2 spaces of an ally, reduces damage from\narea-of-effect Specials (excluding Røkkr\narea-of-effect Specials) by X% (X = number\nof allies within 2 spaces of unit × 40; max 80%),\ngrants Atk/Spd/Def/Res+4 to unit during\ncombat, and reduces damage from foe's first\nattack during combat by X% (X = number of\nallies within 2 spaces of unit × 20; max 40%)."
   },
   {
     "key": "MID_CHAPTER_TITLE_C0613",
