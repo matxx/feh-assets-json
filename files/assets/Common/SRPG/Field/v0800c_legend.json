@@ -1,0 +1,46 @@
+[
+  {
+    "map_id": "T0166",
+    "wall": {
+      "kind": "デフォルト",
+      "filename": "Wallpattern.png"
+    },
+    "backdrop": {
+      "kind": "デフォルト",
+      "filename": "WavePattern.jpg"
+    },
+    "overlay": [
+      {
+        "kind": "雲",
+        "filename": "CloudAdd.jpg"
+      },
+      {
+        "kind": "デフォルト",
+        "filename": null
+      }
+    ],
+    "anim": "平原2"
+  },
+  {
+    "map_id": "L0070",
+    "wall": {
+      "kind": "デフォルト",
+      "filename": "Wallpattern.png"
+    },
+    "backdrop": {
+      "kind": "夜の海",
+      "filename": "WavePatternNight.png"
+    },
+    "overlay": [
+      {
+        "kind": "デフォルト",
+        "filename": null
+      },
+      {
+        "kind": "デフォルト",
+        "filename": null
+      }
+    ],
+    "anim": "夜の街"
+  }
+]
