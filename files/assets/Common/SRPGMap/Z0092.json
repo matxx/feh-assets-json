@@ -1,0 +1,264 @@
+{
+  "highest_score": 257,
+  "field": {
+    "id": "Z0092",
+    "width": 6,
+    "height": 8,
+    "base_terrain": 1,
+    "terrain": [
+      [
+        26,
+        26,
+        18,
+        18,
+        18,
+        18
+      ],
+      [
+        26,
+        1,
+        1,
+        1,
+        1,
+        18
+      ],
+      [
+        1,
+        1,
+        11,
+        1,
+        1,
+        18
+      ],
+      [
+        18,
+        25,
+        11,
+        11,
+        1,
+        18
+      ],
+      [
+        18,
+        1,
+        11,
+        8,
+        25,
+        18
+      ],
+      [
+        18,
+        1,
+        1,
+        11,
+        1,
+        1
+      ],
+      [
+        18,
+        1,
+        1,
+        1,
+        1,
+        26
+      ],
+      [
+        18,
+        18,
+        18,
+        18,
+        26,
+        26
+      ]
+    ]
+  },
+  "player_pos": [
+    {
+      "x": 0,
+      "y": 7
+    },
+    {
+      "x": 1,
+      "y": 7
+    },
+    {
+      "x": 2,
+      "y": 7
+    },
+    {
+      "x": 0,
+      "y": 6
+    }
+  ],
+  "units": [
+    {
+      "id_tag": "PID_水着エフラム",
+      "skills": [
+        "SID_蒼海割る裂帛の斧",
+        "SID_引き戻し",
+        "SID_緋炎",
+        "SID_攻撃守備の激突4",
+        "SID_華日の腕輪",
+        "SID_攻撃守備の奮進4",
+        null,
+        null
+      ],
+      "accessory": null,
+      "pos": {
+        "x": 3,
+        "y": 0
+      },
+      "rarity": 5,
+      "lv": 40,
+      "cooldown_count": -1,
+      "max_cooldown_count": -1,
+      "stats": {
+        "hp": 41,
+        "atk": 47,
+        "spd": 16,
+        "def": 44,
+        "res": 31
+      },
+      "start_turn": 1,
+      "movement_group": -1,
+      "movement_delay": -1,
+      "break_terrain": true,
+      "tether": false,
+      "true_lv": 40,
+      "is_enemy": true,
+      "spawn_check": null,
+      "spawn_count": -1,
+      "spawn_turns": -1,
+      "spawn_target_remain": -1,
+      "spawn_target_kills": -1
+    },
+    {
+      "id_tag": "PID_総選挙カムイ女",
+      "skills": [
+        "SID_透魔の竜石",
+        "SID_引き戻し",
+        "SID_重装の聖氷",
+        "SID_白夜と暗夜と共に",
+        "SID_反撃の咆哮4",
+        "SID_刃の護り手・遠間3",
+        null,
+        null
+      ],
+      "accessory": null,
+      "pos": {
+        "x": 4,
+        "y": 0
+      },
+      "rarity": 5,
+      "lv": 40,
+      "cooldown_count": -1,
+      "max_cooldown_count": -1,
+      "stats": {
+        "hp": 42,
+        "atk": 40,
+        "spd": 46,
+        "def": 37,
+        "res": 40
+      },
+      "start_turn": 1,
+      "movement_group": -1,
+      "movement_delay": -1,
+      "break_terrain": true,
+      "tether": false,
+      "true_lv": 40,
+      "is_enemy": true,
+      "spawn_check": null,
+      "spawn_count": -1,
+      "spawn_turns": -1,
+      "spawn_target_remain": -1,
+      "spawn_target_kills": -1
+    },
+    {
+      "id_tag": "PID_クワシル味方",
+      "skills": [
+        "SID_始端クワシル",
+        "SID_引き戻し",
+        "SID_光は時",
+        "SID_攻撃速さの機先4",
+        "SID_速さ魔防の凪4",
+        "SID_攻撃速さの奮激4",
+        null,
+        null
+      ],
+      "accessory": null,
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "rarity": 5,
+      "lv": 40,
+      "cooldown_count": -1,
+      "max_cooldown_count": -1,
+      "stats": {
+        "hp": 40,
+        "atk": 44,
+        "spd": 47,
+        "def": 17,
+        "res": 26
+      },
+      "start_turn": 1,
+      "movement_group": -1,
+      "movement_delay": -1,
+      "break_terrain": true,
+      "tether": false,
+      "true_lv": 40,
+      "is_enemy": true,
+      "spawn_check": null,
+      "spawn_count": -1,
+      "spawn_turns": -1,
+      "spawn_target_remain": -1,
+      "spawn_target_kills": -1
+    },
+    {
+      "id_tag": "PID_ハロミスティラ",
+      "skills": [
+        "SID_舞い踊る満月の宝槍",
+        "SID_引き戻し",
+        "SID_心流星",
+        "SID_強化増幅4",
+        "SID_回避・怒り4",
+        "SID_始まりの鼓動4",
+        null,
+        null
+      ],
+      "accessory": null,
+      "pos": {
+        "x": 5,
+        "y": 0
+      },
+      "rarity": 5,
+      "lv": 40,
+      "cooldown_count": -1,
+      "max_cooldown_count": -1,
+      "stats": {
+        "hp": 37,
+        "atk": 41,
+        "spd": 46,
+        "def": 46,
+        "res": 23
+      },
+      "start_turn": 1,
+      "movement_group": -1,
+      "movement_delay": -1,
+      "break_terrain": true,
+      "tether": false,
+      "true_lv": 40,
+      "is_enemy": true,
+      "spawn_check": null,
+      "spawn_count": -1,
+      "spawn_turns": -1,
+      "spawn_target_remain": -1,
+      "spawn_target_kills": -1
+    }
+  ],
+  "player_count": 4,
+  "unit_count": 4,
+  "turns_to_win": 0,
+  "last_enemy_phase": false,
+  "turns_to_defend": 0
+}

@@ -1,5 +1,590 @@
 [
   {
+    "id_tag": "SID_攻め立て1",
+    "next_seal": "SID_攻め立て2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 1,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻め立て2",
+    "next_seal": "SID_攻め立て3",
+    "prev_seal": "SID_攻め立て1",
+    "ss_coin": 50,
+    "ss_badge_type": 1,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_攻め立て3",
+    "next_seal": null,
+    "prev_seal": "SID_攻め立て2",
+    "ss_coin": 100,
+    "ss_badge_type": 1,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_竜盾の鼓舞",
+    "next_seal": null,
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 1,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_キャンセル1",
+    "next_seal": "SID_キャンセル2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 3,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_キャンセル2",
+    "next_seal": "SID_キャンセル3",
+    "prev_seal": "SID_キャンセル1",
+    "ss_coin": 50,
+    "ss_badge_type": 3,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_キャンセル3",
+    "next_seal": null,
+    "prev_seal": "SID_キャンセル2",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_速さ守備の紋章1",
+    "next_seal": "SID_速さ守備の紋章2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 2,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_速さ守備の紋章2",
+    "next_seal": null,
+    "prev_seal": "SID_速さ守備の紋章1",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_攻撃隊形1",
+    "next_seal": "SID_攻撃隊形2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 1,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃隊形2",
+    "next_seal": "SID_攻撃隊形3",
+    "prev_seal": "SID_攻撃隊形1",
+    "ss_coin": 50,
+    "ss_badge_type": 1,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_攻撃隊形3",
+    "next_seal": null,
+    "prev_seal": "SID_攻撃隊形2",
+    "ss_coin": 100,
+    "ss_badge_type": 1,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_攻撃の波・奇数1",
+    "next_seal": "SID_攻撃の波・奇数2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 0,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃の波・奇数2",
+    "next_seal": "SID_攻撃の波・奇数3",
+    "prev_seal": "SID_攻撃の波・奇数1",
+    "ss_coin": 50,
+    "ss_badge_type": 0,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_攻撃の波・奇数3",
+    "next_seal": null,
+    "prev_seal": "SID_攻撃の波・奇数2",
+    "ss_coin": 100,
+    "ss_badge_type": 0,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_鬼神の呼吸",
+    "next_seal": null,
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 0,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_獣盾の鼓舞",
+    "next_seal": null,
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 1,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃守備の奮起1",
+    "next_seal": "SID_攻撃守備の奮起2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 2,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃守備の奮起2",
+    "next_seal": "SID_攻撃守備の奮起3",
+    "prev_seal": "SID_攻撃守備の奮起1",
+    "ss_coin": 50,
+    "ss_badge_type": 2,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_攻撃守備の奮起3",
+    "next_seal": null,
+    "prev_seal": "SID_攻撃守備の奮起2",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_攻撃速さの信義1",
+    "next_seal": "SID_攻撃速さの信義2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 1,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃速さの信義2",
+    "next_seal": "SID_攻撃速さの信義3",
+    "prev_seal": "SID_攻撃速さの信義1",
+    "ss_coin": 50,
+    "ss_badge_type": 1,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_攻撃速さの信義3",
+    "next_seal": null,
+    "prev_seal": "SID_攻撃速さの信義2",
+    "ss_coin": 100,
+    "ss_badge_type": 1,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_攻撃守備の威嚇1",
+    "next_seal": "SID_攻撃守備の威嚇2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 2,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃守備の威嚇2",
+    "next_seal": null,
+    "prev_seal": "SID_攻撃守備の威嚇1",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_速さ守備の奮起1",
+    "next_seal": "SID_速さ守備の奮起2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 3,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_速さ守備の奮起2",
+    "next_seal": "SID_速さ守備の奮起3",
+    "prev_seal": "SID_速さ守備の奮起1",
+    "ss_coin": 50,
+    "ss_badge_type": 3,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_速さ守備の奮起3",
+    "next_seal": null,
+    "prev_seal": "SID_速さ守備の奮起2",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_攻撃魔防の封印1",
+    "next_seal": "SID_攻撃魔防の封印2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 3,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃魔防の封印2",
+    "next_seal": null,
+    "prev_seal": "SID_攻撃魔防の封印1",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_速さ守備の信義1",
+    "next_seal": "SID_速さ守備の信義2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 2,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_速さ守備の信義2",
+    "next_seal": "SID_速さ守備の信義3",
+    "prev_seal": "SID_速さ守備の信義1",
+    "ss_coin": 50,
+    "ss_badge_type": 2,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_速さ守備の信義3",
+    "next_seal": null,
+    "prev_seal": "SID_速さ守備の信義2",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_攻撃魔防の牽制1",
+    "next_seal": "SID_攻撃魔防の牽制2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 3,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃魔防の牽制2",
+    "next_seal": "SID_攻撃魔防の牽制3",
+    "prev_seal": "SID_攻撃魔防の牽制1",
+    "ss_coin": 50,
+    "ss_badge_type": 3,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_攻撃魔防の牽制3",
+    "next_seal": null,
+    "prev_seal": "SID_攻撃魔防の牽制2",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_迅雷風烈・奇数1",
+    "next_seal": "SID_迅雷風烈・奇数2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 0,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_迅雷風烈・奇数2",
+    "next_seal": "SID_迅雷風烈・奇数3",
+    "prev_seal": "SID_迅雷風烈・奇数1",
+    "ss_coin": 50,
+    "ss_badge_type": 0,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_迅雷風烈・奇数3",
+    "next_seal": null,
+    "prev_seal": "SID_迅雷風烈・奇数2",
+    "ss_coin": 100,
+    "ss_badge_type": 0,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_攻撃速さの機先1",
+    "next_seal": "SID_攻撃速さの機先2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 0,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃速さの機先2",
+    "next_seal": "SID_攻撃速さの機先3",
+    "prev_seal": "SID_攻撃速さの機先1",
+    "ss_coin": 50,
+    "ss_badge_type": 0,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_攻撃速さの機先3",
+    "next_seal": null,
+    "prev_seal": "SID_攻撃速さの機先2",
+    "ss_coin": 100,
+    "ss_badge_type": 0,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_迅雷風烈・偶数1",
+    "next_seal": "SID_迅雷風烈・偶数2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 1,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_迅雷風烈・偶数2",
+    "next_seal": "SID_迅雷風烈・偶数3",
+    "prev_seal": "SID_迅雷風烈・偶数1",
+    "ss_coin": 50,
+    "ss_badge_type": 1,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_迅雷風烈・偶数3",
+    "next_seal": null,
+    "prev_seal": "SID_迅雷風烈・偶数2",
+    "ss_coin": 100,
+    "ss_badge_type": 1,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_攻撃守備の万全1",
+    "next_seal": "SID_攻撃守備の万全2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 2,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃守備の万全2",
+    "next_seal": "SID_攻撃守備の万全3",
+    "prev_seal": "SID_攻撃守備の万全1",
+    "ss_coin": 50,
+    "ss_badge_type": 2,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_攻撃守備の万全3",
+    "next_seal": null,
+    "prev_seal": "SID_攻撃守備の万全2",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_守備魔防の機先1",
+    "next_seal": "SID_守備魔防の機先2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 3,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_守備魔防の機先2",
+    "next_seal": "SID_守備魔防の機先3",
+    "prev_seal": "SID_守備魔防の機先1",
+    "ss_coin": 50,
+    "ss_badge_type": 3,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_守備魔防の機先3",
+    "next_seal": null,
+    "prev_seal": "SID_守備魔防の機先2",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_守備魔防の万全1",
+    "next_seal": "SID_守備魔防の万全2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 3,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_守備魔防の万全2",
+    "next_seal": "SID_守備魔防の万全3",
+    "prev_seal": "SID_守備魔防の万全1",
+    "ss_coin": 50,
+    "ss_badge_type": 3,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_守備魔防の万全3",
+    "next_seal": null,
+    "prev_seal": "SID_守備魔防の万全2",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_攻撃魔防の機先1",
+    "next_seal": "SID_攻撃魔防の機先2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 3,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃魔防の機先2",
+    "next_seal": "SID_攻撃魔防の機先3",
+    "prev_seal": "SID_攻撃魔防の機先1",
+    "ss_coin": 50,
+    "ss_badge_type": 3,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_攻撃魔防の機先3",
+    "next_seal": null,
+    "prev_seal": "SID_攻撃魔防の機先2",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_速さ守備の万全1",
+    "next_seal": "SID_速さ守備の万全2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 2,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_速さ守備の万全2",
+    "next_seal": "SID_速さ守備の万全3",
+    "prev_seal": "SID_速さ守備の万全1",
+    "ss_coin": 50,
+    "ss_badge_type": 2,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_速さ守備の万全3",
+    "next_seal": null,
+    "prev_seal": "SID_速さ守備の万全2",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_速さ魔防の威嚇1",
+    "next_seal": "SID_速さ魔防の威嚇2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 3,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_速さ魔防の威嚇2",
+    "next_seal": null,
+    "prev_seal": "SID_速さ魔防の威嚇1",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_止水1",
+    "next_seal": "SID_止水2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 3,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_止水2",
+    "next_seal": "SID_止水3",
+    "prev_seal": "SID_止水1",
+    "ss_coin": 50,
+    "ss_badge_type": 3,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_止水3",
+    "next_seal": null,
+    "prev_seal": "SID_止水2",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
     "id_tag": "SID_第65迷宮の覇者1",
     "next_seal": "SID_第65迷宮の覇者2",
     "prev_seal": null,
@@ -14,6 +599,330 @@
     "prev_seal": "SID_第65迷宮の覇者1",
     "ss_coin": 100,
     "ss_badge_type": 1,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_第66迷宮の覇者1",
+    "next_seal": "SID_第66迷宮の覇者2",
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第66迷宮の覇者2",
+    "next_seal": null,
+    "prev_seal": "SID_第66迷宮の覇者1",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_速さ魔防の万全1",
+    "next_seal": "SID_速さ魔防の万全2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 3,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_速さ魔防の万全2",
+    "next_seal": "SID_速さ魔防の万全3",
+    "prev_seal": "SID_速さ魔防の万全1",
+    "ss_coin": 50,
+    "ss_badge_type": 3,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_速さ魔防の万全3",
+    "next_seal": null,
+    "prev_seal": "SID_速さ魔防の万全2",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_第67迷宮の覇者1",
+    "next_seal": "SID_第67迷宮の覇者2",
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第67迷宮の覇者2",
+    "next_seal": null,
+    "prev_seal": "SID_第67迷宮の覇者1",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_第68迷宮の覇者1",
+    "next_seal": "SID_第68迷宮の覇者2",
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第68迷宮の覇者2",
+    "next_seal": null,
+    "prev_seal": "SID_第68迷宮の覇者1",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_完全なる黄金",
+    "next_seal": null,
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第69迷宮の覇者1",
+    "next_seal": "SID_第69迷宮の覇者2",
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第69迷宮の覇者2",
+    "next_seal": null,
+    "prev_seal": "SID_第69迷宮の覇者1",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_第70迷宮の覇者1",
+    "next_seal": "SID_第70迷宮の覇者2",
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第70迷宮の覇者2",
+    "next_seal": null,
+    "prev_seal": "SID_第70迷宮の覇者1",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_時を彷徨う者・赤",
+    "next_seal": null,
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_時を彷徨う者・青",
+    "next_seal": null,
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_時を彷徨う者・緑",
+    "next_seal": null,
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_時を彷徨う者・無",
+    "next_seal": null,
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第71迷宮の覇者1",
+    "next_seal": "SID_第71迷宮の覇者2",
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第71迷宮の覇者2",
+    "next_seal": "SID_第71迷宮の覇者3",
+    "prev_seal": "SID_第71迷宮の覇者1",
+    "ss_coin": 50,
+    "ss_badge_type": 1,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_第71迷宮の覇者3",
+    "next_seal": null,
+    "prev_seal": "SID_第71迷宮の覇者2",
+    "ss_coin": 100,
+    "ss_badge_type": 1,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_第72迷宮の覇者1",
+    "next_seal": "SID_第72迷宮の覇者2",
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第72迷宮の覇者2",
+    "next_seal": "SID_第72迷宮の覇者3",
+    "prev_seal": "SID_第72迷宮の覇者1",
+    "ss_coin": 50,
+    "ss_badge_type": 2,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_第72迷宮の覇者3",
+    "next_seal": null,
+    "prev_seal": "SID_第72迷宮の覇者2",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_第73迷宮の覇者1",
+    "next_seal": "SID_第73迷宮の覇者2",
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第73迷宮の覇者2",
+    "next_seal": "SID_第73迷宮の覇者3",
+    "prev_seal": "SID_第73迷宮の覇者1",
+    "ss_coin": 50,
+    "ss_badge_type": 3,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_第73迷宮の覇者3",
+    "next_seal": null,
+    "prev_seal": "SID_第73迷宮の覇者2",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_第74迷宮の覇者1",
+    "next_seal": "SID_第74迷宮の覇者2",
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第74迷宮の覇者2",
+    "next_seal": "SID_第74迷宮の覇者3",
+    "prev_seal": "SID_第74迷宮の覇者1",
+    "ss_coin": 50,
+    "ss_badge_type": 2,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_第74迷宮の覇者3",
+    "next_seal": null,
+    "prev_seal": "SID_第74迷宮の覇者2",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_第75迷宮の覇者1",
+    "next_seal": "SID_第75迷宮の覇者2",
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第75迷宮の覇者2",
+    "next_seal": "SID_第75迷宮の覇者3",
+    "prev_seal": "SID_第75迷宮の覇者1",
+    "ss_coin": 50,
+    "ss_badge_type": 3,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_第75迷宮の覇者3",
+    "next_seal": null,
+    "prev_seal": "SID_第75迷宮の覇者2",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_第76迷宮の覇者1",
+    "next_seal": "SID_第76迷宮の覇者2",
+    "prev_seal": null,
+    "ss_coin": 0,
+    "ss_badge_type": 0,
+    "ss_badge": 0,
+    "ss_great_badge": 0
+  },
+  {
+    "id_tag": "SID_第76迷宮の覇者2",
+    "next_seal": "SID_第76迷宮の覇者3",
+    "prev_seal": "SID_第76迷宮の覇者1",
+    "ss_coin": 50,
+    "ss_badge_type": 3,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_第76迷宮の覇者3",
+    "next_seal": null,
+    "prev_seal": "SID_第76迷宮の覇者2",
+    "ss_coin": 100,
+    "ss_badge_type": 3,
     "ss_badge": 1000,
     "ss_great_badge": 400
   }
