@@ -1,24 +1,24 @@
 [
   {
-    "id_tag": "202311",
+    "id_tag": "202403R",
     "avail": {
-      "start": "2023-11-24T07:00:00Z",
-      "finish": "2023-12-08T07:00:00Z",
+      "start": "2024-03-09T07:00:00Z",
+      "finish": "2024-03-17T07:00:00Z",
       "avail_sec": -1,
       "cycle_sec": -1
     },
     "forma_soul_avail": {
-      "start": "2023-12-08T07:00:00Z",
-      "finish": "2023-12-23T07:00:00Z",
+      "start": "2024-03-17T07:00:00Z",
+      "finish": "2024-04-17T07:00:00Z",
       "avail_sec": -1,
       "cycle_sec": -1
     },
     "forma": {
       "heroes": [
-        "PID_伝承アイク",
-        "PID_幼少セネリオ",
-        "PID_マーシャ",
-        "PID_冬祭漆黒の騎士"
+        "PID_催眠ユリア",
+        "PID_舞踏エルトシャン",
+        "PID_舞踏ラケシス",
+        "PID_舞踏エスリン"
       ],
       "rarity": 5,
       "lv": 10
@@ -41,16 +41,16 @@
             {
               "kind": 36,
               "_type": "forma_torch",
-              "count": 3,
-              "len": 6,
-              "id_tag": "202311"
+              "count": 4,
+              "len": 7,
+              "id_tag": "202403R"
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 88,
@@ -77,14 +77,14 @@
               "kind": 30,
               "_type": "dragonflower",
               "count": 2,
-              "move_type": 1
+              "move_type": 0
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -117,7 +117,7 @@
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -144,14 +144,14 @@
               "kind": 30,
               "_type": "dragonflower",
               "count": 4,
-              "move_type": 1
+              "move_type": 0
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -182,9 +182,9 @@
             {
               "kind": 36,
               "_type": "forma_torch",
-              "count": 2,
-              "len": 6,
-              "id_tag": "202311"
+              "count": 4,
+              "len": 7,
+              "id_tag": "202403R"
             }
           ],
           "payload_size": 72,
@@ -208,14 +208,15 @@
           "passive_min_sp": 0,
           "reward": [
             {
-              "kind": 0,
-              "_type": "orb",
-              "count": 1
+              "kind": 30,
+              "_type": "dragonflower",
+              "count": 10,
+              "move_type": 0
             }
           ],
           "payload_size": 72,
           "reward_id_suffix": [
-            "_vc",
+            "_item",
             null,
             null
           ]
@@ -237,14 +238,14 @@
               "kind": 30,
               "_type": "dragonflower",
               "count": 6,
-              "move_type": 1
+              "move_type": 0
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -275,9 +276,9 @@
             {
               "kind": 36,
               "_type": "forma_torch",
-              "count": 2,
-              "len": 6,
-              "id_tag": "202311"
+              "count": 4,
+              "len": 7,
+              "id_tag": "202403R"
             }
           ],
           "payload_size": 72,
@@ -304,14 +305,14 @@
               "kind": 30,
               "_type": "dragonflower",
               "count": 8,
-              "move_type": 1
+              "move_type": 0
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -344,7 +345,7 @@
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -368,22 +369,23 @@
           "passive_min_sp": 0,
           "reward": [
             {
-              "kind": 0,
-              "_type": "orb",
-              "count": 1
+              "kind": 30,
+              "_type": "dragonflower",
+              "count": 10,
+              "move_type": 0
             },
             {
               "kind": 36,
               "_type": "forma_torch",
-              "count": 2,
-              "len": 6,
-              "id_tag": "202311"
+              "count": 3,
+              "len": 7,
+              "id_tag": "202403R"
             }
           ],
-          "payload_size": 72,
+          "payload_size": 88,
           "reward_id_suffix": [
-            "_vc",
             "_item",
+            null,
             null
           ]
         },
@@ -410,7 +412,7 @@
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -437,14 +439,14 @@
               "kind": 30,
               "_type": "dragonflower",
               "count": 10,
-              "move_type": 1
+              "move_type": 0
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -471,14 +473,14 @@
               "kind": 30,
               "_type": "dragonflower",
               "count": 3,
-              "move_type": 1
+              "move_type": 0
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -502,14 +504,15 @@
           "passive_min_sp": 240,
           "reward": [
             {
-              "kind": 0,
-              "_type": "orb",
-              "count": 1
+              "kind": 30,
+              "_type": "dragonflower",
+              "count": 20,
+              "move_type": 0
             }
           ],
           "payload_size": 72,
           "reward_id_suffix": [
-            "_vc",
+            "_item",
             null,
             null
           ]
@@ -531,14 +534,14 @@
               "kind": 30,
               "_type": "dragonflower",
               "count": 3,
-              "move_type": 1
+              "move_type": 0
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -565,14 +568,14 @@
               "kind": 30,
               "_type": "dragonflower",
               "count": 3,
-              "move_type": 1
+              "move_type": 0
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -596,14 +599,15 @@
           "passive_min_sp": 240,
           "reward": [
             {
-              "kind": 0,
-              "_type": "orb",
-              "count": 1
+              "kind": 30,
+              "_type": "dragonflower",
+              "count": 20,
+              "move_type": 0
             }
           ],
           "payload_size": 72,
           "reward_id_suffix": [
-            "_vc",
+            "_item",
             null,
             null
           ]
@@ -625,14 +629,14 @@
               "kind": 30,
               "_type": "dragonflower",
               "count": 3,
-              "move_type": 1
+              "move_type": 0
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -659,14 +663,14 @@
               "kind": 30,
               "_type": "dragonflower",
               "count": 3,
-              "move_type": 1
+              "move_type": 0
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 5,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 72,
@@ -690,14 +694,15 @@
           "passive_min_sp": 240,
           "reward": [
             {
-              "kind": 0,
-              "_type": "orb",
-              "count": 1
+              "kind": 30,
+              "_type": "dragonflower",
+              "count": 40,
+              "move_type": 0
             }
           ],
           "payload_size": 72,
           "reward_id_suffix": [
-            "_vc",
+            "_item",
             null,
             null
           ]
@@ -719,15 +724,15 @@
               "kind": 36,
               "_type": "forma_torch",
               "count": 1,
-              "len": 6,
-              "id_tag": "202311"
+              "len": 7,
+              "id_tag": "202403R"
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 10,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 88,
@@ -754,15 +759,15 @@
               "kind": 36,
               "_type": "forma_torch",
               "count": 1,
-              "len": 6,
-              "id_tag": "202311"
+              "len": 7,
+              "id_tag": "202403R"
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 10,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 88,
@@ -789,15 +794,15 @@
               "kind": 36,
               "_type": "forma_torch",
               "count": 1,
-              "len": 6,
-              "id_tag": "202311"
+              "len": 7,
+              "id_tag": "202403R"
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 10,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 88,
@@ -824,15 +829,15 @@
               "kind": 36,
               "_type": "forma_torch",
               "count": 1,
-              "len": 6,
-              "id_tag": "202311"
+              "len": 7,
+              "id_tag": "202403R"
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 10,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 88,
@@ -853,21 +858,21 @@
           "fixed_classes": true,
           "allow_refines": true,
           "passive_filter_mode": 2,
-          "passive_min_sp": 240,
+          "passive_min_sp": 300,
           "reward": [
             {
               "kind": 36,
               "_type": "forma_torch",
               "count": 1,
-              "len": 6,
-              "id_tag": "202311"
+              "len": 7,
+              "id_tag": "202403R"
             },
             {
               "kind": 39,
               "_type": "divine_code",
               "count": 10,
               "len": 6,
-              "id_tag": "202311"
+              "id_tag": "202403"
             }
           ],
           "payload_size": 88,
@@ -885,87 +890,98 @@
         {
           "reward": [
             {
-              "kind": 0,
-              "_type": "orb",
-              "count": 2
+              "kind": 39,
+              "_type": "divine_code",
+              "count": 10,
+              "len": 4,
+              "id_tag": "2024"
             }
           ],
           "payload_size": 72,
-          "reward_id": "IDOL_TOWER_MISSION_202311_0_vc"
+          "reward_id": "IDOL_TOWER_MISSION_202403R_0_item"
         },
         {
           "reward": [
             {
-              "kind": 30,
-              "_type": "dragonflower",
-              "count": 4,
-              "move_type": 1
+              "kind": 39,
+              "_type": "divine_code",
+              "count": 10,
+              "len": 4,
+              "id_tag": "2024"
             }
           ],
           "payload_size": 72,
-          "reward_id": "IDOL_TOWER_MISSION_202311_1_item"
+          "reward_id": "IDOL_TOWER_MISSION_202403R_1_item"
         },
         {
           "reward": [
             {
-              "kind": 0,
-              "_type": "orb",
-              "count": 3
+              "kind": 39,
+              "_type": "divine_code",
+              "count": 10,
+              "len": 4,
+              "id_tag": "2024"
             }
           ],
           "payload_size": 72,
-          "reward_id": "IDOL_TOWER_MISSION_202311_2_vc"
+          "reward_id": "IDOL_TOWER_MISSION_202403R_2_item"
         },
         {
           "reward": [
             {
-              "kind": 30,
-              "_type": "dragonflower",
-              "count": 4,
-              "move_type": 1
+              "kind": 39,
+              "_type": "divine_code",
+              "count": 10,
+              "len": 4,
+              "id_tag": "2024"
             }
           ],
           "payload_size": 72,
-          "reward_id": "IDOL_TOWER_MISSION_202311_3_item"
+          "reward_id": "IDOL_TOWER_MISSION_202403R_3_item"
         },
         {
           "reward": [
             {
-              "kind": 0,
-              "_type": "orb",
-              "count": 2
+              "kind": 39,
+              "_type": "divine_code",
+              "count": 10,
+              "len": 4,
+              "id_tag": "2024"
             }
           ],
           "payload_size": 72,
-          "reward_id": "IDOL_TOWER_MISSION_202311_4_vc"
+          "reward_id": "IDOL_TOWER_MISSION_202403R_4_item"
         },
         {
           "reward": [
             {
-              "kind": 30,
-              "_type": "dragonflower",
-              "count": 4,
-              "move_type": 1
+              "kind": 39,
+              "_type": "divine_code",
+              "count": 10,
+              "len": 4,
+              "id_tag": "2024"
             }
           ],
           "payload_size": 72,
-          "reward_id": "IDOL_TOWER_MISSION_202311_5_item"
+          "reward_id": "IDOL_TOWER_MISSION_202403R_5_item"
         },
         {
           "reward": [
             {
-              "kind": 0,
-              "_type": "orb",
-              "count": 3
+              "kind": 39,
+              "_type": "divine_code",
+              "count": 10,
+              "len": 4,
+              "id_tag": "2024"
             }
           ],
           "payload_size": 72,
-          "reward_id": "IDOL_TOWER_MISSION_202311_6_vc"
+          "reward_id": "IDOL_TOWER_MISSION_202403R_6_item"
         }
       ],
       "count": 7
     },
-    "skill_id_num_hide": 3800,
-    "is_revival": false
+    "skill_id_num_hide": 3993,
+    "is_revival": true
   }
 ]
