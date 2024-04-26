@@ -1,0 +1,147 @@
+[
+  {
+    "id_tag": "PID_神階ロキ",
+    "roman": "LOKI_GOD01",
+    "face_name": "ch00_08_Loki_F_God01",
+    "face_name2": "ch00_08_Loki_F_God01",
+    "legendary": {
+      "duo_skill_id": null,
+      "bonus_effect": {
+        "hp": 5,
+        "atk": 3,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 1,
+      "element": 6,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": true
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1090,
+    "version_num": 804,
+    "sort_value": 400095,
+    "origins": 1,
+    "weapon_type": 15,
+    "tome_class": 0,
+    "move_type": 3,
+    "series": 0,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 38,
+    "refresher": false,
+    "base_stats": {
+      "hp": 16,
+      "atk": 13,
+      "spd": 7,
+      "def": 2,
+      "res": 7
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 75,
+      "spd": 50,
+      "def": 30,
+      "res": 90
+    },
+    "skills": [
+      [
+        "SID_アサルト",
+        "SID_ライブ",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_アサルト",
+        "SID_ライブ",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_ヒール",
+        "SID_治癒",
+        "SID_攻撃魔防の機先1",
+        "SID_幻惑の杖1",
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_アサルト",
+        "SID_ヒール",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_リターン",
+        "SID_祈り",
+        "SID_攻撃魔防の機先2",
+        "SID_幻惑の杖2",
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_アサルト",
+        "SID_リターン",
+        "SID_治癒",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_攻撃魔防の機先3",
+        "SID_幻惑の杖3",
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_神杖セック",
+        "SID_リターン＋",
+        "SID_祈り",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_輝映の聖光",
+        "SID_攻撃魔防の機先4",
+        "SID_幻惑・不和の烙印",
+        "SID_神杖天空を偽る",
+        null,
+        null
+      ]
+    ]
+  }
+]
