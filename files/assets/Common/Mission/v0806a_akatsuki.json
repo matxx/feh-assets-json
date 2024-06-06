@@ -1,23 +1,23 @@
 [
   {
-    "id_tag": "W_S202403STORY_C01",
-    "title": "W_S202403STORY_C01_TITLE",
+    "id_tag": "W_S202406STORY_C01",
+    "title": "W_S202406STORY_C01_TITLE",
     "lists": [
       {
         "difficulty": null,
         "quests": [
           {
-            "quest_id": "W_S202403STORY_C01_A1",
+            "quest_id": "W_S202406STORY_C01_A1",
             "common_id": null,
             "times": 1,
             "trigger": 2,
-            "map_group": "S8051",
+            "map_group": "S8081",
             "game_mode": 1,
             "difficulty": 2,
             "max_allies": -1,
             "survive": 4,
             "game_mode2": 1,
-            "map_id": "S8051C",
+            "map_id": "S8081C",
             "unit_reqs": {
               "hero_id": null,
               "color": -1,
@@ -46,17 +46,17 @@
             "payload_size": 72
           },
           {
-            "quest_id": "W_S202403STORY_C01_A2",
+            "quest_id": "W_S202406STORY_C01_A2",
             "common_id": null,
             "times": 1,
             "trigger": 2,
-            "map_group": "S8052",
+            "map_group": "S8082",
             "game_mode": 1,
             "difficulty": 2,
             "max_allies": -1,
             "survive": 4,
             "game_mode2": 1,
-            "map_id": "S8052C",
+            "map_id": "S8082C",
             "unit_reqs": {
               "hero_id": null,
               "color": -1,
@@ -85,17 +85,17 @@
             "payload_size": 72
           },
           {
-            "quest_id": "W_S202403STORY_C01_A3",
+            "quest_id": "W_S202406STORY_C01_A3",
             "common_id": null,
             "times": 1,
             "trigger": 2,
-            "map_group": "S8053",
+            "map_group": "S8083",
             "game_mode": 1,
             "difficulty": 2,
             "max_allies": -1,
             "survive": 4,
             "game_mode2": 1,
-            "map_id": "S8053C",
+            "map_id": "S8083C",
             "unit_reqs": {
               "hero_id": null,
               "color": -1,
@@ -124,17 +124,17 @@
             "payload_size": 72
           },
           {
-            "quest_id": "W_S202403STORY_C01_A4",
+            "quest_id": "W_S202406STORY_C01_A4",
             "common_id": null,
             "times": 1,
             "trigger": 2,
-            "map_group": "S8054",
+            "map_group": "S8084",
             "game_mode": 1,
             "difficulty": 2,
             "max_allies": -1,
             "survive": 4,
             "game_mode2": 1,
-            "map_id": "S8054C",
+            "map_id": "S8084C",
             "unit_reqs": {
               "hero_id": null,
               "color": -1,
@@ -163,17 +163,17 @@
             "payload_size": 72
           },
           {
-            "quest_id": "W_S202403STORY_C01_A5",
+            "quest_id": "W_S202406STORY_C01_A5",
             "common_id": null,
             "times": 1,
             "trigger": 2,
-            "map_group": "S8055",
+            "map_group": "S8085",
             "game_mode": 1,
             "difficulty": 2,
             "max_allies": -1,
             "survive": 4,
             "game_mode2": 1,
-            "map_id": "S8055C",
+            "map_id": "S8085C",
             "unit_reqs": {
               "hero_id": null,
               "color": -1,
@@ -206,37 +206,37 @@
       }
     ],
     "avail": {
-      "start": "2024-03-15T07:00:00Z",
-      "finish": "2024-04-05T07:00:00Z",
+      "start": "2024-06-07T07:00:00Z",
+      "finish": "2024-06-28T07:00:00Z",
       "avail_sec": -1,
       "cycle_sec": -1
     },
     "difficulties": 1,
     "sort_id": 20,
-    "id_num": 6421,
+    "id_num": 6513,
     "feh_pass_only": false
   },
   {
-    "id_tag": "S202403VSMOVE01",
-    "title": "S202403VSMOVE01_TITLE",
+    "id_tag": "W_S202406KINEN01",
+    "title": "W_S202406KINEN01_TITLE",
     "lists": [
       {
-        "difficulty": null,
+        "difficulty": "NORMAL",
         "quests": [
           {
-            "quest_id": "S202403VSMOVE01_A1",
+            "quest_id": "W_S202406KINEN01_A1",
             "common_id": null,
-            "times": 5,
-            "trigger": 1,
-            "map_group": null,
-            "game_mode": 0,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8011",
+            "game_mode": 1,
             "difficulty": -1,
             "max_allies": -1,
             "survive": -1,
-            "game_mode2": 0,
-            "map_id": null,
+            "game_mode2": 1,
+            "map_id": "S8011A",
             "unit_reqs": {
-              "hero_id": null,
+              "hero_id": "PID_アンナ",
               "color": -1,
               "wep_type": -1,
               "mov_type": -1,
@@ -248,35 +248,34 @@
               "hero_id": null,
               "color": -1,
               "wep_type": -1,
-              "mov_type": 0,
+              "mov_type": -1,
               "lv": -1,
               "blessing": 0,
               "blessed": 0
             },
             "reward": [
               {
-                "kind": 30,
-                "_type": "dragonflower",
-                "count": 10,
-                "move_type": 0
+                "kind": 0,
+                "_type": "orb",
+                "count": 1
               }
             ],
             "payload_size": 72
           },
           {
-            "quest_id": "S202403VSMOVE01_A2",
+            "quest_id": "W_S202406KINEN01_A2",
             "common_id": null,
-            "times": 5,
-            "trigger": 1,
-            "map_group": null,
-            "game_mode": 0,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8013",
+            "game_mode": 1,
             "difficulty": -1,
             "max_allies": -1,
             "survive": -1,
-            "game_mode2": 0,
-            "map_id": null,
+            "game_mode2": 1,
+            "map_id": "S8013A",
             "unit_reqs": {
-              "hero_id": null,
+              "hero_id": "PID_アンナ",
               "color": -1,
               "wep_type": -1,
               "mov_type": -1,
@@ -288,8 +287,125 @@
               "hero_id": null,
               "color": -1,
               "wep_type": -1,
-              "mov_type": 0,
-              "lv": 20,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 16,
+                "_type": "sacred_coin",
+                "count": 40
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A3",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8015",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8015A",
+            "unit_reqs": {
+              "hero_id": "PID_アンナ",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 0,
+                "_type": "orb",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A4",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8021",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8021A",
+            "unit_reqs": {
+              "hero_id": "PID_アンナ",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 17,
+                "_type": "refining_stone",
+                "count": 20
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A5",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8025",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8025A",
+            "unit_reqs": {
+              "hero_id": "PID_アンナ",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
               "blessing": 0,
               "blessed": 0
             },
@@ -297,17 +413,689 @@
               {
                 "kind": 6,
                 "_type": "exp_resource",
-                "count": 1500,
+                "count": 8000,
                 "great": false,
-                "shard_color": 4
+                "shard_color": 0
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 5
+      },
+      {
+        "difficulty": "HARD",
+        "quests": [
+          {
+            "quest_id": "W_S202406KINEN01_A6",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8031",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8031A",
+            "unit_reqs": {
+              "hero_id": "PID_シャロン",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 0,
+                "_type": "orb",
+                "count": 1
               }
             ],
             "payload_size": 72
           },
           {
-            "quest_id": "S202403VSMOVE01_A3",
+            "quest_id": "W_S202406KINEN01_A7",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8032",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8032A",
+            "unit_reqs": {
+              "hero_id": "PID_シャロン",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 39,
+                "_type": "divine_code",
+                "count": 80,
+                "len": 4,
+                "id_tag": "2024"
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A8",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8034",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8034A",
+            "unit_reqs": {
+              "hero_id": "PID_シャロン",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 17,
+                "_type": "refining_stone",
+                "count": 40
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A9",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8035",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8035A",
+            "unit_reqs": {
+              "hero_id": "PID_シャロン",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 8000,
+                "great": true,
+                "shard_color": 0
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A10",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8041",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8041A",
+            "unit_reqs": {
+              "hero_id": "PID_シャロン",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 16,
+                "_type": "sacred_coin",
+                "count": 20
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A11",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8044",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8044A",
+            "unit_reqs": {
+              "hero_id": "PID_シャロン",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 8000,
+                "great": false,
+                "shard_color": 0
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A12",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8045",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8045A",
+            "unit_reqs": {
+              "hero_id": "PID_シャロン",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 39,
+                "_type": "divine_code",
+                "count": 20,
+                "len": 4,
+                "id_tag": "2024"
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 7
+      },
+      {
+        "difficulty": "LUNATIC",
+        "quests": [
+          {
+            "quest_id": "W_S202406KINEN01_A13",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8051",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8051A",
+            "unit_reqs": {
+              "hero_id": "PID_アルフォンス",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 1000
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A14",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8053",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8053A",
+            "unit_reqs": {
+              "hero_id": "PID_アルフォンス",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 39,
+                "_type": "divine_code",
+                "count": 20,
+                "len": 4,
+                "id_tag": "2024"
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A15",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8055",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8055A",
+            "unit_reqs": {
+              "hero_id": "PID_アルフォンス",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 8000,
+                "great": true,
+                "shard_color": 0
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A16",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8061",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8061A",
+            "unit_reqs": {
+              "hero_id": "PID_アルフォンス",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 16,
+                "_type": "sacred_coin",
+                "count": 20
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A17",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8064",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8064A",
+            "unit_reqs": {
+              "hero_id": "PID_アルフォンス",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 8
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A18",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8065",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8065A",
+            "unit_reqs": {
+              "hero_id": "PID_アルフォンス",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 17,
+                "_type": "refining_stone",
+                "count": 20
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A19",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8071",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8071A",
+            "unit_reqs": {
+              "hero_id": "PID_アルフォンス",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 8000,
+                "great": true,
+                "shard_color": 0
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "W_S202406KINEN01_A20",
+            "common_id": null,
+            "times": 1,
+            "trigger": 2,
+            "map_group": "S8075",
+            "game_mode": 1,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 1,
+            "map_id": "S8075A",
+            "unit_reqs": {
+              "hero_id": "PID_アルフォンス",
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 4,
+                "_type": "dueling_crest",
+                "count": 8
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 8
+      }
+    ],
+    "avail": {
+      "start": "2024-06-07T07:00:00Z",
+      "finish": "2024-06-21T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 3,
+    "sort_id": 30,
+    "id_num": 6514,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "S202406VSWEAPON01",
+    "title": "S202406VSWEAPON01_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "S202406VSWEAPON01_A1",
             "common_id": null,
             "times": 5,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 0,
+                "_type": "orb",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "S202406VSWEAPON01_A2",
+            "common_id": null,
+            "times": 10,
             "trigger": 1,
             "map_group": null,
             "game_mode": 0,
@@ -328,9 +1116,9 @@
             "foe_reqs": {
               "hero_id": null,
               "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 20,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
               "blessing": 0,
               "blessed": 0
             },
@@ -338,7 +1126,7 @@
               {
                 "kind": 6,
                 "_type": "exp_resource",
-                "count": 1500,
+                "count": 1000,
                 "great": false,
                 "shard_color": 1
               }
@@ -346,248 +1134,7 @@
             "payload_size": 72
           },
           {
-            "quest_id": "S202403VSMOVE01_A4",
-            "common_id": null,
-            "times": 5,
-            "trigger": 1,
-            "map_group": null,
-            "game_mode": 0,
-            "difficulty": -1,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 0,
-            "map_id": null,
-            "unit_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": 1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 20,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 6,
-                "_type": "exp_resource",
-                "count": 1500,
-                "great": false,
-                "shard_color": 2
-              }
-            ],
-            "payload_size": 72
-          },
-          {
-            "quest_id": "S202403VSMOVE01_A5",
-            "common_id": null,
-            "times": 5,
-            "trigger": 1,
-            "map_group": null,
-            "game_mode": 0,
-            "difficulty": -1,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 0,
-            "map_id": null,
-            "unit_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": 2,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 20,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 6,
-                "_type": "exp_resource",
-                "count": 1500,
-                "great": false,
-                "shard_color": 3
-              }
-            ],
-            "payload_size": 72
-          },
-          {
-            "quest_id": "S202403VSMOVE01_A6",
-            "common_id": null,
-            "times": 5,
-            "trigger": 1,
-            "map_group": null,
-            "game_mode": 0,
-            "difficulty": -1,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 0,
-            "map_id": null,
-            "unit_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": 6,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 20,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 30,
-                "_type": "dragonflower",
-                "count": 10,
-                "move_type": 0
-              }
-            ],
-            "payload_size": 72
-          },
-          {
-            "quest_id": "S202403VSMOVE01_A7",
-            "common_id": null,
-            "times": 5,
-            "trigger": 1,
-            "map_group": null,
-            "game_mode": 0,
-            "difficulty": -1,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 0,
-            "map_id": null,
-            "unit_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 20,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 3,
-                "_type": "stamina_potion",
-                "count": 1
-              }
-            ],
-            "payload_size": 72
-          },
-          {
-            "quest_id": "S202403VSMOVE01_A8",
-            "common_id": null,
-            "times": 5,
-            "trigger": 1,
-            "map_group": null,
-            "game_mode": 0,
-            "difficulty": -1,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 0,
-            "map_id": null,
-            "unit_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": 1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 20,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 4,
-                "_type": "dueling_crest",
-                "count": 1
-              }
-            ],
-            "payload_size": 72
-          },
-          {
-            "quest_id": "S202403VSMOVE01_A9",
-            "common_id": null,
-            "times": 10,
-            "trigger": 1,
-            "map_group": null,
-            "game_mode": 0,
-            "difficulty": -1,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 0,
-            "map_id": null,
-            "unit_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 30,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 6,
-                "_type": "exp_resource",
-                "count": 1500,
-                "great": true,
-                "shard_color": 4
-              }
-            ],
-            "payload_size": 72
-          },
-          {
-            "quest_id": "S202403VSMOVE01_A10",
+            "quest_id": "S202406VSWEAPON01_A3",
             "common_id": null,
             "times": 10,
             "trigger": 1,
@@ -610,9 +1157,9 @@
             "foe_reqs": {
               "hero_id": null,
               "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 30,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
               "blessing": 0,
               "blessed": 0
             },
@@ -620,7 +1167,7 @@
               {
                 "kind": 6,
                 "_type": "exp_resource",
-                "count": 1500,
+                "count": 1000,
                 "great": true,
                 "shard_color": 1
               }
@@ -628,7 +1175,7 @@
             "payload_size": 72
           },
           {
-            "quest_id": "S202403VSMOVE01_A11",
+            "quest_id": "S202406VSWEAPON01_A4",
             "common_id": null,
             "times": 10,
             "trigger": 1,
@@ -642,7 +1189,7 @@
             "unit_reqs": {
               "hero_id": null,
               "color": -1,
-              "wep_type": 12,
+              "wep_type": 2,
               "mov_type": -1,
               "lv": -1,
               "blessing": 0,
@@ -651,9 +1198,9 @@
             "foe_reqs": {
               "hero_id": null,
               "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 30,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
               "blessing": 0,
               "blessed": 0
             },
@@ -661,15 +1208,15 @@
               {
                 "kind": 6,
                 "_type": "exp_resource",
-                "count": 1500,
-                "great": true,
-                "shard_color": 2
+                "count": 1000,
+                "great": false,
+                "shard_color": 3
               }
             ],
             "payload_size": 72
           },
           {
-            "quest_id": "S202403VSMOVE01_A12",
+            "quest_id": "S202406VSWEAPON01_A5",
             "common_id": null,
             "times": 10,
             "trigger": 1,
@@ -692,9 +1239,9 @@
             "foe_reqs": {
               "hero_id": null,
               "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 30,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
               "blessing": 0,
               "blessed": 0
             },
@@ -702,7 +1249,7 @@
               {
                 "kind": 6,
                 "_type": "exp_resource",
-                "count": 1500,
+                "count": 1000,
                 "great": true,
                 "shard_color": 3
               }
@@ -710,7 +1257,130 @@
             "payload_size": 72
           },
           {
-            "quest_id": "S202403VSMOVE01_A13",
+            "quest_id": "S202406VSWEAPON01_A6",
+            "common_id": null,
+            "times": 10,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": 1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": false,
+                "shard_color": 2
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "S202406VSWEAPON01_A7",
+            "common_id": null,
+            "times": 10,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": 12,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": true,
+                "shard_color": 2
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "S202406VSWEAPON01_A8",
+            "common_id": null,
+            "times": 10,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": 6,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": false,
+                "shard_color": 4
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "S202406VSWEAPON01_A9",
             "common_id": null,
             "times": 10,
             "trigger": 1,
@@ -733,24 +1403,25 @@
             "foe_reqs": {
               "hero_id": null,
               "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 30,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
               "blessing": 0,
               "blessed": 0
             },
             "reward": [
               {
-                "kind": 30,
-                "_type": "dragonflower",
-                "count": 10,
-                "move_type": 0
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": true,
+                "shard_color": 4
               }
             ],
             "payload_size": 72
           },
           {
-            "quest_id": "S202403VSMOVE01_A14",
+            "quest_id": "S202406VSWEAPON01_A10",
             "common_id": null,
             "times": 10,
             "trigger": 1,
@@ -764,8 +1435,8 @@
             "unit_reqs": {
               "hero_id": null,
               "color": -1,
-              "wep_type": -1,
-              "mov_type": 2,
+              "wep_type": 15,
+              "mov_type": -1,
               "lv": -1,
               "blessing": 0,
               "blessed": 0
@@ -773,9 +1444,48 @@
             "foe_reqs": {
               "hero_id": null,
               "color": -1,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 0,
+                "_type": "orb",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "S202406VSWEAPON01_A11",
+            "common_id": null,
+            "times": 25,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": 1,
               "wep_type": -1,
-              "mov_type": 0,
-              "lv": 30,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
               "blessing": 0,
               "blessed": 0
             },
@@ -783,15 +1493,15 @@
               {
                 "kind": 3,
                 "_type": "stamina_potion",
-                "count": 2
+                "count": 3
               }
             ],
             "payload_size": 72
           },
           {
-            "quest_id": "S202403VSMOVE01_A15",
+            "quest_id": "S202406VSWEAPON01_A12",
             "common_id": null,
-            "times": 10,
+            "times": 25,
             "trigger": 1,
             "map_group": null,
             "game_mode": 0,
@@ -802,9 +1512,9 @@
             "map_id": null,
             "unit_reqs": {
               "hero_id": null,
-              "color": -1,
+              "color": 3,
               "wep_type": -1,
-              "mov_type": 3,
+              "mov_type": -1,
               "lv": -1,
               "blessing": 0,
               "blessed": 0
@@ -812,9 +1522,9 @@
             "foe_reqs": {
               "hero_id": null,
               "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 30,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
               "blessing": 0,
               "blessed": 0
             },
@@ -828,9 +1538,87 @@
             "payload_size": 72
           },
           {
-            "quest_id": "S202403VSMOVE01_A16",
+            "quest_id": "S202406VSWEAPON01_A13",
             "common_id": null,
-            "times": 10,
+            "times": 25,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": 2,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 19,
+                "_type": "arena_medal",
+                "count": 300
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "S202406VSWEAPON01_A14",
+            "common_id": null,
+            "times": 35,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": 0,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 0,
+                "_type": "orb",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "S202406VSWEAPON01_A15",
+            "common_id": null,
+            "times": 115,
             "trigger": 1,
             "map_group": null,
             "game_mode": 0,
@@ -851,265 +1639,45 @@
             "foe_reqs": {
               "hero_id": null,
               "color": -1,
-              "wep_type": -1,
-              "mov_type": 0,
-              "lv": 40,
+              "wep_type": 2,
+              "mov_type": -1,
+              "lv": -1,
               "blessing": 0,
               "blessed": 0
             },
             "reward": [
               {
-                "kind": 30,
-                "_type": "dragonflower",
-                "count": 10,
-                "move_type": 0
+                "kind": 0,
+                "_type": "orb",
+                "count": 1
               }
             ],
             "payload_size": 72
           }
         ],
-        "quest_count": 16
+        "quest_count": 15
       }
     ],
     "avail": {
-      "start": "2024-03-17T07:00:00Z",
-      "finish": "2024-03-31T07:00:00Z",
+      "start": "2024-06-09T07:00:00Z",
+      "finish": "2024-06-23T07:00:00Z",
       "avail_sec": -1,
       "cycle_sec": -1
     },
     "difficulties": 1,
     "sort_id": 30,
-    "id_num": 6422,
+    "id_num": 6515,
     "feh_pass_only": false
   },
   {
-    "id_tag": "S202403HERO01",
-    "title": "S202403HERO01_TITLE",
+    "id_tag": "S202406SUBSC01",
+    "title": "S202406SUBSC01_TITLE",
     "lists": [
       {
         "difficulty": null,
         "quests": [
           {
-            "quest_id": "S202403HERO01_A1",
-            "common_id": null,
-            "times": 1,
-            "trigger": 2,
-            "map_group": "T0147",
-            "game_mode": 3,
-            "difficulty": -1,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 3,
-            "map_id": "T0147A",
-            "unit_reqs": {
-              "hero_id": "PID_アンナ",
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 0,
-                "_type": "orb",
-                "count": 1
-              }
-            ],
-            "payload_size": 72
-          },
-          {
-            "quest_id": "S202403HERO01_A2",
-            "common_id": null,
-            "times": 1,
-            "trigger": 2,
-            "map_group": "T0147",
-            "game_mode": 3,
-            "difficulty": 2,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 3,
-            "map_id": "T0147B",
-            "unit_reqs": {
-              "hero_id": "PID_ヴィガルド",
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 0,
-                "_type": "orb",
-                "count": 1
-              }
-            ],
-            "payload_size": 72
-          },
-          {
-            "quest_id": "S202403HERO01_A3",
-            "common_id": null,
-            "times": 1,
-            "trigger": 1,
-            "map_group": null,
-            "game_mode": 0,
-            "difficulty": -1,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 0,
-            "map_id": null,
-            "unit_reqs": {
-              "hero_id": "PID_アンナ",
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": "PID_ヴィガルド",
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": 40,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 1,
-                "_type": "hero",
-                "len": 19,
-                "id_tag": "PID_ヴィガルド",
-                "rarity": 3
-              }
-            ],
-            "payload_size": 88
-          },
-          {
-            "quest_id": "S202403HERO01_A4",
-            "common_id": null,
-            "times": 1,
-            "trigger": 1,
-            "map_group": null,
-            "game_mode": 0,
-            "difficulty": -1,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 0,
-            "map_id": null,
-            "unit_reqs": {
-              "hero_id": "PID_ヴィガルド",
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": "PID_ヴィガルド",
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": 40,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 0,
-                "_type": "orb",
-                "count": 1
-              }
-            ],
-            "payload_size": 72
-          },
-          {
-            "quest_id": "S202403HERO01_A5",
-            "common_id": null,
-            "times": 1,
-            "trigger": 2,
-            "map_group": "T0147",
-            "game_mode": 3,
-            "difficulty": 2,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 3,
-            "map_id": "T0147B",
-            "unit_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": 1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 0,
-                "_type": "orb",
-                "count": 1
-              }
-            ],
-            "payload_size": 72
-          }
-        ],
-        "quest_count": 5
-      }
-    ],
-    "avail": {
-      "start": "2024-03-23T07:00:00Z",
-      "finish": "2024-03-28T07:00:00Z",
-      "avail_sec": -1,
-      "cycle_sec": -1
-    },
-    "difficulties": 1,
-    "sort_id": 40,
-    "id_num": 6423,
-    "feh_pass_only": false
-  },
-  {
-    "id_tag": "S202403SUBSC02",
-    "title": "S202403SUBSC02_TITLE",
-    "lists": [
-      {
-        "difficulty": null,
-        "quests": [
-          {
-            "quest_id": "S202403SUBSC02_A1",
+            "quest_id": "S202406SUBSC01_A1",
             "common_id": null,
             "times": 3,
             "trigger": 1,
@@ -1148,7 +1716,7 @@
             "payload_size": 72
           },
           {
-            "quest_id": "S202403SUBSC02_A2",
+            "quest_id": "S202406SUBSC01_A2",
             "common_id": null,
             "times": 30,
             "trigger": 1,
@@ -1187,7 +1755,7 @@
             "payload_size": 72
           },
           {
-            "quest_id": "S202403SUBSC02_A3",
+            "quest_id": "S202406SUBSC01_A3",
             "common_id": null,
             "times": 1,
             "trigger": 2,
@@ -1228,7 +1796,7 @@
             "payload_size": 72
           },
           {
-            "quest_id": "S202403SUBSC02_A4",
+            "quest_id": "S202406SUBSC01_A4",
             "common_id": null,
             "times": 3,
             "trigger": 2,
@@ -1267,7 +1835,7 @@
             "payload_size": 72
           },
           {
-            "quest_id": "S202403SUBSC02_A5",
+            "quest_id": "S202406SUBSC01_A5",
             "common_id": null,
             "times": 1,
             "trigger": 1,
@@ -1306,7 +1874,7 @@
             "payload_size": 72
           },
           {
-            "quest_id": "S202403SUBSC02_A6",
+            "quest_id": "S202406SUBSC01_A6",
             "common_id": null,
             "times": 1,
             "trigger": 1,
@@ -1351,34 +1919,34 @@
       }
     ],
     "avail": {
-      "start": "2024-03-25T07:00:00Z",
-      "finish": "2024-04-10T07:00:00Z",
+      "start": "2024-06-10T07:00:00Z",
+      "finish": "2024-06-25T07:00:00Z",
       "avail_sec": -1,
       "cycle_sec": -1
     },
     "difficulties": 1,
     "sort_id": 99,
-    "id_num": 6425,
+    "id_num": 6516,
     "feh_pass_only": true
   },
   {
-    "id_tag": "S202403JOURNEY01_001",
-    "title": "S202403JOURNEY01_TITLE",
+    "id_tag": "S202406KINEN02",
+    "title": "S202406KINEN02_TITLE",
     "lists": [
       {
         "difficulty": null,
         "quests": [
           {
-            "quest_id": "S202403JOURNEY01_001_A1",
-            "common_id": "S202403JOURNEY01_A1",
+            "quest_id": "S202406KINEN02_A1",
+            "common_id": null,
             "times": 1,
-            "trigger": 2,
+            "trigger": 1,
             "map_group": null,
-            "game_mode": 27,
+            "game_mode": 0,
             "difficulty": -1,
             "max_allies": -1,
             "survive": -1,
-            "game_mode2": 27,
+            "game_mode2": 0,
             "map_id": null,
             "unit_reqs": {
               "hero_id": null,
@@ -1400,24 +1968,26 @@
             },
             "reward": [
               {
-                "kind": 0,
-                "_type": "orb",
-                "count": 3
+                "kind": 29,
+                "_type": "summoning_ticket",
+                "count": 1,
+                "len": 31,
+                "id_tag": "TRIAL_Summon_v0806a_akatsuki_11"
               }
             ],
-            "payload_size": 72
+            "payload_size": 104
           },
           {
-            "quest_id": "S202403JOURNEY01_001_A2",
-            "common_id": "S202403JOURNEY01_A2",
-            "times": 1,
-            "trigger": 2,
+            "quest_id": "S202406KINEN02_A2",
+            "common_id": null,
+            "times": 5,
+            "trigger": 1,
             "map_group": null,
-            "game_mode": 27,
+            "game_mode": 0,
             "difficulty": -1,
             "max_allies": -1,
             "survive": -1,
-            "game_mode2": 27,
+            "game_mode2": 0,
             "map_id": null,
             "unit_reqs": {
               "hero_id": null,
@@ -1439,49 +2009,174 @@
             },
             "reward": [
               {
-                "kind": 3,
-                "_type": "stamina_potion",
-                "count": 1
+                "kind": 29,
+                "_type": "summoning_ticket",
+                "count": 1,
+                "len": 31,
+                "id_tag": "TRIAL_Summon_v0806a_akatsuki_11"
               }
             ],
-            "payload_size": 72
+            "payload_size": 104
+          },
+          {
+            "quest_id": "S202406KINEN02_A3",
+            "common_id": null,
+            "times": 10,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 29,
+                "_type": "summoning_ticket",
+                "count": 1,
+                "len": 31,
+                "id_tag": "TRIAL_Summon_v0806a_akatsuki_11"
+              }
+            ],
+            "payload_size": 104
+          },
+          {
+            "quest_id": "S202406KINEN02_A4",
+            "common_id": null,
+            "times": 20,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 29,
+                "_type": "summoning_ticket",
+                "count": 1,
+                "len": 31,
+                "id_tag": "TRIAL_Summon_v0806a_akatsuki_11"
+              }
+            ],
+            "payload_size": 104
+          },
+          {
+            "quest_id": "S202406KINEN02_A5",
+            "common_id": null,
+            "times": 30,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 29,
+                "_type": "summoning_ticket",
+                "count": 1,
+                "len": 31,
+                "id_tag": "TRIAL_Summon_v0806a_akatsuki_11"
+              }
+            ],
+            "payload_size": 104
           }
         ],
-        "quest_count": 2
+        "quest_count": 5
       }
     ],
     "avail": {
-      "start": "2024-03-27T07:00:00Z",
-      "finish": "2024-03-28T07:00:00Z",
+      "start": "2024-06-12T07:00:00Z",
+      "finish": "2024-06-28T07:00:00Z",
       "avail_sec": -1,
       "cycle_sec": -1
     },
     "difficulties": 1,
-    "sort_id": 3,
-    "id_num": 6427,
+    "sort_id": 30,
+    "id_num": 6517,
     "feh_pass_only": false
   },
   {
-    "id_tag": "S202403JOURNEY01_002",
-    "title": "S202403JOURNEY01_TITLE",
+    "id_tag": "S202406MJOLNIR01",
+    "title": "S202406MJOLNIR01_TITLE",
     "lists": [
       {
         "difficulty": null,
         "quests": [
           {
-            "quest_id": "S202403JOURNEY01_002_A1",
-            "common_id": "S202403JOURNEY01_A1",
+            "quest_id": "S202406MJOLNIR01_A1",
+            "common_id": null,
             "times": 1,
-            "trigger": 2,
+            "trigger": 1,
             "map_group": null,
-            "game_mode": 27,
+            "game_mode": 26,
             "difficulty": -1,
             "max_allies": -1,
             "survive": -1,
-            "game_mode2": 27,
+            "game_mode2": 26,
             "map_id": null,
             "unit_reqs": {
-              "hero_id": null,
+              "hero_id": "PID_アバター",
               "color": -1,
               "wep_type": -1,
               "mov_type": -1,
@@ -1500,27 +2195,29 @@
             },
             "reward": [
               {
-                "kind": 0,
-                "_type": "orb",
-                "count": 3
+                "kind": 39,
+                "_type": "divine_code",
+                "count": 20,
+                "len": 4,
+                "id_tag": "2024"
               }
             ],
             "payload_size": 72
           },
           {
-            "quest_id": "S202403JOURNEY01_002_A2",
-            "common_id": "S202403JOURNEY01_A2",
-            "times": 1,
-            "trigger": 2,
+            "quest_id": "S202406MJOLNIR01_A2",
+            "common_id": null,
+            "times": 5,
+            "trigger": 1,
             "map_group": null,
-            "game_mode": 27,
+            "game_mode": 26,
             "difficulty": -1,
             "max_allies": -1,
             "survive": -1,
-            "game_mode2": 27,
+            "game_mode2": 26,
             "map_id": null,
             "unit_reqs": {
-              "hero_id": null,
+              "hero_id": "PID_アバター",
               "color": -1,
               "wep_type": -1,
               "mov_type": -1,
@@ -1539,9 +2236,11 @@
             },
             "reward": [
               {
-                "kind": 3,
-                "_type": "stamina_potion",
-                "count": 1
+                "kind": 39,
+                "_type": "divine_code",
+                "count": 40,
+                "len": 4,
+                "id_tag": "2024"
               }
             ],
             "payload_size": 72
@@ -1551,114 +2250,14 @@
       }
     ],
     "avail": {
-      "start": "2024-03-28T07:00:00Z",
-      "finish": "2024-03-29T07:00:00Z",
+      "start": "2024-06-15T07:00:00Z",
+      "finish": "2024-06-17T07:00:00Z",
       "avail_sec": -1,
       "cycle_sec": -1
     },
     "difficulties": 1,
     "sort_id": 3,
-    "id_num": 6428,
-    "feh_pass_only": false
-  },
-  {
-    "id_tag": "S202403JOURNEY01_003",
-    "title": "S202403JOURNEY01_TITLE",
-    "lists": [
-      {
-        "difficulty": null,
-        "quests": [
-          {
-            "quest_id": "S202403JOURNEY01_003_A1",
-            "common_id": "S202403JOURNEY01_A1",
-            "times": 1,
-            "trigger": 2,
-            "map_group": null,
-            "game_mode": 27,
-            "difficulty": -1,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 27,
-            "map_id": null,
-            "unit_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 0,
-                "_type": "orb",
-                "count": 3
-              }
-            ],
-            "payload_size": 72
-          },
-          {
-            "quest_id": "S202403JOURNEY01_003_A2",
-            "common_id": "S202403JOURNEY01_A2",
-            "times": 1,
-            "trigger": 2,
-            "map_group": null,
-            "game_mode": 27,
-            "difficulty": -1,
-            "max_allies": -1,
-            "survive": -1,
-            "game_mode2": 27,
-            "map_id": null,
-            "unit_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "foe_reqs": {
-              "hero_id": null,
-              "color": -1,
-              "wep_type": -1,
-              "mov_type": -1,
-              "lv": -1,
-              "blessing": 0,
-              "blessed": 0
-            },
-            "reward": [
-              {
-                "kind": 3,
-                "_type": "stamina_potion",
-                "count": 1
-              }
-            ],
-            "payload_size": 72
-          }
-        ],
-        "quest_count": 2
-      }
-    ],
-    "avail": {
-      "start": "2024-03-29T07:00:00Z",
-      "finish": "2024-03-30T07:00:00Z",
-      "avail_sec": -1,
-      "cycle_sec": -1
-    },
-    "difficulties": 1,
-    "sort_id": 3,
-    "id_num": 6429,
+    "id_num": 6518,
     "feh_pass_only": false
   }
 ]
