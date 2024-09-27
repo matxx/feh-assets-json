@@ -1,0 +1,147 @@
+[
+  {
+    "id_tag": "PID_紋章シグルド",
+    "roman": "SIGLUD_EMBLEM01",
+    "face_name": "ch06_04_Siglud_M_Emblem01",
+    "face_name2": "ch06_04_Siglud_M_Emblem01",
+    "legendary": {
+      "duo_skill_id": "SID_紋章シグルド",
+      "bonus_effect": {
+        "hp": 0,
+        "atk": 0,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 7,
+      "element": 0,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1148,
+    "version_num": 809,
+    "sort_value": 100100,
+    "origins": 16392,
+    "weapon_type": 1,
+    "tome_class": 0,
+    "move_type": 2,
+    "series": 3,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 166,
+    "refresher": false,
+    "base_stats": {
+      "hp": 18,
+      "atk": 8,
+      "spd": 6,
+      "def": 13,
+      "res": 3
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 90,
+      "spd": 70,
+      "def": 75,
+      "res": 30
+    },
+    "skills": [
+      [
+        "SID_鉄の槍",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_鋼の槍",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_攻撃守備の激突1",
+        "SID_助走1",
+        "SID_不治の幻煙1",
+        null,
+        null
+      ],
+      [
+        "SID_鋼の槍",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_銀の槍",
+        null,
+        "SID_砕光",
+        "SID_攻撃守備の激突2",
+        "SID_助走2",
+        "SID_不治の幻煙2",
+        null,
+        null
+      ],
+      [
+        "SID_銀の槍",
+        null,
+        "SID_砕光",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_烈光",
+        "SID_攻撃守備の激突3",
+        "SID_助走3",
+        "SID_不治の幻煙3",
+        null,
+        null
+      ],
+      [
+        "SID_聖騎士の槍",
+        null,
+        "SID_砕光",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_オーバードライヴ",
+        "SID_攻撃守備の突破",
+        "SID_助走4",
+        "SID_不治の幻煙4",
+        null,
+        null
+      ]
+    ]
+  }
+]
