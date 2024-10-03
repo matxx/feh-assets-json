@@ -1,0 +1,1447 @@
+[
+  {
+    "id_tag": "I0271",
+    "banner_id": "L0011",
+    "rd_tag": null,
+    "rd_bonus": null,
+    "_unknown1": null,
+    "avail": {
+      "start": "2024-10-07T07:00:00Z",
+      "finish": "2024-10-14T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "sort_id1": 10500,
+    "sort_id2": 1225,
+    "scenarios": [
+      {
+        "id_tag": "I0271A",
+        "base_id": "L0011A",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 2,
+            "_type": "hero_feather",
+            "count": 1000
+          }
+        ],
+        "payload_size": 72,
+        "origins": 2048,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 0,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 3,
+        "lv": 10,
+        "true_lv": 10,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          1,
+          11,
+          12,
+          18,
+          19,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0271B",
+        "base_id": "L0011B",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 2048,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 1,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 4,
+        "lv": 30,
+        "true_lv": 30,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          1,
+          11,
+          12,
+          18,
+          19,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0271C",
+        "base_id": "L0011C",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 2048,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 2,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 40,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          1,
+          11,
+          12,
+          18,
+          19,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0271D",
+        "base_id": "L0011D",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 2048,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 3,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 45,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          1,
+          11,
+          12,
+          16,
+          18,
+          19,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0271E",
+        "base_id": "L0011E",
+        "prerequisites": [
+          "I0271D"
+        ],
+        "prereq_count": 1,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 2048,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 4,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 50,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          1,
+          11,
+          12,
+          16,
+          18,
+          19,
+          -1,
+          -1
+        ]
+      }
+    ],
+    "scenario_count": 5,
+    "rival_domains": false
+  },
+  {
+    "id_tag": "I0272",
+    "banner_id": "T0177",
+    "rd_tag": null,
+    "rd_bonus": null,
+    "_unknown1": null,
+    "avail": {
+      "start": "2024-10-08T07:00:00Z",
+      "finish": "2024-10-14T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "sort_id1": 10500,
+    "sort_id2": 1226,
+    "scenarios": [
+      {
+        "id_tag": "I0272A",
+        "base_id": "T0177A",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 2,
+            "_type": "hero_feather",
+            "count": 1000
+          }
+        ],
+        "payload_size": 72,
+        "origins": 32,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 1,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 4,
+        "lv": 30,
+        "true_lv": 30,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 0,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          1,
+          2,
+          12,
+          15,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0272B",
+        "base_id": "T0177B",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 32,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 2,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 40,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 0,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          1,
+          2,
+          12,
+          15,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0272C",
+        "base_id": "T0177C",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 32,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 3,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 45,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 0,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          1,
+          2,
+          2,
+          12,
+          15,
+          -1,
+          -1
+        ]
+      }
+    ],
+    "scenario_count": 3,
+    "rival_domains": false
+  },
+  {
+    "id_tag": "I0273",
+    "banner_id": "L0043",
+    "rd_tag": null,
+    "rd_bonus": null,
+    "_unknown1": null,
+    "avail": {
+      "start": "2024-10-09T07:00:00Z",
+      "finish": "2024-10-14T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "sort_id1": 10500,
+    "sort_id2": 1227,
+    "scenarios": [
+      {
+        "id_tag": "I0273A",
+        "base_id": "L0043A",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 2,
+            "_type": "hero_feather",
+            "count": 1000
+          }
+        ],
+        "payload_size": 72,
+        "origins": 16384,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 0,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 3,
+        "lv": 10,
+        "true_lv": 10,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          1,
+          1,
+          2,
+          11,
+          13,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0273B",
+        "base_id": "L0043B",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 16384,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 1,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 4,
+        "lv": 30,
+        "true_lv": 30,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          1,
+          1,
+          2,
+          11,
+          13,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0273C",
+        "base_id": "L0043C",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 16384,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 2,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 40,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          1,
+          1,
+          2,
+          11,
+          13,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0273D",
+        "base_id": "L0043D",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 16384,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 3,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 45,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          1,
+          1,
+          2,
+          11,
+          13,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0273E",
+        "base_id": "L0043E",
+        "prerequisites": [
+          "I0273D"
+        ],
+        "prereq_count": 1,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 16384,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 4,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 50,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          1,
+          1,
+          2,
+          11,
+          13,
+          -1,
+          -1
+        ]
+      }
+    ],
+    "scenario_count": 5,
+    "rival_domains": false
+  },
+  {
+    "id_tag": "I0274",
+    "banner_id": "T0178",
+    "rd_tag": null,
+    "rd_bonus": null,
+    "_unknown1": null,
+    "avail": {
+      "start": "2024-10-10T07:00:00Z",
+      "finish": "2024-10-14T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "sort_id1": 10500,
+    "sort_id2": 1228,
+    "scenarios": [
+      {
+        "id_tag": "I0274A",
+        "base_id": "T0178A",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 2,
+            "_type": "hero_feather",
+            "count": 1000
+          }
+        ],
+        "payload_size": 72,
+        "origins": 4096,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 1,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 4,
+        "lv": 30,
+        "true_lv": 30,
+        "reinforcements": 0,
+        "last_enemy_phase": 0,
+        "max_refreshers": 0,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          12,
+          17,
+          18,
+          19,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0274B",
+        "base_id": "T0178B",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 4096,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 2,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 40,
+        "reinforcements": 0,
+        "last_enemy_phase": 0,
+        "max_refreshers": 0,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          12,
+          17,
+          18,
+          19,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0274C",
+        "base_id": "T0178C",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 4096,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 3,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 45,
+        "reinforcements": 0,
+        "last_enemy_phase": 0,
+        "max_refreshers": 0,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          2,
+          12,
+          17,
+          18,
+          19,
+          -1,
+          -1
+        ]
+      }
+    ],
+    "scenario_count": 3,
+    "rival_domains": false
+  },
+  {
+    "id_tag": "I0275",
+    "banner_id": "L0075",
+    "rd_tag": null,
+    "rd_bonus": null,
+    "_unknown1": null,
+    "avail": {
+      "start": "2024-10-11T07:00:00Z",
+      "finish": "2024-10-14T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "sort_id1": 10500,
+    "sort_id2": 1229,
+    "scenarios": [
+      {
+        "id_tag": "I0275A",
+        "base_id": "L0075A",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 2,
+            "_type": "hero_feather",
+            "count": 1000
+          }
+        ],
+        "payload_size": 72,
+        "origins": 768,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 0,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 3,
+        "lv": 10,
+        "true_lv": 10,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          2,
+          12,
+          15,
+          18,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0275B",
+        "base_id": "L0075B",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 768,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 1,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 4,
+        "lv": 30,
+        "true_lv": 30,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          2,
+          12,
+          15,
+          18,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0275C",
+        "base_id": "L0075C",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 768,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 2,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 40,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          2,
+          12,
+          15,
+          18,
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0275D",
+        "base_id": "L0075D",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 768,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 3,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 45,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          1,
+          2,
+          12,
+          15,
+          18,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "I0275E",
+        "base_id": "L0075E",
+        "prerequisites": [
+          "I0275D"
+        ],
+        "prereq_count": 1,
+        "honor_id": null,
+        "name_id": null,
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 39,
+            "_type": "divine_code",
+            "count": 20,
+            "len": 4,
+            "id_tag": "2024"
+          }
+        ],
+        "payload_size": 72,
+        "origins": 768,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 4,
+        "survives": -1,
+        "no_lights_blessing": 1,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 5,
+        "lv": 40,
+        "true_lv": 50,
+        "reinforcements": 1,
+        "last_enemy_phase": 0,
+        "max_refreshers": 1,
+        "rd_level": -1,
+        "enemy_weps": [
+          0,
+          1,
+          2,
+          12,
+          15,
+          18,
+          -1,
+          -1
+        ]
+      }
+    ],
+    "scenario_count": 5,
+    "rival_domains": false
+  },
+  {
+    "id_tag": "Q0340",
+    "banner_id": "Q0004",
+    "rd_tag": "V1",
+    "rd_bonus": "飛行",
+    "_unknown1": null,
+    "avail": {
+      "start": "2024-10-05T07:00:00Z",
+      "finish": "2024-10-12T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "sort_id1": 7000,
+    "sort_id2": 1230,
+    "scenarios": [
+      {
+        "id_tag": "Q0340A",
+        "base_id": "Q0340A",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": "MID_STAGE_HONOR_OCCUPATION",
+        "name_id": "MID_STAGE_OCCUPATION",
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 0,
+            "_type": "orb",
+            "count": 1
+          }
+        ],
+        "payload_size": 72,
+        "origins": 0,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 0,
+        "survives": 0,
+        "no_lights_blessing": 0,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 1,
+        "lv": 1,
+        "true_lv": 1,
+        "reinforcements": 0,
+        "last_enemy_phase": 0,
+        "max_refreshers": -1,
+        "rd_level": 2,
+        "enemy_weps": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "Q0340B",
+        "base_id": "Q0340B",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": "MID_STAGE_HONOR_OCCUPATION",
+        "name_id": "MID_STAGE_OCCUPATION",
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 12,
+            "_type": "badge",
+            "count": 50,
+            "great": true,
+            "badge_color": 3
+          }
+        ],
+        "payload_size": 72,
+        "origins": 0,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 1,
+        "survives": 0,
+        "no_lights_blessing": 0,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 1,
+        "lv": 1,
+        "true_lv": 1,
+        "reinforcements": 0,
+        "last_enemy_phase": 0,
+        "max_refreshers": -1,
+        "rd_level": 3,
+        "enemy_weps": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "Q0340C",
+        "base_id": "Q0340C",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": "MID_STAGE_HONOR_OCCUPATION",
+        "name_id": "MID_STAGE_OCCUPATION",
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 2,
+            "_type": "hero_feather",
+            "count": 500
+          }
+        ],
+        "payload_size": 72,
+        "origins": 0,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 2,
+        "survives": 0,
+        "no_lights_blessing": 0,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 1,
+        "lv": 1,
+        "true_lv": 1,
+        "reinforcements": 0,
+        "last_enemy_phase": 0,
+        "max_refreshers": -1,
+        "rd_level": 4,
+        "enemy_weps": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "Q0340D",
+        "base_id": "Q0340D",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": "MID_STAGE_HONOR_OCCUPATION",
+        "name_id": "MID_STAGE_OCCUPATION",
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 18,
+            "_type": "divine_dew",
+            "count": 10
+          }
+        ],
+        "payload_size": 72,
+        "origins": 0,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 3,
+        "survives": 0,
+        "no_lights_blessing": 0,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 1,
+        "lv": 1,
+        "true_lv": 1,
+        "reinforcements": 0,
+        "last_enemy_phase": 0,
+        "max_refreshers": -1,
+        "rd_level": 5,
+        "enemy_weps": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "scenario_count": 4,
+    "rival_domains": true
+  },
+  {
+    "id_tag": "Q0341",
+    "banner_id": "Q0001",
+    "rd_tag": "V1",
+    "rd_bonus": "歩行",
+    "_unknown1": null,
+    "avail": {
+      "start": "2024-10-12T07:00:00Z",
+      "finish": "2024-10-19T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "sort_id1": 7000,
+    "sort_id2": 1231,
+    "scenarios": [
+      {
+        "id_tag": "Q0341A",
+        "base_id": "Q0341A",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": "MID_STAGE_HONOR_OCCUPATION",
+        "name_id": "MID_STAGE_OCCUPATION",
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 0,
+            "_type": "orb",
+            "count": 1
+          }
+        ],
+        "payload_size": 72,
+        "origins": 0,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 0,
+        "survives": 0,
+        "no_lights_blessing": 0,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 1,
+        "lv": 1,
+        "true_lv": 1,
+        "reinforcements": 0,
+        "last_enemy_phase": 0,
+        "max_refreshers": -1,
+        "rd_level": 2,
+        "enemy_weps": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "Q0341B",
+        "base_id": "Q0341B",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": "MID_STAGE_HONOR_OCCUPATION",
+        "name_id": "MID_STAGE_OCCUPATION",
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 12,
+            "_type": "badge",
+            "count": 50,
+            "great": true,
+            "badge_color": 0
+          }
+        ],
+        "payload_size": 72,
+        "origins": 0,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 1,
+        "survives": 0,
+        "no_lights_blessing": 0,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 1,
+        "lv": 1,
+        "true_lv": 1,
+        "reinforcements": 0,
+        "last_enemy_phase": 0,
+        "max_refreshers": -1,
+        "rd_level": 3,
+        "enemy_weps": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "Q0341C",
+        "base_id": "Q0341C",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": "MID_STAGE_HONOR_OCCUPATION",
+        "name_id": "MID_STAGE_OCCUPATION",
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 2,
+            "_type": "hero_feather",
+            "count": 500
+          }
+        ],
+        "payload_size": 72,
+        "origins": 0,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 2,
+        "survives": 0,
+        "no_lights_blessing": 0,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 1,
+        "lv": 1,
+        "true_lv": 1,
+        "reinforcements": 0,
+        "last_enemy_phase": 0,
+        "max_refreshers": -1,
+        "rd_level": 4,
+        "enemy_weps": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          -1
+        ]
+      },
+      {
+        "id_tag": "Q0341D",
+        "base_id": "Q0341D",
+        "prerequisites": [
+
+        ],
+        "prereq_count": 0,
+        "honor_id": "MID_STAGE_HONOR_OCCUPATION",
+        "name_id": "MID_STAGE_OCCUPATION",
+        "_unknown1": null,
+        "reward": [
+          {
+            "kind": 18,
+            "_type": "divine_dew",
+            "count": 10
+          }
+        ],
+        "payload_size": 72,
+        "origins": 0,
+        "stamina": 0,
+        "_unknown2": 1,
+        "difficulty": 3,
+        "survives": 0,
+        "no_lights_blessing": 0,
+        "turns_to_win": 0,
+        "turns_to_defend": 0,
+        "stars": 1,
+        "lv": 1,
+        "true_lv": 1,
+        "reinforcements": 0,
+        "last_enemy_phase": 0,
+        "max_refreshers": -1,
+        "rd_level": 5,
+        "enemy_weps": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "scenario_count": 4,
+    "rival_domains": true
+  }
+]
