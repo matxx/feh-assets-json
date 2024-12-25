@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_紋章リン",
+    "roman": "LIN_EMBLEM01",
+    "face_name": "ch03_00_Lin_F_Emblem01",
+    "face_name2": "ch03_00_Lin_F_Emblem01",
+    "legendary": {
+      "duo_skill_id": "SID_紋章リン",
+      "bonus_effect": {
+        "hp": 0,
+        "atk": 0,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 7,
+      "element": 0,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1185,
+    "version_num": 900,
+    "sort_value": 100200,
+    "origins": 16448,
+    "weapon_type": 5,
+    "tome_class": 0,
+    "move_type": 0,
+    "series": 6,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 104,
+    "refresher": false,
+    "base_stats": {
+      "hp": 17,
+      "atk": 10,
+      "spd": 8,
+      "def": 6,
+      "res": 8
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 80,
+      "spd": 90,
+      "def": 50,
+      "res": 50
+    },
+    "skills": [
+      [
+        "SID_鉄の弓",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_鋼の弓",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_攻撃速さの秘奥1",
+        "SID_速さの吸収1",
+        "SID_恐慌の幻煙1",
+        null,
+        null
+      ],
+      [
+        "SID_鋼の弓",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_銀の弓",
+        null,
+        "SID_星影",
+        "SID_攻撃速さの秘奥2",
+        "SID_速さの吸収2",
+        "SID_恐慌の幻煙2",
+        null,
+        null
+      ],
+      [
+        "SID_銀の弓",
+        null,
+        "SID_星影",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_流星",
+        "SID_攻撃速さの秘奥3",
+        "SID_速さの吸収3",
+        "SID_恐慌の幻煙3",
+        null,
+        null
+      ],
+      [
+        "SID_草原の公女の弓",
+        null,
+        "SID_星影",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_流星群",
+        "SID_攻撃速さの秘奥4",
+        "SID_速さの吸収4",
+        "SID_恐慌の幻煙4",
+        null,
+        null
+      ]
+    ]
+  }
+]
