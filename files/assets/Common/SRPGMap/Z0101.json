@@ -1,0 +1,264 @@
+{
+  "highest_score": 257,
+  "field": {
+    "id": "Z0101",
+    "width": 6,
+    "height": 8,
+    "base_terrain": 1,
+    "terrain": [
+      [
+        26,
+        12,
+        18,
+        18,
+        1,
+        1
+      ],
+      [
+        26,
+        11,
+        18,
+        26,
+        1,
+        1
+      ],
+      [
+        11,
+        1,
+        26,
+        26,
+        1,
+        1
+      ],
+      [
+        11,
+        11,
+        23,
+        18,
+        11,
+        1
+      ],
+      [
+        18,
+        11,
+        18,
+        23,
+        11,
+        11
+      ],
+      [
+        18,
+        1,
+        26,
+        26,
+        1,
+        11
+      ],
+      [
+        1,
+        1,
+        26,
+        26,
+        1,
+        11
+      ],
+      [
+        1,
+        1,
+        18,
+        18,
+        12,
+        26
+      ]
+    ]
+  },
+  "player_pos": [
+    {
+      "x": 0,
+      "y": 7
+    },
+    {
+      "x": 1,
+      "y": 7
+    },
+    {
+      "x": 0,
+      "y": 6
+    },
+    {
+      "x": 1,
+      "y": 6
+    }
+  ],
+  "units": [
+    {
+      "id_tag": "PID_総選挙アルフォンス",
+      "skills": [
+        "SID_王斧グリトニル",
+        "SID_相互援助",
+        "SID_王器",
+        "SID_野戦築城",
+        "SID_一新",
+        "SID_生の息吹4",
+        null,
+        null
+      ],
+      "accessory": null,
+      "pos": {
+        "x": 5,
+        "y": 0
+      },
+      "rarity": 5,
+      "lv": 40,
+      "cooldown_count": -1,
+      "max_cooldown_count": -1,
+      "stats": {
+        "hp": 41,
+        "atk": 46,
+        "spd": 16,
+        "def": 47,
+        "res": 40
+      },
+      "start_turn": 1,
+      "movement_group": -1,
+      "movement_delay": -1,
+      "break_terrain": true,
+      "tether": false,
+      "true_lv": 40,
+      "is_enemy": true,
+      "spawn_check": null,
+      "spawn_count": -1,
+      "spawn_turns": -1,
+      "spawn_target_remain": -1,
+      "spawn_target_kills": -1
+    },
+    {
+      "id_tag": "PID_レギン2味方",
+      "skills": [
+        "SID_ニザヴェリルの理槍",
+        "SID_引き戻し",
+        "SID_連魔弾",
+        "SID_攻撃速さの突破",
+        "SID_怒涛・キャンセル4",
+        "SID_影助・引き戻し4",
+        null,
+        null
+      ],
+      "accessory": null,
+      "pos": {
+        "x": 4,
+        "y": 0
+      },
+      "rarity": 5,
+      "lv": 40,
+      "cooldown_count": -1,
+      "max_cooldown_count": -1,
+      "stats": {
+        "hp": 40,
+        "atk": 45,
+        "spd": 47,
+        "def": 37,
+        "res": 21
+      },
+      "start_turn": 1,
+      "movement_group": -1,
+      "movement_delay": -1,
+      "break_terrain": true,
+      "tether": false,
+      "true_lv": 40,
+      "is_enemy": true,
+      "spawn_check": null,
+      "spawn_count": -1,
+      "spawn_turns": -1,
+      "spawn_target_remain": -1,
+      "spawn_target_kills": -1
+    },
+    {
+      "id_tag": "PID_響心ミカヤ",
+      "skills": [
+        "SID_暁星の輝き",
+        "SID_癒しの乙女",
+        "SID_氷蒼",
+        "SID_生命の業火静水3",
+        "SID_ユンヌの見守り",
+        "SID_攻撃魔防の十字牽制",
+        null,
+        null
+      ],
+      "accessory": null,
+      "pos": {
+        "x": 5,
+        "y": 1
+      },
+      "rarity": 5,
+      "lv": 40,
+      "cooldown_count": -1,
+      "max_cooldown_count": -1,
+      "stats": {
+        "hp": 40,
+        "atk": 47,
+        "spd": 16,
+        "def": 30,
+        "res": 46
+      },
+      "start_turn": 1,
+      "movement_group": -1,
+      "movement_delay": -1,
+      "break_terrain": true,
+      "tether": false,
+      "true_lv": 40,
+      "is_enemy": true,
+      "spawn_check": null,
+      "spawn_count": -1,
+      "spawn_turns": -1,
+      "spawn_target_remain": -1,
+      "spawn_target_kills": -1
+    },
+    {
+      "id_tag": "PID_紋章マルス",
+      "skills": [
+        "SID_英雄王の剣",
+        "SID_引き戻し",
+        "SID_スターラッシュ",
+        "SID_攻撃速さの秘奥4",
+        "SID_神速4",
+        "SID_歩行の見切り追撃4",
+        null,
+        null
+      ],
+      "accessory": null,
+      "pos": {
+        "x": 4,
+        "y": 1
+      },
+      "rarity": 5,
+      "lv": 40,
+      "cooldown_count": -1,
+      "max_cooldown_count": -1,
+      "stats": {
+        "hp": 41,
+        "atk": 45,
+        "spd": 47,
+        "def": 33,
+        "res": 27
+      },
+      "start_turn": 1,
+      "movement_group": -1,
+      "movement_delay": -1,
+      "break_terrain": true,
+      "tether": false,
+      "true_lv": 40,
+      "is_enemy": true,
+      "spawn_check": null,
+      "spawn_count": -1,
+      "spawn_turns": -1,
+      "spawn_target_remain": -1,
+      "spawn_target_kills": -1
+    }
+  ],
+  "player_count": 4,
+  "unit_count": 4,
+  "turns_to_win": 0,
+  "last_enemy_phase": false,
+  "turns_to_defend": 0
+}
