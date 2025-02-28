@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_伝承サクラ",
+    "roman": "SAKURA_LEGEND01",
+    "face_name": "ch05_18_Sakura_F_Legend01",
+    "face_name2": "ch05_18_Sakura_F_Legend01",
+    "legendary": {
+      "duo_skill_id": null,
+      "bonus_effect": {
+        "hp": 3,
+        "atk": 0,
+        "spd": 0,
+        "def": 0,
+        "res": 4
+      },
+      "kind": 1,
+      "element": 4,
+      "bst": 215,
+      "pair_up": true,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1213,
+    "version_num": 902,
+    "sort_value": 201200,
+    "origins": 2048,
+    "weapon_type": 15,
+    "tome_class": 0,
+    "move_type": 3,
+    "series": 11,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 73,
+    "refresher": false,
+    "base_stats": {
+      "hp": 16,
+      "atk": 8,
+      "spd": 13,
+      "def": 5,
+      "res": 4
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 90,
+      "spd": 75,
+      "def": 40,
+      "res": 50
+    },
+    "skills": [
+      [
+        "SID_アサルト",
+        "SID_ライブ",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_アサルト",
+        "SID_ライブ",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_リライブ",
+        "SID_治癒",
+        "SID_攻撃速さの密集1",
+        "SID_ご奉仕の喜び1",
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_アサルト",
+        "SID_リライブ",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_アイスロック",
+        "SID_祈り",
+        "SID_攻撃速さの密集2",
+        "SID_ご奉仕の喜び2",
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_アサルト",
+        "SID_アイスロック",
+        "SID_治癒",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_攻撃速さの密集3",
+        "SID_ご奉仕の喜び3",
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_七難即滅",
+        "SID_アイスロック＋",
+        "SID_祈り",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_重圧の聖光",
+        "SID_攻撃速さの布教",
+        "SID_激励・強化無効",
+        "SID_小さな声援",
+        null,
+        null
+      ]
+    ]
+  }
+]
