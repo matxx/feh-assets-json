@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_紋章エイリーク",
+    "roman": "EIRIK_EMBLEM01",
+    "face_name": "ch08_01_Eirik_F_Emblem01",
+    "face_name2": "ch08_01_Eirik_F_Emblem01",
+    "legendary": {
+      "duo_skill_id": "SID_紋章エイリーク",
+      "bonus_effect": {
+        "hp": 0,
+        "atk": 0,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 7,
+      "element": 0,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1224,
+    "version_num": 903,
+    "sort_value": 100100,
+    "origins": 16512,
+    "weapon_type": 0,
+    "tome_class": 0,
+    "move_type": 2,
+    "series": 7,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 108,
+    "refresher": false,
+    "base_stats": {
+      "hp": 17,
+      "atk": 11,
+      "spd": 8,
+      "def": 7,
+      "res": 5
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 75,
+      "spd": 90,
+      "def": 55,
+      "res": 45
+    },
+    "skills": [
+      [
+        "SID_鉄の剣",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_鋼の剣",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_蒼穹1",
+        "SID_怒涛・不屈1",
+        "SID_速さの鼓舞1",
+        null,
+        null
+      ],
+      [
+        "SID_鋼の剣",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_銀の剣",
+        null,
+        "SID_影月",
+        "SID_蒼穹2",
+        "SID_怒涛・不屈2",
+        "SID_速さの鼓舞2",
+        null,
+        null
+      ],
+      [
+        "SID_銀の剣",
+        null,
+        "SID_影月",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_月光",
+        "SID_蒼穹3",
+        "SID_怒涛・不屈3",
+        "SID_速さの鼓舞3",
+        null,
+        null
+      ],
+      [
+        "SID_碧き風空の剣",
+        null,
+        "SID_影月",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_ツインストライク",
+        "SID_蒼穹4",
+        "SID_強襲・不屈",
+        "SID_攻速鼓舞・奮激",
+        null,
+        null
+      ]
+    ]
+  }
+]
