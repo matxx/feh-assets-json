@@ -171981,7 +171981,7 @@
   },
   {
     "key": "MSID_H_恐慌の幻煙4",
-    "value": "$aAfter combat, inflicts Atk/Spd/Def/Res-3\nand【Panic】on target and foes within\n2 spaces of target through their next actions,\nand grants【Foe Penalty Doubler】to unit and\nallies in cardinal directions.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action.\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats through their next action.\nCalculates each stat penalty independently."
+    "value": "$aAfter combat, inflicts Atk/Spd/Def/Res-3\nand【Panic】on target and foes within\n2 spaces of target through their next actions,\nand grants【Foe Penalty Doubler】to unit and\nallies in cardinal directions.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action.\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
   },
   {
     "key": "MSID_H_恐慌の幻煙4_NOSKW",
@@ -181909,7 +181909,7 @@
   },
   {
     "key": "MSID_H_春に微睡む悪夢の卵",
-    "value": "$aGrants Spd+3. If Sing or Dance is used,\ngrants【Foe Penalty Doubler】to target and\nallies within 2 spaces of target (excluding\nunit) and inflicts【Panic】on foes in cardinal\ndirections of unit and target. At start of\ncombat, if unit's HP ≥ 25%, grants Atk/Spd+6\nto unit during combat.\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats through their next action.\nCalculates each stat penalty independently.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aGrants Spd+3. If Sing or Dance is used,\ngrants【Foe Penalty Doubler】to target and\nallies within 2 spaces of target (excluding\nunit) and inflicts【Panic】on foes in cardinal\ndirections of unit and target. At start of\ncombat, if unit's HP ≥ 25%, grants Atk/Spd+6\nto unit during combat.\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
   },
   {
     "key": "MSID_H_春に微睡む悪夢の卵_NOSKW",
@@ -198053,7 +198053,7 @@
   },
   {
     "key": "MSID_H_あまいみつのゆめ",
-    "value": "$aGrants another action to target ally. Grants\nAtk/Spd/Def/Res+5,【Charge】, and\n【Foe Penalty Doubler】to target ally for 1 turn\nand inflicts Atk/Spd/Def/Res-5 on nearest\nfoes within 5 spaces of target ally through\ntheir next actions. (Cannot target an ally\nwith Sing or Dance. This skill treated as\nSing or Dance.)\n\n【Charge】\nUnit can move up to 3 spaces in any cardinal\ndirection. (Cannot move through foes, terrain\nthat blocks movement, or effects of skills like\nObstruct. Granted movement treated as\nWarp movement.)\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats through their next action.\nCalculates each stat penalty independently."
+    "value": "$aGrants another action to target ally. Grants\nAtk/Spd/Def/Res+5,【Charge】, and\n【Foe Penalty Doubler】to target ally for 1 turn\nand inflicts Atk/Spd/Def/Res-5 on nearest\nfoes within 5 spaces of target ally through\ntheir next actions. (Cannot target an ally\nwith Sing or Dance. This skill treated as\nSing or Dance.)\n\n【Charge】\nUnit can move up to 3 spaces in any cardinal\ndirection. (Cannot move through foes, terrain\nthat blocks movement, or effects of skills like\nObstruct. Granted movement treated as\nWarp movement.)\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
   },
   {
     "key": "MSID_H_あまいみつのゆめ_NOSKW",
@@ -203041,7 +203041,7 @@
   },
   {
     "key": "MSID_H_守護騎士の白槍",
-    "value": "$aAccelerates Special trigger (cooldown count-1).\nIf a Rally or movement Assist skill (like\nReposition, Shove, Pivot, etc.) is used by\nunit or targets unit, grants Atk/Spd/Def+6,\n【Bonus Doubler】, and【Foe Penalty Doubler】to\nunit and target ally or unit and targeting ally\nfor 1 turn. If unit initiates combat or is within\n2 spaces of an ally, grants Atk/Spd/Def/Res+5\nto unit, neutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's follow-up attacks, and reduces damage\nfrom foe's first attack by 40% during combat.\n\n【Bonus Doubler】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = current bonus on each of unit's stats\nfor 1 turn. Calculates each stat bonus\nindependently.\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats through their next action.\nCalculates each stat penalty independently."
+    "value": "$aAccelerates Special trigger (cooldown count-1).\nIf a Rally or movement Assist skill (like\nReposition, Shove, Pivot, etc.) is used by\nunit or targets unit, grants Atk/Spd/Def+6,\n【Bonus Doubler】, and【Foe Penalty Doubler】to\nunit and target ally or unit and targeting ally\nfor 1 turn. If unit initiates combat or is within\n2 spaces of an ally, grants Atk/Spd/Def/Res+5\nto unit, neutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's follow-up attacks, and reduces damage\nfrom foe's first attack by 40% during combat.\n\n【Bonus Doubler】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = current bonus on each of unit's stats\nfor 1 turn. Calculates each stat bonus\nindependently.\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
   },
   {
     "key": "MSID_H_守護騎士の白槍_NOSKW",
@@ -211081,7 +211081,7 @@
   },
   {
     "key": "MID_ENHANCE_HELP_2",
-    "value": "Foes cannot counter"
+    "value": "Cannot counter"
   },
   {
     "key": "MID_ENHANCE_HELP_3",
@@ -219417,7 +219417,7 @@
   },
   {
     "key": "MSID_H_命なき狼牙の剣",
-    "value": "$aGrants Spd+3.\n\nAt start of turn, if unit's HP ≥ 25%, grants\n【Foe Penalty Doubler】to unit and allies within\n2 spaces of unit and inflicts Spd/Def-7 on\nclosest foes and any foe within 2 spaces\nof those foes through their next actions.\n\nAt start of combat, if unit's HP ≥ 25%, grants\nAtk/Spd/Def/Res+5 to unit, grants bonus to\nunit's Atk/Spd/Def/Res = 15% of unit's Spd\nat start of combat, reduces damage from foe's\nfirst attack by 40% (\"first attack\" normally\nmeans only the first strike; for effects that\ngrant \"unit attacks twice,\" it means the first\nand second strikes), and inflicts Special\ncooldown charge -1 on foe per attack during\ncombat (only highest value applied; does\nnot stack).\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats through their next action.\nCalculates each stat penalty independently."
+    "value": "$aGrants Spd+3.\n\nAt start of turn, if unit's HP ≥ 25%, grants\n【Foe Penalty Doubler】to unit and allies within\n2 spaces of unit and inflicts Spd/Def-7 on\nclosest foes and any foe within 2 spaces\nof those foes through their next actions.\n\nAt start of combat, if unit's HP ≥ 25%, grants\nAtk/Spd/Def/Res+5 to unit, grants bonus to\nunit's Atk/Spd/Def/Res = 15% of unit's Spd\nat start of combat, reduces damage from foe's\nfirst attack by 40% (\"first attack\" normally\nmeans only the first strike; for effects that\ngrant \"unit attacks twice,\" it means the first\nand second strikes), and inflicts Special\ncooldown charge -1 on foe per attack during\ncombat (only highest value applied; does\nnot stack).\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
   },
   {
     "key": "MSID_H_命なき狼牙の剣_NOSKW",
