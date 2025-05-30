@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_伝承漆黒の騎士",
+    "roman": "BLACKKNIGHT_LEGEND01",
+    "face_name": "ch09_08_BlackNight_M_God01",
+    "face_name2": "ch09_08_BlackNight_M_God01",
+    "legendary": {
+      "duo_skill_id": null,
+      "bonus_effect": {
+        "hp": 3,
+        "atk": 2,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 1,
+      "element": 1,
+      "bst": 215,
+      "pair_up": true,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1247,
+    "version_num": 905,
+    "sort_value": 901150,
+    "origins": 512,
+    "weapon_type": 0,
+    "tome_class": 0,
+    "move_type": 1,
+    "series": 9,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 123,
+    "refresher": false,
+    "base_stats": {
+      "hp": 24,
+      "atk": 9,
+      "spd": 2,
+      "def": 11,
+      "res": 10
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 90,
+      "spd": 30,
+      "def": 85,
+      "res": 80
+    },
+    "skills": [
+      [
+        "SID_鉄の剣",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_鋼の剣",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_迎撃隊形1",
+        "SID_鎧の護り手・遠間1",
+        null,
+        null
+      ],
+      [
+        "SID_鋼の剣",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_銀の剣",
+        null,
+        "SID_影月",
+        null,
+        "SID_迎撃隊形2",
+        "SID_鎧の護り手・遠間2",
+        null,
+        null
+      ],
+      [
+        "SID_銀の剣",
+        null,
+        "SID_影月",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_月光",
+        "SID_遠距離反撃",
+        "SID_迎撃隊形3",
+        "SID_鎧の護り手・遠間3",
+        null,
+        null
+      ],
+      [
+        "SID_終着の剣",
+        null,
+        "SID_影月",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_漆闇の月光",
+        "SID_遠反・攻守の密集",
+        "SID_反攻隊形",
+        "SID_鎧の護り手・遠・茨",
+        null,
+        null
+      ]
+    ]
+  }
+]
