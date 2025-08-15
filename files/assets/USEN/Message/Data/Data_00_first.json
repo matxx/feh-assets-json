@@ -5761,7 +5761,7 @@
   },
   {
     "key": "MPID_ILLUST_メイ",
-    "value": "Gaou (がおう)"
+    "value": "—"
   },
   {
     "key": "MPID_ロイド",
@@ -25409,7 +25409,7 @@
   },
   {
     "key": "MSID_H_マクベスの惑書",
-    "value": "$aGrants Res+3. At start of odd-numbered turns,\nif any foe's HP ≤ unit's HP-3 and that foe is not\nadjacent to another foe, inflicts Atk/Spd-4 and\n【Guard】on that foe. At start of even-\nnumbered turns, if any foe's HP ≤ unit's HP-3\nand that foe is adjacent to another foe, inflicts\nDef/Res-4 and【Panic】on that foe.\n\n【Guard】\nInflicts Special cooldown charge -1 on target\nper attack during combat through its next action.\n(Only highest value applied. Does not stack.)\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aGrants Res+3. At start of odd-numbered turns,\nif any foe's HP ≤ unit's HP-3 and that foe is not\nadjacent to another foe, inflicts Atk/Spd-4 and\n【Guard】on that foe. At start of even-\nnumbered turns, if any foe's HP ≤ unit's HP-3\nand that foe is adjacent to another foe, inflicts\nDef/Res-4 and【Panic】on that foe.\n\n【Guard】\nInflicts Special cooldown charge -1 on target\nper attack during combat through its next action.\n(Only highest value applied. Does not stack.)\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_マクベスの惑書_NOSKW",
@@ -35193,7 +35193,7 @@
   },
   {
     "key": "MSID_H_笑面の斧",
-    "value": "$aInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = current bonus on each of foe's\nstats × 2. (Example: if foe has +7 bonus to Atk,\ninflicts Atk-14, for a net penalty of Atk-7.)\nCalculates each stat penalty independently.\nAfter combat, if unit attacked, inflicts【Panic】\non target and foes within 2 spaces of target.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = current bonus on each of foe's\nstats × 2. (Example: if foe has +7 bonus to Atk,\ninflicts Atk-14, for a net penalty of Atk-7.)\nCalculates each stat penalty independently.\nAfter combat, if unit attacked, inflicts【Panic】\non target and foes within 2 spaces of target.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_笑面の斧_NOSKW",
@@ -44629,7 +44629,7 @@
   },
   {
     "key": "MSID_H_恐慌Rターン戦闘後",
-    "value": "$aAt start of turn, inflicts【Panic】on nearest foes\nwithin 4 spaces through their next actions.\nAfter combat, if unit attacked, inflicts【Panic】\non target and foes within 2 spaces of target\nthrough their next actions.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aAt start of turn, inflicts【Panic】on nearest foes\nwithin 4 spaces through their next actions.\nAfter combat, if unit attacked, inflicts【Panic】\non target and foes within 2 spaces of target\nthrough their next actions.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_恐慌Rターン戦闘後_NOSKW",
@@ -60421,7 +60421,7 @@
   },
   {
     "key": "MSID_H_スカディ改",
-    "value": "$aEffective against flying foes. Grants Spd+3.\nAt the start of turns 2 and 3, deals 7 damage\nto foes within 3 columns centered on unit and\ninflicts【Panic】on those foes.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aEffective against flying foes. Grants Spd+3.\nAt the start of turns 2 and 3, deals 7 damage\nto foes within 3 columns centered on unit and\ninflicts【Panic】on those foes.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_スカディ改_NOSKW",
@@ -63757,7 +63757,7 @@
   },
   {
     "key": "MSID_H_虎神・寅",
-    "value": "$aGrants Res+3. At start of combat, if unit's\nHP ≥ 25%, grants Atk/Res+6 to unit during\ncombat, and also, after combat, if unit attacked,\ninflicts【Panic】on target and foes within\n2 spaces of target.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aGrants Res+3. At start of combat, if unit's\nHP ≥ 25%, grants Atk/Res+6 to unit during\ncombat, and also, after combat, if unit attacked,\ninflicts【Panic】on target and foes within\n2 spaces of target.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_虎神・寅_NOSKW",
@@ -102517,7 +102517,7 @@
   },
   {
     "key": "MPID_ILLUST_水着チキ",
-    "value": "Gaou (がおう)"
+    "value": "—"
   },
   {
     "key": "MPID_ILLUST_水着タクミ",
@@ -127281,7 +127281,7 @@
   },
   {
     "key": "MSID_H_恐慌の惑乱1",
-    "value": "$aAt start of turn, if any foe's HP ≤ unit's HP-5\nand that foe is adjacent to another foe, inflicts\n【Panic】on that foe.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aAt start of turn, if any foe's HP ≤ unit's HP-5\nand that foe is adjacent to another foe, inflicts\n【Panic】on that foe.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_恐慌の惑乱1_NOSKW",
@@ -127289,7 +127289,7 @@
   },
   {
     "key": "MSID_H_恐慌の惑乱2",
-    "value": "$aAt start of turn, if any foe's HP ≤ unit's HP-3\nand that foe is adjacent to another foe, inflicts\n【Panic】on that foe.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aAt start of turn, if any foe's HP ≤ unit's HP-3\nand that foe is adjacent to another foe, inflicts\n【Panic】on that foe.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_恐慌の惑乱2_NOSKW",
@@ -127297,7 +127297,7 @@
   },
   {
     "key": "MSID_H_恐慌の惑乱3",
-    "value": "$aAt start of turn, if any foe's HP ≤ unit's HP-1\nand that foe is adjacent to another foe, inflicts\n【Panic】on that foe.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aAt start of turn, if any foe's HP ≤ unit's HP-1\nand that foe is adjacent to another foe, inflicts\n【Panic】on that foe.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_恐慌の惑乱3_NOSKW",
@@ -138085,7 +138085,7 @@
   },
   {
     "key": "MSID_H_恐慌の幻煙1",
-    "value": "$aIf unit initiates combat, inflicts【Panic】\non target and foes within 1 space of target\nafter combat.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aIf unit initiates combat, inflicts【Panic】\non target and foes within 1 space of target\nafter combat.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_恐慌の幻煙1_NOSKW",
@@ -138093,7 +138093,7 @@
   },
   {
     "key": "MSID_H_恐慌の幻煙2",
-    "value": "$aIf unit initiates combat, inflicts【Panic】\non target and foes within 2 spaces of target\nafter combat.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aIf unit initiates combat, inflicts【Panic】\non target and foes within 2 spaces of target\nafter combat.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_恐慌の幻煙2_NOSKW",
@@ -138101,7 +138101,7 @@
   },
   {
     "key": "MSID_H_恐慌の幻煙3",
-    "value": "$aInflicts【Panic】on target and foes\nwithin 2 spaces of target after combat.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aInflicts【Panic】on target and foes\nwithin 2 spaces of target after combat.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_恐慌の幻煙3_NOSKW",
@@ -139669,7 +139669,7 @@
   },
   {
     "key": "MSID_H_貴族的な弓",
-    "value": "$aEffective against flying foes. At start of turn,\nif any foe's HP ≤ unit's HP-1 and that foe is\nadjacent to another foe, inflicts【Panic】on\nthat foe.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aEffective against flying foes. At start of turn,\nif any foe's HP ≤ unit's HP-1 and that foe is\nadjacent to another foe, inflicts【Panic】on\nthat foe.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_貴族的な弓_NOSKW",
@@ -149877,7 +149877,7 @@
   },
   {
     "key": "MSID_H_慈母の霊杖R",
-    "value": "$aIf foe within 4 spaces of this unit triggers\nCanto, inflicts【Canto Control】on that foe.\n\n【Canto Control】\nLimits the number of spaces target can move\nwith Canto through their next action. If target's\nRange = 1, target can move 1 space when\nCanto triggers. If target's Range = 2, target's\naction ends when Canto triggers."
+    "value": "$aIf foe within 4 spaces of this unit triggers\nCanto, inflicts【Canto Control】on that foe.\n\n【Canto Control】\nLimits the number of spaces unit can move\nwith Canto through their next action. If unit's\nRange = 1, unit can move 1 space when\nCanto triggers. If unit's Range = 2, unit's\naction ends when Canto triggers."
   },
   {
     "key": "MSID_H_慈母の霊杖R_NOSKW",
@@ -153757,7 +153757,7 @@
   },
   {
     "key": "MSID_H_再移動制限1",
-    "value": "$aIf foe within 2 spaces of unit triggers Canto,\ninflicts【Canto Control】on that foe.\n\n【Canto Control】\nLimits the number of spaces target can move\nwith Canto through their next action. If target's\nRange = 1, target can move 1 space when\nCanto triggers. If target's Range = 2, target's\naction ends when Canto triggers."
+    "value": "$aIf foe within 2 spaces of unit triggers Canto,\ninflicts【Canto Control】on that foe.\n\n【Canto Control】\nLimits the number of spaces unit can move\nwith Canto through their next action. If unit's\nRange = 1, unit can move 1 space when\nCanto triggers. If unit's Range = 2, unit's\naction ends when Canto triggers."
   },
   {
     "key": "MSID_H_再移動制限1_NOSKW",
@@ -153765,7 +153765,7 @@
   },
   {
     "key": "MSID_H_再移動制限2",
-    "value": "$aIf foe within 3 spaces of unit triggers Canto,\ninflicts【Canto Control】on that foe.\n\n【Canto Control】\nLimits the number of spaces target can move\nwith Canto through their next action. If target's\nRange = 1, target can move 1 space when\nCanto triggers. If target's Range = 2, target's\naction ends when Canto triggers."
+    "value": "$aIf foe within 3 spaces of unit triggers Canto,\ninflicts【Canto Control】on that foe.\n\n【Canto Control】\nLimits the number of spaces unit can move\nwith Canto through their next action. If unit's\nRange = 1, unit can move 1 space when\nCanto triggers. If unit's Range = 2, unit's\naction ends when Canto triggers."
   },
   {
     "key": "MSID_H_再移動制限2_NOSKW",
@@ -153773,7 +153773,7 @@
   },
   {
     "key": "MSID_H_再移動制限3",
-    "value": "$aIf foe within 4 spaces of unit triggers Canto,\ninflicts【Canto Control】on that foe.\n\n【Canto Control】\nLimits the number of spaces target can move\nwith Canto through their next action. If target's\nRange = 1, target can move 1 space when\nCanto triggers. If target's Range = 2, target's\naction ends when Canto triggers."
+    "value": "$aIf foe within 4 spaces of unit triggers Canto,\ninflicts【Canto Control】on that foe.\n\n【Canto Control】\nLimits the number of spaces unit can move\nwith Canto through their next action. If unit's\nRange = 1, unit can move 1 space when\nCanto triggers. If unit's Range = 2, unit's\naction ends when Canto triggers."
   },
   {
     "key": "MSID_H_再移動制限3_NOSKW",
@@ -162477,7 +162477,7 @@
   },
   {
     "key": "MSID_H_比翼エポニーヌ",
-    "value": "$aUnit can move 1 extra space. (That turn only.\nDoes not stack.) If any foes are in cardinal\ndirections of unit or【Penalty】is active on any\nfoes, inflicts Atk/Spd/Def/Res-7 and【Panic】\non those foes.\n\nOnce used, Duo Skill cannot be activated again\nright away. At start of every third turn, if Duo\nSkill has already been used, unit can use Duo\nSkill again.\n\n【Penalty】\nAll effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard).\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aUnit can move 1 extra space. (That turn only.\nDoes not stack.) If any foes are in cardinal\ndirections of unit or【Penalty】is active on any\nfoes, inflicts Atk/Spd/Def/Res-7 and【Panic】\non those foes.\n\nOnce used, Duo Skill cannot be activated again\nright away. At start of every third turn, if Duo\nSkill has already been used, unit can use Duo\nSkill again.\n\n【Penalty】\nAll effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard).\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_比翼エポニーヌ_NOSKW",
@@ -163241,7 +163241,7 @@
   },
   {
     "key": "MSID_H_壊刃の戦槍",
-    "value": "$aGrants Atk+3. At start of turn, inflicts Atk/Def-6\nand【Panic】on foe on the enemy team\nwith the highest Atk+Def total and foes within\n2 spaces of that foe through their next actions.\nAt start of combat, if unit's HP ≥ 25%, inflicts\nAtk/Def-6 on foe during combat and unit\nmakes a guaranteed follow-up attack.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aGrants Atk+3. At start of turn, inflicts Atk/Def-6\nand【Panic】on foe on the enemy team\nwith the highest Atk+Def total and foes within\n2 spaces of that foe through their next actions.\nAt start of combat, if unit's HP ≥ 25%, inflicts\nAtk/Def-6 on foe during combat and unit\nmakes a guaranteed follow-up attack.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_壊刃の戦槍_NOSKW",
@@ -169881,7 +169881,7 @@
   },
   {
     "key": "MSID_H_我が名は混沌・神",
-    "value": "$aAt start of turn, if any foes have the highest\nAtk, Spd, Def, or Res on the enemy team,\ninflicts -7 on the corresponding stat of those\nfoes and foes within 2 spaces of those foes\nthrough their next actions. At start of turn, if\nany foes have the highest Atk, Spd, Def, or Res\non the enemy team, inflicts【Panic】on\nthose foes.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aAt start of turn, if any foes have the highest\nAtk, Spd, Def, or Res on the enemy team,\ninflicts -7 on the corresponding stat of those\nfoes and foes within 2 spaces of those foes\nthrough their next actions. At start of turn, if\nany foes have the highest Atk, Spd, Def, or Res\non the enemy team, inflicts【Panic】on\nthose foes.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_我が名は混沌・神_NOSKW",
@@ -171981,7 +171981,7 @@
   },
   {
     "key": "MSID_H_恐慌の幻煙4",
-    "value": "$aAfter combat, inflicts Atk/Spd/Def/Res-3\nand【Panic】on target and foes within\n2 spaces of target through their next actions,\nand grants【Foe Penalty Doubler】to unit and\nallies in cardinal directions.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action.\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
+    "value": "$aAfter combat, inflicts Atk/Spd/Def/Res-3\nand【Panic】on target and foes within\n2 spaces of target through their next actions,\nand grants【Foe Penalty Doubler】to unit and\nallies in cardinal directions.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action.\n\n【Foe Penalty Doubler】\nInflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
   },
   {
     "key": "MSID_H_恐慌の幻煙4_NOSKW",
@@ -181909,7 +181909,7 @@
   },
   {
     "key": "MSID_H_春に微睡む悪夢の卵",
-    "value": "$aGrants Spd+3. If Sing or Dance is used,\ngrants【Foe Penalty Doubler】to target and\nallies within 2 spaces of target (excluding\nunit) and inflicts【Panic】on foes in cardinal\ndirections of unit and target. At start of\ncombat, if unit's HP ≥ 25%, grants Atk/Spd+6\nto unit during combat.\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aGrants Spd+3. If Sing or Dance is used,\ngrants【Foe Penalty Doubler】to target and\nallies within 2 spaces of target (excluding\nunit) and inflicts【Panic】on foes in cardinal\ndirections of unit and target. At start of\ncombat, if unit's HP ≥ 25%, grants Atk/Spd+6\nto unit during combat.\n\n【Foe Penalty Doubler】\nInflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_春に微睡む悪夢の卵_NOSKW",
@@ -186721,7 +186721,7 @@
   },
   {
     "key": "MSID_H_恐慌の聖光",
-    "value": "$aIf an Assist skill is used, unit's Special cooldown\ncount does not go down. When Special triggers,\nboosts damage by 25% of foe's Res. (Calculates\ndamage from staff after combat damage is\nadded.) If Special is triggered during combat,\ninflicts Atk/Spd-6 and【Panic】on target\nand foes within 2 spaces of target after combat.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aIf an Assist skill is used, unit's Special cooldown\ncount does not go down. When Special triggers,\nboosts damage by 25% of foe's Res. (Calculates\ndamage from staff after combat damage is\nadded.) If Special is triggered during combat,\ninflicts Atk/Spd-6 and【Panic】on target\nand foes within 2 spaces of target after combat.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_恐慌の聖光_NOSKW",
@@ -189261,7 +189261,7 @@
   },
   {
     "key": "MSID_H_クワシル",
-    "value": "$aAccelerates Special trigger (cooldown count-1).\nAt start of combat, if unit's HP ≥ 25%, grants\nAtk/Spd/Def/Res+5 to unit, grants Special\ncooldown charge +1 to unit per attack (only\nhighest value applied; does not stack), and\nneutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's follow-up attacks during combat, and\nalso, if it is unit's first combat initiated by\nunit or first combat initiated by foe that turn,\nreduces damage from foe's first attacks by\n70% during combat (\"first attack\" normally\nmeans only the first strike; for effects that\ngrant \"unit attacks twice,\" it means the first\nand second strikes). If unit's HP ≥ 25% at\nstart of combat, after combat, if unit attacked,\ninflicts【Panic】on target and foes within\n2 spaces of target.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aAccelerates Special trigger (cooldown count-1).\nAt start of combat, if unit's HP ≥ 25%, grants\nAtk/Spd/Def/Res+5 to unit, grants Special\ncooldown charge +1 to unit per attack (only\nhighest value applied; does not stack), and\nneutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's follow-up attacks during combat, and\nalso, if it is unit's first combat initiated by\nunit or first combat initiated by foe that turn,\nreduces damage from foe's first attacks by\n70% during combat (\"first attack\" normally\nmeans only the first strike; for effects that\ngrant \"unit attacks twice,\" it means the first\nand second strikes). If unit's HP ≥ 25% at\nstart of combat, after combat, if unit attacked,\ninflicts【Panic】on target and foes within\n2 spaces of target.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_クワシル_NOSKW",
@@ -190037,7 +190037,7 @@
   },
   {
     "key": "MSID_H_生涯の相棒の鋭弓",
-    "value": "$aAccelerates Special trigger (cooldown count-1).\nEffective against flying foes. At start of turn,\ninflicts【Discord】and【Panic】on nearest\nfoes within 5 spaces of unit and foes within\n2 spaces of those foes. At start of combat,\nif unit's HP ≥ 25%, grants Atk/Spd/Def/Res+5\nto unit and inflicts Spd/Def-X on foe during\ncombat (X = number of【Bonus】and【Penalty】\neffects active on foe × 4; max 16; excludes stat\nbonuses and stat penalties), and also,\nif any【Bonus】or【Penalty】is active\non foe, neutralizes \"Special cooldown charge -X\"\neffects on unit and effects that prevent unit's\nfollow-up attacks during combat.\n\n【Discord】\nInflicts Atk/Spd/Def/Res-X on unit during\ncombat (X = 2 + number of allies within\n2 spaces of unit; max 5) through its\nnext action.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action.\n\n【Bonus】\nAll effects that last \"for 1 turn\" or \"that turn\nonly.\" Includes bonuses granted by a skill\nlike Rally or Hone and positive status effects\n(extra movement or effects like Dominance).\n\n【Penalty】\nAll effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
+    "value": "$aAccelerates Special trigger (cooldown count-1).\nEffective against flying foes. At start of turn,\ninflicts【Discord】and【Panic】on nearest\nfoes within 5 spaces of unit and foes within\n2 spaces of those foes. At start of combat,\nif unit's HP ≥ 25%, grants Atk/Spd/Def/Res+5\nto unit and inflicts Spd/Def-X on foe during\ncombat (X = number of【Bonus】and【Penalty】\neffects active on foe × 4; max 16; excludes stat\nbonuses and stat penalties), and also,\nif any【Bonus】or【Penalty】is active\non foe, neutralizes \"Special cooldown charge -X\"\neffects on unit and effects that prevent unit's\nfollow-up attacks during combat.\n\n【Discord】\nInflicts Atk/Spd/Def/Res-X on unit during\ncombat (X = 2 + number of allies within\n2 spaces of unit; max 5) through its\nnext action.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action.\n\n【Bonus】\nAll effects that last \"for 1 turn\" or \"that turn\nonly.\" Includes bonuses granted by a skill\nlike Rally or Hone and positive status effects\n(extra movement or effects like Dominance).\n\n【Penalty】\nAll effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
   },
   {
     "key": "MSID_H_生涯の相棒の鋭弓_NOSKW",
@@ -192433,7 +192433,7 @@
   },
   {
     "key": "MSID_H_四狗頭領の魔書",
-    "value": "$aGrants Spd+3. At start of turn, if unit's HP ≥ 25%,\ninflicts Spd/Res-6 and【Panic】on nearest foes\nwithin 5 spaces of unit and foes within 2 spaces\nof those foes through their next actions.\nAt start of combat, if unit's HP ≥ 25%, inflicts\nAtk/Spd/Res-X on foe during combat (X = any\ncurrent penalty on each of those stats + 5;\nexample: if foe has -7 penalty to Atk, inflicts\nAtk-12, for a net penalty of Atk-19; calculates\neach stat penalty independently), and also,\nif unit initiates combat, neutralizes effects that\nprevent unit's follow-up attacks during combat.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aGrants Spd+3. At start of turn, if unit's HP ≥ 25%,\ninflicts Spd/Res-6 and【Panic】on nearest foes\nwithin 5 spaces of unit and foes within 2 spaces\nof those foes through their next actions.\nAt start of combat, if unit's HP ≥ 25%, inflicts\nAtk/Spd/Res-X on foe during combat (X = any\ncurrent penalty on each of those stats + 5;\nexample: if foe has -7 penalty to Atk, inflicts\nAtk-12, for a net penalty of Atk-19; calculates\neach stat penalty independently), and also,\nif unit initiates combat, neutralizes effects that\nprevent unit's follow-up attacks during combat.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_四狗頭領の魔書_NOSKW",
@@ -198053,7 +198053,7 @@
   },
   {
     "key": "MSID_H_あまいみつのゆめ",
-    "value": "$aGrants another action to target ally. Grants\nAtk/Spd/Def/Res+5,【Charge】, and\n【Foe Penalty Doubler】to target ally for 1 turn\nand inflicts Atk/Spd/Def/Res-5 on nearest\nfoes within 5 spaces of target ally through\ntheir next actions. (Cannot target an ally\nwith Sing or Dance. This skill treated as\nSing or Dance.)\n\n【Charge】\nUnit can move up to 3 spaces in any cardinal\ndirection. (Cannot move through foes, terrain\nthat blocks movement, or effects of skills like\nObstruct. Granted movement treated as\nWarp movement.)\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
+    "value": "$aGrants another action to target ally. Grants\nAtk/Spd/Def/Res+5,【Charge】, and\n【Foe Penalty Doubler】to target ally for 1 turn\nand inflicts Atk/Spd/Def/Res-5 on nearest\nfoes within 5 spaces of target ally through\ntheir next actions. (Cannot target an ally\nwith Sing or Dance. This skill treated as\nSing or Dance.)\n\n【Charge】\nUnit can move up to 3 spaces in any cardinal\ndirection. (Cannot move through foes, terrain\nthat blocks movement, or effects of skills like\nObstruct. Granted movement treated as\nWarp movement.)\n\n【Foe Penalty Doubler】\nInflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
   },
   {
     "key": "MSID_H_あまいみつのゆめ_NOSKW",
@@ -203041,7 +203041,7 @@
   },
   {
     "key": "MSID_H_守護騎士の白槍",
-    "value": "$aAccelerates Special trigger (cooldown count-1).\nIf a Rally or movement Assist skill (like\nReposition, Shove, Pivot, etc.) is used by\nunit or targets unit, grants Atk/Spd/Def+6,\n【Bonus Doubler】, and【Foe Penalty Doubler】to\nunit and target ally or unit and targeting ally\nfor 1 turn. If unit initiates combat or is within\n2 spaces of an ally, grants Atk/Spd/Def/Res+5\nto unit, neutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's follow-up attacks, and reduces damage\nfrom foe's first attack by 40% during combat.\n\n【Bonus Doubler】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = current bonus on each of unit's stats\nfor 1 turn. Calculates each stat bonus\nindependently.\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
+    "value": "$aAccelerates Special trigger (cooldown count-1).\nIf a Rally or movement Assist skill (like\nReposition, Shove, Pivot, etc.) is used by\nunit or targets unit, grants Atk/Spd/Def+6,\n【Bonus Doubler】, and【Foe Penalty Doubler】to\nunit and target ally or unit and targeting ally\nfor 1 turn. If unit initiates combat or is within\n2 spaces of an ally, grants Atk/Spd/Def/Res+5\nto unit, neutralizes effects that guarantee foe's\nfollow-up attacks and effects that prevent\nunit's follow-up attacks, and reduces damage\nfrom foe's first attack by 40% during combat.\n\n【Bonus Doubler】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = current bonus on each of unit's stats\nfor 1 turn. Calculates each stat bonus\nindependently.\n\n【Foe Penalty Doubler】\nInflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
   },
   {
     "key": "MSID_H_守護騎士の白槍_NOSKW",
@@ -203941,7 +203941,7 @@
   },
   {
     "key": "MSID_H_始端クワシル",
-    "value": "$aAccelerates Special trigger (cooldown count-1).\nAt start of combat, if unit's HP ≥ 25%, grants\nAtk/Spd/Def/Res+5 to unit, inflicts penalty on\nfoe's Spd/Res = 15% of unit's Spd at start of\ncombat, neutralizes effects that guarantee\nfoe's follow-up attacks and effects that prevent\nunit's follow-up attacks, and grants Special\ncooldown charge +1 to unit per attack during\ncombat (only highest value applied; does not\nstack), and also, if it is unit's first combat\ninitiated by unit or first combat initiated by\nfoe that turn, reduces damage from foe's\nfirst attack by 70% during combat (\"first\nattack\" normally means only the first strike;\nfor effects that grant \"unit attacks twice,\"\nit means the first and second strikes).\nIf unit's HP ≥ 25% at start of combat, after\ncombat, if unit attacked, inflicts【Panic】\non target and foes within 2 spaces of target.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aAccelerates Special trigger (cooldown count-1).\nAt start of combat, if unit's HP ≥ 25%, grants\nAtk/Spd/Def/Res+5 to unit, inflicts penalty on\nfoe's Spd/Res = 15% of unit's Spd at start of\ncombat, neutralizes effects that guarantee\nfoe's follow-up attacks and effects that prevent\nunit's follow-up attacks, and grants Special\ncooldown charge +1 to unit per attack during\ncombat (only highest value applied; does not\nstack), and also, if it is unit's first combat\ninitiated by unit or first combat initiated by\nfoe that turn, reduces damage from foe's\nfirst attack by 70% during combat (\"first\nattack\" normally means only the first strike;\nfor effects that grant \"unit attacks twice,\"\nit means the first and second strikes).\nIf unit's HP ≥ 25% at start of combat, after\ncombat, if unit attacked, inflicts【Panic】\non target and foes within 2 spaces of target.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_始端クワシル_NOSKW",
@@ -204905,7 +204905,7 @@
   },
   {
     "key": "MSID_H_禁書ギムレー",
-    "value": "$aGrants Res+3. At start of turn, inflicts\nDef/Res-6,【Panic】, and【Discord】on foes\nwithin 3 rows or 3 columns centered on unit\nwith Res < unit's Res through their next actions.\nAt start of combat, if unit's HP ≥ 25%, inflicts\nAtk/Res-6 on foe during combat, unit makes\na guaranteed follow-up attack, and unit deals\n+X damage (X = total number of【Penalty】\neffects active on foe and any foe within\n2 spaces of foe, excluding stat penalties, × 4;\nexcluding area-of-effect Specials).\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action.\n\n【Discord】\nInflicts Atk/Spd/Def/Res-X on unit during\ncombat (X = 2 + number of allies within\n2 spaces of unit; max 5) through its\nnext action.\n\n【Penalty】\nAll effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
+    "value": "$aGrants Res+3. At start of turn, inflicts\nDef/Res-6,【Panic】, and【Discord】on foes\nwithin 3 rows or 3 columns centered on unit\nwith Res < unit's Res through their next actions.\nAt start of combat, if unit's HP ≥ 25%, inflicts\nAtk/Res-6 on foe during combat, unit makes\na guaranteed follow-up attack, and unit deals\n+X damage (X = total number of【Penalty】\neffects active on foe and any foe within\n2 spaces of foe, excluding stat penalties, × 4;\nexcluding area-of-effect Specials).\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action.\n\n【Discord】\nInflicts Atk/Spd/Def/Res-X on unit during\ncombat (X = 2 + number of allies within\n2 spaces of unit; max 5) through its\nnext action.\n\n【Penalty】\nAll effects that last \"on foe through its next\naction.\" Includes penalties inflicted by a skill\nlike Panic or Threaten and negative status\neffects (preventing counterattacks, restricting\nmovement, or the effects of a skill like\nTriangle Adept or Guard)."
   },
   {
     "key": "MSID_H_禁書ギムレー_NOSKW",
@@ -204973,7 +204973,7 @@
   },
   {
     "key": "MSID_H_マクベスの惑書改",
-    "value": "$aGrants Res+3. At start of odd-numbered turns,\nif any foe's HP < unit's HP and that foe is\nnot adjacent to another foe, inflicts Atk/Spd-6\nand【Guard】on that foe through its next\naction. At start of even-numbered turns, if any\nfoe's HP < unit's HP and that foe is\nadjacent to another foe, inflicts Def/Res-6\nand【Panic】on that foe through its next\naction. At start of combat, if unit's HP ≥ 25%,\ngrants Atk/Spd/Def/Res+4 to unit during\ncombat.\n\n【Guard】\nInflicts Special cooldown charge -1 on target\nper attack during combat through its next action.\n(Only highest value applied. Does not stack.)\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aGrants Res+3. At start of odd-numbered turns,\nif any foe's HP < unit's HP and that foe is\nnot adjacent to another foe, inflicts Atk/Spd-6\nand【Guard】on that foe through its next\naction. At start of even-numbered turns, if any\nfoe's HP < unit's HP and that foe is\nadjacent to another foe, inflicts Def/Res-6\nand【Panic】on that foe through its next\naction. At start of combat, if unit's HP ≥ 25%,\ngrants Atk/Spd/Def/Res+4 to unit during\ncombat.\n\n【Guard】\nInflicts Special cooldown charge -1 on target\nper attack during combat through its next action.\n(Only highest value applied. Does not stack.)\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_マクベスの惑書改_NOSKW",
@@ -212885,7 +212885,7 @@
   },
   {
     "key": "MSID_H_煌めく理力",
-    "value": "$aAt start of turn, if unit's HP ≥ 25%, grants\nAtk/Spd+6,【Canto (１)】, and the following\nstatus to unit and allies within 3 spaces of unit\nfor 1 turn: \"neutralizes penalties on unit\nduring combat.\" At start of turn, if unit's\nHP ≥ 25%, inflicts Spd/Res-6,【Panic】,\nand【Discord】on closest foes and any foe\nwithin 3 spaces of those foes through their next\nactions. If unit is within 3 spaces of an ally,\ngrants Atk/Spd+5 to unit and neutralizes\neffects that inflict \"Special cooldown\ncharge -X\" on unit during combat.\n\n【Canto (１)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move １ space(s).\n\n(Unit moves according to movement type. Once\nper turn. Cannot attack or assist. Only highest\nvalue applied. Does not stack. After moving,\nif a skill that grants another action would be\ntriggered (like with Galeforce), Canto will\ntrigger after the granted action. Unit's base\nmovement has no effect on movement granted.\nCannot warp (using skills like Wings of Mercy)\na distance greater than unit would be able to\nmove with normal Canto movement.)\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action.\n\n【Discord】\nInflicts Atk/Spd/Def/Res-X on unit during\ncombat (X = 2 + number of allies within\n2 spaces of unit; max 5) through its\nnext action."
+    "value": "$aAt start of turn, if unit's HP ≥ 25%, grants\nAtk/Spd+6,【Canto (１)】, and the following\nstatus to unit and allies within 3 spaces of unit\nfor 1 turn: \"neutralizes penalties on unit\nduring combat.\" At start of turn, if unit's\nHP ≥ 25%, inflicts Spd/Res-6,【Panic】,\nand【Discord】on closest foes and any foe\nwithin 3 spaces of those foes through their next\nactions. If unit is within 3 spaces of an ally,\ngrants Atk/Spd+5 to unit and neutralizes\neffects that inflict \"Special cooldown\ncharge -X\" on unit during combat.\n\n【Canto (１)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move １ space(s).\n\n(Unit moves according to movement type. Once\nper turn. Cannot attack or assist. Only highest\nvalue applied. Does not stack. After moving,\nif a skill that grants another action would be\ntriggered (like with Galeforce), Canto will\ntrigger after the granted action. Unit's base\nmovement has no effect on movement granted.\nCannot warp (using skills like Wings of Mercy)\na distance greater than unit would be able to\nmove with normal Canto movement.)\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action.\n\n【Discord】\nInflicts Atk/Spd/Def/Res-X on unit during\ncombat (X = 2 + number of allies within\n2 spaces of unit; max 5) through its\nnext action."
   },
   {
     "key": "MSID_H_煌めく理力_NOSKW",
@@ -214361,7 +214361,7 @@
   },
   {
     "key": "MSID_H_しろいはるのゆめ",
-    "value": "$aGrants another action to target ally. Grants\nAtk+6 and【Bonus Doubler】to target ally and\nallies within 2 spaces of target ally (excluding\nunit) for 1 turn. Inflicts Atk-6 and【Panic】\non nearest foes within 5 spaces of target ally\nand any foe within 2 spaces of those foes\nthrough their next actions. (Cannot target an\nally with Sing or Dance; this skill treated as\nSing or Dance.)\n\n【Bonus Doubler】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = current bonus on each of unit's stats\nfor 1 turn. Calculates each stat bonus\nindependently.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aGrants another action to target ally. Grants\nAtk+6 and【Bonus Doubler】to target ally and\nallies within 2 spaces of target ally (excluding\nunit) for 1 turn. Inflicts Atk-6 and【Panic】\non nearest foes within 5 spaces of target ally\nand any foe within 2 spaces of those foes\nthrough their next actions. (Cannot target an\nally with Sing or Dance; this skill treated as\nSing or Dance.)\n\n【Bonus Doubler】\nGrants bonus to Atk/Spd/Def/Res during\ncombat = current bonus on each of unit's stats\nfor 1 turn. Calculates each stat bonus\nindependently.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_しろいはるのゆめ_NOSKW",
@@ -219417,7 +219417,7 @@
   },
   {
     "key": "MSID_H_命なき狼牙の剣",
-    "value": "$aGrants Spd+3.\n\nAt start of turn, if unit's HP ≥ 25%, grants\n【Foe Penalty Doubler】to unit and allies within\n2 spaces of unit and inflicts Spd/Def-7 on\nclosest foes and any foe within 2 spaces\nof those foes through their next actions.\n\nAt start of combat, if unit's HP ≥ 25%, grants\nAtk/Spd/Def/Res+5 to unit, grants bonus to\nunit's Atk/Spd/Def/Res = 15% of unit's Spd\nat start of combat, reduces damage from foe's\nfirst attack by 40% (\"first attack\" normally\nmeans only the first strike; for effects that\ngrant \"unit attacks twice,\" it means the first\nand second strikes), and inflicts Special\ncooldown charge -1 on foe per attack during\ncombat (only highest value applied; does\nnot stack).\n\n【Foe Penalty Doubler】\nInflicts penalty on foe's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
+    "value": "$aGrants Spd+3.\n\nAt start of turn, if unit's HP ≥ 25%, grants\n【Foe Penalty Doubler】to unit and allies within\n2 spaces of unit and inflicts Spd/Def-7 on\nclosest foes and any foe within 2 spaces\nof those foes through their next actions.\n\nAt start of combat, if unit's HP ≥ 25%, grants\nAtk/Spd/Def/Res+5 to unit, grants bonus to\nunit's Atk/Spd/Def/Res = 15% of unit's Spd\nat start of combat, reduces damage from foe's\nfirst attack by 40% (\"first attack\" normally\nmeans only the first strike; for effects that\ngrant \"unit attacks twice,\" it means the first\nand second strikes), and inflicts Special\ncooldown charge -1 on foe per attack during\ncombat (only highest value applied; does\nnot stack).\n\n【Foe Penalty Doubler】\nInflicts penalty on unit's Atk/Spd/Def/Res\nduring combat = any current penalty on each\nof those stats for 1 turn.\nCalculates each stat penalty independently."
   },
   {
     "key": "MSID_H_命なき狼牙の剣_NOSKW",
@@ -219449,7 +219449,7 @@
   },
   {
     "key": "MSID_H_限界死線",
-    "value": "$aGrants Atk/Spd+8. Inflicts Def/Res-8.\n\nAt start of player phase or enemy phase,\nneutralizes【Panic】and any penalties\nto unit's Atk/Spd that take effect on unit at\nthis time.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aGrants Atk/Spd+8. Inflicts Def/Res-8.\n\nAt start of player phase or enemy phase,\nneutralizes【Panic】and any penalties\nto unit's Atk/Spd that take effect on unit at\nthis time.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_限界死線_NOSKW",
@@ -219457,7 +219457,7 @@
   },
   {
     "key": "MSID_H_明鏡止水",
-    "value": "$aGrants Atk/Res+8. Inflicts Def-8.\n\nAt start of player phase or enemy phase,\nneutralizes【Panic】and any penalties\nto unit's Atk/Res that take effect on unit at\nthis time.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aGrants Atk/Res+8. Inflicts Def-8.\n\nAt start of player phase or enemy phase,\nneutralizes【Panic】and any penalties\nto unit's Atk/Res that take effect on unit at\nthis time.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_明鏡止水_NOSKW",
@@ -223005,7 +223005,7 @@
   },
   {
     "key": "MSID_H_獣の威嚇",
-    "value": "$aAt start of turn, inflicts Def-7 and【Panic】\non foes within 3 rows or 3 columns\ncentered on unit through their next actions.\n\nAt start of turn, if any foe is within 3 rows or\n3 columns centered on unit, grants Atk+6 to\nunit for 1 turn, and also, if Special cooldown\ncount is at its maximum value, grants\nSpecial cooldown count-1 to unit.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aAt start of turn, inflicts Def-7 and【Panic】\non foes within 3 rows or 3 columns\ncentered on unit through their next actions.\n\nAt start of turn, if any foe is within 3 rows or\n3 columns centered on unit, grants Atk+6 to\nunit for 1 turn, and also, if Special cooldown\ncount is at its maximum value, grants\nSpecial cooldown count-1 to unit.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_獣の威嚇_NOSKW",
@@ -226469,7 +226469,7 @@
   },
   {
     "key": "MSID_H_堅牢城塞",
-    "value": "$aInflicts Atk-3. Grants Def/Res+7.\n\nAt start of player phase or enemy phase,\nneutralizes【Panic】and any penalties\nto unit's Def/Res that take effect on unit at\nthis time.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aInflicts Atk-3. Grants Def/Res+7.\n\nAt start of player phase or enemy phase,\nneutralizes【Panic】and any penalties\nto unit's Def/Res that take effect on unit at\nthis time.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_堅牢城塞_NOSKW",
@@ -227345,7 +227345,7 @@
   },
   {
     "key": "MSID_H_再移動制限・不惑",
-    "value": "$aIf foe within 4 spaces of this unit triggers\nCanto, inflicts【Canto Control】on that foe.\n\nPrevents \"after start-of-turn skills trigger,\naction ends immediately\" status effects\nfrom being inflicted on unit and allies within\n3 spaces of unit.\n\nFor unit and allies within 3 spaces of unit,\nneutralizes \"action ends immediately\"\neffects from foe's skills or the \"after\nstart-of-turn skills trigger, action ends\nimmediately\" status (does not neutralize\neffects from Aether Raid structures or the\nspecial slot).\n\n【Canto Control】\nLimits the number of spaces target can move\nwith Canto through their next action. If target's\nRange = 1, target can move 1 space when\nCanto triggers. If target's Range = 2, target's\naction ends when Canto triggers."
+    "value": "$aIf foe within 4 spaces of this unit triggers\nCanto, inflicts【Canto Control】on that foe.\n\nPrevents \"after start-of-turn skills trigger,\naction ends immediately\" status effects\nfrom being inflicted on unit and allies within\n3 spaces of unit.\n\nFor unit and allies within 3 spaces of unit,\nneutralizes \"action ends immediately\"\neffects from foe's skills or the \"after\nstart-of-turn skills trigger, action ends\nimmediately\" status (does not neutralize\neffects from Aether Raid structures or the\nspecial slot).\n\n【Canto Control】\nLimits the number of spaces unit can move\nwith Canto through their next action. If unit's\nRange = 1, unit can move 1 space when\nCanto triggers. If unit's Range = 2, unit's\naction ends when Canto triggers."
   },
   {
     "key": "MSID_H_再移動制限・不惑_NOSKW",
@@ -228181,7 +228181,7 @@
   },
   {
     "key": "MSID_H_読み通りです！",
-    "value": "$aAt start of turn, if unit's HP ≥ 25%, grants\nAtk/Spd+6 and【Canto (１)】to unit and\nallies within 2 spaces of unit for 1 turn and\ninflicts【Hush Spectrum】and【Panic】on\nclosest foes and any foe within 2 spaces\nof those foes through their next actions.\n\nAt start of combat, if unit's HP ≥ 25%, inflicts\nAtk/Spd/Res-5 on foe, unit deals +X × 5\ndamage (max 25; excluding area-of-effect\nSpecials), and reduces damage from foe's first\nattack by X × 3 (max 15) during combat\n(X = number of Bonus effects active on unit,\nexcluding stat bonuses + number of Penalty\neffects active on foe, excluding stat penalties;\n\"first attack\" normally means only the first\nstrike; for effects that grant \"unit attacks twice,\"\nit means the first and second strikes).\n\n【Canto (１)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move １ space(s).\n(Once per turn. Only highest value applied.\nDoes not stack.)\n\n【Hush Spectrum】\nInflicts Atk/Spd/Def/Res-5 on unit during\ncombat. If unit's attack can trigger unit's\nSpecial, inflicts Special cooldown count+1 on\nunit before unit's first attack during combat\n(cannot exceed the unit's maximum Special\ncooldown). If unit's maximum Special cooldown\ncount is reduced (Special trigger is accelerated)\nand if foe's attack can trigger foe's Special,\ngrants Special cooldown count-1 to foe before\nunit's first attack during combat.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aAt start of turn, if unit's HP ≥ 25%, grants\nAtk/Spd+6 and【Canto (１)】to unit and\nallies within 2 spaces of unit for 1 turn and\ninflicts【Hush Spectrum】and【Panic】on\nclosest foes and any foe within 2 spaces\nof those foes through their next actions.\n\nAt start of combat, if unit's HP ≥ 25%, inflicts\nAtk/Spd/Res-5 on foe, unit deals +X × 5\ndamage (max 25; excluding area-of-effect\nSpecials), and reduces damage from foe's first\nattack by X × 3 (max 15) during combat\n(X = number of Bonus effects active on unit,\nexcluding stat bonuses + number of Penalty\neffects active on foe, excluding stat penalties;\n\"first attack\" normally means only the first\nstrike; for effects that grant \"unit attacks twice,\"\nit means the first and second strikes).\n\n【Canto (１)】\nAfter an attack, Assist skill, or structure\ndestruction, unit can move １ space(s).\n(Once per turn. Only highest value applied.\nDoes not stack.)\n\n【Hush Spectrum】\nInflicts Atk/Spd/Def/Res-5 on unit during\ncombat. If unit's attack can trigger unit's\nSpecial, inflicts Special cooldown count+1 on\nunit before unit's first attack during combat\n(cannot exceed the unit's maximum Special\ncooldown). If unit's maximum Special cooldown\ncount is reduced (Special trigger is accelerated)\nand if foe's attack can trigger foe's Special,\ngrants Special cooldown count-1 to foe before\nunit's first attack during combat.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_読み通りです！_NOSKW",
@@ -234553,7 +234553,7 @@
   },
   {
     "key": "MSID_H_魔器・ヨトゥンの斧",
-    "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase,\nneutralizes【Panic】and penalties on\nunit's Atk/Def that take effect on unit at that\ntime.\n\nIf foe initiates combat or if unit's HP ≥ 25%\nat start of combat, grants bonus to unit's\nAtk/Spd/Def/Res = 25% of foe's Atk at start\nof combat - 4 (max 14; min 5), deals damage\n= 15% of unit's Atk (including when dealing\ndamage with an area-of-effect Special),\nreduces damage from foe's attacks\nby 15% of unit's Atk (including from\narea-of-effect Specials; excluding Røkkr\narea-of-effect Specials), and grants Special\ncooldown count-1 to unit before unit's first\nattack during combat.\n\n【Panic】\nConverts bonuses on target into penalties\nthrough its next action."
+    "value": "$aAccelerates Special trigger (cooldown count-1).\n\nAt start of player phase or enemy phase,\nneutralizes【Panic】and penalties on\nunit's Atk/Def that take effect on unit at that\ntime.\n\nIf foe initiates combat or if unit's HP ≥ 25%\nat start of combat, grants bonus to unit's\nAtk/Spd/Def/Res = 25% of foe's Atk at start\nof combat - 4 (max 14; min 5), deals damage\n= 15% of unit's Atk (including when dealing\ndamage with an area-of-effect Special),\nreduces damage from foe's attacks\nby 15% of unit's Atk (including from\narea-of-effect Specials; excluding Røkkr\narea-of-effect Specials), and grants Special\ncooldown count-1 to unit before unit's first\nattack during combat.\n\n【Panic】\nConverts bonuses on unit into penalties through\nits next action."
   },
   {
     "key": "MSID_H_魔器・ヨトゥンの斧_NOSKW",
