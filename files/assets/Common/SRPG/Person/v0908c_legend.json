@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_伝承ディアマンド",
+    "roman": "DIAMAND_LEGEND01",
+    "face_name": "ch19_11_Diamand_M_Legend01",
+    "face_name2": "ch19_11_Diamand_M_Legend01",
+    "legendary": {
+      "duo_skill_id": null,
+      "bonus_effect": {
+        "hp": 3,
+        "atk": 0,
+        "spd": 0,
+        "def": 4,
+        "res": 0
+      },
+      "kind": 1,
+      "element": 4,
+      "bst": 215,
+      "pair_up": true,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1282,
+    "version_num": 908,
+    "sort_value": 300200,
+    "origins": 16384,
+    "weapon_type": 2,
+    "tome_class": 0,
+    "move_type": 0,
+    "series": 14,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 226,
+    "refresher": false,
+    "base_stats": {
+      "hp": 17,
+      "atk": 10,
+      "spd": 6,
+      "def": 15,
+      "res": 5
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 90,
+      "spd": 70,
+      "def": 75,
+      "res": 50
+    },
+    "skills": [
+      [
+        "SID_鉄の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_鋼の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_迅雷風烈・偶数1",
+        null,
+        null
+      ],
+      [
+        "SID_鋼の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_銀の斧",
+        null,
+        "SID_伏竜",
+        null,
+        null,
+        "SID_迅雷風烈・偶数2",
+        null,
+        null
+      ],
+      [
+        "SID_銀の斧",
+        null,
+        "SID_伏竜",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_竜穿",
+        "SID_遠距離反撃",
+        null,
+        "SID_迅雷風烈・偶数3",
+        null,
+        null
+      ],
+      [
+        "SID_黒鉄の王の剛斧",
+        null,
+        "SID_伏竜",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_角逐",
+        "SID_遠反・有利増幅",
+        "SID_真っ向勝負",
+        "SID_迅雷風烈・鬼没",
+        null,
+        null
+      ]
+    ]
+  }
+]
