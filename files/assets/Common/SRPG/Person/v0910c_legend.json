@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_ヘイムダル味方",
+    "roman": "HEIMDALL_GOD01",
+    "face_name": "ch00_67_Heimdall_F_Normal",
+    "face_name2": "ch00_67_Heimdall_F_Normal",
+    "legendary": {
+      "duo_skill_id": null,
+      "bonus_effect": {
+        "hp": 5,
+        "atk": 3,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 1,
+      "element": 8,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": true,
+      "ae_reinforcement": true
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1307,
+    "version_num": 910,
+    "sort_value": 900500,
+    "origins": 1,
+    "weapon_type": 12,
+    "tome_class": 4,
+    "move_type": 2,
+    "series": 0,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 147,
+    "refresher": false,
+    "base_stats": {
+      "hp": 17,
+      "atk": 13,
+      "spd": 2,
+      "def": 4,
+      "res": 9
+    },
+    "growth_rates": {
+      "hp": 55,
+      "atk": 80,
+      "spd": 30,
+      "def": 55,
+      "res": 90
+    },
+    "skills": [
+      [
+        "SID_ライト",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_エルライト",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_攻撃魔防の絆1",
+        null,
+        "SID_魔防の鼓舞1",
+        null,
+        null
+      ],
+      [
+        "SID_エルライト",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_シャイン",
+        null,
+        "SID_氷点",
+        "SID_攻撃魔防の絆2",
+        null,
+        "SID_魔防の鼓舞2",
+        null,
+        null
+      ],
+      [
+        "SID_シャイン",
+        null,
+        "SID_氷点",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_氷華",
+        "SID_攻撃魔防の絆3",
+        null,
+        "SID_魔防の鼓舞3",
+        null,
+        null
+      ],
+      [
+        "SID_魔笛ギャラルホルン",
+        null,
+        "SID_氷点",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_氷壁",
+        "SID_攻撃魔防の詠唱",
+        "SID_すべて読めていた",
+        "SID_攻魔鼓舞・強襲",
+        null,
+        null
+      ]
+    ]
+  }
+]
