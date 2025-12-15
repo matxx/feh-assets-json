@@ -1,0 +1,854 @@
+[
+  {
+    "key": "MDAID_アスクの王女の冠",
+    "value": "Tiara von Askr"
+  },
+  {
+    "key": "MDAID_H_アスクの王女の冠",
+    "value": "In Askr seit Generationen weitergege-\nbene Tiara von Sharena. Schlicht und\nelegant."
+  },
+  {
+    "key": "MDAID_アスクの王女の冠・極",
+    "value": "Tiara von Askr+"
+  },
+  {
+    "key": "MDAID_H_アスクの王女の冠・極",
+    "value": "In Askr seit Generationen weitergege-\nbene Tiara von Sharena. Die goldene\nKette verleiht ihr ein edles Aussehen."
+  },
+  {
+    "key": "MDAID_天日の神の頭飾り",
+    "value": "Himmlischer Kranz"
+  },
+  {
+    "key": "MDAID_H_天日の神の頭飾り",
+    "value": "Verleiht Baldr ein blendendes Strahlen.\nSchwebt mithilfe der Macht von Ás-\ngarðr über ihrem Kopf."
+  },
+  {
+    "key": "MDAID_天日の神の頭飾り・極",
+    "value": "Himmlischer Kranz+"
+  },
+  {
+    "key": "MDAID_H_天日の神の頭飾り・極",
+    "value": "Verleiht Baldr ein Strahlen. Macht\ntrotz der Ähnlichkeit mit dem Schutz\ndes Himmels nicht unbesiegbar."
+  },
+  {
+    "key": "MDAID_体の癒し手のマスク",
+    "value": "Heilende Maske"
+  },
+  {
+    "key": "MDAID_H_体の癒し手のマスク",
+    "value": "Eine spezielle Maske von Eikþyrnir.\nLässt einfaches Atmen zu und kann für\nTrainings aller Art genutzt werden."
+  },
+  {
+    "key": "MDAID_体の癒し手のマスク・極",
+    "value": "Heilende Maske+"
+  },
+  {
+    "key": "MDAID_H_体の癒し手のマスク・極",
+    "value": "Eine spezielle Maske von Eikþyrnir. Sie\nist mit Yggdrasils Lebensenergie ge-\nfüllt und man atmet frische Luft ein."
+  },
+  {
+    "key": "MDAID_士官学校の帽子B",
+    "value": "Akademiekappe B"
+  },
+  {
+    "key": "MDAID_H_士官学校の帽子B",
+    "value": "Eine Kappe von Byleth, die aus dem\nKloster von Garreg Mach stammt."
+  },
+  {
+    "key": "MDAID_士官学校の帽子B・極",
+    "value": "Akademiekappe B+"
+  },
+  {
+    "key": "MDAID_H_士官学校の帽子B・極",
+    "value": "Eine Kappe von Byleth. Sie erscheint\nzwar etwas schwer, jedoch befindet\nsich darauf eine entspannte Katze."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_88",
+    "value": "Gewährt im Kampf Bonus auf Angr./Ges./Ver./\nRes. = höchster Bonus auf den jeweiligen Wert\nder Einheit oder von Verbündeten im Umkreis\nvon 2 Feldern der Einheit. Jeder Wertebonus\nwird einzeln berechnet. (Für 1 Zug.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_90",
+    "value": "Überlebt die Einheit, erhält sie nach dem\nKampf oder nach Verwenden einer Beisteh-\nfähigkeit FP x 2 (bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt).\n\nDie Einheit erhält im Kampf Angr./Ges./Ver./\nRes. +5, jeglicher \"Schaden wird um X % ver-\nringert\"-Effekt, der durch den von der Einheit\nausgerüsteten Spezialangriff normalerweise nur\n1-mal pro Kampf ausgelöst werden kann, kann\nbis zu 2-mal pro Kampf ausgelöst werden\n(durch Bündnisse verstärkte Spezialangriffe\nausgenommen; bei mehreren ähnlichen Effek-\nten wird nur der höchste angewandt) und nach\ndem Kampf wird die Erholungszeit um\n1 beschleunigt. (Für 1 Zug.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_91",
+    "value": "Kann der Angriff der Einheit ihren Spezialangriff\nauslösen, wird ihre Erholungszeit vor ihrem ers-\nten Angriff um X beschleunigt (X = Anzahl an auf\nden Gegner wirkenden Strafe-Effekten, ausge-\nnommen Werteverringerungen; max. 2).\n(Für 1 Zug.)"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_88",
+    "value": "Erhöht Angr./Ges./Ver./Res. = höchster Bonus\n  der Einheit oder von Verbündeten in der Nähe"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_89",
+    "value": "\"Schutz\" wirkt bei Magieangriffen; Schadens-\n  reduzierung kann bei Spezialangriffen 2-mal\n  ausgelöst werden"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_90",
+    "value": "FP x2, Schadensreduzierung kann bei Spezial-\n  angriffen 2-mal ausgelöst werden. Die Erho-\n  lungszeit wird um 1 beschleunigt"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_91",
+    "value": "Die Erholungszeit des Gegners wird vor dem\n  Angriff um X zurückgesetzt (X = Anzahl der\n  auf ihn wirkenden Strafe-Effekten)"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_92",
+    "value": "Der Gegner erleidet Ges. -X (X = Anzahl der\n  auf ihn wirkenden Strafe-Effekten +4; max. 8)"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_93",
+    "value": "Der Gegner erleidet Res. -X (X = Anzahl der\n  auf ihn wirkenden Strafe-Effekten +4; max. 8)"
+  },
+  {
+    "key": "MID_MISSION_S202508BOARDGAME01_TITLE",
+    "value": "Lokis Bauern"
+  },
+  {
+    "key": "MID_MISSION_S202508BOARDGAME01_A1",
+    "value": "LB: Partie abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508BOARDGAME01_A1",
+    "value": "Schließe in Lokis Bauern alle Züge einer\nPartie ab."
+  },
+  {
+    "key": "MID_MISSION_S202508HERO01_TITLE",
+    "value": "Große Heldenkämpfe"
+  },
+  {
+    "key": "MID_MISSION_S202508HERO01_A1",
+    "value": "Panette besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508HERO01_A1",
+    "value": "Gewinne den großen Heldenkampf gegen\nPanette: Edle Klopperin mit Alfonse: Prinz\nvon Askr im Team."
+  },
+  {
+    "key": "MID_MISSION_S202508HERO01_A2",
+    "value": "Panette besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508HERO01_A2",
+    "value": "Gewinne den Großen Heldenkampf gegen\nPanette: Edle Klopperin auf Extrem oder\nhöher mit Panette: Edle Klopperin im Team."
+  },
+  {
+    "key": "MID_MISSION_S202508HERO01_A3",
+    "value": "Panette besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508HERO01_A3",
+    "value": "Besiege Panette: Edle Klopperin, die Level 40\noder höher ist, mit Alfonse: Prinz von Askr."
+  },
+  {
+    "key": "MID_MISSION_S202508HERO01_A4",
+    "value": "Panette besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508HERO01_A4",
+    "value": "Besiege Panette: Edle Klopperin, die Level 40\noder höher ist, mit Panette: Edle Klopperin."
+  },
+  {
+    "key": "MID_MISSION_S202508HERO01_A5",
+    "value": "Panette besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508HERO01_A5",
+    "value": "Gewinne den Großen Heldenkampf gegen\nPanette: Edle Klopperin auf Extrem oder\nhöher nur mit Flugeinheiten."
+  },
+  {
+    "key": "MID_MISSION_S202508SUBSC02_TITLE",
+    "value": "Feh-Pass"
+  },
+  {
+    "key": "MID_MISSION_S202508SUBSC02_A1",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508SUBSC02_A1",
+    "value": "Besiege Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202508SUBSC02_A2",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508SUBSC02_A2",
+    "value": "Besiege Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202508SUBSC02_A3",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_S202508SUBSC02_A3",
+    "value": "Gewinne ein Arenaduell eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202508SUBSC02_A4",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_S202508SUBSC02_A4",
+    "value": "Gewinne Arenaduelle eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202508SUBSC02_A5",
+    "value": "Gepanzerten besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508SUBSC02_A5",
+    "value": "Besiege eine gepanzerte Einheit."
+  },
+  {
+    "key": "MID_MISSION_S202508SUBSC02_A6",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508SUBSC02_A6",
+    "value": "Besiege eine Flugeinheit."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_TITLE",
+    "value": "Grüne Feinde"
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A1",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A1",
+    "value": "Besiege grüne Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A2",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A2",
+    "value": "Lass einen Verbündeten mit Schwert grüne\nGegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A3",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A3",
+    "value": "Lass einen Verbündeten mit rotem Buch\ngrüne Gegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A4",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A4",
+    "value": "Lass eine rote Infanterieeinheit grüne\nGegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A5",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A5",
+    "value": "Lass einen Verbündeten mit Axt grüne Gegner\nbesiegen, die Level 10 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A6",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A6",
+    "value": "Lass einen Verbündeten mit grünem Buch\ngrüne Gegner besiegen, die Level 10 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A7",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A7",
+    "value": "Lass eine grüne gepanzerte Einheit grüne\nGegner besiegen, die Level 10 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A8",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A8",
+    "value": "Lass einen Verbündeten mit Lanze grüne\nGegner besiegen, die Level 20 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A9",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A9",
+    "value": "Lass einen Verbündeten mit blauem Buch\ngrüne Gegner besiegen, die Level 20 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A10",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A10",
+    "value": "Lass eine blaue berittene Einheit grüne Gegner\nbesiegen, die Level 20 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A11",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A11",
+    "value": "Lass einen Verbündeten mit farblosem Bogen\ngrüne Gegner besiegen, die Level 30 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A12",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A12",
+    "value": "Lass einen Verbündeten mit farblosem Dolch\ngrüne Gegner besiegen, die Level 30 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A13",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A13",
+    "value": "Lass eine farblose Flugeinheit grüne Gegner\nbesiegen, die Level 30 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202508VSTYPE01_A14",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202508VSTYPE01_A14",
+    "value": "Besiege grüne Gegner, die Level 40 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_W_S202508STORY_C01_TITLE",
+    "value": "Ehrlich & gerecht"
+  },
+  {
+    "key": "MID_MISSION_W_S202508STORY_C01_A1",
+    "value": "Kap. 10 Tl. 1 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202508STORY_C01_A1",
+    "value": "Bewältige Buch IX, Kapitel 10 - Teil 1 auf\nExtrem mit einem Lanzenkämpfer im Team.\n(Über \"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202508STORY_C01_A2",
+    "value": "Kap. 10 Tl. 2 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202508STORY_C01_A2",
+    "value": "Bewältige Buch IX, Kapitel 10 - Teil 2 auf\nExtrem mit einem Axtkämpfer im Team.\n(Über \"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202508STORY_C01_A3",
+    "value": "Kap. 10 Tl. 3 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202508STORY_C01_A3",
+    "value": "Bewältige Buch IX, Kapitel 10 - Teil 3 auf\nExtrem mit einem Schwertkämpfer im Team.\n(Über \"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202508STORY_C01_A4",
+    "value": "Kap. 10 Tl. 4 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202508STORY_C01_A4",
+    "value": "Bewältige Buch IX, Kapitel 10 - Teil 4 auf\nExtrem mit einem Lanzenkämpfer im Team.\n(Über \"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202508STORY_C01_A5",
+    "value": "Kap. 10 Tl. 5 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202508STORY_C01_A5",
+    "value": "Bewältige Buch IX, Kapitel 10 - Teil 5 auf\nExtrem mit einem Axtkämpfer im Team.\n(Über \"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MPID_総選挙シャロン",
+    "value": "Sharena"
+  },
+  {
+    "key": "MPID_SEARCH_総選挙シャロン",
+    "value": "Sharena"
+  },
+  {
+    "key": "MPID_総選挙バルドル",
+    "value": "Baldr"
+  },
+  {
+    "key": "MPID_SEARCH_総選挙バルドル",
+    "value": "Baldr"
+  },
+  {
+    "key": "MPID_総選挙エイクス",
+    "value": "Eikþyrnir"
+  },
+  {
+    "key": "MPID_SEARCH_総選挙エイクス",
+    "value": "Eikþyrnir"
+  },
+  {
+    "key": "MPID_総選挙ベレト",
+    "value": "Byleth"
+  },
+  {
+    "key": "MPID_SEARCH_総選挙ベレト",
+    "value": "Byleth"
+  },
+  {
+    "key": "MPID_ブルーノ味方",
+    "value": "Bruno"
+  },
+  {
+    "key": "MPID_SEARCH_ブルーノ味方",
+    "value": "Bruno"
+  },
+  {
+    "key": "MPID_HONOR_総選挙シャロン",
+    "value": "Hoffnungsstrahl"
+  },
+  {
+    "key": "MPID_HONOR_総選挙バルドル",
+    "value": "Licht des Urteils"
+  },
+  {
+    "key": "MPID_HONOR_総選挙エイクス",
+    "value": "Trainingseifer"
+  },
+  {
+    "key": "MPID_HONOR_総選挙ベレト",
+    "value": "Hoffnungsanker"
+  },
+  {
+    "key": "MPID_HONOR_ブルーノ味方",
+    "value": "Maskierter Ritter"
+  },
+  {
+    "key": "MPID_H_総選挙シャロン",
+    "value": "Prinzessin von Askr. Trägt die gleiche Kleidung\nwie ihre Mutter, Henriette, und schwört, den\nFrieden im Land wiederherzustellen."
+  },
+  {
+    "key": "MPID_H_総選挙バルドル",
+    "value": "Eine Göttin von Ásgarðr, dem Reich des Him-\nmels. Sie strahlt nur so vor Zuversicht, während\nsie angeklagte Kriminelle zum Ort des Urteils-\nspruchs begleitet."
+  },
+  {
+    "key": "MPID_H_総選挙エイクス",
+    "value": "Ein Mitglied der Heilenden Hände von Yggdrasil.\nTrainiert seinen Körper, um jenen zu helfen, die\nihn um Hilfe anrufen."
+  },
+  {
+    "key": "MPID_H_総選挙ベレト",
+    "value": "Einstiger Söldner, der später an der Militäraka-\ndemie lehrte. Führt seine Klinge aus einer ande-\nren Welt für die, die auf Frieden hoffen.\nErscheint in Fire Emblem: Three Houses."
+  },
+  {
+    "key": "MPID_H_ブルーノ味方",
+    "value": "Ein maskierter Ritter, dessen Identität\nund Motive mysteriös bleiben."
+  },
+  {
+    "key": "MPID_VOICE_総選挙シャロン",
+    "value": "Julie Maddalena"
+  },
+  {
+    "key": "MPID_VOICE_総選挙バルドル",
+    "value": "Sam Slade"
+  },
+  {
+    "key": "MPID_VOICE_総選挙エイクス",
+    "value": "Howard Wang"
+  },
+  {
+    "key": "MPID_VOICE_総選挙ベレト",
+    "value": "Zach Aguilar"
+  },
+  {
+    "key": "MPID_VOICE_ブルーノ味方",
+    "value": "T. Axelrod"
+  },
+  {
+    "key": "MPID_VOICE_レーヴァテイン味方EX01",
+    "value": "Sarah Williams"
+  },
+  {
+    "key": "MPID_ILLUST_総選挙シャロン",
+    "value": "Niji Hayashi (ニジハヤシ)"
+  },
+  {
+    "key": "MPID_ILLUST_総選挙バルドル",
+    "value": "Manabi Okada (岡田学彌)"
+  },
+  {
+    "key": "MPID_ILLUST_総選挙エイクス",
+    "value": "Nishiki Areku (西木あれく)"
+  },
+  {
+    "key": "MPID_ILLUST_総選挙ベレト",
+    "value": "Mebaru (めばる)"
+  },
+  {
+    "key": "MPID_ILLUST_ブルーノ味方",
+    "value": "Kozaki Yusuke (コザキユースケ)"
+  },
+  {
+    "key": "MPID_ILLUST_レーヴァテイン味方EX01",
+    "value": "Chiko (チーコ)"
+  },
+  {
+    "key": "MID_TIPS_Summon_v0908b_popularity_01_総選挙エイクス",
+    "value": "Arbeitet mit Verb., um mit Schutz phy-\nsische und magische Angriffe abzuweh-\nren. Verhindert zudem, dass sich Geg-\nner in die Nähe teleportieren!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v0908b_popularity_01_総選挙ベレト",
+    "value": "Bricht mithilfe von Stil über 3 Felder\nentfernte Gegner herein! Erhält dank\nResp. Lehrkraft doppelt FP und stärkt\ndie Verteidigung!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v0908b_popularity_01_総選挙シャロン",
+    "value": "Führt 2-mal einen Folgeangriff mit ho-\nher Feuerkraft aus! Sie und ihre Ver-\nbündeten erhalten eine zusätzliche\nAktion, was sie unaufhaltsam macht!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v0908b_popularity_01_総選挙バルドル",
+    "value": "Überwältigt Gegner mit ihren Waffen-\nDreieck-Angriffen! Nutzt Stil, um rote\nund blaue Gegner zu bestrafen."
+  },
+  {
+    "key": "MSID_真覇天帝の剣",
+    "value": "Ewiges Schwert"
+  },
+  {
+    "key": "MSID_SEARCH_真覇天帝の剣",
+    "value": "Ewiges Schwert"
+  },
+  {
+    "key": "MSID_天真の神弓",
+    "value": "Wahrheitssucherin"
+  },
+  {
+    "key": "MSID_SEARCH_天真の神弓",
+    "value": "Wahrheitssucherin"
+  },
+  {
+    "key": "MSID_王書グラズヘイム",
+    "value": "Glaðsbók"
+  },
+  {
+    "key": "MSID_SEARCH_王書グラズヘイム",
+    "value": "Glaðsbok"
+  },
+  {
+    "key": "MSID_心身の鍛錬の角",
+    "value": "Gestähltes Geweih"
+  },
+  {
+    "key": "MSID_SEARCH_心身の鍛錬の角",
+    "value": "Gestahltes Geweih"
+  },
+  {
+    "key": "MSID_異邦ヴラスキャルヴ",
+    "value": "Krypt. Valaskjálf"
+  },
+  {
+    "key": "MSID_SEARCH_異邦ヴラスキャルヴ",
+    "value": "Krypt. Valaskjalf"
+  },
+  {
+    "key": "MSID_入れ替え・歩法",
+    "value": "Rochadengang"
+  },
+  {
+    "key": "MSID_SEARCH_入れ替え・歩法",
+    "value": "Rochadengang"
+  },
+  {
+    "key": "MSID_肉体の咆哮",
+    "value": "Kräftiges Gebrüll"
+  },
+  {
+    "key": "MSID_SEARCH_肉体の咆哮",
+    "value": "Kraftiges Gebrull"
+  },
+  {
+    "key": "MSID_角逐",
+    "value": "Wetteifer"
+  },
+  {
+    "key": "MSID_SEARCH_角逐",
+    "value": "Wetteifer"
+  },
+  {
+    "key": "MSID_師の導き",
+    "value": "Resp. Lehrkraft"
+  },
+  {
+    "key": "MSID_SEARCH_師の導き",
+    "value": "Resp. Lehrkraft"
+  },
+  {
+    "key": "MSID_天に代わりて",
+    "value": "An Himmels Stelle"
+  },
+  {
+    "key": "MSID_SEARCH_天に代わりて",
+    "value": "An Himmels Stelle"
+  },
+  {
+    "key": "MSID_攻撃速さの詠唱",
+    "value": "Angr./Ges.-Arie"
+  },
+  {
+    "key": "MSID_SEARCH_攻撃速さの詠唱",
+    "value": "Angr./Ges.-Arie"
+  },
+  {
+    "key": "MSID_速さ魔防の枷",
+    "value": "Ges./Res.-Ketten"
+  },
+  {
+    "key": "MSID_SEARCH_速さ魔防の枷",
+    "value": "Ges./Res.-Ketten"
+  },
+  {
+    "key": "MSID_真回避・見切り反撃",
+    "value": "K.-Ausw.-Negation"
+  },
+  {
+    "key": "MSID_SEARCH_真回避・見切り反撃",
+    "value": "K.-Ausw.-Negation"
+  },
+  {
+    "key": "MSID_お母様みたいに",
+    "value": "Genau wie Mutter"
+  },
+  {
+    "key": "MSID_SEARCH_お母様みたいに",
+    "value": "Genau wie Mutter"
+  },
+  {
+    "key": "MSID_鎧の護り手・理・茨",
+    "value": "A/V Dornschutz P"
+  },
+  {
+    "key": "MSID_SEARCH_鎧の護り手・理・茨",
+    "value": "A/V Dornschutz P"
+  },
+  {
+    "key": "MSID_開闢の鼓動状態",
+    "value": "Schöpfungspuls"
+  },
+  {
+    "key": "MSID_SEARCH_開闢の鼓動状態",
+    "value": "Schopfungspuls"
+  },
+  {
+    "key": "MSID_H_真覇天帝の剣",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nDie Einheit kann unabhängig vom Abstand zum\nGegner kontern.\n\nVerbündete innerhalb von 3 Reihen oder 3 Spal-\nten um die Einheit erhalten Angr./Ges./Ver./\nRes. +5, ihre Werteverringerungen werden auf-\ngehoben und fügt einer dieser Verbündeten\ndem Gegner im Kampf Schaden zu, werden\nbei diesem Verbündeten im Kampf 7 KP\nwiederhergestellt.\n\nBefindet sich die Einheit im Umkreis von 3 Fel-\ndern eines Verbündeten, erhält sie Angr./Ges./\nVer./Res. +X (X = Anzahl an Verbündeten inner-\nhalb von 3 Reihen oder 3 Spalten um die Ein-\nheit x3, +5; max. 14), die Werteverringerungen\nder Einheit werden aufgehoben, die Einheit\nfügt +Y x5 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um Y x3 verringert\n(ausgenommen Spezialangriffe mit Flächenwir-\nkung), löst der Angriff des Gegners seinen Spe-\nzialangriff aus, wird der Schaden durch gegne-\nrische Angriffe erneut um Y x3 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung;\nY = Anzahl der auf die Einheit und den Gegner\naktiven Bonus-Effekte, ausgenommen Werte-\nboni; max. 5) und fügt die Einheit dem Gegner\nim Kampf Schaden zu, werden bei ihr 7 KP\nwiederhergestellt.\n\nDie Einheit kann den folgenden【Stil】\nverwenden:\n――――――― Stil: Ewiger Himmel ―――――――\nDie Einheit kann Gegner in 3 Feldern Entfernung\nangreifen (aber keine benachbarten Gegner).\n\nDie Erholungszeit der Einheit wird vor ihrem ers-\nten Angriff im Kampf um 1 beschleunigt. Ist der\nGegner ein Drache oder eine Bestie und wird der\nSpezialangriff der Einheit ausgelöst, fügt sie\nzusätzlichen Schaden in Höhe von 20 % ihres\nAngr.-Werts zu (ausgenommen Spezialangriffe\nmit Flächenwirkung).\n\nDie Einheit kann nicht durch Felder im Umkreis\nvon 3 Feldern eines Gegners ziehen, der den\n【Wall】-Effekt ausgelöst hat (gilt nicht, wenn\ndie Einheit eine Passieren-Fähigkeit besitzt). Wird\nmindestens eine der folgenden Bedingungen er-\nfüllt, erleidet die Einheit einen Gegenangriff: Der\nGegner ist gepanzert mit Rw. = 1 oder er kann\nunabhängig vom Abstand zur Einheit kontern.\n\nEffekte, die sich auf die Bewegung nach dem\nKampf auswirken, erfolgen nicht. Die Reichweite\ndes Effekts dieser Fähigkeit wird als 1 gewertet.\nNachdem dieser Stil eingesetzt wurde, kann er\nfür 2 Züge nicht angewendet werden.\n―――――――――――――――――――――――――\n\n【Stil】\nWechsle den Stil, indem du unten auf dem Bild-\nschirm auf das Stil-Symbol tippst.\n\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\nAktion ausführt. Es ist nicht möglich, einen Stil\nzu verwenden, wenn die Einheit über \"Kombi\"\nentsandt wird oder wenn die Einheit über meh-\nrere Fähigkeiten verfügt, die einen Stil haben.\n\n【Wall】\nGegner mit Rw. = 1 können nicht durch Felder\nziehen, die an das Feld der Einheit angrenzen.\n(Kein Effekt bei Gegnern mit der Fähigkeit\nPassieren.)\n\nGegner mit Rw. = 2 können nicht durch Felder\nziehen, die sich im Umkreis von 2 Feldern der\nEinheit befinden. (Kein Effekt bei Gegnern mit\nder Fähigkeit Passieren.)"
+  },
+  {
+    "key": "MSID_H_真覇天帝の剣_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nDie Einheit kann unabhängig vom Abstand zum\nGegner kontern.\n\nVerbündete innerhalb von 3 Reihen oder 3 Spal-\nten um die Einheit erhalten Angr./Ges./Ver./\nRes. +5, ihre Werteverringerungen werden auf-\ngehoben und fügt einer dieser Verbündeten\ndem Gegner im Kampf Schaden zu, werden\nbei diesem Verbündeten im Kampf 7 KP\nwiederhergestellt.\n\nBefindet sich die Einheit im Umkreis von 3 Fel-\ndern eines Verbündeten, erhält sie Angr./Ges./\nVer./Res. +X (X = Anzahl an Verbündeten inner-\nhalb von 3 Reihen oder 3 Spalten um die Ein-\nheit x3, +5; max. 14), die Werteverringerungen\nder Einheit werden aufgehoben, die Einheit\nfügt +Y x5 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um Y x3 verringert\n(ausgenommen Spezialangriffe mit Flächenwir-\nkung), löst der Angriff des Gegners seinen Spe-\nzialangriff aus, wird der Schaden durch gegne-\nrische Angriffe erneut um Y x3 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung;\nY = Anzahl der auf die Einheit und den Gegner\naktiven Bonus-Effekte, ausgenommen Werte-\nboni; max. 5) und fügt die Einheit dem Gegner\nim Kampf Schaden zu, werden bei ihr 7 KP\nwiederhergestellt.\n\nDie Einheit kann den folgenden【Stil】\nverwenden:\n――――――― Stil: Ewiger Himmel ―――――――\nDie Einheit kann Gegner in 3 Feldern Entfernung\nangreifen (aber keine benachbarten Gegner).\n\nDie Erholungszeit der Einheit wird vor ihrem ers-\nten Angriff im Kampf um 1 beschleunigt. Ist der\nGegner ein Drache oder eine Bestie und wird der\nSpezialangriff der Einheit ausgelöst, fügt sie\nzusätzlichen Schaden in Höhe von 20 % ihres\nAngr.-Werts zu (ausgenommen Spezialangriffe\nmit Flächenwirkung).\n\nDie Einheit kann nicht durch Felder im Umkreis\nvon 3 Feldern eines Gegners ziehen, der den\n【Wall】-Effekt ausgelöst hat (gilt nicht, wenn\ndie Einheit eine Passieren-Fähigkeit besitzt). Wird\nmindestens eine der folgenden Bedingungen er-\nfüllt, erleidet die Einheit einen Gegenangriff: Der\nGegner ist gepanzert mit Rw. = 1 oder er kann\nunabhängig vom Abstand zur Einheit kontern.\n\nEffekte, die sich auf die Bewegung nach dem\nKampf auswirken, erfolgen nicht. Die Reichweite\ndes Effekts dieser Fähigkeit wird als 1 gewertet.\nNachdem dieser Stil eingesetzt wurde, kann er\nfür 2 Züge nicht angewendet werden.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_天真の神弓",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Flugeinheiten. Hebt \"Effektiv ge-\ngen Flugeinheiten\"-Boni auf.\n\nBefindet sich die Einheit zu Beginn des Zuges im\nUmkreis von 2 Feldern eines Verbündeten, erhält\nsie \"Einheit kann sich 1 zusätzliches Feld bewe-\ngen\" (nur in diesem Zug, nicht kombinierbar).\n\nBefindet sich die Einheit zu Beginn der Spieler-\noder Gegnerphase im Umkreis von 2 Feldern\neines Verbündeten, erhalten die Einheit und Ver-\nbündete im Umkreis von 2 Feldern der Einheit für\n1 Zug \"die Reduzierung des Schadens bei Geg-\nnern mit der Nicht-Spezialfähigkeit 'der erlittene\nSchaden wird um X % verringert' ist im Kampf\num 50 % geringer (ausgenommen Spezialangriffe\nmit Flächenwirkung)\" sowie \"die Erholungszeit der\nEinheit wird pro Angriff im Kampf um 1 beschleu-\nnigt (bei mehreren ähnlichen Effekten wird nur\nder höchste angewandt)\".\n\nInitiiert die Einheit den Kampf oder befindet sie\nsich im Umkreis von 2 Feldern eines Verbünde-\nten, erhält sie Angr./Ges./Ver./Res. +X (X = An-\nzahl an Verbündeten innerhalb von 3 Reihen oder\n3 Spalten um die Einheit x3, +5; max. 14), sie\nfügt +Y x5 Schaden zu (max. 25; ausgenommen\nSpezialangriffe mit Flächenwirkung; Y = Anzahl\nder auf die Einheit aktiven Bonus-Effekte, ausge-\nnommen Werteboni + Anzahl der auf den Gegner\naktiven negativen Effekte, ausgenommen Werte-\nverringerungen), der Schaden durch gegnerische\nAngriffe wird um Z verringert (ausgenommen\nSpezialangriffe mit Flächenwirkung), der Schaden\ndurch gegnerische Spezialangriffe wird erneut\num Z verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung; hat die Einheit einen Waffen-\nDreieck-Nachteil, gilt: Z = 20 % ihres Ges.-Werts,\nansonsten gilt: Z = 50 % ihres Ges.-Werts) und\nEffekte, die dem Gegner \"Erholungszeit wird\num X beschleunigt\" verleihen, werden im Kampf\naufgehoben.\n\nDie Einheit kann den folgenden【Stil】verwenden:\n――――― Stil: Waffen-Dreieck - Grün ―――――\nBei der Bestimmung der Waffen-Dreieck-Zuge-\nhörigkeit wird die Farbe der Einheit als grün ge-\nwertet (hat keinen Einfluss auf Effekte, die basie-\nrend auf Farben ausgelöst werden, wie etwa \"im\nKampf gegen einen grünen Gegner\"). Dieser Stil\nkann nur 1-mal pro Zug angewendet werden.\n―――――――――――――――――――――――――\n\n【Stil】\nWechsle den Stil, indem du unten auf dem Bild-\nschirm auf das Stil-Symbol tippst.\n\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\nAktion ausführt. Es ist nicht möglich, einen Stil\nzu verwenden, wenn die Einheit über \"Kombi\"\nentsandt wird oder wenn die Einheit über meh-\nrere Fähigkeiten verfügt, die einen Stil haben."
+  },
+  {
+    "key": "MSID_H_天真の神弓_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Flugeinheiten. Hebt \"Effektiv ge-\ngen Flugeinheiten\"-Boni auf.\n\nBefindet sich die Einheit zu Beginn des Zuges im\nUmkreis von 2 Feldern eines Verbündeten, erhält\nsie \"Einheit kann sich 1 zusätzliches Feld bewe-\ngen\" (nur in diesem Zug, nicht kombinierbar).\n\nBefindet sich die Einheit zu Beginn der Spieler-\noder Gegnerphase im Umkreis von 2 Feldern\neines Verbündeten, erhalten die Einheit und Ver-\nbündete im Umkreis von 2 Feldern der Einheit für\n1 Zug \"die Reduzierung des Schadens bei Geg-\nnern mit der Nicht-Spezialfähigkeit 'der erlittene\nSchaden wird um X % verringert' ist im Kampf\num 50 % geringer (ausgenommen Spezialangriffe\nmit Flächenwirkung)\" sowie \"die Erholungszeit der\nEinheit wird pro Angriff im Kampf um 1 beschleu-\nnigt (bei mehreren ähnlichen Effekten wird nur\nder höchste angewandt)\".\n\nInitiiert die Einheit den Kampf oder befindet sie\nsich im Umkreis von 2 Feldern eines Verbünde-\nten, erhält sie Angr./Ges./Ver./Res. +X (X = An-\nzahl an Verbündeten innerhalb von 3 Reihen oder\n3 Spalten um die Einheit x3, +5; max. 14), sie\nfügt +Y x5 Schaden zu (max. 25; ausgenommen\nSpezialangriffe mit Flächenwirkung; Y = Anzahl\nder auf die Einheit aktiven Bonus-Effekte, ausge-\nnommen Werteboni + Anzahl der auf den Gegner\naktiven negativen Effekte, ausgenommen Werte-\nverringerungen), der Schaden durch gegnerische\nAngriffe wird um Z verringert (ausgenommen\nSpezialangriffe mit Flächenwirkung), der Schaden\ndurch gegnerische Spezialangriffe wird erneut\num Z verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung; hat die Einheit einen Waffen-\nDreieck-Nachteil, gilt: Z = 20 % ihres Ges.-Werts,\nansonsten gilt: Z = 50 % ihres Ges.-Werts) und\nEffekte, die dem Gegner \"Erholungszeit wird\num X beschleunigt\" verleihen, werden im Kampf\naufgehoben.\n\nDie Einheit kann den folgenden【Stil】verwenden:\n――――― Stil: Waffen-Dreieck - Grün ―――――\nBei der Bestimmung der Waffen-Dreieck-Zuge-\nhörigkeit wird die Farbe der Einheit als grün ge-\nwertet (hat keinen Einfluss auf Effekte, die basie-\nrend auf Farben ausgelöst werden, wie etwa \"im\nKampf gegen einen grünen Gegner\"). Dieser Stil\nkann nur 1-mal pro Zug angewendet werden.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_王書グラズヘイム",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nInitiiert die Einheit den Kampf oder befindet sie\nsich im Umkreis von 3 Feldern eines Verbündeten,\nerhält sie im Kampf Angr./Ges. +X (X = 20 % des\nGes.-Werts der Einheit zu Beginn des Kamp-\nfes +6), die Einheit fügt +Y x5 Schaden zu\n(max. 25; ausgenommen Spezialangriffe mit\nFlächenwirkung; Y = Anzahl der auf die Einheit\naktiven Bonus-Effekte, ausgenommen Wertebo-\nni + Anzahl der auf den Gegner aktiven negati-\nven Effekte, ausgenommen Werteverringerun-\ngen), Effekte, die dem Gegner Folgeangriffe\ngarantieren oder Folgeangriffe der Einheit ver-\nhindern, werden aufgehoben und nach dem\nKampf werden bei der Einheit 7 KP wiederher-\ngestellt. Könnte die Einheit zudem durch die\nVerringerung des für die Ausführung eines Fol-\ngeangriffs nötigen Ges.-Wertunterschieds um 10\neinen Folgeangriff ausführen (garantierte oder\nverhinderte Folgeangriffe ausgenommen), wird\nim Kampf【Kräftiger Folgeangriff 100 %】\nausgelöst.\n\nInitiiert ein Verbündeter den Kampf oder befindet\ner sich im Umkreis von 3 Feldern der Einheit, er-\nhält dieser Verbündete nach dem Kampf eine\nweitere Aktion (wurde zur gleichen Zeit ein wei-\nterer Effekt durch eine Fähigkeit dieses Verbün-\ndeten aktiviert, der ihm eine weitere Aktion ge-\nwährt, wie etwa Wirbelwind, wird dieser Effekt\nals nicht ausgelöst gewertet; wurde zur gleichen\nZeit ein weiterer Effekt anderweitig aktiviert, der\ndiesem Verbündeten eine weitere Aktion gewährt,\nwird dieser Effekt als ausgelöst gewertet; 1-mal\npro Zug; \"im Umkreis von 3 Feldern\" wird basie-\nrend auf der Position der Einheit nach dem Aus-\nlösen jeglicher positionsverändernder Fähigkeits-\neffekte nach dem Kampf berechnet).\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_王書グラズヘイム_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nInitiiert die Einheit den Kampf oder befindet sie\nsich im Umkreis von 3 Feldern eines Verbündeten,\nerhält sie im Kampf Angr./Ges. +X (X = 20 % des\nGes.-Werts der Einheit zu Beginn des Kamp-\nfes +6), die Einheit fügt +Y x5 Schaden zu\n(max. 25; ausgenommen Spezialangriffe mit\nFlächenwirkung; Y = Anzahl der auf die Einheit\naktiven Bonus-Effekte, ausgenommen Wertebo-\nni + Anzahl der auf den Gegner aktiven negati-\nven Effekte, ausgenommen Werteverringerun-\ngen), Effekte, die dem Gegner Folgeangriffe\ngarantieren oder Folgeangriffe der Einheit ver-\nhindern, werden aufgehoben und nach dem\nKampf werden bei der Einheit 7 KP wiederher-\ngestellt. Könnte die Einheit zudem durch die\nVerringerung des für die Ausführung eines Fol-\ngeangriffs nötigen Ges.-Wertunterschieds um 10\neinen Folgeangriff ausführen (garantierte oder\nverhinderte Folgeangriffe ausgenommen), wird\nim Kampf【Kräftiger Folgeangriff 100 %】\nausgelöst.\n\nInitiiert ein Verbündeter den Kampf oder befindet\ner sich im Umkreis von 3 Feldern der Einheit, er-\nhält dieser Verbündete nach dem Kampf eine\nweitere Aktion (wurde zur gleichen Zeit ein wei-\nterer Effekt durch eine Fähigkeit dieses Verbün-\ndeten aktiviert, der ihm eine weitere Aktion ge-\nwährt, wie etwa Wirbelwind, wird dieser Effekt\nals nicht ausgelöst gewertet; wurde zur gleichen\nZeit ein weiterer Effekt anderweitig aktiviert, der\ndiesem Verbündeten eine weitere Aktion gewährt,\nwird dieser Effekt als ausgelöst gewertet; 1-mal\npro Zug; \"im Umkreis von 3 Feldern\" wird basie-\nrend auf der Position der Einheit nach dem Aus-\nlösen jeglicher positionsverändernder Fähigkeits-\neffekte nach dem Kampf berechnet)."
+  },
+  {
+    "key": "MSID_H_心身の鍛錬の角",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nGegner mit Rw. = 1 können sich nicht auf Felder\nim Umkreis von 3 Feldern der Einheit teleportie-\nren und Gegner mit Rw. = 2 können sich nicht auf\nFelder im Umkreis von 4 Feldern der Einheit tele-\nportieren (beeinträchtigt in beiden Fällen weder\nGegner mit Passieren-Fähigkeiten noch Tele-\nportier-Effekte von Objekten wie Lager und\nFestungen im Revierkampf).\n\nBefindet sich die Einheit zu Beginn der Spieler-\noder Gegnerphase im Umkreis von 2 Feldern\neines Verbündeten, erhalten die Einheit und\nVerbündete im Umkreis von 2 Feldern der Ein-\nheit für 1 Zug Angr./Ver. +6,【Hyperbonus】,\n【Panik-Negierung】und \"gegnerische\nBoni werden im Kampf aufgehoben\".\n\nBefindet sich die Einheit im Umkreis von 2 Fel-\ndern eines Verbündeten und wurden der Einheit\noder Verbündeten im Umkreis von 2 Feldern der\nEinheit Boni auf Angr./Ges./Ver./Res. gewährt,\nnachdem die Fähigkeiten zu Beginn des Zuges\nausgelöst wurden oder beim Verteidigen in\nÄtherraubzügen, nachdem die Fähigkeiten zu\nBeginn des 1. Zuges der Gegnerphase ausgelöst\nwurden, erhalten die Einheit und diese Verbün-\ndeten für 1 Zug zusätzlich einen Bonus von +3\nauf die jeweiligen Werte (jeder Wertebonus\nwird einzeln berechnet; max. 10).\n\nBefindet sich die Einheit im Umkreis von 3 Fel-\ndern eines Verbündeten, erhält sie Angr./Ver./\nRes. +X (X= 20 % ihres Ver.-Werts zu Beginn des\nKampfes +5), sie fügt +Y Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung), der\nSchaden durch gegnerische Angriffe wird im\nKampf um 50 % von Y verringert (ausgenommen\nSpezialangriffe mit Flächenwirkung) und der\nSchaden durch gegnerische Spezialangriffe wird\nim Kampf erneut um 50 % von Y verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung;\nY = höchste Summe an Boni der Einheit oder\nvon Verbündeten im Umkreis von 3 Feldern\nder Einheit).\n\nHat die Einheit zu Beginn des Zuges keine be-\nnachbarten Verbündeten oder nur solche, die\nBestien oder Drachen sind, verwandelt sie sich\n(andernfalls verwandelt sie sich zurück). Ver-\nwandelt sich die Einheit, erhält sie Angr. +2\nund sie kann unabhängig vom Abstand zum\nGegner kontern.\n\n【Hyperbonus】\nGewährt im Kampf für 1 Zug Bonus auf Angr./\nGes./Ver./Res. = höchster Bonus auf den jewei-\nligen Wert der Einheit oder von Verbündeten\nim Umkreis von 2 Feldern der Einheit. Jeder\nWertebonus wird einzeln berechnet.\n\n【Panik-Negierung】\nWirkt Panik (Boni werden zu Werteverringe-\nrungen) auf die Einheit, so wird der Effekt \"Boni\nvon Ziel werden ins Gegenteil umgewandelt\" für\n1 Zug aufgehoben."
+  },
+  {
+    "key": "MSID_H_心身の鍛錬の角_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nGegner mit Rw. = 1 können sich nicht auf Felder\nim Umkreis von 3 Feldern der Einheit teleportie-\nren und Gegner mit Rw. = 2 können sich nicht auf\nFelder im Umkreis von 4 Feldern der Einheit tele-\nportieren (beeinträchtigt in beiden Fällen weder\nGegner mit Passieren-Fähigkeiten noch Tele-\nportier-Effekte von Objekten wie Lager und\nFestungen im Revierkampf).\n\nBefindet sich die Einheit zu Beginn der Spieler-\noder Gegnerphase im Umkreis von 2 Feldern\neines Verbündeten, erhalten die Einheit und\nVerbündete im Umkreis von 2 Feldern der Ein-\nheit für 1 Zug Angr./Ver. +6,【Hyperbonus】,\n【Panik-Negierung】und \"gegnerische\nBoni werden im Kampf aufgehoben\".\n\nBefindet sich die Einheit im Umkreis von 2 Fel-\ndern eines Verbündeten und wurden der Einheit\noder Verbündeten im Umkreis von 2 Feldern der\nEinheit Boni auf Angr./Ges./Ver./Res. gewährt,\nnachdem die Fähigkeiten zu Beginn des Zuges\nausgelöst wurden oder beim Verteidigen in\nÄtherraubzügen, nachdem die Fähigkeiten zu\nBeginn des 1. Zuges der Gegnerphase ausgelöst\nwurden, erhalten die Einheit und diese Verbün-\ndeten für 1 Zug zusätzlich einen Bonus von +3\nauf die jeweiligen Werte (jeder Wertebonus\nwird einzeln berechnet; max. 10).\n\nBefindet sich die Einheit im Umkreis von 3 Fel-\ndern eines Verbündeten, erhält sie Angr./Ver./\nRes. +X (X= 20 % ihres Ver.-Werts zu Beginn des\nKampfes +5), sie fügt +Y Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung), der\nSchaden durch gegnerische Angriffe wird im\nKampf um 50 % von Y verringert (ausgenommen\nSpezialangriffe mit Flächenwirkung) und der\nSchaden durch gegnerische Spezialangriffe wird\nim Kampf erneut um 50 % von Y verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung;\nY = höchste Summe an Boni der Einheit oder\nvon Verbündeten im Umkreis von 3 Feldern\nder Einheit).\n\nHat die Einheit zu Beginn des Zuges keine be-\nnachbarten Verbündeten oder nur solche, die\nBestien oder Drachen sind, verwandelt sie sich\n(andernfalls verwandelt sie sich zurück). Ver-\nwandelt sich die Einheit, erhält sie Angr. +2\nund sie kann unabhängig vom Abstand zum\nGegner kontern."
+  },
+  {
+    "key": "MSID_H_異邦ヴラスキャルヴ",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nSind die KP der Einheit zu Beginn der Spieler-\noder Gegnerphase ≥ 25 %, erhalten die Einheit\nund Verbündete im Umkreis von 2 Feldern der\nEinheit für 1 Zug Angr./Ges. +6,【Bannfluch】\nund \"Einheit führt im Kampf einen garantierten\nFolgeangriff aus\".\n\nSind die KP der Einheit zu Beginn des Kampfes\n≥ 25 %, erhält sie Angr./Ges. +X (X = 20 % ihres\nGes.-Werts zu Beginn des Kampfes +6), sie fügt\nzusätzlichen Schaden in Höhe von 20 % ihres\nGes.-Werts zu (ausgenommen Spezialangriffe\nmit Flächenwirkung) und sie kann im Kampf vor\ndem nächsten Angriff des Gegners einen Folge-\nangriff ausführen. Initiiert der Gegner zudem den\nKampf, kann die Einheit vor dem ersten Angriff\ndes Gegners kontern.\n\n【Bannfluch】\nGegner im Umkreis von 3 Feldern der Einheit\nerleiden im Kampf Ges./Ver./Res. -4."
+  },
+  {
+    "key": "MSID_H_異邦ヴラスキャルヴ_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nSind die KP der Einheit zu Beginn der Spieler-\noder Gegnerphase ≥ 25 %, erhalten die Einheit\nund Verbündete im Umkreis von 2 Feldern der\nEinheit für 1 Zug Angr./Ges. +6,【Bannfluch】\nund \"Einheit führt im Kampf einen garantierten\nFolgeangriff aus\".\n\nSind die KP der Einheit zu Beginn des Kampfes\n≥ 25 %, erhält sie Angr./Ges. +X (X = 20 % ihres\nGes.-Werts zu Beginn des Kampfes +6), sie fügt\nzusätzlichen Schaden in Höhe von 20 % ihres\nGes.-Werts zu (ausgenommen Spezialangriffe\nmit Flächenwirkung) und sie kann im Kampf vor\ndem nächsten Angriff des Gegners einen Folge-\nangriff ausführen. Initiiert der Gegner zudem den\nKampf, kann die Einheit vor dem ersten Angriff\ndes Gegners kontern."
+  },
+  {
+    "key": "MSID_H_入れ替え・歩法",
+    "value": "$aDie Einheit und das verbündete Ziel tauschen\nPlätze.\n\nVerwendet die Einheit im aktuellen Zug eine\nBeistehfähigkeit, wird【2. Schritt (１)】gewährt.\n\n【2. Schritt (１)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit １ Feld(er) bewegen.\n\n(Einheit bewegt sich je nach Bewegungstyp und\nkann keine Angriffe oder Beistehfähigkeiten mehr\nausführen. 1x pro Zug. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt. Hat\ndie Einheit sich bewegt und wird eine Fähigkeit\nausgelöst, die eine weitere Aktion gewährt (wie\nWirbelwind), wird 2. Schritt nach der gewährten\nAktion ausgelöst. Die Basisbewegung der Einheit\nhat keinen Einfluss auf die gewährte Bewegung.\nKann sich mit Fähigkeiten wie Gnadenflügel\nnicht weiter teleportieren, als sie sich mit\n2. Schritt bewegen könnte.)"
+  },
+  {
+    "key": "MSID_H_入れ替え・歩法_NOSKW",
+    "value": "$aDie Einheit und das verbündete Ziel tauschen\nPlätze.\n\nVerwendet die Einheit im aktuellen Zug eine\nBeistehfähigkeit, wird【2. Schritt (１)】gewährt."
+  },
+  {
+    "key": "MSID_H_肉体の咆哮",
+    "value": "$aWird der Spezialangriff ausgelöst, wird der Scha-\nden um 60 % des Ver.-Werts der Einheit erhöht.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten verbündete Ziele im Umkreis von 2 Feldern\nder Einheit für 1 Zug Res. +6 und【M Duoschutz】\n(ist der Unterstützungspartner im Team des\nSpielers, bezieht sich der Effekt auf den Unter-\nstützungspartner; andernfalls bezieht er sich auf\nden Verbündeten mit dem höchsten Res.-Wert\nzu Beginn des Kampfes im Team des Spielers,\nEinheit ausgenommen; \"zu Beginn des Kampfes\"\ngrenzt jegliche Res.-Boni aus, die nach dem Ent-\nsenden des Verbündeten gewährt werden, wie\netwa Legendäre Effekte, Mythische Effekte, Bo-\nnushelden, Großes Talent etc.; wird nicht ausge-\nlöst, wenn die Einheit über einen Schutz-Effekt\nverfügt, ausgenommen【P Schutz】).\n\nDer Schaden durch gegnerische Angriffe wird im\nKampf um 40 % verringert (ausgenommen Spe-\nzialangriffe mit Flächenwirkung) und die Erho-\nlungszeit der Einheit wird vor ihrem ersten Angriff\nim Kampf um X ÷12 (abgerundet) beschleunigt\n(X = höchste Summe an Boni der Einheit oder von\nVerbündeten im Umkreis von 3 Feldern). Ist zu-\ndem Ver. der Einheit ≥ Ver. des Gegners +5, wer-\nden im Kampf die Effekte der Einheit und des\nGegners aufgehoben, die die Zugfolge ändern.\n\n【M Duoschutz】\nInitiiert ein Gegner, der ein Magie- oder Stab-\nnutzer oder ein Drache ist, den Kampf gegen\neinen Verbündeten im Umkreis von 2 Feldern\nder Einheit, wirkt Schutz auf die Einheit (wird\nnur dann ausgelöst, wenn die Einheit nicht über\neine Fähigkeit verfügt, die zusätzlichen Schutz\nauslösen kann; erhält die Einheit mehrere Status,\ndurch die ein \"Schutz\"-Effekt ausgelöst werden\nkann, wird Schutz nicht ausgelöst).\n\nIst der Gegner ein Magie- oder Stabnutzer oder\nein Drache, werden Effekte des Gegners, bei\ndenen Folgendes gilt, im Kampf aufgehoben:\n\"Schaden wird durch Ver. oder Res. des Geg-\nners berechnet (geringerer Wert gilt)\" (ein-\nschließlich Spezialangriffe mit Flächenwirkung)\nund jeglicher \"Schaden wird um X % verringert\"-\nEffekt, der durch den von der Einheit ausgerüs-\nteten Spezialangriff normalerweise nur 1-mal\npro Kampf ausgelöst werden kann, kann bis zu\n2-mal pro Kampf ausgelöst werden (durch\nBündnisse verstärkte Spezialangriffe ausge-\nnommen; bei mehreren ähnlichen Effekten\nwird nur der höchste angewandt).\n\n【P Schutz】\n\"Initiiert der Gegner den Kampf und nutzt\nSchwert, Lanze, Axt, Bogen, Dolch oder\nBestienschaden\" ist eine Aktivierungs-\nbedingung für \"Schutz\"."
+  },
+  {
+    "key": "MSID_H_肉体の咆哮_NOSKW",
+    "value": "$aWird der Spezialangriff ausgelöst, wird der Scha-\nden um 60 % des Ver.-Werts der Einheit erhöht.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten verbündete Ziele im Umkreis von 2 Feldern\nder Einheit für 1 Zug Res. +6 und【M Duoschutz】\n(ist der Unterstützungspartner im Team des\nSpielers, bezieht sich der Effekt auf den Unter-\nstützungspartner; andernfalls bezieht er sich auf\nden Verbündeten mit dem höchsten Res.-Wert\nzu Beginn des Kampfes im Team des Spielers,\nEinheit ausgenommen; \"zu Beginn des Kampfes\"\ngrenzt jegliche Res.-Boni aus, die nach dem Ent-\nsenden des Verbündeten gewährt werden, wie\netwa Legendäre Effekte, Mythische Effekte, Bo-\nnushelden, Großes Talent etc.; wird nicht ausge-\nlöst, wenn die Einheit über einen Schutz-Effekt\nverfügt, ausgenommen【P Schutz】).\n\nDer Schaden durch gegnerische Angriffe wird im\nKampf um 40 % verringert (ausgenommen Spe-\nzialangriffe mit Flächenwirkung) und die Erho-\nlungszeit der Einheit wird vor ihrem ersten Angriff\nim Kampf um X ÷12 (abgerundet) beschleunigt\n(X = höchste Summe an Boni der Einheit oder von\nVerbündeten im Umkreis von 3 Feldern). Ist zu-\ndem Ver. der Einheit ≥ Ver. des Gegners +5, wer-\nden im Kampf die Effekte der Einheit und des\nGegners aufgehoben, die die Zugfolge ändern."
+  },
+  {
+    "key": "MSID_H_角逐",
+    "value": "Wird der Spezialangriff ausgelöst, wird der\nSchaden um X % des Angr.-Werts der Einheit\noder des Gegners erhöht (höherer Wert gilt;\nhat die Einheit einen Waffen-Dreieck-Vorteil,\ngilt: X = 80; ansonsten gilt: X = 70).\n\nDer Schaden durch den ersten Angriff des Geg-\nners wird um 40 % reduziert (normalerweise be-\nzieht sich \"erster Angriff\" auf den ersten Schlag;\nbei Effekten, die \"Einheit greift 2-mal an\" gewäh-\nren, sind der erste und zweite Schlag gemeint)\nund die Erholungszeit des Gegners wird pro An-\ngriff im Kampf um 1 zurückgesetzt (bei mehreren\nähnlichen Effekten wird nur der höchste ange-\nwandt). Hat die Einheit zudem einen Waffen-\nDreieck-Vorteil, wird die Erholungszeit der Ein-\nheit um 2 beschleunigt und die Erholungszeit des\nGegners wird vor dem ersten Angriff der Einheit\nim Kampf um 2 zurückgesetzt (maximale Erho-\nlungszeit des Gegners kann nicht überschritten\nwerden)."
+  },
+  {
+    "key": "MSID_H_師の導き",
+    "value": "$aBefindet sich die Einheit zu Beginn der Gegner-\nphase (außer in Beschwörerduellen) oder zu Be-\nginn des Zuges im Umkreis von 3 Feldern eines\nVerbündeten, erhalten die Einheit und Verbünde-\nte im Umkreis von 3 Feldern für 1 Zug\n【Resp. Lehrkraft】und【Folge-Negation】.\nZudem wird die Erholungszeit der Einheit und\nvon Verbündeten im Umkreis von 3 Feldern\nder Einheit um 1 beschleunigt, wenn die Erho-\nlungszeit auf ihrem Höchstwert ist.\n\nBefindet sich die Einheit im Umkreis von 3 Fel-\ndern eines Verbündeten, erhält sie Angr./Ges./\nVer./Res. +9, sie fügt +7 Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung), der\nSchaden durch gegnerische Angriffe wird um\n7 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung) und die Reduzierung des Scha-\ndens bei Gegnern mit der Nicht-Spezialfähigkeit\n\"der erlittene Schaden wird um X % verringert\"\nist im Kampf um 50 % geringer (ausgenommen\nSpezialangriffe mit Flächenwirkung). Könnte die\nEinheit zudem durch die Verringerung des für die\nAusführung eines Folgeangriffs nötigen Ges.-\nWertunterschieds um 10 einen Folgeangriff\nausführen (garantierte oder verhinderte Fol-\ngeangriffe ausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst.\n\n【Resp. Lehrkraft】\nÜberlebt die Einheit, erhält sie nach dem\nKampf oder nach Verwenden einer Beisteh-\nfähigkeit FP x 2 (bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt).\n\nDie Einheit erhält im Kampf Angr./Ges./Ver./\nRes. +5, jeglicher \"Schaden wird um X % ver-\nringert\"-Effekt, der durch den von der Einheit\nausgerüsteten Spezialangriff normalerweise\nnur 1-mal pro Kampf ausgelöst werden kann,\nkann bis zu 2-mal pro Kampf ausgelöst werden\n(durch Bündnisse verstärkte Spezialangriffe aus-\ngenommen; bei mehreren ähnlichen Effekten\nwird nur der höchste angewandt) und nach\ndem Kampf wird die Erholungszeit um\n1 beschleunigt.\n\n【Folge-Negation】\nIst Ges. der Einheit im Kampf höher als Ges.\ndes Gegners, werden Effekte, die dem Gegner\nFolgeangriffe garantieren oder Folgeangriffe\nder Einheit verhindern, 1 Zug lang aufgehoben.\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_師の導き_NOSKW",
+    "value": "$aBefindet sich die Einheit zu Beginn der Gegner-\nphase (außer in Beschwörerduellen) oder zu Be-\nginn des Zuges im Umkreis von 3 Feldern eines\nVerbündeten, erhalten die Einheit und Verbünde-\nte im Umkreis von 3 Feldern für 1 Zug\n【Resp. Lehrkraft】und【Folge-Negation】.\nZudem wird die Erholungszeit der Einheit und\nvon Verbündeten im Umkreis von 3 Feldern\nder Einheit um 1 beschleunigt, wenn die Erho-\nlungszeit auf ihrem Höchstwert ist.\n\nBefindet sich die Einheit im Umkreis von 3 Fel-\ndern eines Verbündeten, erhält sie Angr./Ges./\nVer./Res. +9, sie fügt +7 Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung), der\nSchaden durch gegnerische Angriffe wird um\n7 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung) und die Reduzierung des Scha-\ndens bei Gegnern mit der Nicht-Spezialfähigkeit\n\"der erlittene Schaden wird um X % verringert\"\nist im Kampf um 50 % geringer (ausgenommen\nSpezialangriffe mit Flächenwirkung). Könnte die\nEinheit zudem durch die Verringerung des für die\nAusführung eines Folgeangriffs nötigen Ges.-\nWertunterschieds um 10 einen Folgeangriff\nausführen (garantierte oder verhinderte Fol-\ngeangriffe ausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst."
+  },
+  {
+    "key": "MSID_H_天に代わりて",
+    "value": "$aGewährt【2. Schritt (verbleib.; mind. １)】.\n\nBefindet sich die Einheit zu Beginn des Zuges im\nUmkreis von 2 Feldern eines Verbündeten, erlei-\nden die Gegner mit der geringsten Entfernung\nsowie Gegner im Umkreis von 2 Feldern dieser\nGegner bis nach ihren nächsten Aktionen\n【Dreiecksadept】und【Schutzlos】.\n\nInitiiert die Einheit den Kampf oder befindet sie\nsich im Umkreis von 2 Feldern eines Verbünde-\nten, erhält sie Angr./Ges./Ver./Res. +9, sie fügt\n+7 Schaden zu (ausgenommen Spezialangriffe\nmit Flächenwirkung), der Schaden durch den\nersten Angriff des Gegners wird um 7 verringert\n(normalerweise bezieht sich \"erster Angriff\" auf\nden ersten Schlag; bei Effekten, die \"Einheit greift\n2-mal an\" gewähren, sind der erste und zweite\nSchlag gemeint) und Effekte, die dem Gegner\nFolgeangriffe garantieren oder Folgeangriffe\nder Einheit verhindern, werden im Kampf auf-\ngehoben. Wirkt zudem【Schutzlos】auf den Geg-\nner oder hat die Einheit einen Waffen-Dreieck-\nVorteil, greift sie 2-mal an.\n\n【2. Schritt (verbleib.; mind. １)】\nNach einem Angriff, einer Beistehfähigkeit oder\nder Zerstörung eines Objekts kann sich die Ein-\nheit so viele Felder bewegen, wie für diesen Zug\nnoch übrig waren (mind. １; hat sich die Einheit\nmit einer Bewegungsfähigkeit teleportiert, kann\nsie sich １ Feld(er) weit bewegen).\n(1-mal pro Zug. Bei mehreren ähnlichen Effekten\nwird nur der höchste angewandt.)\n\n【Dreiecksadept】\nHat die Einheit einen Waffen-Dreieck-Vorteil,\nerhält sie Angr. +20 % bis nach ihrer nächsten\nAktion; hat die Einheit einen Waffen-Dreieck-\nNachteil, erleidet sie Angr. -20 % bis nach\nihrer nächsten Aktion.\n\n【Schutzlos】\nGegnerische Angriffe fügen +10 Schaden zu."
+  },
+  {
+    "key": "MSID_H_天に代わりて_NOSKW",
+    "value": "$aGewährt【2. Schritt (verbleib.; mind. １)】.\n\nBefindet sich die Einheit zu Beginn des Zuges im\nUmkreis von 2 Feldern eines Verbündeten, erlei-\nden die Gegner mit der geringsten Entfernung\nsowie Gegner im Umkreis von 2 Feldern dieser\nGegner bis nach ihren nächsten Aktionen\n【Dreiecksadept】und【Schutzlos】.\n\nInitiiert die Einheit den Kampf oder befindet sie\nsich im Umkreis von 2 Feldern eines Verbünde-\nten, erhält sie Angr./Ges./Ver./Res. +9, sie fügt\n+7 Schaden zu (ausgenommen Spezialangriffe\nmit Flächenwirkung), der Schaden durch den\nersten Angriff des Gegners wird um 7 verringert\n(normalerweise bezieht sich \"erster Angriff\" auf\nden ersten Schlag; bei Effekten, die \"Einheit greift\n2-mal an\" gewähren, sind der erste und zweite\nSchlag gemeint) und Effekte, die dem Gegner\nFolgeangriffe garantieren oder Folgeangriffe\nder Einheit verhindern, werden im Kampf auf-\ngehoben. Wirkt zudem【Schutzlos】auf den Geg-\nner oder hat die Einheit einen Waffen-Dreieck-\nVorteil, greift sie 2-mal an."
+  },
+  {
+    "key": "MSID_H_攻撃速さの詠唱",
+    "value": "Initiiert die Einheit den Kampf oder befindet sie\nsich im Umkreis von 3 Feldern eines Verbündeten,\nerhält sie im Kampf Angr./Ges. +X (X= max. Er-\nholungszeit der Einheit +7). Wird zudem der Spe-\nzialangriff der Einheit ausgelöst, fügt die Einheit\nzusätzlichen Schaden in Höhe von Y x max. Erho-\nlungszeit der Einheit zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung; löst die Einheit den\nEffekt \"Einheit greift 2-mal an\" aus, gilt: Y = 3;\nansonsten gilt: Y = 5)."
+  },
+  {
+    "key": "MSID_H_速さ魔防の枷",
+    "value": "$aGegner mit der geringsten Entfernung sowie\nGegner im Umkreis von 2 Feldern dieser Geg-\nner erleiden zu Beginn des Zuges und nach der\nAktion der Einheit (wird 2. Schritt ausgelöst,\nnach 2. Schritt) bis nach ihren nächsten Aktionen\n【Ges.-Ketten】und【Res.-Ketten】.\n\nDer Gegner erleidet Ges./Res. -4 und die Einheit\nfügt im Kampf +X Schaden zu (X = Anzahl an\n【Strafe】-Effekten, die auf den Gegner wirken,\nausgenommen Werteverringerungen, x2, +7;\nmax. 15; ausgenommen Spezialangriffe mit\nFlächenwirkung).\n\n【Ges.-Ketten】\nDie Einheit erleidet im Kampf Ges. -X (X = An-\nzahl an【Strafe】-Effekten, die auf die Einheit\nwirken, +4, ausgenommen Werteverringerungen;\nmax. 8; bis nach der nächsten Aktion der Einheit).\n\n【Res.-Ketten】\nDie Einheit erleidet im Kampf Res. -X (X = An-\nzahl an【Strafe】-Effekten, die auf die Einheit\nwirken, +4, ausgenommen Werteverringerungen;\nmax. 8; bis nach der nächsten Aktion der Einheit).\n\n【Strafe】\nAlle Effekte, die auf den Gegner \"bis nach\nseiner nächsten Aktion\" wirken. Beinhaltet\nnegative Effekte durch Fähigkeiten wie Panik\noder Gefährden und negative Statuseffekte\n(kein Gegenangriff, eingeschränkte Bewegung\noder die Effekte von Fähigkeiten wie\nDreiecksadept oder Wacht)."
+  },
+  {
+    "key": "MSID_H_速さ魔防の枷_NOSKW",
+    "value": "$aGegner mit der geringsten Entfernung sowie\nGegner im Umkreis von 2 Feldern dieser Geg-\nner erleiden zu Beginn des Zuges und nach der\nAktion der Einheit (wird 2. Schritt ausgelöst,\nnach 2. Schritt) bis nach ihren nächsten Aktionen\n【Ges.-Ketten】und【Res.-Ketten】.\n\nDer Gegner erleidet Ges./Res. -4 und die Einheit\nfügt im Kampf +X Schaden zu (X = Anzahl an\n【Strafe】-Effekten, die auf den Gegner wirken,\nausgenommen Werteverringerungen, x2, +7;\nmax. 15; ausgenommen Spezialangriffe mit\nFlächenwirkung)."
+  },
+  {
+    "key": "MSID_H_真回避・見切り反撃",
+    "value": "Wenn eine Fähigkeit den Ges.-Wert der Einheit\nmit dem eines Gegners oder eines Verbündeten\nvergleicht, wird er als der tatsächliche Wert +7\ngezählt.\n\nDer Schaden durch Spezialangriffe mit Flächen-\nwirkung wird um 80 % verringert (außer Spezial-\nangriffe mit Flächenwirkung von Røkkr).\n\nDer Gegner erleidet Angr./Ges. -4, die Einheit fügt\n+X Schaden zu (X = Ges.-Wertunterschied +5;\nmax. 15; ausgenommen Spezialangriffe mit Flä-\nchenwirkung; ist Ges. der Einheit < Ges. des Geg-\nners, wird der Ges.-Wertunterschied als 0 ge-\nzählt), der Schaden durch gegnerische Angriffe\nwird um 20 % des Ges.-Werts der Einheit verrin-\ngert (ausgenommen Spezialangriffe mit Flächen-\nwirkung) und Effekte, die Gegenangriffe der Ein-\nheit verhindern, werden im Kampf aufgehoben."
+  },
+  {
+    "key": "MSID_H_お母様みたいに",
+    "value": "$aGewährt【2. Schritt (Entf.; Max. ３)】.\n\nBefindet sich die Einheit zu Beginn der Spieler-\noder Gegnerphase im Umkreis von 3 Feldern ei-\nnes Verbündeten, erhalten die Einheit und Ver-\nbündete im Umkreis von 3 Feldern der Einheit\nfür 1 Zug【Schöpfungspuls】und【Empathie】.\n\nInitiiert die Einheit den Kampf oder befindet sie\nsich im Umkreis von 3 Feldern eines Verbünde-\nten, erhält sie Angr./Ges. +5 und sie fügt im\nKampf +7 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung). Sind zudem die KP\nder Einheit > 1, überlebt sie einen ansonsten töd-\nlichen Angriff mit 1 KP (einmal pro Kampf; nicht\nmit Effekten kombinierbar, die nicht als Effekte\neines Spezialangriffs zählen und der Einheit er-\nmöglichen, einen ansonsten tödlichen Angriff\nmit 1 KP zu überleben).\n\nInitiiert nach der Aktion der Einheit ein Verbün-\ndeter im Umkreis von 3 Feldern der Einheit den\nKampf, erhält die Einheit nach dem Kampf des\nVerbündeten eine weitere Aktion. Wurde\n2. Schritt bereits ausgelöst, wird es erneut ge-\nwährt (1-mal pro Zug; wurde zeitgleich ein weite-\nrer Effekt ausgelöst, welcher der Einheit eine wei-\ntere Aktion gewährt, gilt dieser Effekt ebenfalls\nals ausgelöst; \"im Umkreis von 3 Feldern\" wird\nbasierend auf der Position der Einheit nach dem\nAuslösen jeglicher positionsverändernder Fähig-\nkeitseffekte nach dem Kampf berechnet).\n\n【2. Schritt (Entf.; Max. ３)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit X Felder weit bewegen (X = Anzahl\nan Feldern zwischen Anfangs- und Endposition\nder Einheit vor ihrer Aktion; max. ３).\n\n【Schöpfungspuls】\nKann der Angriff der Einheit ihren Spezialangriff\nauslösen, wird ihre Erholungszeit vor ihrem\nersten Angriff im Kampf um X beschleunigt\n(X = Anzahl an auf den Gegner wirkenden\nStrafe-Effekten, ausgenommen Werteverrin-\ngerungen; max. 2). (Für 1 Zug.)\n\n【Empathie】\nDie Einheit erhält im Kampf Angr./Ges./Ver./\nRes + X (X = Anzahl an verschiedenen Arten\nvon Auftrieb-Effekten, ausgenommen Werte-\nboni, und Strafe-Effekten, ausgenommen Wer-\nteverringerungen, die auf das Team des Spielers\nund das gegnerische Team wirken; max. 7)."
+  },
+  {
+    "key": "MSID_H_お母様みたいに_NOSKW",
+    "value": "$aGewährt【2. Schritt (Entf.; Max. ３)】.\n\nBefindet sich die Einheit zu Beginn der Spieler-\noder Gegnerphase im Umkreis von 3 Feldern ei-\nnes Verbündeten, erhalten die Einheit und Ver-\nbündete im Umkreis von 3 Feldern der Einheit\nfür 1 Zug【Schöpfungspuls】und【Empathie】.\n\nInitiiert die Einheit den Kampf oder befindet sie\nsich im Umkreis von 3 Feldern eines Verbünde-\nten, erhält sie Angr./Ges. +5 und sie fügt im\nKampf +7 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung). Sind zudem die KP\nder Einheit > 1, überlebt sie einen ansonsten töd-\nlichen Angriff mit 1 KP (einmal pro Kampf; nicht\nmit Effekten kombinierbar, die nicht als Effekte\neines Spezialangriffs zählen und der Einheit er-\nmöglichen, einen ansonsten tödlichen Angriff\nmit 1 KP zu überleben).\n\nInitiiert nach der Aktion der Einheit ein Verbün-\ndeter im Umkreis von 3 Feldern der Einheit den\nKampf, erhält die Einheit nach dem Kampf des\nVerbündeten eine weitere Aktion. Wurde\n2. Schritt bereits ausgelöst, wird es erneut ge-\nwährt (1-mal pro Zug; wurde zeitgleich ein weite-\nrer Effekt ausgelöst, welcher der Einheit eine wei-\ntere Aktion gewährt, gilt dieser Effekt ebenfalls\nals ausgelöst; \"im Umkreis von 3 Feldern\" wird\nbasierend auf der Position der Einheit nach dem\nAuslösen jeglicher positionsverändernder Fähig-\nkeitseffekte nach dem Kampf berechnet)."
+  },
+  {
+    "key": "MSID_H_鎧の護り手・理・茨",
+    "value": "$aNutzt der Gegner Schwert, Lanze, Axt, Bogen,\nDolch oder Bestienschaden und greift einen\nVerbündeten im Umkreis von 2 Feldern an,\nwirkt【Schutz】auf die Einheit.\n\nNutzt der Gegner Schwert, Lanze, Axt, Bogen,\nDolch oder Bestienschaden, erhält die Einheit\nAngr./Ver. +4, gegnerische Effekte, bei denen\nFolgendes gilt, werden aufgehoben: \"Schaden\nwird durch Ver. oder Res. des Gegners berechnet\n(geringerer Wert gilt)\" (einschließlich Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\nden ersten Angriff des Gegners wird im Kampf\num 5 verringert (normalerweise bezieht sich \"er-\nster Angriff\" auf den ersten Schlag; bei Effekten,\ndie \"Einheit greift 2-mal an\" gewähren, sind der\nerste und zweite Schlag gemeint) und der nächste\nAngriff der Einheit fügt zusätzlichen Schaden in\nHöhe von 40 % des durch den Angriff des Geg-\nners zugefügten Schaden vor sämtlichen Verrin-\ngerungen (wird nach dem Kampf zurückgesetzt;\nbei mehreren ähnlichen Effekten wird nur der\nhöchste angewandt).\n\n【Schutz】\nDie Einheit nimmt anstelle des Verbündeten\nseinen Platz auf dem Feld ein, tritt an dessen\nStelle in den Kampf und erhält alle Effekte, die\nnach dem Kampf zum Tragen kommen.\n\n\"Schutz\" wird nicht ausgelöst, wenn der\nVerbündete auf einem Feld steht, auf das sich\ndie Einheit nicht bewegen kann, oder wenn\nmehrere Einheiten während des gleichen\nKampfs für \"Schutz\" infrage kommen. Wird\n\"Schutz\" ausgelöst, werden jene Fähigkeiten\naufgehoben, die sich auf die Bewegung nach\ndem Kampf auswirken."
+  },
+  {
+    "key": "MSID_H_鎧の護り手・理・茨_NOSKW",
+    "value": "$aNutzt der Gegner Schwert, Lanze, Axt, Bogen,\nDolch oder Bestienschaden und greift einen\nVerbündeten im Umkreis von 2 Feldern an,\nwirkt【Schutz】auf die Einheit.\n\nNutzt der Gegner Schwert, Lanze, Axt, Bogen,\nDolch oder Bestienschaden, erhält die Einheit\nAngr./Ver. +4, gegnerische Effekte, bei denen\nFolgendes gilt, werden aufgehoben: \"Schaden\nwird durch Ver. oder Res. des Gegners berechnet\n(geringerer Wert gilt)\" (einschließlich Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\nden ersten Angriff des Gegners wird im Kampf\num 5 verringert (normalerweise bezieht sich \"er-\nster Angriff\" auf den ersten Schlag; bei Effekten,\ndie \"Einheit greift 2-mal an\" gewähren, sind der\nerste und zweite Schlag gemeint) und der nächste\nAngriff der Einheit fügt zusätzlichen Schaden in\nHöhe von 40 % des durch den Angriff des Geg-\nners zugefügten Schaden vor sämtlichen Verrin-\ngerungen (wird nach dem Kampf zurückgesetzt;\nbei mehreren ähnlichen Effekten wird nur der\nhöchste angewandt)."
+  },
+  {
+    "key": "MID_CHAPTER_TITLE_C0910",
+    "value": "Buch IX: Kapitel 10"
+  },
+  {
+    "key": "MID_CHAPTER_C0910",
+    "value": "Ehrlich & gerecht"
+  },
+  {
+    "key": "MID_STAGE_TITLE_S9101",
+    "value": "Kap. 10 - Teil 1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_S9102",
+    "value": "Kap. 10 - Teil 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_S9103",
+    "value": "Kap. 10 - Teil 3"
+  },
+  {
+    "key": "MID_STAGE_TITLE_S9104",
+    "value": "Kap. 10 - Teil 4"
+  },
+  {
+    "key": "MID_STAGE_TITLE_S9105",
+    "value": "Kap. 10 - Teil 5"
+  },
+  {
+    "key": "MID_STAGE_S9101",
+    "value": "Endlose Rache"
+  },
+  {
+    "key": "MID_STAGE_S9102",
+    "value": "Hoffnungsstrahl"
+  },
+  {
+    "key": "MID_STAGE_S9103",
+    "value": "Trainingseifer"
+  },
+  {
+    "key": "MID_STAGE_S9104",
+    "value": "Licht des Urteils"
+  },
+  {
+    "key": "MID_STAGE_S9105",
+    "value": "Die Herkunft des Namens"
+  },
+  {
+    "key": "MID_STAGE_HONOR_T0205",
+    "value": "Maskierter Ritter"
+  },
+  {
+    "key": "MID_STAGE_T0205",
+    "value": "Bruno"
+  },
+  {
+    "key": "MID_STAGE_HONOR_T0206",
+    "value": "Treue-Heldenkampf"
+  },
+  {
+    "key": "MID_STAGE_T0206",
+    "value": "S & T"
+  },
+  {
+    "key": "MID_CHAPTER_ST_C0909",
+    "value": "Kapitel 9 & 10"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_S0909",
+    "value": "Kapitel 9"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_S0910",
+    "value": "Kapitel 10"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_S1910",
+    "value": "Kapitel 9 & 10"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PB283",
+    "value": "Fähigkeiten 283"
+  },
+  {
+    "key": "MID_STAGE_PB283",
+    "value": "Eifriger Hoffnungsanker"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PB284",
+    "value": "Fähigkeiten 284"
+  },
+  {
+    "key": "MID_STAGE_PB284",
+    "value": "Licht der Hoffnung"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PC142",
+    "value": "Großmeister 142"
+  },
+  {
+    "key": "MID_STAGE_PC142",
+    "value": "Crimeas Königlicher Hof"
+  }
+]
