@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_紋章エーデル",
+    "roman": "EDELGARD_EMBLEM01",
+    "face_name": "ch17_02_Edelgardr_F_Emblem01",
+    "face_name2": "ch17_02_Edelgardr_F_Emblem01",
+    "legendary": {
+      "duo_skill_id": "SID_紋章エーデル",
+      "bonus_effect": {
+        "hp": 0,
+        "atk": 0,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 7,
+      "element": 0,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1328,
+    "version_num": 1000,
+    "sort_value": 200100,
+    "origins": 20480,
+    "weapon_type": 2,
+    "tome_class": 0,
+    "move_type": 1,
+    "series": 12,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 225,
+    "refresher": false,
+    "base_stats": {
+      "hp": 22,
+      "atk": 9,
+      "spd": 7,
+      "def": 13,
+      "res": 6
+    },
+    "growth_rates": {
+      "hp": 55,
+      "atk": 90,
+      "spd": 50,
+      "def": 80,
+      "res": 70
+    },
+    "skills": [
+      [
+        "SID_鉄の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_鋼の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_計略・猛火計1",
+        "SID_切り返し1",
+        "SID_計略・一斉突撃1",
+        null,
+        null
+      ],
+      [
+        "SID_鋼の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_銀の斧",
+        null,
+        "SID_蛍火",
+        "SID_計略・猛火計2",
+        "SID_切り返し2",
+        "SID_計略・一斉突撃2",
+        null,
+        null
+      ],
+      [
+        "SID_銀の斧",
+        null,
+        "SID_蛍火",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_華炎",
+        "SID_計略・猛火計3",
+        "SID_切り返し3",
+        "SID_計略・一斉突撃3",
+        null,
+        null
+      ],
+      [
+        "SID_黒鷲の斧",
+        null,
+        "SID_蛍火",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_連花月風閃・狂嵐",
+        "SID_計略・猛火計4",
+        "SID_後の先",
+        "SID_計略・一斉突撃4",
+        null,
+        null
+      ]
+    ]
+  }
+]
