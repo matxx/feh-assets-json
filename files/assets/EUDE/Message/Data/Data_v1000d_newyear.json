@@ -1,0 +1,982 @@
+[
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_100",
+    "value": "$aGewährt im Kampf Bonus auf Angr. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8).\n(Für 1 Zug.)\n\n【Auftrieb】\nAlle Effekte, die \"für 1 Zug\" oder \"nur in diesem\nZug\" gelten. Beinhaltet Boni durch Fähigkeiten\nwie Sammeln/Verbessern und positive\nStatuseffekte (zusätzliche Bewegung oder\nEffekte wie \"Dominanz\")."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_100_NOSKW",
+    "value": "$aGewährt im Kampf Bonus auf Angr. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8).\n(Für 1 Zug.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_101",
+    "value": "$aGewährt im Kampf Bonus auf Res. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8).\n(Für 1 Zug.)\n\n【Auftrieb】\nAlle Effekte, die \"für 1 Zug\" oder \"nur in diesem\nZug\" gelten. Beinhaltet Boni durch Fähigkeiten\nwie Sammeln/Verbessern und positive\nStatuseffekte (zusätzliche Bewegung oder\nEffekte wie \"Dominanz\")."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_101_NOSKW",
+    "value": "$aGewährt im Kampf Bonus auf Res. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8).\n(Für 1 Zug.)"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_100",
+    "value": "Gewährt Bonus auf Angr. in Höhe der Anzahl\n  an Auftrieb-Effekten der Einheit +4 (max. 8)"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_101",
+    "value": "Gewährt Bonus auf Res. in Höhe der Anzahl\n  an Auftrieb-Effekten der Einheit +4 (max. 8)"
+  },
+  {
+    "key": "MID_MISSION_M202601A_TITLE",
+    "value": "Januar-Quests"
+  },
+  {
+    "key": "MID_MISSION_M202601A_A1",
+    "value": "Arenaüberfall: 1 Sieg"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A1",
+    "value": "Gewinne einen Kampf beim Arenaüberfall."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A2",
+    "value": "Arenaüberfall: 3 Siege"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A2",
+    "value": "Gewinne beim Arenaüberfall drei Kämpfe\nin Folge."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A3",
+    "value": "Arenaüberfall: 5 Siege"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A3",
+    "value": "Gewinne beim Arenaüberfall fünf Kämpfe\nin Folge."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A4",
+    "value": "Alfonse greift an"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A4",
+    "value": "Lass Alfonse: Prinz von Askr\neinen Gegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A5",
+    "value": "Sharena greift an"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A5",
+    "value": "Lass Sharena: Askra. Prinzessin\neinen Gegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A6",
+    "value": "Anna greift an"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A6",
+    "value": "Lass Kommandantin Anna einen Gegner\nbesiegen."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A7",
+    "value": "Rot besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A7",
+    "value": "Besiege rote Gegner."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A8",
+    "value": "Blau besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A8",
+    "value": "Besiege blaue Gegner."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A9",
+    "value": "Grün besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A9",
+    "value": "Besiege grüne Gegner."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A10",
+    "value": "Farblos besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A10",
+    "value": "Besiege farblose Gegner."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A11",
+    "value": "Infanterie besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A11",
+    "value": "Besiege Infanterieeinheiten."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A12",
+    "value": "Gepanzerte besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A12",
+    "value": "Besiege gepanzerte Einheiten."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A13",
+    "value": "Reiter besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A13",
+    "value": "Besiege berittene Einheiten."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A14",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A14",
+    "value": "Besiege Flugeinheiten."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A15",
+    "value": "Kap. 7 Tl. 1"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A15",
+    "value": "Bewältige Buch VIII, Kapitel 7 - Teil 1\nauf Extrem. Alle vier Verbündeten\nmüssen überleben."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A16",
+    "value": "Kap. 7 Tl. 2"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A16",
+    "value": "Bewältige Buch VIII, Kapitel 7 - Teil 2\nauf Extrem. Alle vier Verbündeten\nmüssen überleben."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A17",
+    "value": "Kap. 7 Tl. 3"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A17",
+    "value": "Bewältige Buch VIII, Kapitel 7 - Teil 3\nauf Extrem. Alle vier Verbündeten\nmüssen überleben."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A18",
+    "value": "Kap. 7 Tl. 4"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A18",
+    "value": "Bewältige Buch VIII, Kapitel 7 - Teil 4\nauf Extrem. Alle vier Verbündeten\nmüssen überleben."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A19",
+    "value": "Kap. 7 Tl. 5"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A19",
+    "value": "Bewältige Buch VIII, Kapitel 7 - Teil 5\nauf Extrem. Alle vier Verbündeten\nmüssen überleben."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A20",
+    "value": "ÄR: Erfolgreicher Angriff"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A20",
+    "value": "Greife im Modus \"Ätherraubzüge\"\nerfolgreich an."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A21",
+    "value": "ÄR: Erfolgreicher Angriff"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A21",
+    "value": "Greife im Modus \"Ätherraubzüge\"\nerfolgreich an."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A22",
+    "value": "ÄR: Erfolgreicher Angriff"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A22",
+    "value": "Greife im Modus \"Ätherraubzüge\"\nerfolgreich an."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A23",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A23",
+    "value": "Gewinne Arenaduelle eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A24",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A24",
+    "value": "Gewinne Arenaduelle eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_M202601A_A25",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_M202601A_A25",
+    "value": "Gewinne Arenaduelle eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO01_TITLE",
+    "value": "Große Heldenkämpfe"
+  },
+  {
+    "key": "MID_MISSION_S202601HERO01_A1",
+    "value": "Vaida besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO01_A1",
+    "value": "Gewinne den Großen Heldenkampf gegen\nVaida: Drachengeneralin mit Kommandantin\nAnna im Team."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO01_A2",
+    "value": "Vaida besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO01_A2",
+    "value": "Gewinne den Großen Heldenkampf gegen\nVaida: Drachengeneralin auf Extrem oder\nhöher mit Vaida: Drachengeneralin im Team."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO01_A3",
+    "value": "Vaida besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO01_A3",
+    "value": "Besiege Vaida: Drachengeneralin, die Level 40\noder höher ist, mit Kommandantin Anna."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO01_A4",
+    "value": "Vaida besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO01_A4",
+    "value": "Besiege Vaida: Drachengeneralin, die Level 40\noder höher ist, mit Vaida: Drachengeneralin."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO01_A5",
+    "value": "Vaida besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO01_A5",
+    "value": "Gewinne den Großen Heldenkampf gegen\nVaida: Drachengeneralin auf Extrem oder\nhöher nur mit Flugeinheiten."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_TITLE",
+    "value": "Neujahr!"
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A1",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A1",
+    "value": "Besiege einen Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A2",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A2",
+    "value": "Besiege Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A3",
+    "value": "Schwert gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A3",
+    "value": "Lass einen Verbündeten mit Schwert\nGegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A4",
+    "value": "Lanze gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A4",
+    "value": "Lass einen Verbündeten mit Lanze\nGegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A5",
+    "value": "Axt gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A5",
+    "value": "Lass einen Verbündeten mit Axt\nGegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A6",
+    "value": "Farbloser Bogen gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A6",
+    "value": "Lass einen Verbündeten mit farblosem Bogen\nGegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A7",
+    "value": "Farbloser Dolch gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A7",
+    "value": "Lass einen Verbündeten mit farblosem Dolch\nGegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A8",
+    "value": "Stab gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A8",
+    "value": "Lass einen Verbündeten mit Stab\nGegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A9",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A9",
+    "value": "Gewinne ein Arenaduell eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A10",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A10",
+    "value": "Gewinne Arenaduelle eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A11",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A11",
+    "value": "Gewinne Arenaduelle eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A12",
+    "value": "RK: Punkte verdienen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A12",
+    "value": "Verdiene einen Punkt in Resonanzkämpfen\neines beliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A13",
+    "value": "Bewältige Heldenproben"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A13",
+    "value": "Bewältige eine Heldenprobe."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A14",
+    "value": "ÄR: Erfolgreicher Angriff"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A14",
+    "value": "Greife im Modus \"Ätherraubzüge\"\nerfolgreich an."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A15",
+    "value": "ÄR: Erfolgreicher Angriff"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A15",
+    "value": "Greife im Modus \"Ätherraubzüge\"\nerfolgreich an."
+  },
+  {
+    "key": "MID_MISSION_S202601NEWYEAR01_A16",
+    "value": "ÄR: Erfolgreicher Angriff"
+  },
+  {
+    "key": "MID_MISSION_H_S202601NEWYEAR01_A16",
+    "value": "Greife im Modus \"Ätherraubzüge\"\nerfolgreich an."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA01_DAILY_TITLE",
+    "value": "Sturmprüfung"
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA01_DAILY_A1",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA01_DAILY_A1",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA01_DAILY_A2",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA01_DAILY_A2",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA01_DAILY_A3",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA01_DAILY_A3",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA01_DAILY_A4",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA01_DAILY_A4",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_TITLE",
+    "value": "Schwertmeister"
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A1",
+    "value": "Schwert gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A1",
+    "value": "Lass einen Verbündeten mit Schwert\ngegnerische Axtkämpfer besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A2",
+    "value": "Schwert gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A2",
+    "value": "Lass einen Verbündeten mit Schwert\ngegnerische Schwertkämpfer besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A3",
+    "value": "Schwert gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A3",
+    "value": "Lass einen Verbündeten mit Schwert\ngegnerische Lanzenkämpfer besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A4",
+    "value": "Schwert gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A4",
+    "value": "Lass einen Verbündeten mit Schwert\nfarblose Bogenschützen besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A5",
+    "value": "Schwert gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A5",
+    "value": "Lass einen Verbündeten mit Schwert\nfarblose Dolchträger besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A6",
+    "value": "Schwert gewinnt"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A6",
+    "value": "Lass einen Verbündeten mit Schwert\ngegnerische Stabbenutzer besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A7",
+    "value": "Schwert gewinnt/Lv. 30+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A7",
+    "value": "Lass einen Verbündeten mit Schwert\ngegnerische Axtkämpfer besiegen,\ndie Level 30 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A8",
+    "value": "Schwert gewinnt/Lv. 30+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A8",
+    "value": "Lass einen Verbündeten mit Schwert\ngegnerische Schwertkämpfer besiegen,\ndie Level 30 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A9",
+    "value": "Schwert gewinnt/Lv. 30+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A9",
+    "value": "Lass einen Verbündeten mit Schwert\ngegnerische Lanzenkämpfer besiegen,\ndie Level 30 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A10",
+    "value": "Schwert gewinnt/Lv. 30+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A10",
+    "value": "Lass einen Verbündeten mit Schwert\nfarblose Bogenschützen besiegen,\ndie Level 30 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A11",
+    "value": "Schwert gewinnt/Lv. 30+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A11",
+    "value": "Lass einen Verbündeten mit Schwert\nfarblose Dolchträger besiegen,\ndie Level 30 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202601USEWEAPON01_A12",
+    "value": "Schwert gewinnt/Lv. 30+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601USEWEAPON01_A12",
+    "value": "Lass einen Verbündeten mit Schwert\ngegnerische Stabbenutzer besiegen,\ndie Level 30 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_TITLE",
+    "value": "Januar-Übung"
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A1",
+    "value": "Übungsturm: 1. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A1",
+    "value": "Bewältige die erste Stufe des Übungsturms.\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A2",
+    "value": "Übungsturm: 2. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A2",
+    "value": "Bewältige die zweite Stufe des Übungsturms.\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A3",
+    "value": "Übungsturm: 3. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A3",
+    "value": "Bewältige die dritte Stufe des Übungsturms.\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A4",
+    "value": "Übungsturm: 4. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A4",
+    "value": "Bewältige die vierte Stufe des Übungsturms.\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A5",
+    "value": "Übungsturm: 5. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A5",
+    "value": "Bewältige die fünfte Stufe des Übungsturms.\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A6",
+    "value": "Übungsturm: 6. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A6",
+    "value": "Bewältige die sechste Stufe des Übungsturms.\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A7",
+    "value": "Übungsturm: 7. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A7",
+    "value": "Bewältige die siebte Stufe des Übungsturms.\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A8",
+    "value": "Übungsturm: 8. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A8",
+    "value": "Bewältige die achte Stufe des Übungsturms.\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A9",
+    "value": "Übungsturm: 9. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A9",
+    "value": "Bewältige die neunte Stufe des Übungsturms.\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A10",
+    "value": "Übungsturm: 10. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A10",
+    "value": "Bewältige die zehnte Stufe des Übungsturms.\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A11",
+    "value": "Übungsturm: 10. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A11",
+    "value": "Bewältige die zehnte Stufe des Übungsturms\nnur mit Infanterieeinheiten. (Über \"Kombi\" als\nHelfer entsandte Verbündete zählen nicht.)\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A12",
+    "value": "Übungsturm: 10. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A12",
+    "value": "Bewältige die zehnte Stufe des Übungsturms\nnur mit gepanzerten Einheiten. (Über \"Kombi\"\nals Helfer entsandte Verbündete zählen nicht.)\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A13",
+    "value": "Übungsturm: 10. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A13",
+    "value": "Bewältige die zehnte Stufe des Übungsturms\nnur mit berittenen Einheiten. (Über \"Kombi\" als\nHelfer entsandte Verbündete zählen nicht.)\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_M202601B_A14",
+    "value": "Übungsturm: 10. Stufe"
+  },
+  {
+    "key": "MID_MISSION_H_W_M202601B_A14",
+    "value": "Bewältige die zehnte Stufe des Übungsturms\nnur mit Flugeinheiten. (Über \"Kombi\" als\nHelfer entsandte Verbündete zählen nicht.)\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P01_TITLE",
+    "value": "Neujahrsbräuche"
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P01_A1",
+    "value": "Nebenq. 119 Tl. 1 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202601STORY_P01_A1",
+    "value": "Bewältige Nebenquest 119: Teil 1 auf Extrem\nmit einem Schwertkämpfer im Team. (Über\n\"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P01_A2",
+    "value": "Nebenq. 119 Tl. 2 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202601STORY_P01_A2",
+    "value": "Bewältige Nebenquest 119: Teil 2 auf Extrem\nmit einem Lanzenkämpfer im Team. (Über\n\"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P01_A3",
+    "value": "Nebenq. 119 Tl. 3 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202601STORY_P01_A3",
+    "value": "Bewältige Nebenquest 119: Teil 3 auf Extrem\nmit einem Axtkämpfer im Team. (Über\n\"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MPID_比翼バルドル",
+    "value": "Baldr"
+  },
+  {
+    "key": "MPID_SEARCH_比翼バルドル",
+    "value": "Baldr"
+  },
+  {
+    "key": "MPID_年明ヴァーリ",
+    "value": "Váli"
+  },
+  {
+    "key": "MPID_SEARCH_年明ヴァーリ",
+    "value": "Vali"
+  },
+  {
+    "key": "MPID_年明ヘイムダル",
+    "value": "Heimdallr"
+  },
+  {
+    "key": "MPID_SEARCH_年明ヘイムダル",
+    "value": "Heimdallr"
+  },
+  {
+    "key": "MPID_年明ザガロ",
+    "value": "Sedgar"
+  },
+  {
+    "key": "MPID_SEARCH_年明ザガロ",
+    "value": "Sedgar"
+  },
+  {
+    "key": "MPID_HONOR_比翼バルドル",
+    "value": "Neujahrselite"
+  },
+  {
+    "key": "MPID_HONOR_年明ヴァーリ",
+    "value": "Eifrige Schwester"
+  },
+  {
+    "key": "MPID_HONOR_年明ヘイムダル",
+    "value": "Neujahrsvision"
+  },
+  {
+    "key": "MPID_HONOR_年明ザガロ",
+    "value": "Neujahrsreiter"
+  },
+  {
+    "key": "MPID_H_比翼バルドル",
+    "value": "Göttinnen Ásgarðrs, des Reichs des Himmels,\ndie herabsteigen, um den Sterblichen das beste\naller möglichen neuen Jahre zu bescheren."
+  },
+  {
+    "key": "MPID_H_年明ヴァーリ",
+    "value": "Eine Göttin Ásgarðrs, des Reichs des Himmels,\ndie ihre Schwester Baldr verehrt und mit ihr ein\nprächtiges neues Jahr feiert."
+  },
+  {
+    "key": "MPID_H_年明ヘイムダル",
+    "value": "Eine Göttin Ásgarðrs, des Reichs des Himmels,\ndie für ihre Weissagungen bekannt ist. Sie plant\ndas kommende Jahr bereits am ersten Tag\nperfekt voraus."
+  },
+  {
+    "key": "MPID_H_年明ザガロ",
+    "value": "Zweiter Anführer von Kojotes Männern in Aurelis.\nIm ersten Glanz der Morgenröte erscheint er\nruhig und gefasst, unberührt vom Trubel des\nneuen Jahres. Erscheint in\nFire Emblem: Mystery of the Emblem."
+  },
+  {
+    "key": "MPID_VOICE_比翼バルドル",
+    "value": "Sam Slade + Emi Lo"
+  },
+  {
+    "key": "MPID_VOICE_年明ヴァーリ",
+    "value": "Mia Paige"
+  },
+  {
+    "key": "MPID_VOICE_年明ヘイムダル",
+    "value": "Elsie Lovelock"
+  },
+  {
+    "key": "MPID_VOICE_年明ザガロ",
+    "value": "Brandon Jay"
+  },
+  {
+    "key": "MPID_ILLUST_比翼バルドル",
+    "value": "HACCAN"
+  },
+  {
+    "key": "MPID_ILLUST_年明ヴァーリ",
+    "value": "ecu (えく)"
+  },
+  {
+    "key": "MPID_ILLUST_年明ヘイムダル",
+    "value": "Homare (誉)"
+  },
+  {
+    "key": "MPID_ILLUST_年明ザガロ",
+    "value": "motsutsu / Trys Inc."
+  },
+  {
+    "key": "MPID_LEGEND_比翼バルドル",
+    "value": "(Heldenduo-Fäh. 1 x pro Karte durch Tippen\nauf Heldenduo-Symbol verwendbar. Nicht von\nüber \"Kombi\" entsandten Einh. verwendbar.)\n(Wenn die Einheit durch einen Status oder eine\nFähigkeit über einen Stil verfügt, kann sie keine\nFähigkeiten wie Heldenduo-Fähigkeiten oder\nHarmoniefähigkeiten verwenden, solange sie\neine Aktion ausführen kann; diese Fähigkeiten\nkönnen verwendet werden, nachdem die Einheit\nagiert hat.)\n\nStandardeffekt 1: Duell\nHat die Einheit 5 ★ sowie Level 40 und sind\nihre Werte insgesamt geringer als 220, gelten\nihre Werte in Modi wie Arena als 220.\n(Es erscheinen Gegner mit höherer Punktzahl.\nDurch Verbindungen und Fähigkeiten erhaltene\nWerte zählen nicht für die Gesamtberechnung.)"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1000d_newyear_01_比翼バルドル",
+    "value": "Sind mit ihrem Stil stark gegen grüne\nGegner! Treffen Gegner in 5 Feldern\nEntfernung und bleiben selbst elegant\nauf Distanz."
+  },
+  {
+    "key": "MID_TIPS_Summon_v1000d_newyear_01_年明ヴァーリ",
+    "value": "Erholt sich vor dem Kampf und kann\ntödliche Angriffe überstehen! Überträgt\nihre Heilkraft auch auf Verbündete!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1000d_newyear_01_年明ヘイムダル",
+    "value": "Hält Gegner mit Weissagungsfalle\nin Schach. Stärkt sich mit Befreiung-\nEffekten und überwältigt ihre Gegner\nmit ihrem Spezialangriff."
+  },
+  {
+    "key": "MID_TIPS_Summon_v1000d_newyear_01_年明ザガロ",
+    "value": "Verursacht +10 Schaden bei Gegnern\nin einem großen Umkreis! Nutzt\nVerlegung und deckt gleichzeitig die\nSchwächen des Gegners auf."
+  },
+  {
+    "key": "MSID_天の女神姉妹の祭器",
+    "value": "Göttliche Zier"
+  },
+  {
+    "key": "MSID_SEARCH_天の女神姉妹の祭器",
+    "value": "Gottliche Zier"
+  },
+  {
+    "key": "MSID_愛しき姉の羽子板",
+    "value": "Baldr-Hagoita"
+  },
+  {
+    "key": "MSID_SEARCH_愛しき姉の羽子板",
+    "value": "Baldr-Hagoita"
+  },
+  {
+    "key": "MSID_一年の計の扇子",
+    "value": "Neujahrsfächer"
+  },
+  {
+    "key": "MSID_SEARCH_一年の計の扇子",
+    "value": "Neujahrsfacher"
+  },
+  {
+    "key": "MSID_午年の弓",
+    "value": "Pferdebogen"
+  },
+  {
+    "key": "MSID_SEARCH_午年の弓",
+    "value": "Pferdebogen"
+  },
+  {
+    "key": "MSID_午年の弓＋",
+    "value": "Pferdebogen+"
+  },
+  {
+    "key": "MSID_SEARCH_午年の弓＋",
+    "value": "Pferdebogen+"
+  },
+  {
+    "key": "MSID_天に代わりて・近",
+    "value": "An Himmels St. N"
+  },
+  {
+    "key": "MSID_SEARCH_天に代わりて・近",
+    "value": "An Himmels St. N"
+  },
+  {
+    "key": "MSID_天舞い立つ",
+    "value": "Himmelsflug"
+  },
+  {
+    "key": "MSID_SEARCH_天舞い立つ",
+    "value": "Himmelsflug"
+  },
+  {
+    "key": "MSID_攻速十紋章・治癒",
+    "value": "A/G-Anreiz-Inspir."
+  },
+  {
+    "key": "MSID_SEARCH_攻速十紋章・治癒",
+    "value": "A/G-Anreiz-Inspir."
+  },
+  {
+    "key": "MSID_攻撃魔防の解放",
+    "value": "A/R-Befreiung"
+  },
+  {
+    "key": "MSID_SEARCH_攻撃魔防の解放",
+    "value": "A/R-Befreiung"
+  },
+  {
+    "key": "MSID_H_天の女神姉妹の祭器",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nHebt \"Effektiv gegen Flugeinheiten\"-Boni auf.\n\nGegner innerhalb von 3 Reihen oder 3 Spalten\num die Einheit erleiden Angr./Ges./Ver./Res. -5\nsowie zusätzlich Angr./Ges./Ver./Res. -X\n(X = aktuell gültige Werteboni auf jeden dieser\nStatuswerte x2; jeder Werteabzug wird einzeln\nberechnet) und die Reduzierung des Schadens\nbei Gegnern mit der Nicht-Spezialfähigkeit \"der\nerlittene Schaden wird um X % verringert\" ist im\nKampf um 50 % geringer (ausgenommen Spezial-\nangriffe mit Flächenwirkung).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, sie\nfügt +25 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um Y verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung),\nder Schaden durch gegnerische Spezialangriffe\nwird erneut um Y verringert (ausgenommen Spe-\nzialangriffe mit Flächenwirkung; hat die Einheit\neinen Waffen-Dreieck-Nachteil, gilt: Y = 20 % des\nGes.-Werts der Einheit; ansonsten gilt: Y = 50 %\ndes Ges.-Werts der Einheit) und Effekte, die der\nEinheit \"Erholungszeit wird um X zurückgesetzt\"\nzufügen, werden im Kampf aufgehoben.\n\nDie Einheit kann den folgenden【Stil】verwenden:\n―――――― Stil: Waffen-Dreieck - Rot ――――――\nBei der Bestimmung der Waffen-Dreieck-Zuge-\nhörigkeit wird die Farbe der Einheit als rot ge-\nwertet (hat keinen Einfluss auf Effekte, die basie-\nrend auf Farben ausgelöst werden, wie etwa \"im\nKampf gegen einen roten Gegner\"). Dieser Stil\nkann nur 1-mal pro Zug angewendet werden.\n――――――――――――――――――――――――――\n\n【Stil】\nWechsle den Stil, indem du unten auf dem Bild-\nschirm auf das Stil-Symbol tippst.\n\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\nAktion ausführt. Es ist nicht möglich, einen Stil\nzu verwenden, wenn die Einheit über \"Kombi\"\nentsandt wird oder wenn die Einheit über meh-\nrere Fähigkeiten verfügt, die einen Stil haben."
+  },
+  {
+    "key": "MSID_H_天の女神姉妹の祭器_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nHebt \"Effektiv gegen Flugeinheiten\"-Boni auf.\n\nGegner innerhalb von 3 Reihen oder 3 Spalten\num die Einheit erleiden Angr./Ges./Ver./Res. -5\nsowie zusätzlich Angr./Ges./Ver./Res. -X\n(X = aktuell gültige Werteboni auf jeden dieser\nStatuswerte x2; jeder Werteabzug wird einzeln\nberechnet) und die Reduzierung des Schadens\nbei Gegnern mit der Nicht-Spezialfähigkeit \"der\nerlittene Schaden wird um X % verringert\" ist im\nKampf um 50 % geringer (ausgenommen Spezial-\nangriffe mit Flächenwirkung).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, sie\nfügt +25 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um Y verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung),\nder Schaden durch gegnerische Spezialangriffe\nwird erneut um Y verringert (ausgenommen Spe-\nzialangriffe mit Flächenwirkung; hat die Einheit\neinen Waffen-Dreieck-Nachteil, gilt: Y = 20 % des\nGes.-Werts der Einheit; ansonsten gilt: Y = 50 %\ndes Ges.-Werts der Einheit) und Effekte, die der\nEinheit \"Erholungszeit wird um X zurückgesetzt\"\nzufügen, werden im Kampf aufgehoben.\n\nDie Einheit kann den folgenden【Stil】verwenden:\n―――――― Stil: Waffen-Dreieck - Rot ――――――\nBei der Bestimmung der Waffen-Dreieck-Zuge-\nhörigkeit wird die Farbe der Einheit als rot ge-\nwertet (hat keinen Einfluss auf Effekte, die basie-\nrend auf Farben ausgelöst werden, wie etwa \"im\nKampf gegen einen roten Gegner\"). Dieser Stil\nkann nur 1-mal pro Zug angewendet werden.\n――――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_愛しき姉の羽子板",
+    "value": "$aGewährt【2. Schritt (verbleib.; mind. １)】.\n\nHebt \"Effektiv gegen Flugeinheiten\"-Boni auf.\nVerleiht Ges. +3. Die Einheit kann unabhängig\nvom Abstand zum Gegner kontern.\n\nVerbündete im Umkreis von 3 Feldern der Einheit\nerhalten Angr./Ges. +5 im Kampf und diese Ver-\nbündeten können unabhängig vom Abstand zum\nGegner kontern.\n\nFür Verbündete im Umkreis von 3 Feldern der\nEinheit gilt: Sind die KP des Verbündeten > 1,\nüberlebt er einen ansonsten tödlichen Angriff mit\n1 KP und nach dem Kampf werden bei ihm 40 KP\nwiederhergestellt und er erhält Angr./Ges.\n【Großes Talent】+10 (der Effekt wird nur 1-mal\npro Karte beim Team des Spielers ausgelöst und\nist nicht mit Effekten kombinierbar, die nicht als\nEffekte eines Spezialangriffs zählen und der\nEinheit ermöglichen, einen ansonsten tödlichen\nAngriff mit 1 KP zu überleben; wird ein vergleich-\nbarer Effekt bei einem Verbündeten aktiviert, auf\nden dieser Effekt wirkt, dann wird dieser Effekt\ndennoch ausgelöst).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, Boni\ndes Gegners werden aufgehoben, die Einheit fügt\n+X Schaden zu (ausgenommen Spezialangriffe\nmit Flächenwirkung; X = 15 + Summe aus Angr.\nund Ges.【Großes Talent】), der Schaden durch\nden ersten Angriff des Gegners wird um 15 ver-\nringert (normalerweise bezieht sich \"erster An-\ngriff\" auf den ersten Schlag; bei Effekten, die\n\"Einheit greift 2-mal an\" gewähren, sind der erste\nund zweite Schlag gemeint) und Effekte, die dem\nGegner Folgeangriffe garantieren oder Folge-\nangriffe der Einheit verhindern, werden im Kampf\naufgehoben.\n\n(Diese Fähigkeit gewährt max.\n【Großes Talent】+10.)\n\n【2. Schritt (verbleib.; mind. １)】\nNach einem Angriff, einer Beistehfähigkeit oder\nder Zerstörung eines Objekts kann sich die Ein-\nheit so viele Felder bewegen, wie für diesen Zug\nnoch übrig waren (mind. １; hat sich die Einheit\nmit einer Bewegungsfähigkeit teleportiert, kann\nsie sich １ Feld(er) weit bewegen).\n(1-mal pro Zug. Bei mehreren ähnlichen Effekten\nwird nur der höchste angewandt.)\n\n【Großes Talent】\nWendet den Effekt von Großes Talent (+X) auf\nbestimmte Statuswerte an (bis zum Ende des\nKampfes; der max. Wert von X wird durch die\nStatuswert-Obergrenze von 99 bestimmt; jeder\nStatuswert wird einzeln berechnet und kann\nden Höchstwert der jeweiligen Fähigkeit nicht\nüberschreiten; Werteerhöhungen werden nicht\nals Bonuseffekte behandelt)."
+  },
+  {
+    "key": "MSID_H_愛しき姉の羽子板_NOSKW",
+    "value": "$aGewährt【2. Schritt (verbleib.; mind. １)】.\n\nHebt \"Effektiv gegen Flugeinheiten\"-Boni auf.\nVerleiht Ges. +3. Die Einheit kann unabhängig\nvom Abstand zum Gegner kontern.\n\nVerbündete im Umkreis von 3 Feldern der Einheit\nerhalten Angr./Ges. +5 im Kampf und diese Ver-\nbündeten können unabhängig vom Abstand zum\nGegner kontern.\n\nFür Verbündete im Umkreis von 3 Feldern der\nEinheit gilt: Sind die KP des Verbündeten > 1,\nüberlebt er einen ansonsten tödlichen Angriff mit\n1 KP und nach dem Kampf werden bei ihm 40 KP\nwiederhergestellt und er erhält Angr./Ges.\n【Großes Talent】+10 (der Effekt wird nur 1-mal\npro Karte beim Team des Spielers ausgelöst und\nist nicht mit Effekten kombinierbar, die nicht als\nEffekte eines Spezialangriffs zählen und der\nEinheit ermöglichen, einen ansonsten tödlichen\nAngriff mit 1 KP zu überleben; wird ein vergleich-\nbarer Effekt bei einem Verbündeten aktiviert, auf\nden dieser Effekt wirkt, dann wird dieser Effekt\ndennoch ausgelöst).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, Boni\ndes Gegners werden aufgehoben, die Einheit fügt\n+X Schaden zu (ausgenommen Spezialangriffe\nmit Flächenwirkung; X = 15 + Summe aus Angr.\nund Ges.【Großes Talent】), der Schaden durch\nden ersten Angriff des Gegners wird um 15 ver-\nringert (normalerweise bezieht sich \"erster An-\ngriff\" auf den ersten Schlag; bei Effekten, die\n\"Einheit greift 2-mal an\" gewähren, sind der erste\nund zweite Schlag gemeint) und Effekte, die dem\nGegner Folgeangriffe garantieren oder Folge-\nangriffe der Einheit verhindern, werden im Kampf\naufgehoben.\n\n(Diese Fähigkeit gewährt max.\n【Großes Talent】+10.)"
+  },
+  {
+    "key": "MSID_H_一年の計の扇子",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nWird in Ätherraubzügen verteidigt, erhalten Ver-\nbündete mit dem geringsten Abstand zum unte-\nren Rand der Karte innerhalb von 3 Spalten um\ndie Einheit zu Beginn der Gegnerphase für\n1 Zug【Weissagungsfalle】.\n\nWird nicht in Ätherraubzügen verteidigt und\nbefindet sich zu Beginn der Gegnerphase unter\nden Verbündeten mit der geringsten Entfernung\nzum Gegner nur ein Verbündeter (Einheit ausge-\nnommen) mit dem höchsten Ver.-Wert, erhält\ndieser Verbündete【Weissagungsfalle】für 1 Zug.\n\nGegner innerhalb von 3 Reihen oder 3 Spalten um\ndie Einheit erleiden im Kampf Angr./Ver./Res. -5.\nKann zudem der gegnerische Angriff den geg-\nnerischen Spezialangriff auslösen und ist Res.\ndes Gegners zu Beginn des Kampfes ≤ 39, wird\nseine Erholungszeit vor seinem ersten Angriff im\nKampf um 1 zurückgesetzt (maximale Erholungs-\nzeit des Gegners kann nicht überschritten wer-\nden; \"zu Beginn des Kampfes\" grenzt jegliche\nRes.-Boni aus, die nach dem Entsenden des\nGegners gewährt werden, wie etwa Legendäre\nEffekte, Mythische Effekte, Bonushelden, Großes\nTalent etc.).\n\nDie Einheit erhält Angr./Ver./Res. +11, sie fügt\n+25 Schaden zu (ausgenommen Spezialangriffe\nmit Flächenwirkung), der Schaden durch geg-\nnerische Angriffe wird um 15 verringert (ausge-\nnommen Spezialangriffe mit Flächenwirkung) und\ndie Erholungszeit der Einheit wird vor ihrem ers-\nten Angriff im Kampf um X beschleunigt (X = An-\nzahl der auf den Gegner aktiven negativen Effek-\nte, ausgenommen Werteverringerungen; max. 2).\n\n【Weissagungsfalle】\nInitiiert der Gegner den Kampf und wurden im\naktuellen Zug noch keine Kämpfe ausgetragen\n(Spieler- und Gegnerphase werden separat ge-\nzählt), werden folgende Effekte ausgelöst:\n  - Der Angriff des Gegners wird neutralisiert,\nwodurch seine Aktion abgeschlossen wird.\n  - Bis nach seiner nächsten Aktion erleidet der\nGegner【Isolation】und kann nicht kontern.\n  - Weissagungsfallen, die der eigenen Armee\ngewährt wurden, werden neutralisiert.\n\n(Diese Effekte werden nach Fallen in Ätherraub-\nzügen, aber vor Schutz ausgelöst; kann nicht bei\n\"Lokis Bauern\" ausgelöst werden.)\n\n【Isolation】\nBeisteh-Fähigkeiten können bis nach dessen\nnächster Aktion nicht von Ziel eingesetzt\nwerden oder darauf wirken. (Fähigkeiten wie\nTanzen und Singen oder Fähigkeiten wie\nErneuerung, Harscher Befehl+ usw., die\nnegative Effekte entfernen, sind nicht\nbenutzbar und können nicht auf Ziel wirken.)"
+  },
+  {
+    "key": "MSID_H_一年の計の扇子_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nWird in Ätherraubzügen verteidigt, erhalten Ver-\nbündete mit dem geringsten Abstand zum unte-\nren Rand der Karte innerhalb von 3 Spalten um\ndie Einheit zu Beginn der Gegnerphase für\n1 Zug【Weissagungsfalle】.\n\nWird nicht in Ätherraubzügen verteidigt und\nbefindet sich zu Beginn der Gegnerphase unter\nden Verbündeten mit der geringsten Entfernung\nzum Gegner nur ein Verbündeter (Einheit ausge-\nnommen) mit dem höchsten Ver.-Wert, erhält\ndieser Verbündete【Weissagungsfalle】für 1 Zug.\n\nGegner innerhalb von 3 Reihen oder 3 Spalten um\ndie Einheit erleiden im Kampf Angr./Ver./Res. -5.\nKann zudem der gegnerische Angriff den geg-\nnerischen Spezialangriff auslösen und ist Res.\ndes Gegners zu Beginn des Kampfes ≤ 39, wird\nseine Erholungszeit vor seinem ersten Angriff im\nKampf um 1 zurückgesetzt (maximale Erholungs-\nzeit des Gegners kann nicht überschritten wer-\nden; \"zu Beginn des Kampfes\" grenzt jegliche\nRes.-Boni aus, die nach dem Entsenden des\nGegners gewährt werden, wie etwa Legendäre\nEffekte, Mythische Effekte, Bonushelden, Großes\nTalent etc.).\n\nDie Einheit erhält Angr./Ver./Res. +11, sie fügt\n+25 Schaden zu (ausgenommen Spezialangriffe\nmit Flächenwirkung), der Schaden durch geg-\nnerische Angriffe wird um 15 verringert (ausge-\nnommen Spezialangriffe mit Flächenwirkung) und\ndie Erholungszeit der Einheit wird vor ihrem ers-\nten Angriff im Kampf um X beschleunigt (X = An-\nzahl der auf den Gegner aktiven negativen Effek-\nte, ausgenommen Werteverringerungen; max. 2)."
+  },
+  {
+    "key": "MSID_H_午年の弓",
+    "value": "Effektiv gegen Flugeinheiten.\n\nGegner innerhalb von 3 Reihen oder 3 Spalten um\ndie Einheit erleiden Angr./Ges./Ver./Res. -5, der\nGegner erleidet +10 Schaden durch Angriffe\n(ausgenommen Spezialangriffe mit Flächenwir-\nkung) und die Reduzierung des Schadens bei\nGegnern mit der Nicht-Spezialfähigkeit \"der\nerlittene Schaden wird um X % verringert\" ist\nim Kampf um 50 % geringer (ausgenommen\nSpezialangriffe mit Flächenwirkung).\n\nDie Einheit fügt +20 Schaden zu (ausgenommen\nSpezialangriffe mit Flächenwirkung) und der\nSchaden durch gegnerische Angriffe wird im\nKampf um 10 verringert (ausgenommen Spezial-\nangriffe mit Flächenwirkung)."
+  },
+  {
+    "key": "MSID_H_午年の弓＋",
+    "value": "Effektiv gegen Flugeinheiten.\n\nGegner innerhalb von 3 Reihen oder 3 Spalten um\ndie Einheit erleiden Angr./Ges./Ver./Res. -5, der\nGegner erleidet +10 Schaden durch Angriffe\n(ausgenommen Spezialangriffe mit Flächenwir-\nkung) und die Reduzierung des Schadens bei\nGegnern mit der Nicht-Spezialfähigkeit \"der\nerlittene Schaden wird um X % verringert\" ist\nim Kampf um 50 % geringer (ausgenommen\nSpezialangriffe mit Flächenwirkung).\n\nDie Einheit fügt +20 Schaden zu (ausgenommen\nSpezialangriffe mit Flächenwirkung) und der\nSchaden durch gegnerische Angriffe wird im\nKampf um 10 verringert (ausgenommen Spezial-\nangriffe mit Flächenwirkung)."
+  },
+  {
+    "key": "MSID_H_天に代わりて・近",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\n\nZu Beginn des Zuges erleiden Gegner mit der\ngeringsten Entfernung sowie Gegner im Umkreis\nvon 2 Feldern dieser Gegner bis nach ihren\nnächsten Aktionen【Dreiecksadept】und\n【Schutzlos】.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +9, sie\nfügt +7 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 7 reduziert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund Effekte, die dem Gegner Folgeangriffe garan-\ntieren oder Folgeangriffe der Einheit verhindern,\nwerden im Kampf aufgehoben. Wirkt【Schutzlos】\nauf den Gegner, hat die Einheit einen Waffen-\nDreieck-Vorteil oder initiiert der Gegner den\nKampf, greift die Einheit 2-mal an.\n\n【2. Schritt (Entf. +1; Max. ４)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit X Felder weit bewegen (X = Anzahl\nan Feldern zwischen Anfangs- und Endposition\nder Einheit vor ihrer Aktion +1; max. ４).\n\n(Einheit bewegt sich entsprechend ihres\nBewegungstyps. 1-mal pro Zug. Kann keine\nAngriffe oder Beistehfähigkeiten ausführen. Bei\nmehreren ähnlichen Effekten wird nur der\nhöchste angewandt. Hat die Einheit sich\nbewegt und wird eine Fähigkeit ausgelöst, die\neine weitere Aktion gewährt (wie Wirbelwind),\nwird 2. Schritt nach der gewährten Aktion\nausgelöst. Die Basisbewegung der Einheit hat\nkeinen Einfluss auf die gewährte Bewegung.\nKann sich mit Fähigkeiten wie Gnadenflügel\nnicht weiter teleportieren, als sie sich mit\n2. Schritt bewegen könnte.)\n\n【Dreiecksadept】\nHat die Einheit einen Waffen-Dreieck-Vorteil,\nerhält sie Angr. +20 % bis nach ihrer nächsten\nAktion; hat die Einheit einen Waffen-Dreieck-\nNachteil, erleidet sie Angr. -20 % bis nach\nihrer nächsten Aktion.\n\n【Schutzlos】\nGegnerische Angriffe fügen +10 Schaden zu."
+  },
+  {
+    "key": "MSID_H_天に代わりて・近_NOSKW",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\n\nZu Beginn des Zuges erleiden Gegner mit der\ngeringsten Entfernung sowie Gegner im Umkreis\nvon 2 Feldern dieser Gegner bis nach ihren\nnächsten Aktionen【Dreiecksadept】und\n【Schutzlos】.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +9, sie\nfügt +7 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 7 reduziert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund Effekte, die dem Gegner Folgeangriffe garan-\ntieren oder Folgeangriffe der Einheit verhindern,\nwerden im Kampf aufgehoben. Wirkt【Schutzlos】\nauf den Gegner, hat die Einheit einen Waffen-\nDreieck-Vorteil oder initiiert der Gegner den\nKampf, greift die Einheit 2-mal an."
+  },
+  {
+    "key": "MSID_H_天舞い立つ",
+    "value": "Die Einheit kann durch gegnerische Felder ziehen.\n\nDie Einheit kann sich auf das nächste benach-\nbarte Feld von Gegnern im Umkreis von 5 Fel-\ndern der Einheit bewegen (gilt nicht, wenn das\nFeld unpassierbares Gelände ist).\n\nDer Gegner erleidet Angr./Ges./Ver. -4, Effekte,\ndie dem Gegner \"Erholungszeit wird um X be-\nschleunigt\" verleihen, werden aufgehoben, die\nEinheit fügt zusätzlichen Schaden in Höhe von\n20 % ihres Ges.- oder Ver.-Werts zu (höherer\nWert gilt; ausgenommen Spezialangriffe mit Flä-\nchenwirkung) und der Schaden durch gegnerische\nAngriffe wird im Kampf um 20 % des Ges.- oder\nVer.-Werts der Einheit reduziert (höherer Wert\ngilt; ausgenommen Spezialangriffe mit Flächen-\nwirkung)."
+  },
+  {
+    "key": "MSID_H_攻速十紋章・治癒",
+    "value": "$aDie Einheit und Verbündete innerhalb von 3\nReihen oder 3 Spalten um die Einheit erhalten\nAngr./Ges. +5, der Schaden durch den ersten\nAngriff des Gegners wird um 5 verringert (nor-\nmalerweise bezieht sich \"erster Angriff\" auf den\nersten Schlag; bei Effekten, die \"Einheit greift\n2-mal an\" gewähren, sind der erste und zweite\nSchlag gemeint) und der Effekt von\n【Tiefe Wunden】wird im Kampf um 50 % redu-\nziert. Zudem werden 40 % der max. KP wieder-\nhergestellt, sobald der Kampf beginnt (wird nach\nEffekten ausgelöst, die Schaden zufügen, sobald\nder Kampf beginnt; bei mehreren ähnlichen Effek-\nten wird nur der höchste angewandt).\n\n【Tiefe Wunden】\nDie KP der Einheit können bis nach ihrer\nnächsten Aktion nicht geheilt werden."
+  },
+  {
+    "key": "MSID_H_攻速十紋章・治癒_NOSKW",
+    "value": "$aDie Einheit und Verbündete innerhalb von 3\nReihen oder 3 Spalten um die Einheit erhalten\nAngr./Ges. +5, der Schaden durch den ersten\nAngriff des Gegners wird um 5 verringert (nor-\nmalerweise bezieht sich \"erster Angriff\" auf den\nersten Schlag; bei Effekten, die \"Einheit greift\n2-mal an\" gewähren, sind der erste und zweite\nSchlag gemeint) und der Effekt von\n【Tiefe Wunden】wird im Kampf um 50 % redu-\nziert. Zudem werden 40 % der max. KP wieder-\nhergestellt, sobald der Kampf beginnt (wird nach\nEffekten ausgelöst, die Schaden zufügen, sobald\nder Kampf beginnt; bei mehreren ähnlichen Effek-\nten wird nur der höchste angewandt)."
+  },
+  {
+    "key": "MSID_H_攻撃魔防の解放",
+    "value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete mit der geringsten\nEntfernung zum Gegner (Einheit ausgenommen)\n【Angr.-Befreiung】and【Res.-Befreiung】für\n1 Zug.\n\nDie Einheit erhält im Kampf Angr./Res. +4.\n\nDie Einheit sowie Verbündete auf der Karte, auf\ndie【Angr.-Befreiung】- oder【Res.-Befreiung】-\nEffekte wirken, fügen im Kampf +X Schaden zu\n(X = Anzahl an【Auftrieb】-Effekten, die auf die\nEinheit oder die Verbündeten wirken, +5; aus-\ngenommen Werteboni; max. 10; ausgenommen\nSpezialangriffe mit Flächenwirkung).\n\n【Angr.-Befreiung】\nGewährt im Kampf Bonus auf Angr. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8).\n\n【Res.-Befreiung】\nGewährt im Kampf Bonus auf Res. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8).\n\n【Auftrieb】\nAlle Effekte, die \"für 1 Zug\" oder \"nur in diesem\nZug\" gelten. Beinhaltet Boni durch Fähigkeiten\nwie Sammeln/Verbessern und positive\nStatuseffekte (zusätzliche Bewegung oder\nEffekte wie \"Dominanz\")."
+  },
+  {
+    "key": "MSID_H_攻撃魔防の解放_NOSKW",
+    "value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete mit der geringsten\nEntfernung zum Gegner (Einheit ausgenommen)\n【Angr.-Befreiung】and【Res.-Befreiung】für\n1 Zug.\n\nDie Einheit erhält im Kampf Angr./Res. +4.\n\nDie Einheit sowie Verbündete auf der Karte, auf\ndie【Angr.-Befreiung】- oder【Res.-Befreiung】-\nEffekte wirken, fügen im Kampf +X Schaden zu\n(X = Anzahl an【Auftrieb】-Effekten, die auf die\nEinheit oder die Verbündeten wirken, +5; aus-\ngenommen Werteboni; max. 10; ausgenommen\nSpezialangriffe mit Flächenwirkung)."
+  },
+  {
+    "key": "MSID_H_比翼バルドル",
+    "value": "$aHebt sämtliche【Strafe】-Effekte auf und\ndie Einheit und Verbündete im Umkreis von\n3 Feldern der Einheit erhalten für 1 Zug\n【Hyperbonus】,【Bindung lösen】sowie\nAngr./Ges./Ver./Res. +6.\n\n【Strafe】\nAlle Effekte, die auf den Gegner \"bis nach\nseiner nächsten Aktion\" wirken. Beinhaltet\nnegative Effekte durch Fähigkeiten wie Panik\noder Gefährden und negative Statuseffekte\n(kein Gegenangriff, eingeschränkte Bewegung\noder die Effekte von Fähigkeiten wie\nDreiecksadept oder Wacht).\n\n【Hyperbonus】\nGewährt im Kampf für 1 Zug Bonus auf Angr./\nGes./Ver./Res. = höchster Bonus auf den jewei-\nligen Wert der Einheit oder von Verbündeten\nim Umkreis von 2 Feldern der Einheit. Jeder\nWertebonus wird einzeln berechnet.\n\n【Bindung lösen】\nHat die Einheit einen Waffen-Dreieck-Nachteil,\nwird beim Gegner der Waffen-Dreieck-Vorteil\nfür 1 Zug ins Gegenteil umgekehrt."
+  },
+  {
+    "key": "MSID_H_比翼バルドル_NOSKW",
+    "value": "$aHebt sämtliche【Strafe】-Effekte auf und\ndie Einheit und Verbündete im Umkreis von\n3 Feldern der Einheit erhalten für 1 Zug\n【Hyperbonus】,【Bindung lösen】sowie\nAngr./Ges./Ver./Res. +6."
+  },
+  {
+    "key": "MID_CHAPTER_TITLE_CX118",
+    "value": "Nebenquest 119"
+  },
+  {
+    "key": "MID_CHAPTER_CX118",
+    "value": "Neujahrsbräuche"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1181",
+    "value": "Nebenq. 119: 1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1182",
+    "value": "Nebenq. 119: 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1183",
+    "value": "Nebenq. 119: 3"
+  },
+  {
+    "key": "MID_STAGE_X1181",
+    "value": "Siegreiche Schwester"
+  },
+  {
+    "key": "MID_STAGE_X1182",
+    "value": "Vorhergesagter Sieg"
+  },
+  {
+    "key": "MID_STAGE_X1183",
+    "value": "Entspannt in die Zukunft"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PB298",
+    "value": "Fähigkeiten 298"
+  },
+  {
+    "key": "MID_STAGE_PB298",
+    "value": "Neujahr der Schwestern"
+  }
+]
