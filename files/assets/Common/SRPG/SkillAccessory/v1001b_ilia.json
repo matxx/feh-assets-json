@@ -1,0 +1,56 @@
+[
+  {
+    "id_tag": "SID_空からの急襲1",
+    "next_seal": "SID_空からの急襲2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 2,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_空からの急襲2",
+    "next_seal": "SID_空からの急襲3",
+    "prev_seal": "SID_空からの急襲1",
+    "ss_coin": 50,
+    "ss_badge_type": 2,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_空からの急襲3",
+    "next_seal": null,
+    "prev_seal": "SID_空からの急襲2",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_飛竜行空1",
+    "next_seal": "SID_飛竜行空2",
+    "prev_seal": null,
+    "ss_coin": 20,
+    "ss_badge_type": 1,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_飛竜行空2",
+    "next_seal": "SID_飛竜行空3",
+    "prev_seal": "SID_飛竜行空1",
+    "ss_coin": 50,
+    "ss_badge_type": 1,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_飛竜行空3",
+    "next_seal": null,
+    "prev_seal": "SID_飛竜行空2",
+    "ss_coin": 100,
+    "ss_badge_type": 1,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  }
+]
