@@ -3049,7 +3049,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_TEXT_IOS",
-    "value": "使用中のApple IDとセーブデータは、\nフェーパスへ加入した際の\n組み合わせではありません。\nこのセーブデータでフェーパスの権利を\n復元しますか？"
+    "value": "使用中のApple Accountと\nセーブデータは、フェーパスへ加入した\n際の組み合わせではありません。\nこのセーブデータでフェーパスの権利を\n復元しますか？"
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_TEXT_ANDROID",
@@ -3057,7 +3057,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_IOS",
-    "value": "※フェーパス加入時のApple IDと\nセーブデータの組み合わせに\n戻す場合は、「よくある質問」を\nご確認ください。"
+    "value": "※フェーパス加入時のApple Accountと\nセーブデータの組み合わせに\n戻す場合は、「よくある質問」を\nご確認ください。"
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_ANDROID",
@@ -3085,7 +3085,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_UNSIGNED_IOS",
-    "value": "使用中のApple IDはフェーパスに\n加入されていないため、\n復元できません。\n\nフェーパスへの加入や権利の\n復元について、詳しくは\n「よくある質問」をご確認ください。"
+    "value": "使用中のApple Accountは\nフェーパスに加入されていないため、\n復元できません。\n\nフェーパスへの加入や権利の\n復元について、詳しくは\n「よくある質問」をご確認ください。"
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_UNSIGNED_ANDROID",
@@ -3165,7 +3165,7 @@
   },
   {
     "key": "MID_ERROR_SUBSCRIPTION_DIALOG_WARNING_LOCKED_IOS",
-    "value": "フェーパスの加入時のAppleID及び\nセーブデータの情報と一致しないため、\n加入状況が確認できませんでした。\n\n「ショップ」＞「フェーパスの復元」から\n権利を復元できる可能性があります。"
+    "value": "フェーパスの加入時のApple Account及び\nセーブデータの情報と一致しないため、\n加入状況が確認できませんでした。\n\n「ショップ」＞「フェーパスの復元」から\n権利を復元できる可能性があります。"
   },
   {
     "key": "MID_ERROR_SUBSCRIPTION_DIALOG_WARNING_LOCKED_ANDROID",
@@ -6845,7 +6845,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_CONTINUATION_IOS",
-    "value": "※『よくある質問』で\n復元後の継続期間の計算についての\n説明を、事前にご確認ください。\n\n※フェーパス加入時のApple IDと\nセーブデータの組み合わせに\n戻す場合は、「よくある質問」を\nご確認ください。"
+    "value": "※『よくある質問』で\n復元後の継続期間の計算についての\n説明を、事前にご確認ください。\n\n※フェーパス加入時のApple Accountと\nセーブデータの組み合わせに\n戻す場合は、「よくある質問」を\nご確認ください。"
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_CONTINUATION_ANDROID",
@@ -7921,7 +7921,7 @@
   },
   {
     "key": "MID_JOURNEY_SELECTABLE_DIALOG",
-    "value": "日記の欠片を２０消費して\n旅の想い出を開放しますか？"
+    "value": "日記の欠片を１０消費して\n旅の想い出を開放しますか？"
   },
   {
     "key": "MID_JOURNEY_SELECTABLE_DIALOG_WARNING",
@@ -13281,7 +13281,7 @@
   },
   {
     "key": "MID_SCF_落雷の罠A_HELP",
-    "value": "$a設置したマスで敵が移動終了したとき、\nその敵と周囲３マスにいる敵味方に$a0ダメージ\n（敵の攻撃や補助スキルはキャンセルされる）"
+    "value": "$a設置したマスで敵が移動終了したとき、\nその敵と周囲３マスにいる敵味方に$a0ダメージ\n（敵の攻撃や補助スキルなどはキャンセルされる）"
   },
   {
     "key": "MID_SCF_落雷の罠A_BATTLEHELP",
@@ -13297,7 +13297,7 @@
   },
   {
     "key": "MID_SCF_重圧の罠A_HELP",
-    "value": "$a設置したマスで敵が移動終了したとき、\nその敵と周囲２マスにいる\nＨＰ$a0以下の敵味方の移動を最大１マスに制限\n（敵の次回行動終了まで）\n（敵の攻撃や補助スキルはキャンセルされる）"
+    "value": "$a設置したマスで敵が移動終了したとき、\nその敵と周囲２マスにいる\nＨＰ$a0以下の敵味方の移動を最大１マスに制限\n（敵の次回行動終了まで）\n（敵の攻撃や補助スキルなどはキャンセルされる）"
   },
   {
     "key": "MID_SCF_重圧の罠A_BATTLEHELP",
@@ -19657,7 +19657,7 @@
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_1_05",
-    "value": "◆ボーナス伝承神階英雄◆\n今シーズンのボーナス伝承神階英雄を\n部隊に入れると、\n敗北時のレート減少を４０抑制できます。\n\nまた、敗北時に最初の一回だけ、\nその敗北をなかったことにできます。\n（通常の３敗＋１で、４敗まで戦えます）"
+    "value": "◆ボーナスキャラ◆\n今シーズンのボーナスキャラを\n部隊に入れると、\n敗北時のレート減少を４０抑制できます。\n\nまた、敗北時に最初の一回だけ、\nその敗北をなかったことにできます。\n（通常の３敗＋１で、４敗まで戦えます）"
   },
   {
     "key": "MID_UNIT_EDIT_SELL_BLOOMED_WARNING",
@@ -20473,11 +20473,11 @@
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_2_07",
-    "value": "◆ボーナス伝承神階英雄◆\n今シーズンのボーナス伝承神階英雄を\n部隊に入れると、\n敗北時のレート減少を４０抑制できます。\n\nまた、敗北時に最初の一回だけ、\nその敗北をなかったことにできます。\n（通常の３敗＋１で、４敗まで戦えます）"
+    "value": "◆ボーナスキャラ◆\n今シーズンのボーナスキャラを\n部隊に入れると、\n敗北時のレート減少を４０抑制できます。\n\nまた、敗北時に最初の一回だけ、\nその敗北をなかったことにできます。\n（通常の３敗＋１で、４敗まで戦えます）"
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_2_08",
-    "value": "◆ボーナス伝承神階英雄　その他◆\n今シーズンのボーナス伝承神階英雄が\n４部隊中のどこかの部隊に\n１体でもいれば、\nボーナス伝承神階英雄の効果は有効です。\n\n（その部隊が封印されても、\n　その部隊で戦闘を行わなくても、\n　有効です）"
+    "value": "◆ボーナスキャラ　その他◆\n今シーズンのボーナスキャラが\n４部隊中のどこかの部隊に\n１体でもいれば、\nボーナスキャラの効果は有効です。\n\n（その部隊が封印されても、\n　その部隊で戦闘を行わなくても、\n　有効です）"
   },
   {
     "key": "MID_SEQUENTIAL_MAP_TERM_202202",
@@ -20705,7 +20705,7 @@
   },
   {
     "key": "MID_SCF_停止の罠A_HELP",
-    "value": "$a設置したマスで敵が移動終了したとき、発動\nその敵がＨＰ$a0以下なら、\n攻撃や補助スキルをキャンセルし、\n行動済みにする\n（魔法罠は、罠解除で解除できない）"
+    "value": "$a設置したマスで敵が移動終了したとき、発動\nその敵がＨＰ$a0以下なら、\n攻撃や補助スキルなどをキャンセルし、\n行動済みにする\n（魔法罠は、罠解除で解除できない）"
   },
   {
     "key": "MID_SCF_停止の罠A_BATTLEHELP",
@@ -21413,7 +21413,7 @@
   },
   {
     "key": "MID_ARENA_DIALOG_HELP_08_0608",
-    "value": "◆一時撤退◆\n連戦中に二回だけ、敗北時に\n今までの連勝数とスコアを失わずに\n闘技場トップに戻ることができます。\n\nただし、現在の挑戦を終えて\n最初からやり直す時は、\n一時撤退できる回数もリセットされます。"
+    "value": "◆一時撤退◆\n連戦中に３回だけ、敗北時に\n今までの連勝数とスコアを失わずに\n闘技場トップに戻ることができます。\n\nただし、現在の挑戦を終えて\n最初からやり直す時は、\n一時撤退できる回数もリセットされます。"
   },
   {
     "key": "MID_HOME_CONNECT_BONDS_MISSION_NOTIFICATION",
@@ -21998,5 +21998,4449 @@
   {
     "key": "MID_VOTE_TERM_202212",
     "value": "忍の修行道場"
+  },
+  {
+    "key": "MID_ARENA_BONUS_VERSION",
+    "value": "バージョン\n(登場時期)"
+  },
+  {
+    "key": "MID_ARENA_BONUS_VERSION_HELP",
+    "value": "$aバージョン（登場時期）が$a0のキャラは\n全員、ボーナスキャラになります。"
+  },
+  {
+    "key": "MID_BOARD_GAME_HELP_DIALOG_14",
+    "value": "◆その他　「反撃不可」「行動済み」◆\nロキの盤上遊戯では、\n自軍が受けている状態による\n「反撃不可」の効果は発動しません。\n\nまた、自軍を行動済みにする\n敵軍のスキル効果は発動しません。"
+  },
+  {
+    "key": "MID_CONFIG_ANIME_AUTO",
+    "value": "おまかせ時アニメ"
+  },
+  {
+    "key": "MID_CONFIG_IDOL_SOURCE_USER_NAME",
+    "value": "自分が所持する偶像の\nユーザー名表示"
+  },
+  {
+    "key": "MID_CONFIG_KEEP",
+    "value": "そのまま"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_TITLE",
+    "value": "異界との絆で仲間に"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_WARNING",
+    "value": "限界突破、開花得意、神装、\n祝福、聖印、アクセサリーは消滅します。\n神竜の花は仲間にした時の最大値になります。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_TEXT",
+    "value": "$a$a0を消費して\n偶像を仲間にしますか？"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_WARNING",
+    "value": "・限界突破、開花得意、神装、\n　祝福、聖印、アクセサリーは消滅します。\n・神竜の花は仲間にした時の\n　最大値になります。\n・偶像は、スキル継承、限界突破の\n　消滅側に設定できません。\n・偶像は、秘伝書にできません。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_DECIDE",
+    "value": "仲間にする"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_SHORTAGE_WARNING",
+    "value": "$a$a0が不足しているため、\n仲間にできません。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_EXPIRED",
+    "value": "異界との絆で仲間に　の期間は終了です。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_DAYS",
+    "value": "$a仲間にできる回数残り$a1回　終了まであと$a0日"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_HOURS",
+    "value": "$a仲間にできる回数残り$a1回　終了まであと$a0時間"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_MINUTES",
+    "value": "$a仲間にできる回数残り$a1回　終了まであと$a0分"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REACHED_LIMIT",
+    "value": "仲間にした回数が上限に達しました"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_EXPIRED",
+    "value": "仲間にできる期間は終了しました"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_ENABLE",
+    "value": "仲間にする"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_DISABLE",
+    "value": "仲間にできない英雄です"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_OUT_OF_VERSION_RANGE",
+    "value": "$aバージョン1～$a0以外の英雄です"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_00",
+    "value": "◆つながる絆で、偶像を仲間に◆\nつながる絆の開催中や終了後、\n「異界との絆」を消費して、\nフレンドや他プレイヤーの英雄を\n偶像として仲間にできます。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_01",
+    "value": "◆異界との絆◆\n異界との絆は、ショップで\n販売されることがあります。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02",
+    "value": "◆仲間にできる英雄◆\nバージョンが「１」～「４」の英雄のみ、\n仲間にできます。\n\n自分が派遣した英雄、\nアルフォンス、シャロン、アンナは\n仲間にできません。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_03",
+    "value": "◆偶像が獲得できるもの◆\n神竜の花の能力アップが、\nその時点の限界まで完了した状態で\n仲間にできます。\n（限界が＋１５までなら、＋１５に）\n\n（他プレイヤーが元々、神竜の花を\n　何回使用していたかは無関係です）"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_04",
+    "value": "◆偶像が引き継ぐもの◆\n下記は引き継ぎます。\n\n・現在装備中のスキル\n・個性"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05",
+    "value": "◆偶像が引き継がないもの◆\n下記は消滅します。\n\n・限界突破\n・開花得意、神装\n・祝福、聖印、アクセサリー"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_06",
+    "value": "◆偶像の制約◆\n・偶像は、スキル継承、限界突破の\n　消滅側に設定できません。\n・偶像は、秘伝書にできません。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_07",
+    "value": "◆偶像同士の限界突破◆\n・限界突破で、\n　消滅側、育成側が\n　共に偶像である場合、\n　例外的に限界突破が可能となります。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_08",
+    "value": "◆その他◆\n・★１～４の英雄は★５になります。\n・レベルは最大４０で仲間になります。\n\n・祝福など、\n　特定の英雄に関連するアイテムは\n　入手しません。"
+  },
+  {
+    "key": "MID_ITEM_BOND_TICKET",
+    "value": "異界との絆"
+  },
+  {
+    "key": "MID_ITEM_HELP_BOND_TICKET",
+    "value": "「異界との絆で仲間に」で使用する\n異界の英雄を偶像として仲間にできる秘宝"
+  },
+  {
+    "key": "MID_SHOP_ORB_CAUTION2_WITH_BOND_TICKET",
+    "value": "$a・購入したオーブ、おまけの異界との絆は\n　$a0以外のOSではご利用できないので\n　ご注意ください。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_SCOUT_IDOLIZE_ICON_HELP",
+    "value": "「英雄を仲間に」で、永遠に仲間にできる英雄"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_SCOUT_LOG_IDOLIZE",
+    "value": "英雄を仲間に"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_DAYS",
+    "value": "$a英雄を仲間に　終了まであと$a0日"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_HOURS",
+    "value": "$a英雄を仲間に　終了まであと$a0時間"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_MINUTES",
+    "value": "$a英雄を仲間に　終了まであと$a0分"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_BUY_BOND_TICKET",
+    "value": "異界との絆パックを購入"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_PURCHASED_BOND_TICKET",
+    "value": "購入済み"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_PURCHASE_NOTICE",
+    "value": "購入後、異界との絆はプレゼントリストから\n受け取ることができます。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REWARD",
+    "value": "英雄を仲間に　開始報酬"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING6_3",
+    "value": "第６部エンディング"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7",
+    "value": "第７部オープニング"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A",
+    "value": "第７部がスタートした記念として\n特別なホーム画面のテーマ\n「光の国の城」を\nプレゼントします！\n\nプレゼントされたテーマの見た目を\n確認してください。"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A_DIALOG",
+    "value": "確認されたテーマ\n「光の国の城」に\n変更しますか？"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A_REVERT_AFTER",
+    "value": "後から変更したい場合は\n「エリートの城」＞「模様替え」から\n「光の国の城」を選択して下さい。"
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_MESSAGE_ANDROID",
+    "value": "「ファイアーエムブレムヒーローズ」では\nお客様向けにカスタマイズされたサービスの提供\nおよび広告の配信ならびにクラッシュ情報の\n分析のためにお客様の本アプリの利用情報を\n取得しております。\n\n利用情報の送信を開始しますか？\n\n※変更した設定が有効となるのは\n本アプリの再起動後になります。\n\n※利用情報の送信は、いつでも停止できます。\n「その他」の「カスタマーサポート等」にて\n「データの利用について」を選択して、\n「利用情報の送信をやめる」から停止できます。\n\n※本アプリ外での広告の配信自体を停止するには\nお使いの端末の設定を変更してください。"
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_MESSAGE_IOS",
+    "value": "「ファイアーエムブレムヒーローズ」では\nお客様向けにカスタマイズされたサービスの提供\nおよびクラッシュ情報の分析のためにお客様の\n本アプリの利用情報を取得しております。\n\n利用情報の送信を開始しますか？\n\n※変更した設定が有効となるのは\n本アプリの再起動後になります。\n\n※利用情報の送信は、いつでも停止できます。\n「その他」の「カスタマーサポート等」にて\n「データの利用について」を選択して、\n「利用情報の送信をやめる」から停止できます。\n\n※本アプリ外での広告の配信自体を停止するには\nお使いの端末の設定を変更してください。"
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_DECIDE",
+    "value": "利用情報の送信をはじめる"
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_CANCEL",
+    "value": "閉じる"
+  },
+  {
+    "key": "MID_HOME_SUMMON_TICKET_NAVIGATION_JUMP",
+    "value": "召喚へ"
+  },
+  {
+    "key": "MID_HOME_SUMMON_TICKET_NAVIGATION_MESSAGE",
+    "value": "★４特別チャンスの英雄を召喚できる\nチケットがあります。\n召喚に移動しますか？"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202212",
+    "value": "目覚めし新星たち"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65542",
+    "value": "光の国の城"
+  },
+  {
+    "key": "MID_SCF_光の女神の像",
+    "value": "光の女神の像"
+  },
+  {
+    "key": "MID_SCF_光の女神の像_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n光の国ヴァナの光の女神の像\n希望に満ちた印象が感じられる"
+  },
+  {
+    "key": "MID_SCF_光の国の植物",
+    "value": "光の国の植物"
+  },
+  {
+    "key": "MID_SCF_光の国の植物_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n光の国ヴァナに生息する植物\n独特の光るその見た目に心が癒される"
+  },
+  {
+    "key": "MID_SCF_黄金の蛇の呪い",
+    "value": "黄金の蛇の呪い"
+  },
+  {
+    "key": "MID_SCF_黄金の蛇の呪い_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n金色の結晶に蛇が巻き付いた像\n神々しい輝きと共に異様な雰囲気も感じられる"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_1",
+    "value": "きのこ香る"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_2",
+    "value": "低カロリー"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_3",
+    "value": "ビタミンたっぷり"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_1",
+    "value": "大地を感じる"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_2",
+    "value": "イモの甘み感じる"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_3",
+    "value": "ホクホクの"
+  },
+  {
+    "key": "MID_DISHES_フライドポテト",
+    "value": "フライドポテト"
+  },
+  {
+    "key": "MID_DISHES_焼きキノコ",
+    "value": "焼きキノコ"
+  },
+  {
+    "key": "MID_DISHES_ポテトチップス",
+    "value": "ポテトチップス"
+  },
+  {
+    "key": "MID_DISHES_ポテトとキノコ炒め",
+    "value": "ポテトとキノコ炒め"
+  },
+  {
+    "key": "MID_DISHES_ポテトパン",
+    "value": "ポテトパン"
+  },
+  {
+    "key": "MID_DISHES_かぼちゃポテトサラダ",
+    "value": "かぼちゃポテトサラダ"
+  },
+  {
+    "key": "MID_DISHES_ポテトサラダ",
+    "value": "ポテトサラダ"
+  },
+  {
+    "key": "MID_DISHES_フルーツポテトサラダ",
+    "value": "フルーツポテトサラダ"
+  },
+  {
+    "key": "MID_DISHES_ベーコンポテト",
+    "value": "ベーコンポテト"
+  },
+  {
+    "key": "MID_DISHES_卵ポテトサラダ",
+    "value": "卵ポテトサラダ"
+  },
+  {
+    "key": "MID_DISHES_芋のトマト煮込み",
+    "value": "芋のトマト煮込み"
+  },
+  {
+    "key": "MID_DISHES_スパイシーポテト",
+    "value": "スパイシーポテト"
+  },
+  {
+    "key": "MID_DISHES_大盛りキノコ",
+    "value": "大盛りキノコ"
+  },
+  {
+    "key": "MID_DISHES_キノコパスタ",
+    "value": "キノコパスタ"
+  },
+  {
+    "key": "MID_DISHES_秋の香りスープ",
+    "value": "秋の香りスープ"
+  },
+  {
+    "key": "MID_DISHES_キノコの包み焼き",
+    "value": "キノコの包み焼き"
+  },
+  {
+    "key": "MID_DISHES_ベリーのキノコあえ",
+    "value": "ベリーのキノコあえ"
+  },
+  {
+    "key": "MID_DISHES_キノコソースのステーキ",
+    "value": "キノコソースのステーキ"
+  },
+  {
+    "key": "MID_DISHES_キノコのオムレツ",
+    "value": "キノコのオムレツ"
+  },
+  {
+    "key": "MID_DISHES_キノコとトマトのスープ",
+    "value": "キノコとトマトのスープ"
+  },
+  {
+    "key": "MID_DISHES_キノコの香り焼き",
+    "value": "キノコの香り焼き"
+  },
+  {
+    "key": "MID_DISHES_マッシュポテト",
+    "value": "マッシュポテト"
+  },
+  {
+    "key": "MID_DISHES_ポテトチップスキノコ味",
+    "value": "ポテトチップスキノコ味"
+  },
+  {
+    "key": "MID_DISHES_もちもちパン",
+    "value": "もちもちパン"
+  },
+  {
+    "key": "MID_DISHES_ズッパ・グジボヴァ",
+    "value": "ズッパ・グジボヴァ"
+  },
+  {
+    "key": "MID_DISHES_きのこといもの肉巻",
+    "value": "きのこといもの肉巻"
+  },
+  {
+    "key": "MID_DISHES_ポテトパイ",
+    "value": "ポテトパイ"
+  },
+  {
+    "key": "MID_DISHES_ピーテパルト",
+    "value": "ピーテパルト"
+  },
+  {
+    "key": "MID_DISHES_ポテトパンケーキ",
+    "value": "ポテトパンケーキ"
+  },
+  {
+    "key": "MID_DISHES_トマトソースのニョッキ",
+    "value": "トマトソースのニョッキ"
+  },
+  {
+    "key": "MID_DISHES_サモサ",
+    "value": "サモサ"
+  },
+  {
+    "key": "MID_DISHES_肉じゃが",
+    "value": "肉じゃが"
+  },
+  {
+    "key": "MID_DISHES_野菜スープ",
+    "value": "野菜スープ"
+  },
+  {
+    "key": "MID_DISHES_農夫の朝食",
+    "value": "農夫の朝食"
+  },
+  {
+    "key": "MID_DISHES_アルーゴーシュト",
+    "value": "アルーゴーシュト"
+  },
+  {
+    "key": "MID_DISHES_山盛りキノコ",
+    "value": "山盛りキノコ"
+  },
+  {
+    "key": "MID_DISHES_キノコたっぷりサラダ",
+    "value": "キノコたっぷりサラダ"
+  },
+  {
+    "key": "MID_DISHES_キノコのてんぷら",
+    "value": "キノコのてんぷら"
+  },
+  {
+    "key": "MID_DISHES_収穫祭のスープ",
+    "value": "収穫祭のスープ"
+  },
+  {
+    "key": "MID_DISHES_水炊き",
+    "value": "水炊き"
+  },
+  {
+    "key": "MID_DISHES_キノコ野菜炒め",
+    "value": "キノコ野菜炒め"
+  },
+  {
+    "key": "MID_DISHES_きのことトマトの卵炒め",
+    "value": "きのことトマトの卵炒め"
+  },
+  {
+    "key": "MID_DISHES_キノコと卵の鉄板焼き",
+    "value": "キノコと卵の鉄板焼き"
+  },
+  {
+    "key": "MID_DISHES_きのこカレー",
+    "value": "きのこカレー"
+  },
+  {
+    "key": "MID_DISHES_ポテトのフルコース",
+    "value": "ポテトのフルコース"
+  },
+  {
+    "key": "MID_DISHES_収穫祭のプレート",
+    "value": "収穫祭のプレート"
+  },
+  {
+    "key": "MID_DISHES_ミネストローネ",
+    "value": "ミネストローネ"
+  },
+  {
+    "key": "MID_DISHES_ポテトコロッケ",
+    "value": "ポテトコロッケ"
+  },
+  {
+    "key": "MID_DISHES_ポトフ",
+    "value": "ポトフ"
+  },
+  {
+    "key": "MID_DISHES_野菜カレー",
+    "value": "野菜カレー"
+  },
+  {
+    "key": "MID_DISHES_田舎のカレー",
+    "value": "田舎のカレー"
+  },
+  {
+    "key": "MID_DISHES_クロップカーカ",
+    "value": "クロップカーカ"
+  },
+  {
+    "key": "MID_DISHES_夢盛りキノコ",
+    "value": "夢盛りキノコ"
+  },
+  {
+    "key": "MID_DISHES_ステーキの希少キノコ乗せ",
+    "value": "ステーキの希少キノコ乗せ"
+  },
+  {
+    "key": "MID_DISHES_きのこのフリカッセ",
+    "value": "きのこのフリカッセ"
+  },
+  {
+    "key": "MID_DISHES_きのこバーガー",
+    "value": "きのこバーガー"
+  },
+  {
+    "key": "MID_DISHES_キノコのピザ",
+    "value": "キノコのピザ"
+  },
+  {
+    "key": "MID_DISHES_ハンバーグのキノコ乗せ",
+    "value": "ハンバーグのキノコ乗せ"
+  },
+  {
+    "key": "MID_DISHES_きのこジャルフレージー",
+    "value": "きのこジャルフレージー"
+  },
+  {
+    "key": "MID_DISHES_滋養強壮ドリンク＋",
+    "value": "滋養強壮ドリンク＋"
+  },
+  {
+    "key": "MID_DISHES_きのこのボルガノン焼き",
+    "value": "きのこのボルガノン焼き"
+  },
+  {
+    "key": "MID_FOODS_きのこ",
+    "value": "きのこ"
+  },
+  {
+    "key": "MID_FOODS_いも",
+    "value": "いも"
+  },
+  {
+    "key": "MID_FOODS_きのこ_HELP",
+    "value": "低カロリーなのに栄養たっぷり！\n独特の食感が、たまらなくおいしい食材"
+  },
+  {
+    "key": "MID_FOODS_いも_HELP",
+    "value": "煮込んだり、つぶしたりと調理方法が色々！\n肉や野菜との相性もバッチリの食材"
+  },
+  {
+    "key": "MID_SCH_水浴びユンヌ",
+    "value": "水浴びユンヌ"
+  },
+  {
+    "key": "MID_SCH_水浴びユンヌ_HOLIDAYHELP",
+    "value": "お湯に浮かべて遊ぶ、お風呂グッズ"
+  },
+  {
+    "key": "MID_SCH_じんわり回復薬",
+    "value": "じんわり回復薬"
+  },
+  {
+    "key": "MID_SCH_じんわり回復薬_HOLIDAYHELP",
+    "value": "お湯に浮かべて遊ぶ、お風呂グッズ"
+  },
+  {
+    "key": "MID_SCH_入浴中の局長",
+    "value": "入浴中の局長"
+  },
+  {
+    "key": "MID_SCH_入浴中の局長_HOLIDAYHELP",
+    "value": "お湯に浮かべて遊ぶ、お風呂グッズ"
+  },
+  {
+    "key": "MID_SCH_おやすみフェー",
+    "value": "おやすみフェー"
+  },
+  {
+    "key": "MID_SCH_おやすみフェー_HOLIDAYHELP",
+    "value": "枕元にぬいぐるみが追加される"
+  },
+  {
+    "key": "MID_SCH_すやすやベレト",
+    "value": "すやすやベレト"
+  },
+  {
+    "key": "MID_SCH_すやすやベレト_HOLIDAYHELP",
+    "value": "枕元にぬいぐるみが追加される"
+  },
+  {
+    "key": "MID_SCH_ふわふわ神竜ファ",
+    "value": "ふわふわ神竜ファ"
+  },
+  {
+    "key": "MID_SCH_ふわふわ神竜ファ_HOLIDAYHELP",
+    "value": "枕元にぬいぐるみが追加される"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202212",
+    "value": "冬の飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202212",
+    "value": "「飛空城」で使用する\n期間限定の設備を生成する\n期間を過ぎると、すべて消滅する。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_4",
+    "value": "開花"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_5",
+    "value": "魔器"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202212",
+    "value": "生と死の王女　結"
+  },
+  {
+    "key": "MID_VOTE_TERM_202212_01",
+    "value": "英雄たちの雪合戦"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202301",
+    "value": "「西方の記」"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_Title",
+    "value": "釣れるかな？"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_Common",
+    "value": "氷結湖で釣りを試みる二人。\nさて、魚は釣れるだろうか？"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_3",
+    "value": "小さな体に似合わぬド根性！\n逃げた魚に二人は敗北を認めた！"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_4",
+    "value": "釣れた魚に寄ってきたペンギンに\n二人の冷えた心身は温かくなった！"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_5",
+    "value": "穴から大量の魚が噴き出した！\n想像を絶する事態に二人は目を丸くした！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202301R",
+    "value": "復刻・まつろわぬ魂たち"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202301",
+    "value": "お年玉の行方"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202301_2",
+    "value": "黒い牙の娘たち"
+  },
+  {
+    "key": "MID_SHOP_ERROR_PURCHASE_DISABLED",
+    "value": "購入が制限されている可能性があるため、\n端末の設定をご確認ください。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202301",
+    "value": "紋章士と英雄と"
+  },
+  {
+    "key": "MID_DISHES_AUTHORITY_14_1",
+    "value": "エレオス風"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_AUTHORITY_14",
+    "value": "『エンゲージ』"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202301_01",
+    "value": "「北方の記」"
+  },
+  {
+    "key": "MID_AUT04_Wood_Title",
+    "value": "薪割り修行"
+  },
+  {
+    "key": "MID_AUT04_Wood_Common",
+    "value": "二人は薪割りの鍛錬を始めた！\n上手に割れるだろうか？"
+  },
+  {
+    "key": "MID_AUT04_Wood_3",
+    "value": "薪を残して、切り株が見事に割れた…！\n二人は精進が足りぬと自戒した！"
+  },
+  {
+    "key": "MID_AUT04_Wood_4",
+    "value": "通りすがりのキツツキが見せた神業…！\n上には上がいる…　二人は感銘を受けた！"
+  },
+  {
+    "key": "MID_AUT04_Wood_5",
+    "value": "薪割りの極意を会得した！\n二人はいつまでも薪を割り続けた…！"
+  },
+  {
+    "key": "MID_SCF_６周年ケーキ",
+    "value": "６周年ケーキ"
+  },
+  {
+    "key": "MID_SCF_６周年ケーキ_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n６周年のお祝いに作られた\n豪華なアフタヌーンティーセット"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202302",
+    "value": "記念の飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202302",
+    "value": "「飛空城」で使用する\n期間限定の設備を生成する\n期間を過ぎると、すべて消滅する。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202301",
+    "value": "自然とともに生きるもの"
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_09",
+    "value": "◆ボーナスキャラ伝承英雄◆\n部隊に入れると、\n下記の効果を得られます。\n\n・１．スコア最高値効果\n・２．ロスト時の保険効果"
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_10",
+    "value": "◆１．スコア最高値効果◆\nボーナスキャラ伝承英雄を\n部隊に入れると、\nその部隊と敵の強さに応じた\nスコアの変動幅の\n最高値を常に獲得できます。"
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_11",
+    "value": "◆２．ロスト時の保険効果◆\nボーナスキャラ伝承英雄を\n部隊に入れると、\n１体ロストしても\n獲得スコアは減少せずにすみます。\n（ロスト時のスコア減少が、\n　１体分少なくなります）"
+  },
+  {
+    "key": "MID_REALTIME_PVP_HELP_DIALOG_1_03_v0702",
+    "value": "◆闘位維持の特別条件◆\n負けても、現在の闘位より\n下の闘位に下がることはありません。\n\n（一定以上の闘位では、\n　次回イベント開始時に\n　レートリセットの結果、\n　闘位が下がることがあります）"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202302",
+    "value": "王子様の秘密"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TITLE",
+    "value": "【おトク機能１】加入者限定ピックアップチャージ"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT",
+    "value": "超英雄召喚で「ピックアップチャージ」が\n利用できる。"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_MISSION_TITLE_V7_2",
+    "value": "【おトク機能２】加入者限定ミッション"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RELIANCE_TITLE_V7_2",
+    "value": "【おトク機能３】召喚師との絆の人数を増やす"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_UNDO_TITLE_V7_2",
+    "value": "【おトク機能４】行動前に戻せる"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_AUTO_PLAY_TITLE_V7_2",
+    "value": "【おトク機能５】連続おまかせ攻略"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_REMAINING_POINT",
+    "value": "$a「ピックアップチャージ」\nあと$a0回\n★５（非ピックアップ）召喚で発動！"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_REMAINING_POINT_FEH_PASS",
+    "value": "$aフェーパスに加入すれば、\n「ピックアップチャージ」\nあと$a0回\n★５（非ピックアップ）召喚で発動！"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE",
+    "value": "「ピックアップチャージ」発動！\n次の★５は必ずピックアップ！"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_FEH_PASS",
+    "value": "フェーパスに加入すれば、\n「ピックアップチャージ」発動！\n次の★５は必ずピックアップ！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202302",
+    "value": "未来への決断"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_3",
+    "value": "愛の祭りの会場"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_3",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202302",
+    "value": "「東方の記」"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_Title",
+    "value": "白銀の猛威"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_Common",
+    "value": "雪原をゆく二人を猛吹雪が襲う！\nこのまま歩みを進めるのは危険だ…！"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_3",
+    "value": "吹き付ける狂風に天幕がさらわれた！\n二人はあわてて追いかけた！"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_4",
+    "value": "雪を固めて雪洞を作った！風をしのげて\n二人はようやく人心地がついた！"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_5",
+    "value": "見事な氷の館ができた！あまりの完成度に\n二人は寒さも忘れてはしゃぎ回った！"
+  },
+  {
+    "key": "MID_VOTE_TERM_202303",
+    "value": "国民投票決勝トーナメント"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202303",
+    "value": "マーニャたち　１"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202303",
+    "value": "最高の贅沢？"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_FEH_PASS_AVAILABLE",
+    "value": "「ピックアップチャージ」発動！\n次の★５は必ずピックアップ！\n※フェーパス未加入状態になると\nピックアップチャージも無効になります。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_0",
+    "value": "ヒーローズ・紋章の謎・Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_1",
+    "value": "聖戦の系譜・トラキア７７６"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_2",
+    "value": "封印の剣・烈火の剣・聖魔の光石"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_3",
+    "value": "ヒーローズ・蒼炎の軌跡・暁の女神"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_4",
+    "value": "覚醒・ｉｆ"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_5",
+    "value": "風花雪月"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202303",
+    "value": "「南方の記」"
+  },
+  {
+    "key": "MID_SPR14_Incubation_Title",
+    "value": "めばえの声"
+  },
+  {
+    "key": "MID_SPR14_Incubation_Common",
+    "value": "今まさに孵りそうな卵を見つけた！\n二人は産声の瞬間を見守ることにした！"
+  },
+  {
+    "key": "MID_SPR14_Incubation_3",
+    "value": "怒れる親鳥に見つかってしまった！\n威嚇の声に追われてその場を後にした！"
+  },
+  {
+    "key": "MID_SPR14_Incubation_4",
+    "value": "元気いっぱいのひな鳥が誕生した！\n二人は親子の初めての会話に耳を傾けた！"
+  },
+  {
+    "key": "MID_SPR14_Incubation_5",
+    "value": "なんと、孵ったのは竜の子どもだった！\n竜の咆哮を背に、二人は腹ばいで逃げた！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202303",
+    "value": "瞳の先に映る明日"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202304R",
+    "value": "復刻・譲れぬ想いと共に"
+  },
+  {
+    "key": "MID_VOTE_TERM_202304",
+    "value": "自分のカミを誇れよ！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202304",
+    "value": "ゆうぼうな新人さん"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT_V7_4",
+    "value": "超英雄・英雄祭（初心者応援を除く）召喚で\n「ピックアップチャージ」が利用できる。"
+  },
+  {
+    "key": "MID_TWIN_WORLD_AUTHORITY_14",
+    "value": "『エンゲージ』"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202304",
+    "value": "新たなる学びの地"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202304",
+    "value": "「西方の記」"
+  },
+  {
+    "key": "MID_AUT10_Training_Title",
+    "value": "切磋琢磨の二人"
+  },
+  {
+    "key": "MID_AUT10_Training_Common",
+    "value": "秋風に冷えた体を温めようと\n二人は鍛錬を始めた！　成果はいかに…？"
+  },
+  {
+    "key": "MID_AUT10_Training_3",
+    "value": "それぞれ独自に技を磨いた！\n二人は身体の内に確かな熱を感じた！"
+  },
+  {
+    "key": "MID_AUT10_Training_4",
+    "value": "二人は組手で技を磨き合った！\n互いに新鮮な熱さと気付きを得た！"
+  },
+  {
+    "key": "MID_AUT10_Training_5",
+    "value": "二人の組手はいつしか本気の熱を帯びた！\n辺りの気温も上がるほどに特訓は続いた！"
+  },
+  {
+    "key": "MID_VOTE_TERM_202305",
+    "value": "若き英雄たちの運動会"
+  },
+  {
+    "key": "MID_HOME_EXPLORER_MISSION_NOTIFICATION",
+    "value": "１日１回報酬を獲得できます。\n時を戻す、黄金の魔女に移動しますか？"
+  },
+  {
+    "key": "MID_HOME_EXPLORER_NAVIGATION_JUMP",
+    "value": "時を戻す、黄金の魔女へ"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_EXPLORER",
+    "value": "時を戻す、黄金の魔女\nホーム通知"
+  },
+  {
+    "key": "MID_EXPLORER_TITLE",
+    "value": "時を戻す、黄金の魔女"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_DAYS",
+    "value": "$a終了まであと$a0日"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_HOURS",
+    "value": "$a終了まであと$a0時間"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_MINUTES",
+    "value": "$a終了まであと$a0分"
+  },
+  {
+    "key": "MID_EXPLORER_STAMINA",
+    "value": "スタミナ"
+  },
+  {
+    "key": "MID_EXPLORER_CLOSED",
+    "value": "現在開催していません。"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_WORLD_MAP",
+    "value": "時の狭間へ"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_SYSTEM_MENU",
+    "value": "時を戻す"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_REWARD",
+    "value": "報酬確認"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BONUS_AUTHORITY",
+    "value": "ボーナス出典"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_CONFIRM",
+    "value": "イベントを開始しますか？"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_WARNING",
+    "value": "イベント中は\n「最初まで時を戻す」以外では\n部隊の変更はできません。\nレベルは40になります。\n一部の未装備のスキル枠には\nランダムなスキルがセットされます。"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_DECIDE",
+    "value": "イベントを開始する"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_FAILED",
+    "value": "イベントを開始できません"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_FAILED_WARNING_TROOP_RESTRICTION",
+    "value": "全ての枠に英雄を入れる必要があります。\n\n部隊に、同じ英雄を\n複数入れることはできません。\n\n歌う、踊るが可能な英雄は、全体で\n１人までしか入れることはできません。\n\n護り手が可能な英雄は、全体で\n１人までしか入れることはできません。"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT",
+    "value": "中ボス撃破後まで時を戻す"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_CONFIRM",
+    "value": "中ボス撃破後まで時を戻しますか？"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_WARNING",
+    "value": "報酬以外の進捗は失われます。\n消費したスタミナは回復します。"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_DECIDE",
+    "value": "時を戻す"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST",
+    "value": "最初まで時を戻す"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_CONFIRM",
+    "value": "最初まで時を戻しますか？"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_WARNING",
+    "value": "$a報酬以外の進捗は失われます。\n消費したスタミナは回復します。\nこれまでに獲得した時の砂の$a0%\n（上限$a1）が引き継がれます。"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_DECIDE",
+    "value": "時を戻す"
+  },
+  {
+    "key": "MID_EXPLORER_WORLD_MAP_TITLE",
+    "value": "時の狭間"
+  },
+  {
+    "key": "MID_EXPLORER_WORLD_MAP_BUTTON_SKILL_EQUIP",
+    "value": "装備変更"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_TITLE",
+    "value": "$a第$a0の時の狭間"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_FINAL_BOSS",
+    "value": "ボス"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_MID_BOSS",
+    "value": "中ボス"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_A",
+    "value": "Aスキル"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_B",
+    "value": "Bスキル"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_C",
+    "value": "Cスキル"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_SHOP",
+    "value": "ヴァナの紋章"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_INN",
+    "value": "回復の地"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_0",
+    "value": "初級"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_1",
+    "value": "中級"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_2",
+    "value": "上級"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_CONNECT_NAME_AND_DIFFICULTY",
+    "value": "$a$a0　$a1"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DAILY_BONUS_REWARD",
+    "value": "１日１回　初回プレイ報酬"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DAILY_BONUS_INFO",
+    "value": "１日１回、初回プレイ時に\n報酬を獲得できます。（最大５回）"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_REWARD",
+    "value": "初回到達報酬"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_ADVANCED_REWARD",
+    "value": "初回上級到達報酬"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_REWARD_AND_FIRST_ADVANCED_REWARD",
+    "value": "初回到達＋初回上級到達報酬"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_BATTLE_START",
+    "value": "戦闘開始"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_SHOP",
+    "value": "ヴァナの紋章に入る"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_INN",
+    "value": "回復の地に入る"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_CONFIRM",
+    "value": "次へ進むことができません。"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_WARNING_TERM_EXPIRED",
+    "value": "現在開催していません。"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_WARNING_NO_STAMINA",
+    "value": "スタミナが不足しています。"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_A",
+    "value": "Aスキル"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_B",
+    "value": "Bスキル"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_C",
+    "value": "Cスキル"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_REMOVE",
+    "value": "はずす"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_TITLE",
+    "value": "装備変更"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_DIALOG_DECIDE",
+    "value": "装備を変更する"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_DIALOG_CONFIRM",
+    "value": "スキルの装備を変更しますか？"
+  },
+  {
+    "key": "MID_EXPLORER__SKILL_EQUIP_CANCEL_DIALOG_CONFIRM",
+    "value": "スキルの装備の変更を中止しますか？"
+  },
+  {
+    "key": "MID_EXPLORER__SKILL_EQUIP_CANCEL_DIALOG_WARNING",
+    "value": "編集内容は破棄されます。"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_CANCEL_DIALOG_DECIDE",
+    "value": "中止する"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_RANDOM_ORIGINAKL_SKILL",
+    "value": "封印スキル解放（ランダム）"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_RANDOM_ORIGINAKL_SKILL_RESULT",
+    "value": "$a$a0の\nスキルが解放されました。"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_EXTENDED_SKILL",
+    "value": "スキル枠解放（全キャラ）"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_OMIT",
+    "value": "$a他$a0項目"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_TITLE",
+    "value": "戦闘報酬"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_HELP",
+    "value": "受け取る報酬を１つ選択してください。"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_DIALOG_CONFIRM",
+    "value": "報酬を受け取りますか？"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_DIALOG_DECIDE",
+    "value": "受け取る"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_0",
+    "value": "$WmMPID_アルフォンス,ch00_01_Alfons_M_Normal,Face|この先も戦闘は続きそうだ。\n$Nu、\n今日はここで休息を取っておこう。$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_1",
+    "value": "$WmMPID_シャロン,ch00_02_Sharon_F_Normal,Face|皆さん、今日は\nこのへんで一休みしましょう！\nわたし、ご飯作りますね！$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_2",
+    "value": "$WmMPID_アンナ,ch00_03_Anna_F_Normal,Face|みんな、止まって！\n今日の行軍はここまで。\n野営の準備にかかるわよ！$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_3",
+    "value": "$WmMPID_セイズ,ch00_46_Seith_F_Normal,Face|人の子よ、しばしの休息です。\nこの地で傷を癒し、\n身を休めることができるでしょう。$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_DIALOG_CONFIRM",
+    "value": "HPが回復しました。"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_TITLE",
+    "value": "ヴァナの紋章"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_HELP",
+    "value": "購入するスキルを選択してください。"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_EMPTY",
+    "value": "購入できるスキルがありません。"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_PURCHASE",
+    "value": "購入する"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_FINISH",
+    "value": "終了する"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_DESELECT",
+    "value": "選択解除"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_PURCHASE_DIALOG_CONFIRM",
+    "value": "購入しますか？"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_PURCHASE_DIALOG_DECIDE",
+    "value": "購入する"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_CONFIRM",
+    "value": "終了しますか？"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_WARNING",
+    "value": "再入場はできません。"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_DECIDE",
+    "value": "終了する"
+  },
+  {
+    "key": "MID_EXPLORER_ENDING_TELOP",
+    "value": "時の狭間を越え、\n元の時間の世界へ帰還した！"
+  },
+  {
+    "key": "MID_EXPLORER_ENDING_DIALOG_CONFIRM",
+    "value": "イベントクリアおめでとうございます。\nこれでイベントは終了になります。\n\n本画面では、引き続き、\nこれまでの旅路を確認できます。\n\n未入手の報酬がある場合、トップ画面で\n時を戻す機能を使用することで\n再挑戦することも可能です。"
+  },
+  {
+    "key": "MID_EXPLORER_H_COMPATIBILITY",
+    "value": "聖印「時を彷徨う者」を装備する敵との\n戦闘時、特別な相性関係が発生\n無属性の左赤枠は敵、右青枠は味方"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_00",
+    "value": "たくさんのスキルで、難敵を突破しよう"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_01",
+    "value": "◆時を戻す、黄金の魔女◆\n時の狭間の世界を突破し、\n元の時間の世界へ帰還しましょう。\n\nここでは、時の力によって\nたくさんのスキルを\n装備することができます。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_02",
+    "value": "◆スタミナ◆\n・次のエリアに進む時、１消費します。\n\n・中ボスエリア、最終ボスエリアのみ、\n　敗北時にスタミナが戻ってきます。\n（既に満タンの時は戻ってきません）"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_03",
+    "value": "◆バトルの特徴◆\n敵が装備する聖印の効果によって、\n属性ごとの有利・不利が激しくなり、\n無属性にも有利・不利が発生します。\n\nさらに、マップクリア時のＨＰが、\n次のマップに引き継がれます。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_04",
+    "value": "◆編成◆\n・同じ英雄は複数入れられません。\n・歌う、踊るのスキルを持つ英雄は、\n　１体までです。\n・護り手のスキルを持つ英雄は、\n　１体までです。\n・レベルは４０固定です。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_05",
+    "value": "◆スキル◆\n・ＡＢＣＳスキルが未装備なら、\n　何らかのスキルを装備します。\n\n・ＡＢＣＳスキルは、最初は封印され、\n　戦闘報酬や、ヴァナの紋章で\n　「封印スキル解放」を獲得すると\n　効果が発動するようになります。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_06",
+    "value": "◆拡張スキル枠◆\n元のＡＢＣＳのスキル枠とは別に\nＡＢＣスキルを追加で装備できる枠です。\n\n最初は１段目のみ解放、\n「戦闘報酬（一部の中ボス）」で\n「スキル枠解放」を入手するごとに\n追加で１段ずつ解放されます。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_07",
+    "value": "◆ボーナス英雄はスキル数ＵＰ◆\nボーナス英雄は、\nＨＰ＋１０、攻撃速さ守備魔防＋４、\n拡張スキル枠に【フリー枠】が付きます。\n\nフリー枠は、ＡＢＣいずれの種類も\n装備できる特別なスキル枠です。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_08",
+    "value": "◆装備変更◆\n入手したスキルを、\n解放されているスキル枠に\n装備することができます。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_09",
+    "value": "◆時を戻す◆\n・「中ボス撃破後まで時を戻す」\n　一つ前の中ボス撃破後に戻り、以降に\n　消費していたスタミナが戻ってきます。\n\n・「最初まで時を戻す」\n　消費したスタミナが戻ってきます。\n　「時の砂」の一部を引き継ぎます。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_10",
+    "value": "◆ヴァナの紋章◆\nこの場所では、「時の砂」を消費して\nスキルや封印スキル解放を\n購入できます。\n\n◆回復の地◆\nこの場所では、ＨＰを回復できます。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_11",
+    "value": "◆その他◆\n・伝承英雄、神階英雄のシーズンによる\n　効果は無効になります。\n・比翼双界スキルは使用できません。\n・経験値やＳＰは獲得できません。\n・英雄値は獲得できます。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202305",
+    "value": "深淵に蠢く絶望"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202305",
+    "value": "「北方の記」"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_Title",
+    "value": "真夏の夜の闇"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_Common",
+    "value": "樹海を探索中、奥深く迷い込んでしまった。\n夜も更け、今にも何か出そうな雰囲気だ…！"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_3",
+    "value": "眼前の茂みから気配が！\n二人は英雄の反射速度でその場から消えた！"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_4",
+    "value": "敵！？　…と思ったら、なんだカエルか。\n安堵の溜息に、二人の緊張の糸は解けた。"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_5",
+    "value": "蛍の舞いが二人をやさしく包みこんだ！\n幻想的な光景にいつしか不安も和らいだ！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202305R",
+    "value": "復刻・選んだ道の先で"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202305",
+    "value": "花嫁は商売上手？"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_4",
+    "value": "花嫁の祭りの式場"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_4",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202306",
+    "value": "闇に翻弄されるもの"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7_2",
+    "value": "第７部後半オープニング"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202306",
+    "value": "誰がための力"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202306",
+    "value": "「東方の記」"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_Title",
+    "value": "向日葵畑の二人"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_Common",
+    "value": "真夏の田園地帯を旅する二人。\nひまわり畑で相棒を見失ったようだ…"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_3",
+    "value": "蜂の群れと共に相棒が飛び出してきた！\n来ないで～！　の絶叫と共に二人は去った…"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_4",
+    "value": "大輪のひまわりを戴いた相棒が現れた！\n絢爛たる佇まいに羨望の眼差しを注いだ！"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_5",
+    "value": "突然、相棒が現れたと思ったら…　花束！\n相棒の笑顔が太陽のように眩しく見えた！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202306",
+    "value": "たまにはこんな夏も"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202306R",
+    "value": "復刻・象られる力"
+  },
+  {
+    "key": "MID_VOTE_TERM_202307",
+    "value": "ただただ脱帽です"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202307",
+    "value": "虚無が、悪夢を　１"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_1",
+    "value": "第４部前半ムービー"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_2",
+    "value": "第４部後半ムービー"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_3",
+    "value": "第４部エピローグ"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_4",
+    "value": "妖精たちのスペシャル映像"
+  },
+  {
+    "key": "MID_SKYCASTLE_RATE_UNINITIALIZED",
+    "value": "???"
+  },
+  {
+    "key": "MID_SKYCASTLE_GRADE_UNINITIALIZED",
+    "value": "???"
+  },
+  {
+    "key": "MID_SKYCASTLE_RANKING_UNINITIALIZED",
+    "value": "レートが確定していません"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202307",
+    "value": "矜持は鉱石の如く"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202307",
+    "value": "「南方の記」"
+  },
+  {
+    "key": "MID_WIN09_Clean_Title",
+    "value": "英雄たちの大掃除"
+  },
+  {
+    "key": "MID_WIN09_Clean_Common",
+    "value": "寒風を凌ぐため廃屋を訪れた二人だが…\n今、英雄二人のお掃除魂に火が付いた！"
+  },
+  {
+    "key": "MID_WIN09_Clean_3",
+    "value": "古い日記を発掘し、ついつい読み耽る二人。\n片付かないまま、冬の夜は更けていった…"
+  },
+  {
+    "key": "MID_WIN09_Clean_4",
+    "value": "掃除に熱中し、気づけば朝になっていた！\n二人は急いで廃屋を後にした！"
+  },
+  {
+    "key": "MID_WIN09_Clean_5",
+    "value": "電光石火の早業で在りし日の輝きが蘇った！\n磨かれた床に二人の笑顔が映った！"
+  },
+  {
+    "key": "MID_SCF_真夏の貝とフェー",
+    "value": "真夏の貝とフェー"
+  },
+  {
+    "key": "MID_SCF_真夏の貝とフェー_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n貝殻に乗り、夏の雰囲気を漂わせるフェーの像\n海から誕生した様なその姿に、愛と美の癒しを感じる"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202308",
+    "value": "記念の飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202308",
+    "value": "「飛空城」で使用する\n期間限定の設備を生成する\n期間を過ぎると、すべて消滅する。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202308",
+    "value": "アスク王国のビーチゲームズ"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202308",
+    "value": "虚無が、悪夢を　２"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT_V7_8",
+    "value": "超英雄・英雄祭召喚で\n「ピックアップチャージ」が利用できる。"
+  },
+  {
+    "key": "MID_SCH_クークーソラ",
+    "value": "へそてんソラ"
+  },
+  {
+    "key": "MID_SCH_クークーソラ_HOLIDAYHELP",
+    "value": "枕元にぬいぐるみが追加される"
+  },
+  {
+    "key": "MID_SCF_K0016",
+    "value": "開かれし国の城"
+  },
+  {
+    "key": "MID_SCF_K0016_Ex",
+    "value": "特徴：防御地形"
+  },
+  {
+    "key": "MID_SCF_K0017",
+    "value": "閉ざされし国の城"
+  },
+  {
+    "key": "MID_SCF_K0017_Ex",
+    "value": "特徴：壊れる壁"
+  },
+  {
+    "key": "MID_SKYCASTLE_DISPATCH_ENTRANCE_UNINITIALIZED",
+    "value": "おまかせ派遣（残り？回）"
+  },
+  {
+    "key": "MID_SKYCASTLE_DISPATCH_UNABLE_UNINITIALIZED",
+    "value": "戦闘または飛空城の編成を行うことで\n派遣できるようになります。"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202308",
+    "value": "「西方の記」"
+  },
+  {
+    "key": "MID_SPR15_Meditation_Title",
+    "value": "瞑想"
+  },
+  {
+    "key": "MID_SPR15_Meditation_Common",
+    "value": "人気のない洞窟で精神鍛錬！\n相棒と瞑想！静かに集中する二人…"
+  },
+  {
+    "key": "MID_SPR15_Meditation_3",
+    "value": "洞窟に響く腹の音！堪らず瞑想は中断！\nその後、一緒に食事をして絆が深まった…！"
+  },
+  {
+    "key": "MID_SPR15_Meditation_4",
+    "value": "深まる意識…研ぎ澄まされる感覚…\n二人は無我の境地を極めた！"
+  },
+  {
+    "key": "MID_SPR15_Meditation_5",
+    "value": "猫が気になり瞑想に失敗…\nしかし、猫と戯れ至福の境地を堪能した！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202308",
+    "value": "巡る運命の輪"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_5",
+    "value": "優雅なお茶会"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_5",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202309",
+    "value": "時空を越える大いなる英雄"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202309",
+    "value": "虚無が、悪夢を　３"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202309",
+    "value": "「北方の記」"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_Title",
+    "value": "ビーチフラッグス"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_Common",
+    "value": "砂浜になびく１本の旗！\n手に入れた者が勝者に！"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_3",
+    "value": "１回の勝負で納得できない二人！\nこの後、３０回もの勝負が続いた…！"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_4",
+    "value": "まさかの決着！勝者は…なんとカニ！？\nこの結果は、二人だけの秘密となった！"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_5",
+    "value": "勝負を忘れて、走り続ける二人…\n二人が手に入れたのは、旗でなく絆だった！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202309",
+    "value": "受け継がれし願い"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202309R",
+    "value": "復刻・紋章士と英雄と"
+  },
+  {
+    "key": "MID_VOTE_TERM_202309_01",
+    "value": "風の吹くまま"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202310",
+    "value": "虚無が、悪夢を　４"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202310",
+    "value": "「東方の記」"
+  },
+  {
+    "key": "MID_AUT14_Wallet_Title",
+    "value": "財布はどこへ？"
+  },
+  {
+    "key": "MID_AUT14_Wallet_Common",
+    "value": "どうやら、旅の資金が入った財布を\n落としてしまったようだ…どうしよう…"
+  },
+  {
+    "key": "MID_AUT14_Wallet_3",
+    "value": "なんと！相棒も財布を落としたようだ！\nしばらく、無言の旅が続いた…"
+  },
+  {
+    "key": "MID_AUT14_Wallet_4",
+    "value": "相棒に預けていた事を\nすっかり忘れていた…恥ずかしい…"
+  },
+  {
+    "key": "MID_AUT14_Wallet_5",
+    "value": "財布を拾ってくれたのは一羽のフクロウ\n二人は感謝して見送った！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202310",
+    "value": "夢の果ての光"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_EQUIP_WARNING_RESONATE",
+    "value": "継承した響心スキルと\n武器を除く専用スキル（一部除く）は\n同時に装備することができません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_WARNING_INHERITED_RESONATE",
+    "value": "継承した響心スキルは、再継承できません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_PERSON",
+    "value": "継承元のキャラクターは響心英雄のため\n消滅せずに残りますが、\n再度、継承元に設定することも\n秘伝書を残すこともできなくなります。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_SKILL",
+    "value": "継承した響心スキルは、再継承できません。\n\n継承した響心スキルと\n武器を除く専用スキル（一部除く）は\n同時に装備することができません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_RESONATE",
+    "value": "育成、消滅の響心英雄が、共に「特殊継承」可能です。\n回数は１回のみ残ります。（２回以上には増加しません）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_6",
+    "value": "響心"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_04_v0710",
+    "value": "◆魔器英雄、響心英雄◆\n魔器英雄、響心英雄は、\nスキル継承ではなく\n特殊継承を行います。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_05_v0710",
+    "value": "◆特殊継承◆\nスキル継承とは異なり、\n「消滅」側の英雄は消滅しません。\nただし、回数は１回のみです。\n\n特殊継承を行った英雄は、\n秘伝書にはできません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_06_v0710",
+    "value": "◆再継承不可◆\n・継承した魔器スキル、響心スキルは\n　スキル継承で再継承できません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_08",
+    "value": "◆響心スキルの装備制限◆\n・その響心スキルを元々持つ響心英雄\n　本人以外、響心スキルと専用スキルを\n　同時に装備できません。\n　（ただし、武器スキルは対象外\n　　「歌う」「踊る」「奏でる」も\n　　対象外）\n　（「ユラリユルレリ」等は対象内）"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_RESONATE",
+    "value": "響心英雄：「特殊継承」使用前\n\n「特殊継承」は、スキル継承と異なり、\n「消滅」側の英雄は消滅しない\nまた、響心スキルを継承可能\nただし、回数は１回のみ\n（※詳細は、「スキル継承」のヘルプに記載）"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_RESONATE_LOST_RIGHT_OF_SKILL_INHERIT_SOURCE",
+    "value": "響心英雄：「特殊継承」使用済\n\n「特殊継承」は、スキル継承と異なり、\n「消滅」側の英雄は消滅しない\nまた、響心スキルを継承可能\nただし、回数は１回のみ\n（※詳細は、「スキル継承」のヘルプに記載）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202311",
+    "value": "収穫祭を祝う宴"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202311",
+    "value": "イシュタルたち　１"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202311R",
+    "value": "復刻・目覚めし新星たち"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202311",
+    "value": "虚無が、悪夢を　５"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7_3",
+    "value": "第７部エンディング"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202311",
+    "value": "託された志"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_6",
+    "value": "忍者の里"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_6",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202311",
+    "value": "「南方の記」"
+  },
+  {
+    "key": "MID_WIN15_LostChild_Title",
+    "value": "迷子"
+  },
+  {
+    "key": "MID_WIN15_LostChild_Common",
+    "value": "泣いている女の子と出会った！\nどうにかして、笑顔にしてあげたい…"
+  },
+  {
+    "key": "MID_WIN15_LostChild_3",
+    "value": "おちゃめにポーズをキメてみたが大失敗！\n周囲の視線も…痛い。"
+  },
+  {
+    "key": "MID_WIN15_LostChild_4",
+    "value": "英雄の歌声につられ女の子の笑顔が戻った！\n辺りは優しい空気に包まれた。"
+  },
+  {
+    "key": "MID_WIN15_LostChild_5",
+    "value": "二人の歌とダンスで、街は活気に包まれた！\n再会を果たした親子の笑顔も嬉しい！"
+  },
+  {
+    "key": "MID_VOTE_TERM_202311_01",
+    "value": "過去と未来が交差する時"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0800",
+    "value": "◆仲間にできる英雄◆\nバージョンが「１」～「５」の英雄のみ、\n仲間にできます。\n\n自分が派遣した英雄、\nアルフォンス、シャロン、アンナは\n仲間にできません。"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8",
+    "value": "第８部オープニング"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A",
+    "value": "第８部がスタートした記念として\n特別なホーム画面のテーマ\n「世界樹の国の城」を\nプレゼントします！\n\nプレゼントされたテーマの見た目を\n確認してください。"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A_DIALOG",
+    "value": "確認されたテーマ\n「世界樹の国の城」に\n変更しますか？"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A_REVERT_AFTER",
+    "value": "後から変更したい場合は\n「エリートの城」＞「模様替え」から\n「世界樹の国の城」を選択して下さい。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202312",
+    "value": "掲げし希望と共に"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65543",
+    "value": "世界樹の国の城"
+  },
+  {
+    "key": "MID_SCF_世界樹の聖獣の像",
+    "value": "世界樹の神獣の像"
+  },
+  {
+    "key": "MID_SCF_世界樹の聖獣の像_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n世界樹ユグドラシルに住む神獣の像\n見ているだけで癒される不思議な力が感じられる"
+  },
+  {
+    "key": "MID_SCF_世界樹の門",
+    "value": "世界樹の門"
+  },
+  {
+    "key": "MID_SCF_世界樹の門_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n世界樹の国ユグドラシルにある樹の門\n神秘的な樹が静寂さと相まって心が休まるようだ"
+  },
+  {
+    "key": "MID_SCF_掲示された手配書",
+    "value": "張り出された手配書"
+  },
+  {
+    "key": "MID_SCF_掲示された手配書_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n世界樹の国ユグドラシルに張り出された手配書\n誰が何のために張り出したのだろうか…"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202312",
+    "value": "冬の飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202312",
+    "value": "「飛空城」で使用する\n期間限定の設備を生成する\n期間を過ぎると、すべて消滅する。"
+  },
+  {
+    "key": "MID_AUTO_COOP_TITLE",
+    "value": "おまかせ相性バトル"
+  },
+  {
+    "key": "MID_AUTO_COOP_CLOSED",
+    "value": "現在開催していません。"
+  },
+  {
+    "key": "MID_AUTO_COOP_SCORE",
+    "value": "スコア"
+  },
+  {
+    "key": "MID_AUTO_COOP_BONUS_AUTHORITY",
+    "value": "ボーナス出典"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_BONUS_INFO",
+    "value": "$a本日あと$a0回　スコア$a1倍！"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_REWARD_INFO",
+    "value": "$a１日１回、初回プレイ時に\n以下の報酬を獲得できます。（最大$a0回）"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION",
+    "value": "共闘仲間選択"
+  },
+  {
+    "key": "MID_AUTO_COOP_REWARD_CONFIRM",
+    "value": "報酬確認"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_DAYS",
+    "value": "$a終了まであと$a0日"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_HOURS",
+    "value": "$a終了まであと$a0時間"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_MINUTES",
+    "value": "$a終了まであと$a0分"
+  },
+  {
+    "key": "MID_AUTO_COOP_REWARD_SCORE",
+    "value": "累計"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_INFO",
+    "value": "共闘する仲間を選択してください。"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_STAMINA",
+    "value": "$aスタミナ$a0消費"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_FRIEND",
+    "value": "フレンド"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_CONFIRM_DIALOG_TEXT",
+    "value": "このプレイヤーと共闘しますか？"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_CONFIRM_DIALOG_OK",
+    "value": "先に進む"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_INFO",
+    "value": "二人のリーダーの相性です（毎回、変わることがあります）"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_VALUE_TITLE",
+    "value": "相性"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_VALUE",
+    "value": "$a$a0％"
+  },
+  {
+    "key": "MID_AUTO_COOP_DIFFICULTY_TITLE",
+    "value": "おまかせ相性バトル"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_WITHOUT_BONUS",
+    "value": "$a相性　$a0％"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_INFO_WITH_BONUS",
+    "value": "$a相性　$a0％\n出撃時に自軍全員、全能力＋$a1！"
+  },
+  {
+    "key": "MID_AUTO_COOP_DETAIL_DIALOG_DAILY_REWARD_INFO",
+    "value": "$a１日１回、初回プレイ時に\n報酬を獲得できます。（最大$a0回）"
+  },
+  {
+    "key": "MID_AUTO_COOP_DETAIL_DIALOG_SCORE",
+    "value": "最高スコア"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_BONUS_REWARD",
+    "value": "１日１回　初回プレイ報酬"
+  },
+  {
+    "key": "MID_AUTO_COOP_SCORE_REWARD",
+    "value": "$a累計スコア報酬　$a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT",
+    "value": "今回の結果"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_TELOP",
+    "value": "スコア獲得！"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_KILL",
+    "value": "撃破評価"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_ALIVE",
+    "value": "生存評価"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_AFFINITY",
+    "value": "相性ボーナス"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_DAILY_BONUS",
+    "value": "$a１日１回スコア$a0倍"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_CURRENT_SCORE",
+    "value": "今回のスコア"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_TOTAL_SCORE",
+    "value": "累計スコア"
+  },
+  {
+    "key": "MID_AUTO_COOP_DIALOG_END_OF_TERM",
+    "value": "シーズン終了時間を過ぎたため、\n結果が反映されませんでした。"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_00",
+    "value": "あの人との相性は…？"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_01",
+    "value": "◆おまかせ相性バトル◆\nあなたと、他のプレイヤーが\nそれぞれ部隊を異界に派遣し、\n協力して任務を行います。\n\n二人の部隊の相性で、\n獲得スコアが変わります。"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_02",
+    "value": "◆共闘する相手の選択◆\n他プレイヤー３人の中から、\n１人を選び、その部隊と共闘します。"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_03",
+    "value": "◆相性占い◆\n自分と他プレイヤー、\n二人の部隊の相性を占います。\n（あくまで占いであり、実際の英雄の\n　心情を表すものではありません）\n相性が良いほど、\nバトルで全員の能力値がアップします。\nまた、スコアにボーナスが加算されます。"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_04",
+    "value": "◆相性占いのヒント◆\n２つあるボーナス出典について、\n両方の出典の英雄が４名ずつだと、\n相性が最も良くなりやすいです。\n\n相性はその時の運も影響します。\n同じ組み合わせ同士でも、占うたびに\n結果が変わることがあります。"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_05",
+    "value": "◆バトル◆\nバトルは「おまかせ」で行われます。\n\nクリア時の結果によってスコアを獲得、\n累計スコアに応じて報酬を獲得します。\n\nこのバトルでは、\n伝承効果は無効になります。"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_AUTO_COOP",
+    "value": "おまかせ相性バトル\nホーム通知"
+  },
+  {
+    "key": "MID_HOME_AUTO_COOP_NOTIFICATION",
+    "value": "１日１回報酬を獲得できます。\nおまかせ相性バトルに移動しますか？"
+  },
+  {
+    "key": "MID_HOME_AUTO_COOP_NAVIGATION_JUMP",
+    "value": "おまかせ相性バトルへ"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202312",
+    "value": "虚無が、悪夢を　結"
+  },
+  {
+    "key": "MID_VOTE_TERM_202312",
+    "value": "その宝いただき！"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202401",
+    "value": "「西方の記」"
+  },
+  {
+    "key": "MID_SPR16_Picnic_Title",
+    "value": "ピクニック"
+  },
+  {
+    "key": "MID_SPR16_Picnic_Common",
+    "value": "相棒に誘われ、ピクニックにやって来た！\nランチも用意してくれたようだ…"
+  },
+  {
+    "key": "MID_SPR16_Picnic_3",
+    "value": "サンドイッチを落してしまった。\n食べられなくて悔しさで一杯だ…"
+  },
+  {
+    "key": "MID_SPR16_Picnic_4",
+    "value": "相棒と食べるサンドイッチは美味しかった！\nお腹も心も満たされた。"
+  },
+  {
+    "key": "MID_SPR16_Picnic_5",
+    "value": "バスケットの容量を超えるおもてなし！\n楽しいパーティーの幕開けだ！！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202401",
+    "value": "夢を預けて"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202401",
+    "value": "いつか交わる道"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202401R",
+    "value": "復刻・深淵に蠢く絶望"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202401_2",
+    "value": "いつか理想の国を"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202402",
+    "value": "「北方の記」"
+  },
+  {
+    "key": "MID_SUM18_Thunder_Title",
+    "value": "雷"
+  },
+  {
+    "key": "MID_SUM18_Thunder_Common",
+    "value": "突然の大雨で、岩陰に雨宿りする二人。\n内緒だけど、雷がちょっと怖い…"
+  },
+  {
+    "key": "MID_SUM18_Thunder_3",
+    "value": "落雷で樹木が哀れな姿に。\nあまりの威力に二人は身を縮めた！"
+  },
+  {
+    "key": "MID_SUM18_Thunder_4",
+    "value": "運よく敵を撃退！！\n日頃の行いが良かったからだ！と思った。"
+  },
+  {
+    "key": "MID_SUM18_Thunder_5",
+    "value": "ウサギも相棒も無事！それも嬉しかったが\n身を挺してウサギを守る相棒を誇りに思った。"
+  },
+  {
+    "key": "MID_SCF_７周年ケーキ",
+    "value": "７周年ケーキ"
+  },
+  {
+    "key": "MID_SCF_７周年ケーキ_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n７周年のお祝いに作られた、巨大なケーキ"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202401",
+    "value": "記念の飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202401",
+    "value": "「飛空城」で使用する\n期間限定の設備を生成する\n期間を過ぎると、すべて消滅する。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_LOAD_WARNING_ENGAGED_RESET",
+    "value": "他のキャラクターのエンゲージは\n解除されます。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_LOAD_WARNING_ENGAGED_DUPLICATION",
+    "value": "エンゲージが重複しているため、\nエンゲージできないキャラクターがいます。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_7",
+    "value": "紋章士"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE",
+    "value": "エンゲージ"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP1",
+    "value": "紋章士英雄を選んでください。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP2",
+    "value": "エンゲージ相手を選んでください。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BEFORE",
+    "value": "変更前"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_AFTER",
+    "value": "変更後"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_CONFIRM",
+    "value": "$aエンゲージすると、相手の英雄は\n紋章士英雄に応じて、奥義が強化され、\n紋章士英雄の限界突破数に応じて、\n能力値が強化されます。\n$a0を$a1に\nエンゲージしますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_WARNING",
+    "value": "エンゲージできる相手は\n紋章士英雄毎に１人だけです。\nエンゲージ相手は\nいつでも変更可能です。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BUTTON_DECIDE",
+    "value": "エンゲージする"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_RESET",
+    "value": "$a$a0と$a1の\nエンゲージを解除しますか？\n"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BUTTON_RESET",
+    "value": "エンゲージを解除する"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_SUCCESS",
+    "value": "エンゲージの変更が完了しました。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_EMPTY",
+    "value": "紋章士英雄がいません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_00",
+    "value": "紋章士とエンゲージしよう"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_01",
+    "value": "◆エンゲージ◆\n紋章士英雄は、\n他の英雄とエンゲージできます。\n\n紋章士英雄は\nエンゲージした相手の英雄に、\n特別な力を与えることができます。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_02",
+    "value": "◆エンゲージの効果１　奥義強化◆\n相手の英雄は、奥義が強化されます。\n\n強化の内容は、\n紋章士英雄ごとに異なります。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_03",
+    "value": "◆エンゲージの効果２　能力アップ◆\n相手の英雄は、\n紋章士英雄の限界突破数に応じて、\n能力値が強化されます。\n（＋１ごとに、神竜の花＋１相当）\n\n上昇した能力値は、闘技場等で\n登場する敵スコアへ影響を与えません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_04",
+    "value": "◆その他◆\n紋章士英雄は、自分自身と\nエンゲージできません。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202401",
+    "value": "わが子への想い"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202402",
+    "value": "想いを花にかえて"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_CEIL_TEXT_V8_2",
+    "value": "超英雄・W超英雄・\n紋章士/伝承/神階英雄・英雄祭召喚で、\n４０回召喚すると「選んでもらえる召喚」ができる。"
+  },
+  {
+    "key": "MID_SUMMON_CEILING_PICKUP_UNIT_LIST_ONLY_FEHPASS",
+    "value": "フェーパスに加入すれば、\n以下のキャラから「選んでもらえる」"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_DIABOLOS_SKILL_NO_DISPARITY_LIMIT",
+    "value": "継承した魔器は、再継承できません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_SKILL_NO_DISPARITY_LIMIT",
+    "value": "継承した響心スキルは、再継承できません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_00_v0802",
+    "value": "◆スキル継承◆\n他の仲間のスキルを一度に５つまで\n継承することができます。\n継承元の仲間は失われます。\n\n継承されたスキルは\nスキル習得すると使用可能になります。\n（習得に必要なＳＰは１．５倍です）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_03__v0802",
+    "value": "◆注意◆\n前提条件を持つスキルを継承させる時、\n前提条件となるスキルを予め習得・継承\nさせる必要があります。\n例えば「死線４」を継承させたい場合は、\n「死線１」「死線２」「死線３」を\n既に習得・継承しているか、\n一緒に継承させる必要があります。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_07_v0802",
+    "value": "◆魔器スキルの装備制限◆\n・魔器英雄、響心英雄以外、\n　魔器と専用スキルを\n　同時に装備できません。\n　（ただし、「歌う」「踊る」「奏でる」\n　　のみ対象外）\n　（「ユラリユルレリ」等は対象内）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_08_v0802",
+    "value": "◆響心スキルの装備制限◆\n・魔器英雄、響心英雄以外、\n　響心スキルと専用スキルを\n　同時に装備できません。\n　（ただし、武器スキルは対象外\n　　「歌う」「踊る」「奏でる」も\n　　対象外）\n　（「ユラリユルレリ」等は対象内）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_5_HELP2",
+    "value": "継承するスキルを５つ選択してください。"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202402_01",
+    "value": "「東方の記」"
+  },
+  {
+    "key": "MID_AUT15_Wall_Title",
+    "value": "続続・迷宮の罠"
+  },
+  {
+    "key": "MID_AUT15_Wall_Common",
+    "value": "暗い迷宮を探索する二人。\n壁に怪しいレバーを発見…！"
+  },
+  {
+    "key": "MID_AUT15_Wall_3",
+    "value": "この後、少しずつ壁を押して８時間後に\n無事脱出できた。相棒がいて助かった…"
+  },
+  {
+    "key": "MID_AUT15_Wall_4",
+    "value": "相棒のとっさの判断で、見事に罠を回避！\n二人は無事迷宮を攻略した。"
+  },
+  {
+    "key": "MID_AUT15_Wall_5",
+    "value": "この罠…楽しい！！\n二人は心ゆくまで罠で遊んだ。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202402",
+    "value": "雪解けの叡智"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_7",
+    "value": "雪遊びの思い出"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_7",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202403",
+    "value": "国民投票決勝トーナメント"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_SKILL_KEYWORD",
+    "value": "スキルキーワード表示"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06",
+    "value": "◆偶像強化チャンスのボーナス◆\n・第１３階層以上では、\n　SPが一定以上高いスキルが\n　２つ選出されます。\n\n・第２５階層では、\n　SPが特に高いスキルが\n　２つ選出されます。"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202403",
+    "value": "名作誕生？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_0",
+    "value": "ヒーローズ・紋章の謎・Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_1",
+    "value": "聖戦の系譜・トラキア７７６"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_2",
+    "value": "封印の剣・烈火の剣・聖魔の光石"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_3",
+    "value": "ヒーローズ・蒼炎の軌跡・暁の女神"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_4",
+    "value": "覚醒・ｉｆ"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_5",
+    "value": "風花雪月・エンゲージ"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202403",
+    "value": "「南方の記」"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_Title",
+    "value": "チリペッパー"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_Common",
+    "value": "ただひたすら寒い…\n探したらあった、これだ！これを食べて…"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_3",
+    "value": "トウガラシの辛さは和らいだが\n前よりも寒くなった！"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_4",
+    "value": "なんとかトウガラシの辛さを耐えた！\n二人の体はポカポカに温まった。"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_5",
+    "value": "二人のほとばしる熱が雪を溶かし\n一足先に春が来た！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202403",
+    "value": "希望の灯を繋ぐ者"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202403R",
+    "value": "復刻・矜持は鉱石の如く"
+  },
+  {
+    "key": "MID_VOTE_TERM_202403_01",
+    "value": "二兎を追うものは一兎も得ず"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202404",
+    "value": "若き聖王"
+  },
+  {
+    "key": "MID_SKILL_SET_EDIT_HELP_DIALOG_00_v0804",
+    "value": "◆スキルセット編集・装備◆\n装備するスキル・聖印を\nキャラクターごとに１０種、\n登録できます。\n\nスキルセットを登録しておくと、\n登録したスキル・聖印を\nまとめて装備できるようになります。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_DIALOG_WARNING_DIABOLOS",
+    "value": "「特殊継承」が１回分失われます。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_DIALOG_RECONFIRM_WARNING_DIABOLOS",
+    "value": "「特殊継承」が１回分失われます。\n\n本当に限界突破しますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_DIALOG_RECONFIRM_WARNING_DIABOLOS",
+    "value": "継承した魔器と専用スキル（一部除く）は\n同時に装備することができません。\n\n本当にスキル継承しますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_DIALOG_RECONFIRM_WARNING_RESONATE",
+    "value": "継承した響心スキルと\n武器を除く専用スキル（一部除く）は\n同時に装備することができません。\n\n本当にスキル継承しますか？"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202404",
+    "value": "「西方の記」"
+  },
+  {
+    "key": "MID_SPR17_Fountain_Title",
+    "value": "待ち合わせ"
+  },
+  {
+    "key": "MID_SPR17_Fountain_Common",
+    "value": "噴水の前で待ち合わせ！\n相棒はまだ来ていない様子…"
+  },
+  {
+    "key": "MID_SPR17_Fountain_3",
+    "value": "息ぴったりのすれ違い！\nこの後も、二人はなかなか出会えなかった…"
+  },
+  {
+    "key": "MID_SPR17_Fountain_4",
+    "value": "噴水が止まって、お互いを発見！\n目が合った瞬間、ちょっと照れくさかった…"
+  },
+  {
+    "key": "MID_SPR17_Fountain_5",
+    "value": "二人はしばらく、噴水ショーに見惚れた…\n相棒の遅刻のおかげで、良い物が見れた！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202404",
+    "value": "決意を力に変えて"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_DIABOLOS_FOR_IDOL",
+    "value": "偶像はスキル継承の消滅側に設定できないため\n魔器英雄の「特殊継承」は失われます。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_RESONATE_FOR_IDOL",
+    "value": "偶像はスキル継承の消滅側に設定できないため\n響心英雄の「特殊継承」は失われます。"
+  },
+  {
+    "key": "MID_HERO_TRIAL_HELP_DIALOG_06",
+    "value": "◆限界突破の試練◆\nバージョン8.4以降の\n限界突破した\n伝承、神階、紋章士英雄がいる時のみ\n挑戦できる、特別な試練です。\n\n通常の試練よりも難易度が高く、\n「神竜の花」を６００入手できます。"
+  },
+  {
+    "key": "MID_STAGE_SELECT_HERO_TRIAL_LIMIT_BREAK",
+    "value": "限界突破の試練"
+  },
+  {
+    "key": "MID_VOTE_TERM_202405",
+    "value": "魔道を極めしもの"
+  },
+  {
+    "key": "MID_CONFIG_TAP_DELAY_PROTECTION",
+    "value": "タップ時の遅延防止"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202405",
+    "value": "終末に繋がる門"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202405",
+    "value": "「北方の記」"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_Title",
+    "value": "花火"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_Common",
+    "value": "もうすぐ祭りを締めくくる\n花火が打ちあがる！"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_3",
+    "value": "まさかの不発…\n楽しみにしていただけに、少し残念だ…"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_4",
+    "value": "ハート型の花火に少し照れた！\n頬が赤く見えたのはきっと花火の光のせい…"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_5",
+    "value": "壮大なフクロウ型の花火が、夜空に咲いた！\n見事な光景に街は大いに盛り上がった！！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202405R",
+    "value": "復刻・巡る運命の輪"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202405",
+    "value": "今日だけは素直に"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_8",
+    "value": "アスク王国の野営地"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_8",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202406",
+    "value": "闇を目の当たりにするもの"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_COOP_TRIAL",
+    "value": "連戦！共闘バトル\nホーム通知"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TITLE",
+    "value": "連戦！共闘バトル"
+  },
+  {
+    "key": "MID_COOP_TRIAL_CLOSED",
+    "value": "現在開催していません。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REWARD_CONFIRM",
+    "value": "報酬確認"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_DISPATCH",
+    "value": "派遣部隊設定"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_DAYS",
+    "value": "$a終了まであと$a0日"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_HOURS",
+    "value": "$a終了まであと$a0時間"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_MINUTES",
+    "value": "$a終了まであと$a0分"
+  },
+  {
+    "key": "MID_COOP_TRIAL_FIRST_REWARD_INFO",
+    "value": "初回プレイ時に報酬を獲得できます。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_START_BATTLE",
+    "value": "戦闘開始"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TOP_INFO",
+    "value": "$aあなたと、他のプレイヤーの部隊から英雄を選び、\n$a0連戦を戦い抜こう！"
+  },
+  {
+    "key": "MID_COOP_TRIAL_AUTHORITY_BONUS_TITLE",
+    "value": "ボーナス"
+  },
+  {
+    "key": "MID_COOP_TRIAL_AUTHORITY_BONUS",
+    "value": "編成している自分のキャラと共闘相手キャラが共通の出典を持つ場合、\n出撃時にＨＰ＋１０、攻撃、速さ、守備、魔防＋４"
+  },
+  {
+    "key": "MID_COOP_TRIAL_FIRST_REWARD",
+    "value": "初回プレイ報酬"
+  },
+  {
+    "key": "MID_COOP_TRIAL_MAP_REWARD",
+    "value": "$a$a0　クリア報酬"
+  },
+  {
+    "key": "MID_COOP_TRIAL_DIALOG_END_OF_TERM",
+    "value": "終了時間を過ぎたため、\n結果が反映されませんでした。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_CAPTION",
+    "value": "共闘相手を選択してください。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_WIN_COUNT",
+    "value": "$aクリア数 $a0/$a1"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_DECIDE",
+    "value": "部隊を選択"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_CONFIRM_TEXT",
+    "value": "このプレイヤーと共闘しますか？"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_CONFIRM_OK",
+    "value": "先に進む"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER",
+    "value": "降参"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SUSPEND",
+    "value": "一時中断"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM",
+    "value": "連戦！共闘バトルへの挑戦を\n諦めて降参しますか？"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM_YES",
+    "value": "降参する"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM_NO",
+    "value": "考え直す"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_DISPATCH_INFO",
+    "value": "助っ人として派遣する部隊を設定してください。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ASSIGN_MY_UNITS",
+    "value": "自分の英雄を編入"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_EMPTY",
+    "value": "・部隊の人数が不足しています。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_GUEST_COUNT",
+    "value": "・共闘相手の英雄を\n　部隊に２人以上入れてください。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_PERSON_COUNT",
+    "value": "・部隊に、同じ英雄を\n　複数入れることはできません。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_AGAINER_COUNT",
+    "value": "・歌う、踊るが可能な英雄は、部隊に\n　１人までしか入れることはできません。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_GUARDIAN_COUNT",
+    "value": "・護り手が可能な英雄は、部隊に\n　１人までしか入れることはできません。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_INFO",
+    "value": "自分の英雄を２人まで入れることができます。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_RESULT_TITLE",
+    "value": "今回の結果"
+  },
+  {
+    "key": "MID_COOP_TRIAL_FAILED_TERM_END",
+    "value": "次へ進むことができません。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_00",
+    "value": "協力して難関を突破しよう！"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_01",
+    "value": "◆連戦！共闘バトル◆\nあなたと、他のプレイヤーの\n部隊から英雄を選び、\n協力して強敵に挑みます。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_02",
+    "value": "◆共闘する相手の選択◆\n他プレイヤー３人の中から、\n１人を選び、その部隊と共闘します。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_03",
+    "value": "◆難易度の選択◆\n・難易度を選択します。\n\n・上位の難易度をクリアすれば、\n　それより下位の難易度の報酬も\n　すべて手に入ります。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_04",
+    "value": "◆部隊の編成◆\n・自分と、共闘相手の英雄の中から\n　部隊を編成します。\n\n・共闘相手の英雄を\n　二人以上編成する必要があります。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_05",
+    "value": "◆編成◆\n・歌う、踊るのスキルを持つ英雄は、\n　１体までです。\n・護り手のスキルを持つ英雄は、\n　１体までです。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_06",
+    "value": "◆縛鎖ルール◆\n・部隊に、同じ英雄を\n　複数入れることはできません。\n\n・一度使った英雄は、連戦中、\n　次以降のマップでは戦えません。\n（同じ英雄が複数いる場合は、\n　その全員が戦えなくなります）"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_07",
+    "value": "◆出典一致ボーナス◆\n・編成している自分の英雄と\n　共闘相手の英雄が\n　共通の出典を持つ場合、出撃時に\n　最大ＨＰ＋１０、\n　攻撃、速さ、守備、魔防＋４、\n　のボーナスを得られます。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_08",
+    "value": "◆その他◆\n・伝承英雄、神階英雄のシーズンによる\n　効果は無効になります。\n・比翼双界スキルは使用できません。\n・経験値やＳＰは獲得できません。\n・光の加護は使用できません。"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8_2",
+    "value": "第８部後半オープニング"
+  },
+  {
+    "key": "MID_HOME_COOP_TRIAL_NOTIFICATION",
+    "value": "初回プレイ報酬を獲得できます。\n連戦！共闘バトルに移動しますか？"
+  },
+  {
+    "key": "MID_HOME_COOP_TRIAL_NAVIGATION_JUMP",
+    "value": "連戦！共闘バトルへ"
+  },
+  {
+    "key": "MID_IDOL_TICKET_HELP_DIALOG_05_v0806",
+    "value": "◆偶像の制約◆\n・偶像は、スキル継承、限界突破の\n　消滅側に設定できません。\n（魔器、響心英雄などの\n　特殊継承にも使用できません）\n・偶像は、秘伝書にできません。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202406",
+    "value": "暁が照らす未来"
+  },
+  {
+    "key": "MID_SCF_K0018",
+    "value": "光の国の城"
+  },
+  {
+    "key": "MID_SCF_K0018_Ex",
+    "value": "特徴：防御地形＋林"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202406",
+    "value": "「東方の記」"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_Title",
+    "value": "倒木"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_Common",
+    "value": "大きな倒木が道をふさいでる…\n何とかしなくては！！"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_3",
+    "value": "無事、倒木は無くなった！\nでもクタクタで、二人の足取りも重い…"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_4",
+    "value": "倒木の余りで作った、小鳥のプレゼント！\n相棒の隠れた才能に心がときめいた！"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_5",
+    "value": "何と！倒木が巨大なフェーの彫刻に！！\n出来栄えの良さに、二人と…一羽もご満悦！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202406",
+    "value": "真夏の贈り物"
+  },
+  {
+    "key": "MID_VOTE_TERM_202406_01",
+    "value": "剣術の達人たち"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202407",
+    "value": "レイたち　１"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202407",
+    "value": "過去の王、未来の女王　１"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_1",
+    "value": "第５部前半ムービー"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_2",
+    "value": "第５部後半ムービー"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_3",
+    "value": "第５部エピローグ"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_EDIT_HELP5",
+    "value": "セットする紋章士英雄を選択してください。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_EDIT_SELECT_ENGAGE",
+    "value": "紋章士英雄を選択"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202407",
+    "value": "想いよ強くあれ"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202407",
+    "value": "「南方の記」"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_Title",
+    "value": "岩の下には？"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_Common",
+    "value": "岩の下から何やら声が…\n早くどけなくては！！"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_3",
+    "value": "岩下から敵！！急いで相棒を追いかけた！\n…決して逃げ出した…のではないぞ！！！"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_4",
+    "value": "閉じ込められていた旅人を無事に救出！\nこの後、無事に村まで送り届けた。"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_5",
+    "value": "閉じ込められていたのは動物たち！\nじゃれついてきて、もう一歩も動けない…"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202407R",
+    "value": "復刻・夢の果ての光"
+  },
+  {
+    "key": "MID_SCF_ビーチとフェー",
+    "value": "ビーチとフェー"
+  },
+  {
+    "key": "MID_SCF_ビーチとフェー_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n夏のビーチで、気持ち良くバカンスを楽しむフェーの像\n足を出しリラックスする姿が、人々を笑顔にするらしい"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202408",
+    "value": "記念の飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202408",
+    "value": "「飛空城」で使用する\n期間限定の設備を生成する\n期間を過ぎると、すべて消滅する。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202408",
+    "value": "アツいからこそリフレッシュ！"
+  },
+  {
+    "key": "MID_JOURNEY_HELP_DIALOG_03_03_v0808",
+    "value": "◆選べるメモリアルイベント◆\n旅の想い出の開放には、\n「日記の欠片」を１０消費します。\n\n開催期間中に最大６回まで\n旅の想い出を開放可能です。"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202408",
+    "value": "過去の王、未来の女王　２"
+  },
+  {
+    "key": "MID_CAPABILITY_LARGE_VESSEL",
+    "value": "大器"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202408",
+    "value": "「西方の記」"
+  },
+  {
+    "key": "MID_SPR18_Alone_Title",
+    "value": "一人の時間"
+  },
+  {
+    "key": "MID_SPR18_Alone_Common",
+    "value": "真夜中、相棒がこっそり一人で外へ。\nこんな時間に、一体何を…"
+  },
+  {
+    "key": "MID_SPR18_Alone_3",
+    "value": "あ！ずるい！！　一人でクッキーを！！\n数日の間、二人の旅路が気まずくなった…"
+  },
+  {
+    "key": "MID_SPR18_Alone_4",
+    "value": "一人、鍛錬する相棒に心を打たれた！\n思わず飛び出し、一緒にいい汗を流した！"
+  },
+  {
+    "key": "MID_SPR18_Alone_5",
+    "value": "気持ちのいい朝！朝日が煌めいて見える！！\nひたすら鍛錬した、嬉しいご褒美だ！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202408",
+    "value": "希望担いし者たち"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_9",
+    "value": "白夜のお祭り"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_9",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202408_01",
+    "value": "集いし大いなる英雄"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202409",
+    "value": "過去の王、未来の女王　３"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_04_v0809a",
+    "value": "◆その他◆\n紋章士英雄は、自分自身と\nエンゲージできません。\n\n同じ紋章士英雄が２体以上いても、\nエンゲージできる相手の英雄は\n１体だけです。"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_TAMER_ACCESSORY",
+    "value": "お供アクセサリー表示"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05_v0809b",
+    "value": "◆偶像が引き継がないもの◆\n下記は消滅します。\n\n・限界突破\n・開花得意、神装、お供の心\n・祝福、聖印、アクセサリー"
+  },
+  {
+    "key": "MID_ITEM_TAMER_SOUL",
+    "value": "お供の心"
+  },
+  {
+    "key": "MID_ITEM_HELP_TAMER_SOUL",
+    "value": "「お供の心付与」で使用する\n英雄がお供アクセサリーを装備可能になり、\nＨＰ、攻撃、速さ、守備、魔防＋１される"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202409",
+    "value": "「北方の記」"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_Title",
+    "value": "滝行"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_Common",
+    "value": "今日は相棒が滝行に誘ってくれた！\n心が研ぎ澄まされていくようだ…"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_3",
+    "value": "何かが勢いよく頭に当たった！痛い！！\nまだまだ修行が足りないようだ…"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_4",
+    "value": "急に身を引き寄せられて驚いた！\n危険を察して守ってくれた相棒に感謝！"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_5",
+    "value": "滝行のおかげか？\nダンスを踊るように危険を回避できた！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202409",
+    "value": "自由気ままな熱砂"
+  },
+  {
+    "key": "MID_SKYCASTLE_EDIT_ADDFACILITY_HELP_DIALOG_03",
+    "value": "◆エナジー上限ボーナス◆\nエナジーの水瓶がLV.4の時、\n貯蔵できるエナジーの上限が\n４００に拡張されます。\n（シーズン開始時の\n　エナジーは２５０です）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_8",
+    "value": "お供"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SELL_USED_TAMER_SOUL_WARNING",
+    "value": "お供の心を使用したキャラクターを\n送還しようとしています。\n\n本当に送還しますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_USED_TAMER_SOUL_WARNING",
+    "value": "お供の心を使用したキャラクターを\n消費しようとしています。\n\n本当にスキル継承しますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_USED_TAMER_SOUL_WARNING",
+    "value": "お供の心を使用したキャラクターを\n消費しようとしています。\n\n本当に限界突破しますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_GENERATE_USED_TAMER_SOUL_WARNING",
+    "value": "お供の心を使用したキャラクターを\n秘伝書にしようとしています。\n\n本当に秘伝書を作成しますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL",
+    "value": "お供の心付与"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_CONFIRM",
+    "value": "お供の心を付与しますか？\n\n付与された英雄は、\n「お供アクセサリー」を\n装備できるようになります。\nまた、ＨＰ、攻撃、速さ、守備、魔防が\n＋１されます。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_CONFIRM_DECIDE",
+    "value": "お供の心を付与する"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_INFO",
+    "value": "お供の心を付与するキャラクターを選択してください。"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_TAMER",
+    "value": "お供英雄\n\nＨＰ、攻撃、速さ、守備、魔防＋１\n\n「お供の心」を使うと、\nお供英雄以外の英雄も\nＨＰ、攻撃、速さ、守備、魔防＋１でき、\nお供アクセサリーを装備することができる"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_00",
+    "value": "◆お供の心付与◆\nお供の心を付与すると、\nお供アクセサリーを装備できます。\nまた、\nＨＰ、攻撃、速さ、守備、魔防が\n＋１されます。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_01",
+    "value": "◆闘技場で登場する敵スコアへの影響◆\n「お供の心付与」で上昇した能力値は、\n闘技場等で登場する敵スコアへ\n影響を与えません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_02",
+    "value": "◆その他◆\n・お供の心は、お供英雄以外の\n　英雄に付与できます。\n\n・お供アクセサリーに個数制限はなく、\n　お供の心を付与された複数の英雄が\n　同じ種類のお供アクセサリーを\n　つけることもできます。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202409R",
+    "value": "復刻・掲げし希望と共に"
+  },
+  {
+    "key": "MID_VOTE_TERM_202409",
+    "value": "氷の如く"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202410",
+    "value": "過去の王、未来の女王　４"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_1",
+    "value": "第５部前半ムービー"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_2",
+    "value": "第５部後半ムービー"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_3",
+    "value": "第５部エピローグ"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_4",
+    "value": "レギンとドローンのスペシャル映像①"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_5",
+    "value": "レギンとドローンのスペシャル映像②"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202410",
+    "value": "「東方の記」"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_Title",
+    "value": "火山弾"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_Common",
+    "value": "移動中、突然の火山弾！！\n迫りくる脅威！鼓動が速まる二人！！"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_3",
+    "value": "どうすることもできず、吹き飛ばされた！\n二人は自然の力に完敗した！"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_4",
+    "value": "直前でとっさの回避！\n二人は、安堵で笑みがこぼれた！"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_5",
+    "value": "とっさに弾き返したら、元の火口に！\n予想外の出来事で、おおはしゃぎした！！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202410",
+    "value": "可能性の息吹"
+  },
+  {
+    "key": "MID_VOTE_TERM_202410",
+    "value": "才能が開花する瞬間"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202411R",
+    "value": "復刻・雪解けの叡智"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202411",
+    "value": "過去の王、未来の女王　５"
+  },
+  {
+    "key": "MID_UNIT_EDIT_CHANGING",
+    "value": "変更中"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8_3",
+    "value": "第８部エンディング"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202411",
+    "value": "「南方の記」"
+  },
+  {
+    "key": "MID_WIN18_Library_Title",
+    "value": "図書館"
+  },
+  {
+    "key": "MID_WIN18_Library_Common",
+    "value": "相棒が本を持ってきた！\n果たして、どんな物語だろう・・・"
+  },
+  {
+    "key": "MID_WIN18_Library_3",
+    "value": "二人は物語に夢中になってしまい、\n本を奪い合う始末。最後は自業自得で・・・"
+  },
+  {
+    "key": "MID_WIN18_Library_4",
+    "value": "なんと、ロマンチックな恋愛小説！\n二人の胸は♡きゅん♡きゅん♡した！！"
+  },
+  {
+    "key": "MID_WIN18_Library_5",
+    "value": "一冊読み終えたら・・・続きが気になる！！\n続きが読みたくて、時間を忘れてしまい・・"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202411",
+    "value": "未来照らす光明"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_10",
+    "value": "一足早い冬祭り"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_10",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202411",
+    "value": "集え！忍びのもの！"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0900",
+    "value": "◆仲間にできる英雄◆\nバージョンが「１」～「６」の英雄のみ、\n仲間にできます。\n\n自分が派遣した英雄、\nアルフォンス、シャロン、アンナは\n仲間にできません。"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9",
+    "value": "第９部オープニング"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A",
+    "value": "第９部がスタートした記念として\n特別なホーム画面のテーマ\n「天の国の城」を\nプレゼントします！\n\nプレゼントされたテーマの見た目を\n確認してください。"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A_DIALOG",
+    "value": "確認されたテーマ\n「天の国の城」に\n変更しますか？"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A_REVERT_AFTER",
+    "value": "後から変更したい場合は\n「エリートの城」＞「模様替え」から\n「天の国の城」を選択して下さい。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202412",
+    "value": "オスティアの雄風"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65544",
+    "value": "天の国の城"
+  },
+  {
+    "key": "MID_SCF_防増援魔法陣",
+    "value": "防衛・転移の魔法陣"
+  },
+  {
+    "key": "MID_SCF_防増援魔法陣_HELP",
+    "value": "$a$a0ターン目、増援が登場する\nこの設備は、防衛部隊に\n「増援枠」の神階効果を持つ神階英雄が必要\n※詳細は、「飛空城　防衛部隊編成」のヘルプに記載"
+  },
+  {
+    "key": "MID_SCF_攻増援魔法陣",
+    "value": "攻撃・転移の魔法陣"
+  },
+  {
+    "key": "MID_SCF_攻増援魔法陣_HELP",
+    "value": "$a$a0ターン目、増援が登場する\nこのターン、増援は行動後に再行動可能（１回のみ）\nこの設備は、攻撃部隊に\n「増援枠」の神階効果を持つ神階英雄が必要\n※詳細は、「飛空城　攻撃部隊編成」のヘルプに記載"
+  },
+  {
+    "key": "MID_SCF_増援魔法陣",
+    "value": "転移の魔法陣"
+  },
+  {
+    "key": "MID_SCF_増援魔法陣_HOLIDAYHELP",
+    "value": "増援の英雄を召喚する魔法陣"
+  },
+  {
+    "key": "MID_SCF_天の国の玉座",
+    "value": "天の国の玉座"
+  },
+  {
+    "key": "MID_SCF_天の国の玉座_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n天の国アースガルズの王が座する高貴な椅子\n下部に尖った脚や黒いものがあるが、何なのだろうか"
+  },
+  {
+    "key": "MID_SCF_天の国の旗",
+    "value": "天の国の旗"
+  },
+  {
+    "key": "MID_SCF_天の国の旗_HELP",
+    "value": "飛空城キャンペーンのオブジェ\nルーンたちの国である天の国アースガルズの旗"
+  },
+  {
+    "key": "MID_SCF_不思議な石板",
+    "value": "不思議な石板"
+  },
+  {
+    "key": "MID_SCF_不思議な石板_HELP",
+    "value": "飛空城キャンペーンのオブジェ\nルーンが持つものと同じデザインの石板\n石板からは、何か不思議な力が感じられる"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_09_v0900a",
+    "value": "◆神階効果２　攻撃部隊特別枠◆\n該当シーズンで、この効果の神階英雄を\n攻撃部隊（特別枠、増援枠含む）に\n編成すると、特別枠が使用できます。\n\n（詳細は、次ページ以降）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_16",
+    "value": "◆神階効果３　攻撃部隊増援枠◆\n該当シーズンで、この効果の神階英雄を\n攻撃部隊（特別枠、増援枠含む）に\n編成すると、増援枠が使用できます。\n\n有効になる英雄や、\nレートに影響しない点は、\n「特別枠」と同様です。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_17",
+    "value": "さらに、\nその神階英雄の限界突破の最大数分、\n増援は、能力値が強化されます。\n（＋１ごとに、神竜の花＋２相当）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_18",
+    "value": "増援枠の使用には、\n「攻撃・転移の魔法陣」が必要です。\n\n「攻撃・転移の魔法陣」は\n破壊されません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_08_v0900a",
+    "value": "◆神階効果２　防衛部隊特別枠◆\n該当シーズンで、この効果の神階英雄を\n防衛部隊（特別枠、増援枠含む）に\n編成すると、特別枠が使用できます。\n\n（詳細は、次ページ以降）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_16",
+    "value": "◆神階効果３　防衛部隊増援枠◆\n該当シーズンで、この効果の神階英雄を\n防衛部隊（特別枠、増援枠含む）に\n編成すると、増援枠が使用できます。\n\n有効になる英雄や、\nレートに影響しない点は、\n「特別枠」と同様です。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_17",
+    "value": "さらに、\nその神階英雄の限界突破の最大数分、\n増援は、能力値が強化されます。\n（＋１ごとに、神竜の花＋２相当）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_18",
+    "value": "増援枠の使用には、\n「防衛・転移の魔法陣」が必要です。\n\n「防衛・転移の魔法陣」は\n破壊されません。"
+  },
+  {
+    "key": "MID_SKYCASTLE_BATTLE_TOP_HELP_DIALOG_22_v0900a",
+    "value": "◆混沌シーズンでは無効のもの◆\n・シーズンの伝承効果、神階効果\n　・味方の能力値上昇効果\n　・祝福付与や限界突破による\n　　獲得レート上昇、下降レート抑制\n　・特別枠、増援枠"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_14_v0900a",
+    "value": "◆混沌シーズンでは無効のもの◆\n・シーズンの伝承効果、神階効果\n　・味方の能力値上昇効果\n　・祝福付与や限界突破による\n　　獲得レート上昇、下降レート抑制\n　・特別枠、増援枠"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_14_v0900a",
+    "value": "◆混沌シーズンでは無効のもの◆\n・シーズンの伝承効果、神階効果\n　・味方の能力値上昇効果\n　・祝福付与や限界突破による\n　　獲得レート上昇、下降レート抑制\n　・特別枠、増援枠"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202412",
+    "value": "冬の飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202412",
+    "value": "「飛空城」で使用する\n期間限定の設備を生成する\n期間を過ぎると、すべて消滅する。"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_BATTLE",
+    "value": "先に進みますか？"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_TESTPLAY",
+    "value": "模擬戦を行いますか？"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_DISPATCH",
+    "value": "先に進みますか？"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND",
+    "value": "「攻撃部隊増援枠」を有効にできる\n神階英雄が編成されていないため、\n増援枠が無効になっています。\n\n（※詳細は、「飛空城　攻撃部隊編成」の\n　　ヘルプに記載）"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_BLESSED",
+    "value": "増援枠に編成されている英雄が\n下記条件をどれも満たさないため、\n増援枠が無効になっています。\n・該当シーズンの伝承英雄\n・該当シーズンの、光、天の神階英雄\n・該当シーズンの、光、天の祝福を\n　付与された英雄"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND",
+    "value": "攻撃部隊の増援枠に編成されている英雄を\n登場させる、攻撃・転移の魔法陣が\n設置されていません。"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED",
+    "value": "攻撃・転移の魔法陣が設置されていますが、\n攻撃部隊の増援枠に\n英雄が編成されていません。"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_UNABLE",
+    "value": "このシーズンでは\n増援枠に編成された英雄は\n常に無効になります。"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_BATTLE",
+    "value": "先に進む"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_TESTPLAY",
+    "value": "戦闘開始"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_DISPATCH",
+    "value": "派遣する"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_TROOP_ONLY_MAGIC_CIRCLE_UNIT_WARNING",
+    "value": "増援枠以外に英雄が編成されていません。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT",
+    "value": "マップの編集を終了しますか？"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND",
+    "value": "「防衛部隊増援枠」を有効にできる\n神階英雄が編成されていないため、\n増援枠が無効になっています。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED",
+    "value": "防衛・転移の魔法陣が設置されていますが、\n防衛部隊の増援枠に\n英雄が編成されていません。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND",
+    "value": "防衛部隊の増援枠に編成されている英雄を\n登場させる、防衛・転移の魔法陣が\n設置されていません。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE",
+    "value": "終了する"
+  },
+  {
+    "key": "MID_SKYCASTLE_TROOP_REINFORCEMENT",
+    "value": "増援"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202412",
+    "value": "「西方の記」"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_Title",
+    "value": "流れてくるもの"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_Common",
+    "value": "暖かな春の陽気と、\n穏やかな川の流れに心が和む！"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_3",
+    "value": "楽しそうに流されているなんて・・・\n・・・意外なモノに、二人はビックリした。"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_4",
+    "value": "川面に広がる花びらが美しい！\n一緒に川上の桜を眺めに行った！"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_5",
+    "value": "お宝を引き上げた相棒は得意気だった！\nすごいよ相棒！カッコイイと思った！！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202412",
+    "value": "過去の王、未来の女王　結"
+  },
+  {
+    "key": "MID_VOTE_TERM_202412",
+    "value": "雪上のウォーミングアップ"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202501",
+    "value": "なりたい自分へ"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202501",
+    "value": "フィオーラたち　１"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202501",
+    "value": "光へ歩む者たち"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_17_2_v0901a",
+    "value": "増援は、神階効果の能力上昇を\n受けることができます。\n（増援が神階英雄でも受けられます）\n\n一方で、増援が神階英雄の場合、\n増援自身の神階効果の能力上昇を\n自分や仲間に与えることはできません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_17_2_v0901a",
+    "value": "増援は、神階効果の能力上昇を\n受けることができます。\n（増援が神階英雄でも受けられます）\n\n一方で、増援が神階英雄の場合、\n増援自身の神階効果の能力上昇を\n自分や仲間に与えることはできません。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_ONLY_MAGIC_CIRCLE_SLOT",
+    "value": "$aセット$a0の防衛部隊の増援枠以外に\n英雄が編成されていません。\n代理として、レベル４０の\nアルフォンス、シャロン、アンナが\n防衛し、増援枠に編成されている英雄は\n登場しません。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND_MAP_INDEX",
+    "value": "$aセット$a0で「防衛部隊増援枠」を\n有効にできる神階英雄が\n編成されていないため、\n増援枠が無効になっています。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED_MAP_INDEX",
+    "value": "$aセット$a0で防衛・転移の魔法陣が\n設置されていますが、防衛部隊の増援枠に\n英雄が編成されていません。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND_MAP_INDEX",
+    "value": "$aセット$a0の防衛部隊の\n増援枠に編成されている英雄を\n登場させる、防衛・転移の魔法陣が\n設置されていません。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_BLESSED",
+    "value": "$aセット$a0の防衛部隊の\n増援枠に編成されている英雄が\n下記条件をどれも満たさないため、\n増援枠が無効になっています。\n・該当シーズンの伝承英雄\n・該当シーズンの、闇、理の神階英雄\n・該当シーズンの、闇、理の祝福を\n　付与された英雄"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202501R",
+    "value": "復刻・終末に繋がる門"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202501_2",
+    "value": "いつか土産を持って"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202501",
+    "value": "「北方の記」"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_Title",
+    "value": "花冠"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_Common",
+    "value": "とてもいい事を思いついた！\n相棒にばれないように準備しよう。"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_3",
+    "value": "相棒に見てもらおうと花冠を作ったが\n風に飛ばされ残念な結果に…"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_4",
+    "value": "こっそりと相棒に花冠をプレゼント！\n相棒の喜ぶ顔がどんな花より美しかった！"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_5",
+    "value": "相棒から花冠のお返しに驚いた！！\n二人に鳥達の祝福が飛び交った！"
+  },
+  {
+    "key": "MID_SCF_８周年ケーキ",
+    "value": "８周年ケーキ"
+  },
+  {
+    "key": "MID_SCF_８周年ケーキ_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n８周年のお祝いに作られた、巨大なケーキ"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202502",
+    "value": "記念の飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202502",
+    "value": "「飛空城」で使用する\n期間限定の設備を生成する\n期間を過ぎると、すべて消滅する。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202502",
+    "value": "砂漠で生き抜くもの"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_SCOUTED_PERSON",
+    "value": "同じ英雄を仲間にしています"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_09",
+    "value": "・１回のイベントで、\n　同じ英雄は複数仲間にできません。\n\n・例えば、「神弓の使い手　タクミ」を\n　１体仲間にした後、さらにもう１体\n　仲間にはできません。\n・次回以降のイベントでは、再び\n　１体まで仲間にできます。"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202502",
+    "value": "永遠をあなたに"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202502",
+    "value": "「東方の記」"
+  },
+  {
+    "key": "MID_AUT18_Water_Title",
+    "value": "水を求めて"
+  },
+  {
+    "key": "MID_AUT18_Water_Common",
+    "value": "暑い…火照った体が水を欲している！\nどうにかして、水を掘り当てよう！！"
+  },
+  {
+    "key": "MID_AUT18_Water_3",
+    "value": "なんと、サソリを掘り出してしまった！\n逃げる二人から、更なる汗が流れた…"
+  },
+  {
+    "key": "MID_AUT18_Water_4",
+    "value": "細やかに湧き出す水の音！\n二人は、満面の笑みで喉を潤した。"
+  },
+  {
+    "key": "MID_AUT18_Water_5",
+    "value": "なんと、砂漠にオアシスが現れた！！\n楽しい時間に心も体も潤った！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202502",
+    "value": "鏡写しの世界から"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_11",
+    "value": "昼下がりの温室"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_11",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202503",
+    "value": "国民投票決勝トーナメント"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202503",
+    "value": "「南方の記」"
+  },
+  {
+    "key": "MID_WIN19_Wind_Title",
+    "value": "強風スイッチ"
+  },
+  {
+    "key": "MID_WIN19_Wind_Common",
+    "value": "ダンジョンで、強風で進めない仕掛け！\nきっと、あのスイッチで止むはずだ！！"
+  },
+  {
+    "key": "MID_WIN19_Wind_3",
+    "value": "耐え切れずに吹き飛ばされた…\nあと少し…あと少しだったのに…"
+  },
+  {
+    "key": "MID_WIN19_Wind_4",
+    "value": "相棒がすぐに助けてくれた！！\n嬉しさで気が緩んで、二人とも飛ばされた…"
+  },
+  {
+    "key": "MID_WIN19_Wind_5",
+    "value": "何と、風向きが変わるスイッチだった！\n風に押されて無事ダンジョンを脱出できた。"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202503",
+    "value": "春祭りの友達？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_0",
+    "value": "ヒーローズ・紋章の謎・Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_1",
+    "value": "ヒーローズ・聖戦の系譜・トラキア７７６"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_2",
+    "value": "封印の剣・烈火の剣・聖魔の光石"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_3",
+    "value": "蒼炎の軌跡・暁の女神"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_4",
+    "value": "ｉｆ・風花雪月"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_5",
+    "value": "覚醒・エンゲージ"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202503",
+    "value": "動乱の渦に抗う者"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202503R",
+    "value": "復刻・想いよ強くあれ"
+  },
+  {
+    "key": "MID_VOTE_TERM_202503_01",
+    "value": "その武器を構えろ！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202504",
+    "value": "ちっちゃな英雄たち"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504",
+    "value": "ＦＥ３５周年の記念として\n特別なホーム画面のテーマ\n「モザイクタイルの城」を\nプレゼントします！\n\nプレゼントされたテーマの見た目を\n確認してください。"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504_DIALOG",
+    "value": "確認されたテーマ\n「モザイクタイルの城」に\n変更しますか？"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504_REVERT_AFTER",
+    "value": "後から変更したい場合は\n「エリートの城」＞「模様替え」から\n「モザイクタイルの城」を選択して下さい。"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202504",
+    "value": "「西方の記」"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_Title",
+    "value": "パン"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_Common",
+    "value": "歩きながら食べてたら、相棒から注意された。\nでも、お腹が減ってガマンが…"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_3",
+    "value": "その場で急いで食べたら、喉に詰まった！\n…死ぬかと思った！"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_4",
+    "value": "注意してくれた相棒とパンを分け合った！\n感謝を込めて、大きい方を相棒に！"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_5",
+    "value": "食べ続けてたら、動物が集まってきた！\nお腹も満たされ、心も癒された！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202504",
+    "value": "神竜の血脈"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65545",
+    "value": "モザイクタイルの城"
+  },
+  {
+    "key": "MID_SCF_マルスの像",
+    "value": "マルスの像"
+  },
+  {
+    "key": "MID_SCF_マルスの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「暗黒竜と光の剣」「紋章の謎」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_アルムの像",
+    "value": "アルムの像"
+  },
+  {
+    "key": "MID_SCF_アルムの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「外伝」「Echoes」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_セリカの像",
+    "value": "セリカの像"
+  },
+  {
+    "key": "MID_SCF_セリカの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「外伝」「Echoes」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_シグルドの像",
+    "value": "シグルドの像"
+  },
+  {
+    "key": "MID_SCF_シグルドの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「聖戦の系譜」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_セリスの像",
+    "value": "セリスの像"
+  },
+  {
+    "key": "MID_SCF_セリスの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「聖戦の系譜」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_リーフの像",
+    "value": "リーフの像"
+  },
+  {
+    "key": "MID_SCF_リーフの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「トラキア７７６」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_ロイの像",
+    "value": "ロイの像"
+  },
+  {
+    "key": "MID_SCF_ロイの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「封印の剣」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_リンの像",
+    "value": "リンの像"
+  },
+  {
+    "key": "MID_SCF_リンの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「烈火の剣」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_エリウッドの像",
+    "value": "エリウッドの像"
+  },
+  {
+    "key": "MID_SCF_エリウッドの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「烈火の剣」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_ヘクトルの像",
+    "value": "ヘクトルの像"
+  },
+  {
+    "key": "MID_SCF_ヘクトルの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「烈火の剣」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_エイリークの像",
+    "value": "エイリークの像"
+  },
+  {
+    "key": "MID_SCF_エイリークの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「聖魔の光石」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_エフラムの像",
+    "value": "エフラムの像"
+  },
+  {
+    "key": "MID_SCF_エフラムの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「聖魔の光石」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_アイクの像",
+    "value": "アイクの像"
+  },
+  {
+    "key": "MID_SCF_アイクの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「蒼炎の軌跡」「暁の女神」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_ミカヤの像",
+    "value": "ミカヤの像"
+  },
+  {
+    "key": "MID_SCF_ミカヤの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「暁の女神」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_サザの像",
+    "value": "サザの像"
+  },
+  {
+    "key": "MID_SCF_サザの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「暁の女神」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_クロムの像",
+    "value": "クロムの像"
+  },
+  {
+    "key": "MID_SCF_クロムの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「覚醒」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_ルキナの像",
+    "value": "ルキナの像"
+  },
+  {
+    "key": "MID_SCF_ルキナの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「覚醒」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_ルフレ男の像",
+    "value": "ルフレ(男)の像"
+  },
+  {
+    "key": "MID_SCF_ルフレ男の像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「覚醒」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_ルフレ女の像",
+    "value": "ルフレ(女)の像"
+  },
+  {
+    "key": "MID_SCF_ルフレ女の像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「覚醒」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_カムイ男の像",
+    "value": "カムイ(男)の像"
+  },
+  {
+    "key": "MID_SCF_カムイ男の像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「ｉｆ」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_カムイ女の像",
+    "value": "カムイ(女)の像"
+  },
+  {
+    "key": "MID_SCF_カムイ女の像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「ｉｆ」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_ベレトの像",
+    "value": "ベレトの像"
+  },
+  {
+    "key": "MID_SCF_ベレトの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「風花雪月」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_ベレスの像",
+    "value": "ベレスの像"
+  },
+  {
+    "key": "MID_SCF_ベレスの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「風花雪月」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_エーデルの像",
+    "value": "エーデルガルトの像"
+  },
+  {
+    "key": "MID_SCF_エーデルの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「風花雪月」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_ディミトリの像",
+    "value": "ディミトリの像"
+  },
+  {
+    "key": "MID_SCF_ディミトリの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「風花雪月」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_クロードの像",
+    "value": "クロードの像"
+  },
+  {
+    "key": "MID_SCF_クロードの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「風花雪月」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_リュール男の像",
+    "value": "リュール(男)の像"
+  },
+  {
+    "key": "MID_SCF_リュール男の像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「エンゲージ」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_リュール女の像",
+    "value": "リュール(女)の像"
+  },
+  {
+    "key": "MID_SCF_リュール女の像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「エンゲージ」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_樹の像",
+    "value": "樹の像"
+  },
+  {
+    "key": "MID_SCF_樹の像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「♯ＦＥ Encore」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_アルフォンスの像",
+    "value": "アルフォンスの像"
+  },
+  {
+    "key": "MID_SCF_アルフォンスの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「ヒーローズ」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_シャロンの像",
+    "value": "シャロンの像"
+  },
+  {
+    "key": "MID_SCF_シャロンの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「ヒーローズ」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_SCF_アンナの像",
+    "value": "アンナの像"
+  },
+  {
+    "key": "MID_SCF_アンナの像_HELP",
+    "value": "飛空城キャンペーンのモザイクタイルの像\n「ヒーローズ」が推しなら\n飛空城に配置しよう！"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202504",
+    "value": "記念の飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202504",
+    "value": "「飛空城」で使用する\n期間限定の設備を生成する\n期間を過ぎると、すべて消滅する。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202505",
+    "value": "未来を託された英雄たち"
+  },
+  {
+    "key": "MID_CHAIN_ARENA_HELP_DIALOG_10_v0905",
+    "value": "◆一時撤退◆\n連戦中に３回だけ、敗北時に\n今までの連勝数とスコアを失わずに\n元に戻ることができます。\n\nただし、現在の挑戦を終えて\n最初からやり直す時は、\n一時撤退できる回数もリセットされます。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0905",
+    "value": "◆仲間にできる英雄◆\nバージョンが「１」～「６」の英雄のみ、\n仲間にできます。\n\n自分が派遣した英雄や、\nイベント開始時の最初の４人\n（アルフォンス、シャロン、アンナ、\n　アシュ）は、仲間にできません。"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06_v0905",
+    "value": "◆偶像強化チャンスのボーナス◆\n・第１３階層以上では、\n　SPが一定以上高いスキルが\n　２つ選出されます。\n\n・第２５階層では、\n　SPが特に高いスキルが\n　３つ選出されます。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202505",
+    "value": "折り重なる闇路"
+  },
+  {
+    "key": "MID_RESERVE_BARRACKS_TOP_HELP_DIALOG_03_v0905",
+    "value": "◆その他◆\n予備兵舎に移した仲間の\n聖印、アクセサリー、ダブル、\n召喚師との絆の契り、\nエンゲージは外れます。"
+  },
+  {
+    "key": "MID_HOME_YOU_ARE_HERO_MISSION_NOTIFICATION",
+    "value": "１日１回報酬を獲得できます。\n君が英雄！に移動しますか？"
+  },
+  {
+    "key": "MID_HOME_YOU_ARE_HERO_NAVIGATION_JUMP",
+    "value": "君が英雄！へ"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_YOU_ARE_HERO",
+    "value": "君が英雄！\nホーム通知"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_TITLE",
+    "value": "君が英雄！"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_DAYS",
+    "value": "$a終了まであと$a0日"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_HOURS",
+    "value": "$a終了まであと$a0時間"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_MINUTES",
+    "value": "$a終了まであと$a0分"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_CLOSED",
+    "value": "現在開催していません。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_STAMINA",
+    "value": "英雄スタミナ"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_WARNING_NO_STAMINA",
+    "value": "英雄スタミナが不足しています。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_WARNING_TERM_EXPIRED",
+    "value": "現在開催していません。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_DAILY_BONUS_REWARD",
+    "value": "１日１回　初回プレイ報酬"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_DAILY_BONUS_INFO",
+    "value": "１日１回、初回プレイ時に\n報酬を獲得できます。（最大５回）"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_FIRST_REWARD",
+    "value": "初回クリア報酬"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_STAGE_SELECT",
+    "value": "ステージ選択"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_GAIN_ENHANCE",
+    "value": "有利な状態を獲得"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_SYSTEM_MENU",
+    "value": "やり直す"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_REWARD",
+    "value": "報酬確認"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BONUS_TITLE",
+    "value": "ボーナスキャラ"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BONUS_VERSION",
+    "value": "$aバージョン　$a0"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_CONFIRM",
+    "value": "イベントを開始しますか？"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_WARNING",
+    "value": "イベント中は\n「最初からやり直す」以外では\n部隊の変更はできません。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_DECIDE",
+    "value": "イベントを開始する"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_FAILED",
+    "value": "イベントを開始できません"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_FAILED_WARNING_TROOP_RESTRICTION",
+    "value": "全ての枠に英雄を入れる必要があります。\n\n部隊に、同じ英雄を\n複数入れることはできません。\n\n歌う、踊るが可能な英雄は、全体で\n１人までしか入れることはできません。\n\n護り手が可能な英雄は、全体で\n１人までしか入れることはできません。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_GAIN_BONUS_ENHANCE_DIALOG_CONFIRM",
+    "value": "ボーナスバージョンの英雄が\n有利な状態を獲得しました。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST",
+    "value": "最初からやり直す"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_CONFIRM",
+    "value": "最初からやり直しますか？"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_WARNING",
+    "value": "報酬以外の進捗は失われます。\n消費した英雄スタミナは回復します。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_DECIDE",
+    "value": "やり直す"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_STAGE",
+    "value": "$a第$a0階層"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_HELP",
+    "value": "$a獲得する有利な状態を選択してください。（残り$a0回）"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_NONE",
+    "value": "獲得しない"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_CONFIRM",
+    "value": "この有利な状態を獲得しますか？"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_DECIDE",
+    "value": "獲得する"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_NONE_CONFIRM",
+    "value": "獲得せずに終了しますか？"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_NONE_DECIDE",
+    "value": "終了する"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_00",
+    "value": "好きな英雄が「有利な状態」で活躍！"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_01",
+    "value": "◆君が英雄！◆\nお気に入りの英雄を出撃させましょう。\n\nここでは、英雄たちは\nたくさんの「有利な状態」を獲得、\n重ねがけされて強くなっていきます。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_02",
+    "value": "◆英雄スタミナ◆\n・出撃時、１消費します。\n\n・最終ボス階層のみ、\n　敗北時にスタミナが戻ってきます。\n（既に満タンの時は戻ってきません）"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_03",
+    "value": "◆バトルの特徴◆\nこのイベントでは、\n毎ターン開始時、各英雄が\nボーナスやマップクリアで獲得した\n「有利な状態」がすべて付与されます。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_04",
+    "value": "◆編成◆\n・同じ英雄は複数入れられません。\n・歌う、踊るのスキルを持つ英雄は、\n　１体までです。\n・護り手のスキルを持つ英雄は、\n　１体までです。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_05",
+    "value": "◆ボーナス英雄◆\nボーナスバージョンと一致している\nバージョンの英雄は、\nイベント開始時、\n「有利な状態」を３つ獲得できます。\n\n（何を獲得するかは、\n　ランダムで自動的に決まります）"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_06",
+    "value": "◆状態獲得チャンス◆\nマップクリア後、\n英雄が「有利な状態」を獲得できます。\n選択肢から一つを選びます。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_07",
+    "value": "◆「有利な状態」が多いほど強くなる◆\n各マップに出撃時、\n英雄は、今まで自分が獲得した\n「有利な状態」の数×２だけ\nＨＰ、攻撃、速さ、守備、魔防が\n上昇します。\n（ボーナス英雄：上限２６\n　それ以外の英雄：上限２０）"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_08",
+    "value": "◆その他◆\n・伝承英雄、神階英雄のシーズンによる\n　効果は無効になります。\n・比翼双界スキルは使用できません。\n・経験値やＳＰは獲得できません。\n・英雄値は獲得できます。"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202505",
+    "value": "「北方の記」"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_Title",
+    "value": "雨漏り"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_Common",
+    "value": "雨宿りをするために入った倉庫\n雨漏りがひどい…"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_3",
+    "value": "避けても、避けても、雨漏りが命中！\nもしかして、誰かに狙われている？"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_4",
+    "value": "突然のカエル！心臓が飛び出すかと思った！\nそれでもよく見ると…カワイイなぁ…"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_5",
+    "value": "方々から雨漏り！必死で受ける二人！！\nまるでゲームみたいで、楽しんでしまった！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202505R",
+    "value": "復刻・自由気ままな熱砂"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202505",
+    "value": "寂しがり屋の花嫁"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_12",
+    "value": "海を渡る船"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_12",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202505_01",
+    "value": "闇に落ちた先には"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9_2",
+    "value": "第９部後半オープニング"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202506",
+    "value": "闇色の覚醒"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202506",
+    "value": "「東方の記」"
+  },
+  {
+    "key": "MID_AUT19_Turnip_Title",
+    "value": "カブ"
+  },
+  {
+    "key": "MID_AUT19_Turnip_Common",
+    "value": "びっくりするほど大きなカブが育った！\n何とか引き抜いて収穫したい。"
+  },
+  {
+    "key": "MID_AUT19_Turnip_3",
+    "value": "だめだ！あまりにも大きくて、\nビクともしない、悔しいなぁ…"
+  },
+  {
+    "key": "MID_AUT19_Turnip_4",
+    "value": "頑張ったけど、抜けたのは葉っぱだけ！\nこうなったら何としてでもカブを収穫したい。"
+  },
+  {
+    "key": "MID_AUT19_Turnip_5",
+    "value": "収穫をあきらめかけたその時！\n舞い降りたフクロウがカブを引き抜いた！！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202506",
+    "value": "素敵なお姉さんに"
+  },
+  {
+    "key": "MID_VOTE_TERM_202507",
+    "value": "おねえさんが一番！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202507R",
+    "value": "復刻・希望担いし者たち"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202507",
+    "value": "開神の娘たち　１"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_1",
+    "value": "第６部前半ムービー"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_2",
+    "value": "第６部後半ムービー"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_3",
+    "value": "第６部エピローグ"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202507",
+    "value": "「南方の記」"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_Title",
+    "value": "ホワイトアウト"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_Common",
+    "value": "猛吹雪で視界が真っ白！身動きも取れない…\n相棒は無事なのだろうか…"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_3",
+    "value": "吹雪は止むも、相棒はいったい何処へ？\n大自然の厳しさを肌で味わった…"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_4",
+    "value": "吹雪が止むと目の前に温泉が広がっていた！\n大自然の恵みから、相棒の笑顔が見えた。"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_5",
+    "value": "ペンギンが寒さを凌ぎに集まってきた！\n身を寄せ合いながら相棒と温まった！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202507",
+    "value": "解放の希望を胸に"
+  },
+  {
+    "key": "MID_SCF_向日葵畑とフェー",
+    "value": "向日葵畑とフェー"
+  },
+  {
+    "key": "MID_SCF_向日葵畑とフェー_HELP",
+    "value": "飛空城キャンペーンのオブジェ\n夏真っ盛りの向日葵畑でバカンスを楽しむフェーの像\n美しい花々にフェーもすごく喜んでいるようだ"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202508",
+    "value": "記念の飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202508",
+    "value": "「飛空城」で使用する\n期間限定の設備を生成する\n期間を過ぎると、すべて消滅する。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202508",
+    "value": "日焼けしませんように"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06_v0908",
+    "value": "◆偶像強化チャンスのボーナス◆\n・第１３～２０階層では、\n　SPが一定以上高いスキルが\n　２つ選出されます。\n\n・第２１～２４階層では、\n　SPが特に高いスキルが\n　２つ選出されます。"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_07_v0908",
+    "value": "・第２５階層では、\n　バージョン８以降に登場した\n　ＳＰが特に高いスキルが\n　３つ選出されます。"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202508",
+    "value": "開神の娘たち　２"
+  },
+  {
+    "key": "MID_SKYCASTLEHOLIDAY_EXCHANGE_CATEGORY_TITLE_MISC",
+    "value": "装飾"
+  },
+  {
+    "key": "MID_SKYCASTLEHOLIDAY_EXCHANGE_CATEGORY_HELP_MISC",
+    "value": "観賞用の設備"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202508",
+    "value": "輝く決意と共に"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_13",
+    "value": "砂漠の離宮"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_13",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202508_01",
+    "value": "奮い立て！大いなる英雄よ"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202509",
+    "value": "ロスたち　１"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202509R",
+    "value": "復刻・可能性の息吹"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202509",
+    "value": "開神の娘たち　３"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_CONNECT",
+    "value": "$aつながり英雄\n\n・「支援」「召喚師との絆の契り」の\n　レベルが出撃１回でアップ、さらに\n　レベル「Ｓ」を超えた「Ｓ＋」にできる\n・自分と支援相手が支援効果を得ている時、\n　自分と支援相手は、さらに、\n　戦闘中、$a0、$a1＋$a2\n\n「$a3」を使うと、\nつながり英雄以外の英雄も\n同じ恩恵を受けることができる"
+  },
+  {
+    "key": "MID_ITEM_BOUQUET",
+    "value": "$a$a0の花束"
+  },
+  {
+    "key": "MID_ITEM_HELP_BOUQUET",
+    "value": "$a・「支援」「召喚師との絆の契り」の\n　レベルが出撃１回でアップ、さらに\n　レベル「Ｓ」を超えた「Ｓ＋」にできる\n・自分と支援相手が支援効果を得ている時、\n　自分と支援相手は、さらに、\n　戦闘中、$a0、$a1＋$a2"
+  },
+  {
+    "key": "MID_ITEM_HELP_TAMER_SOUL_FOR_INFO",
+    "value": "・お供アクセサリーを装備可能\n・HP、攻撃、速さ、守備、魔防＋１"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_9",
+    "value": "つながり"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SELL_USED_BOUQUET_WARNING",
+    "value": "花束を使用したキャラクターを\n送還しようとしています。\n\n本当に送還しますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_USED_BOUQUET_WARNING",
+    "value": "花束を使用したキャラクターを\n消費しようとしています。\n\n本当にスキル継承しますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_USED_BOUQUET_WARNING",
+    "value": "花束を使用したキャラクターを\n消費しようとしています。\n\n本当に限界突破しますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_GENERATE_USED_BOUQUET_WARNING",
+    "value": "花束を使用したキャラクターを\n秘伝書にしようとしています。\n\n本当に秘伝書を作成しますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_RECOLLECTION_5",
+    "value": "支援 S+ 回想"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_EMPTY",
+    "value": "花束を所持していません。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET",
+    "value": "花束を贈る"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP1",
+    "value": "花束を選んでください。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP2",
+    "value": "花束を贈る相手を選んでください。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_SELECT_LEFT",
+    "value": "消滅"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_SELECT_RIGHT",
+    "value": "贈る"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_CONFIRM",
+    "value": "$a$a0を\n贈りますか？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_WARNING",
+    "value": "新たに花束を贈ると\n過去の花束効果は消滅します。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_BUTTON_DECIDE",
+    "value": "贈る"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_RANK_5",
+    "value": "S+"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_EFFECT_PAIR_5",
+    "value": "支援相手がいる時、\n戦闘中、攻撃速さ守備魔防＋２"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_EFFECT_PLAYER_5",
+    "value": "ＨＰ＋７、攻撃速さ守備魔防＋２"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_00",
+    "value": "◆花束を贈る◆\n花束を贈ると、\nつながり英雄が持っている効果を\n他の英雄も獲得することができます。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_01",
+    "value": "◆効果１◆\n「支援」「召喚師との絆の契り」の\nレベルが出撃１回でアップ、\nさらにレベルＳを超えた\nレベルＳ＋が可能になります。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_02",
+    "value": "・「召喚師との絆の契り」Ｓ＋\n　レベルＳに加えて、さらにＨＰ＋２\n\n・「支援」Ｓ＋\n　レベルＳの二人が\n　隣接して戦闘時の支援効果\n　（攻撃速さ守備魔防＋２）が、\n　二人が何マス離れていても発生"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_03",
+    "value": "◆効果２◆\n自分と支援相手が支援効果を得ている時、\n自分と支援相手は、さらに、\n戦闘中、能力値が上昇\n（上昇する能力値は、\n　花束によって異なります）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_04",
+    "value": "◆その他◆\n・花束は、つながり英雄以外の\n　英雄に贈ることができます。\n\n・複数の花束で\n　能力値が強化される場合、\n　各能力値毎に最大値を参照します。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05_v0909b",
+    "value": "◆偶像が引き継がないもの◆\n下記は消滅します。\n\n・限界突破\n・開花得意、神装、お供の心、花束\n・祝福、聖印、アクセサリー"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202509",
+    "value": "「西方の記」"
+  },
+  {
+    "key": "MID_SPR21_Feast_Title",
+    "value": "ごちそう"
+  },
+  {
+    "key": "MID_SPR21_Feast_Common",
+    "value": "三日ぶりのまともな食事に心は躍る！！\n残ったドーナツは、はたして誰の物？？"
+  },
+  {
+    "key": "MID_SPR21_Feast_3",
+    "value": "突如現れた、ねずみが奪い去った…\n相棒のジャンプ力にも驚いた…　凄い！"
+  },
+  {
+    "key": "MID_SPR21_Feast_4",
+    "value": "相棒が独り占めしたのかと思った…\nドーナツはとてもおいしかった。"
+  },
+  {
+    "key": "MID_SPR21_Feast_5",
+    "value": "なんと！ドーナツおかわりサービス！！\n見事なドーナツタワーを見上げた！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202509",
+    "value": "あの笑顔のために"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_PROCESS_RANK_S_PLUS",
+    "value": "二人は最も強い絆で結ばれた！\n何マス離れて戦う時でも、能力がアップ。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_PROCESS_RANK_S_PLUS_WITH_USER",
+    "value": "二人は最も強い絆で結ばれた！\n仲間の能力がさらにアップ。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202510",
+    "value": "お手合わせ願おう！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202510",
+    "value": "開神の娘たち　４"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202510",
+    "value": "「北方の記」"
+  },
+  {
+    "key": "MID_SUM23_Ship_Title",
+    "value": "船酔い"
+  },
+  {
+    "key": "MID_SUM23_Ship_Common",
+    "value": "波に揺られて気分が悪い、完全に船酔いだ…\n心配そうに相棒がこちらを見ている…"
+  },
+  {
+    "key": "MID_SUM23_Ship_3",
+    "value": "酔い止めで差し出してくれたリンゴ！\n受け取る事も出来ずに海を眺めた…"
+  },
+  {
+    "key": "MID_SUM23_Ship_4",
+    "value": "一羽の鳶が横切った瞬間、\n相棒の手から、酔い止めのリンゴは消えた！"
+  },
+  {
+    "key": "MID_SUM23_Ship_5",
+    "value": "迫る樽から、相棒が守ってくれた！\nありがとう、少しだけ船酔いは治まった！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202510",
+    "value": "共に手を重ねて"
+  },
+  {
+    "key": "MID_VOTE_TERM_202510_01",
+    "value": "トリック・オア・ビースト！"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN",
+    "value": "天脈表示"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_RICH",
+    "value": "リッチ"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_SIMPLE_WITHOUT_ICE",
+    "value": "氷系以外シンプル"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_SIMPLE",
+    "value": "シンプル"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202511",
+    "value": "「東方の記」"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_Title",
+    "value": "落ち葉"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_Common",
+    "value": "舞い散る落ち葉に、心も体も踊りだす！\nまるで、森の妖精になった気分…"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_3",
+    "value": "相棒よ、見ていたのなら教えてほしい！\nできたら、見たことも忘れてほしい…"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_4",
+    "value": "なんと、相棒も一緒に踊りだした！\n恥ずかしくも嬉しい気持ちに包まれた！"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_5",
+    "value": "舞い散る落ち葉の中、皆で踊った！\n森よ！素敵な時間をありがとう！！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202511",
+    "value": "開神の娘たち　５"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9_3",
+    "value": "第９部エンディング"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202511R",
+    "value": "復刻・鏡写しの世界から"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_14",
+    "value": "白夜の大浴場"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_14",
+    "value": "$aあと$a0、敵撃破ＳＰ５倍！　その後も、永久に２倍！\n（同系統の城の効果複数時、最大値適用）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202511",
+    "value": "筋肉は裏切らない"
   }
 ]

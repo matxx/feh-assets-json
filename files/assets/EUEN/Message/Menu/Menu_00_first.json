@@ -3049,7 +3049,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_TEXT_IOS",
-    "value": "The combination of save data and\nApple ID in use now does not\nmatch the combination used to\nsubscribe to Feh Pass. Do you\nwant to restore access to Feh\nPass benefits on this save data?"
+    "value": "The combination of save data and\nApple Account in use now does\nnot match the combination used\nto subscribe to Feh Pass. Do you\nwant to restore access to Feh\nPass benefits on this save data?"
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_TEXT_ANDROID",
@@ -3057,7 +3057,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_IOS",
-    "value": "◆ Information on restoring Feh Pass\nbenefits to the Apple ID and save\ndata used to subscribe can be found\nin the FAQ."
+    "value": "◆ Information on restoring Feh Pass\nbenefits to the Apple Account and\nsave data used to subscribe can be\nfound in the FAQ."
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_ANDROID",
@@ -3085,7 +3085,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_UNSIGNED_IOS",
-    "value": "This Apple ID cannot be used to\nrestore Feh Pass access because\nit has no associated Feh Pass.\n\nFor information on subscribing to\nFeh Pass or restoring Feh Pass\nbenefits, refer to the FAQ."
+    "value": "This Apple Account cannot be\nused to restore Feh Pass access\nas it has no associated Feh Pass.\n\nFor information on subscribing to\nFeh Pass or restoring Feh Pass\nbenefits, refer to the FAQ."
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_UNSIGNED_ANDROID",
@@ -3165,7 +3165,7 @@
   },
   {
     "key": "MID_ERROR_SUBSCRIPTION_DIALOG_WARNING_LOCKED_IOS",
-    "value": "Could not verify your subscription\nstatus because the Apple ID used\nto subscribe to Feh Pass and the\nsave data in use do not match.\n\nYou may be able to restore access\nto Feh Pass benefits by tapping the\nRestore Feh Pass button in the Shop."
+    "value": "Could not verify your subscription\nstatus because the Apple Account\nused to subscribe to Feh Pass and\nthe save data in use do not match.\n\nYou may be able to restore access\nto Feh Pass benefits by tapping the\nRestore Feh Pass button in the Shop."
   },
   {
     "key": "MID_ERROR_SUBSCRIPTION_DIALOG_WARNING_LOCKED_ANDROID",
@@ -5721,7 +5721,7 @@
   },
   {
     "key": "MID_BOARD_GAME_MAP_DIALOG_BATTLE_START",
-    "value": "Are you satisfied with your Forma\nteam and ready start the battle?"
+    "value": "Are you satisfied with your Forma\nteam and ready to start the battle?"
   },
   {
     "key": "MID_BOARD_GAME_MAP_DIALOG_BATTLE_START_NO_UNIT",
@@ -6845,7 +6845,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_CONTINUATION_IOS",
-    "value": "◆ Please read the explanation of how\nsubscription periods are calculated\nafter restoration, found in the FAQ.\n\n◆ Information on restoring Feh Pass\nbenefits to the Apple ID and save\ndata used to subscribe can also be\nfound in the FAQ."
+    "value": "◆ Please read the explanation of how\nsubscription periods are calculated\nafter restoration, found in the FAQ.\n\n◆ Information on restoring Feh Pass\nbenefits to the Apple Account and\nsave data used to subscribe can also\nbe found in the FAQ."
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_CONTINUATION_ANDROID",
@@ -7921,7 +7921,7 @@
   },
   {
     "key": "MID_JOURNEY_SELECTABLE_DIALOG",
-    "value": "Unlocking this Memento Event will\nuse 20 Memory Fragments.\nAre you sure?"
+    "value": "Unlocking this Memento Event will\nuse 10 Memory Fragments.\nAre you sure?"
   },
   {
     "key": "MID_JOURNEY_SELECTABLE_DIALOG_WARNING",
@@ -13109,7 +13109,7 @@
   },
   {
     "key": "MID_SCF_ギュミル水瓶_HELP",
-    "value": "$aStores up to $a0 Aether. If destroyed in an\nattack, it restores Aether to the raiding party\n(if they win).\nNote: Cannot be removed. Can be destroyed."
+    "value": "$aStores up to $a0 Aether. If destroyed in an\nattack, they restore Aether to the raiding party\n(if they win).\nNote: Cannot be removed. Can be destroyed."
   },
   {
     "key": "MID_SCF_防砦",
@@ -13281,7 +13281,7 @@
   },
   {
     "key": "MID_SCF_落雷の罠A_HELP",
-    "value": "$aIf foe ends movement on this structure's\nspace, deals $a0 damage to target and\nunits within 3 spaces. (Cancels foe's attack or\nAssist skill.)"
+    "value": "$aIf foe ends movement on this structure's\nspace, deals $a0 damage to target and\nunits within 3 spaces. (Cancels foe's attack,\nAssist skill, etc.)"
   },
   {
     "key": "MID_SCF_落雷の罠A_BATTLEHELP",
@@ -13297,7 +13297,7 @@
   },
   {
     "key": "MID_SCF_重圧の罠A_HELP",
-    "value": "$aIf foe ends movement on this structure's\nspace, restricts movement of target and units\nwithin 2 spaces with HP ≤ $a0 to 1 space\nthrough their next actions. (Cancels foe's\nattack and Assist skills.)"
+    "value": "$aIf foe ends movement on this structure's\nspace, restricts movement of target and units\nwithin 2 spaces with HP ≤ $a0 to 1 space\nthrough their next actions. (Cancels foe's\nattack, Assist skill, etc.)"
   },
   {
     "key": "MID_SCF_重圧の罠A_BATTLEHELP",
@@ -17745,7 +17745,7 @@
   },
   {
     "key": "MID_TRIP_HELP_DIALOG_04",
-    "value": "Strike Rules:\nBattles in strikes follow their own\nunique set of rules. The stats of\nHeroes are adjusted so that every\nHero has something to offer, even\nif they are lower level or rarity.\n(Critical attacks and dodges may\nalso occur for time to time.)"
+    "value": "Strike Rules:\nBattles in strikes follow their own\nunique set of rules. The stats of\nHeroes are adjusted so that every\nHero has something to offer, even\nif they are lower level or rarity.\n(Critical attacks and dodges may\nalso occur from time to time.)"
   },
   {
     "key": "MID_TRIP_HELP_DIALOG_05",
@@ -19657,7 +19657,7 @@
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_1_05",
-    "value": "Bonus Legendary/Mythic Heroes:\nInclude one of the Heroes from\nthe current season on your team\nto ignore your first defeat (so you\ncan suffer a maximum of four\ndefeats instead of three). You also\nlose less Glory when defeated,\nsaving you 40 Glory each defeat."
+    "value": "Bonus Heroes:\nInclude one of the Heroes from\nthe current season on your team\nto ignore your first defeat (so you\ncan suffer a maximum of four\ndefeats instead of three). You also\nlose less Glory when defeated,\nsaving you 40 Glory each defeat."
   },
   {
     "key": "MID_UNIT_EDIT_SELL_BLOOMED_WARNING",
@@ -20473,11 +20473,11 @@
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_2_07",
-    "value": "Bonus Legendary/Mythic Heroes:\nInclude one of the Heroes from\nthe current season on your team\nto ignore your first defeat (so you\ncan suffer a maximum of four\ndefeats instead of three). You also\nlose less Glory when defeated,\nsaving you 40 Glory each defeat."
+    "value": "Bonus Heroes:\nInclude one of the Heroes from\nthe current season on your team\nto ignore your first defeat (so you\ncan suffer a maximum of four\ndefeats instead of three). You also\nlose less Glory when defeated,\nsaving you 40 Glory each defeat."
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_2_08",
-    "value": "Bonus Legendary/Mythic Heroes:\nIf just one of the bonus Legendary\nor Mythic Heroes is on any of your\nfour teams, their bonus will take\neffect.\n\n(Whether or not the team is used\nor even if it is vetoed, the bonus\nwill still take effect.)"
+    "value": "Bonus Heroes, etc.:\nIf just one of the bonus Heroes is\non any of your four teams, their\nbonus will take effect.\n\n(Whether or not the team is used\nor even if it is vetoed, the bonus\nwill still take effect.)"
   },
   {
     "key": "MID_SEQUENTIAL_MAP_TERM_202202",
@@ -20505,7 +20505,7 @@
   },
   {
     "key": "MID_SUMMON_PROBABILITY_SUPER_AWAKENING_4",
-    "value": "4★ SH Special Rate"
+    "value": "4★ SHSR"
   },
   {
     "key": "MID_UNIT_EDIT_SKILL_SET_LOAD_SELECT_TROOP_REALTIME_PVP_ADVANCED",
@@ -20705,7 +20705,7 @@
   },
   {
     "key": "MID_SCF_停止の罠A_HELP",
-    "value": "$aIf foe ends movement on this structure's\nspace and foe's HP ≤ $a0, cancels the\nfoe's attack, Assist skill, etc. and ends that\nfoe's action. (Magic traps cannot be disarmed\nby Disarm Trap skills.)"
+    "value": "$aIf foe ends movement on this structure's\nspace and foe's HP ≤ $a0, cancels foe's\nattack, Assist skill, etc. and ends that foe's\naction. (Magic traps cannot be disarmed by\nDisarm Trap skills.)"
   },
   {
     "key": "MID_SCF_停止の罠A_BATTLEHELP",
@@ -21413,7 +21413,7 @@
   },
   {
     "key": "MID_ARENA_DIALOG_HELP_08_0608",
-    "value": "Tactical Retreat:\nTwice per chain of wins, you can\nreturn to the Arena screen without\nlosing your score or your chain.\nIf you reset your chain, however,\nyour tactical retreats will become\navailable for use again."
+    "value": "Tactical Retreat:\nThrice per chain of wins, you can\nreturn to the Arena screen without\nlosing your score or your chain.\nIf you reset your chain, however,\nyour tactical retreats will become\navailable for use again."
   },
   {
     "key": "MID_HOME_CONNECT_BONDS_MISSION_NOTIFICATION",
@@ -21998,5 +21998,4449 @@
   {
     "key": "MID_VOTE_TERM_202212",
     "value": "Ninja Dojo"
+  },
+  {
+    "key": "MID_ARENA_BONUS_VERSION",
+    "value": "Release Ver."
+  },
+  {
+    "key": "MID_ARENA_BONUS_VERSION_HELP",
+    "value": "$aAll Heroes released in Ver. $a0.X will be\navailable as Bonus Heroes."
+  },
+  {
+    "key": "MID_BOARD_GAME_HELP_DIALOG_14",
+    "value": "Counters / Completed Actions:\nIn Pawns of Loki, effects on allies\nthat would prevent counterattacks\nare deactivated. Foe skill effects\nthat would cause your allies to\nhave their actions count as\ncompleted are also deactivated."
+  },
+  {
+    "key": "MID_CONFIG_ANIME_AUTO",
+    "value": "Auto-Battle\nAnimations"
+  },
+  {
+    "key": "MID_CONFIG_IDOL_SOURCE_USER_NAME",
+    "value": "Display Usernames\nwith Forma Units"
+  },
+  {
+    "key": "MID_CONFIG_KEEP",
+    "value": "Keep"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_TITLE",
+    "value": "Otherworld Forma"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_WARNING",
+    "value": "Resplendent Attire, Sacred Seals, Ascended\nAssets, blessings, and accessories are lost.\nDragonflowers will be applied at highest value."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_TEXT",
+    "value": "$aUse $a0 to\ngain a Forma as your ally?"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_WARNING",
+    "value": "・ The Forma unit gained as an ally\nwill lose any Resplendent Attire,\nSacred Seals, ascended assets,\nblessings, and accessories they have.\n・ The Forma unit will come with the\nmaximum number of Dragonflowers\napplied.\n・ Forma cannot be used as the\nsource for merges or Inherit Skill.\n・ Forma cannot be used to create\nCombat Manuals."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_DECIDE",
+    "value": "Add"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_SHORTAGE_WARNING",
+    "value": "$aYou do not have enough\n$a0s."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_EXPIRED",
+    "value": "Otherworld Bonds are unavailable."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_DAYS",
+    "value": "$aForma left: $a1   Days left: $a0"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_HOURS",
+    "value": "$aForma left: $a1   Hours left: $a0"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_MINUTES",
+    "value": "$aForma left: $a1   Minutes left: $a0"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REACHED_LIMIT",
+    "value": "You cannot make an ally of another Forma."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_EXPIRED",
+    "value": "The recruiting window has closed."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_ENABLE",
+    "value": "Add"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_DISABLE",
+    "value": "You cannot recruit this Hero."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_OUT_OF_VERSION_RANGE",
+    "value": "$aHero released after Ver. $a0.0"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_00",
+    "value": "Get Forma in Binding Worlds:\nDuring and after a Binding Worlds\nevent, you can use an Otherworld\nBond to gain Heroes from other\nplayers' armies as Forma units."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_01",
+    "value": "Otherworld Bond:\nOtherworld Bonds are available\nfor purchase from the Shop from\ntime to time."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02",
+    "value": "Recruitable Heroes:\nYou can only recruit Heroes that\nwere released between Ver. 1.0\nand Ver. 4.11.\n\nYou cannot recruit Heroes you\ndispatch, or the Alfonse, Sharena,\nor Anna from another world."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_03",
+    "value": "What Carries Over to Forma:\nDragonflower stat bonuses will\nbe the maximum allowed at the\ntime you add the Forma to your\nBarracks. (If the maximum is +15,\nthey will have +15.) The Forma\ngets bonuses no matter how many\nDragonflowers the Hero received."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_04",
+    "value": "What Forma Units Inherit:\n・ Skills currently equipped\n・ Traits"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05",
+    "value": "What Forma Do Not Inherit:\n・ Merges\n・ Ascended Assets\n・ Resplendent Attire\n・ Blessings\n・ Sacred Seals\n・ Accessories"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_06",
+    "value": "Forma Restrictions:\nForma cannot be used as the\nsource for merges or Inherit Skill,\nnor can they be used to create\nCombat Manuals."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_07",
+    "value": "Merging Forma:\nTwo Forma units can be merged,\nas long as both the source and\nthe target are Forma."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_08",
+    "value": "Miscellaneous:\n・ Recruited Heroes will join your\narmy as 5★, level 40 units.\n・ You cannot receive blessings\nor other items linked to specific\nHeroes."
+  },
+  {
+    "key": "MID_ITEM_BOND_TICKET",
+    "value": "Otherworld Bond"
+  },
+  {
+    "key": "MID_ITEM_HELP_BOND_TICKET",
+    "value": "A treasure that lets you recruit Heroes from\nother worlds as Forma in Otherworld Forma."
+  },
+  {
+    "key": "MID_SHOP_ORB_CAUTION2_WITH_BOND_TICKET",
+    "value": "$a· Orbs and Otherworld Bonds you\n  purchase here will be available for\n  use only on $a0 devices."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_SCOUT_IDOLIZE_ICON_HELP",
+    "value": "You can view the Heroes that are available\nfor you to recruit by tapping Recruit Forma."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_SCOUT_LOG_IDOLIZE",
+    "value": "Recruit Forma"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_DAYS",
+    "value": "$aDays left to recruit Forma: $a0"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_HOURS",
+    "value": "$aHours left to recruit Forma: $a0"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_MINUTES",
+    "value": "$aMinutes left to recruit Forma: $a0"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_BUY_BOND_TICKET",
+    "value": "Go to Shop"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_PURCHASED_BOND_TICKET",
+    "value": "Collected"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_PURCHASE_NOTICE",
+    "value": "Once purchased, you can claim your\nOtherworld Bond in your Present List."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REWARD",
+    "value": "Recruit Forma - Starter Reward"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING6_3",
+    "value": "Book VI ending"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7",
+    "value": "Book VII opening movie"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A",
+    "value": "To celebrate the arrival of\nBook VII, a new castle design\nis ready for you to use!\n\nTake a look!"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A_DIALOG",
+    "value": "Having checked out the\nLuminous Castle design,\ndo you want to use it?"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A_REVERT_AFTER",
+    "value": "If you change your mind, tap\nUpgrade Castle, then Change\nDesign, then Luminous Castle."
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_MESSAGE_ANDROID",
+    "value": "Sharing Usage Data:\nWe collect, and share, data about your\nuse of this game in order to analyze\ncrash reports and, if applicable,\npersonalize your experiences\nwith Nintendo products and\nservices.\n\nYou can control this data collection\nand sharing using the buttons below.\n\nUpdated settings will go into effect once\nthe app has been restarted.\n\nYou can stop sending usage data at any\ntime by going to the Sharing Usage Data\nmenu via Misc., under Support, FAQ, etc.,\nand changing the setting to Don't allow.\n\nIf you want to stop notifications from\nappearing outside the app, you can\nchange the permissions for this app\nwithin your device's settings."
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_MESSAGE_IOS",
+    "value": "Sharing Usage Data:\nWe collect, and share, data about your\nuse of this game in order to analyze\ncrash reports and, if applicable,\npersonalize your experiences\nwith Nintendo products and\nservices.\n\nYou can control this data collection\nand sharing using the buttons below.\n\nUpdated settings will go into effect once\nthe app has been restarted.\n\nYou can stop sending usage data at any\ntime by going to the Sharing Usage Data\nmenu via Misc., under Support, FAQ, etc.,\nand changing the setting to Don't allow.\n\nIf you want to stop notifications from\nappearing outside the app, you can\nchange the permissions for this app\nwithin your device's settings."
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_DECIDE",
+    "value": "Allow"
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_CANCEL",
+    "value": "Don't Allow"
+  },
+  {
+    "key": "MID_HOME_SUMMON_TICKET_NAVIGATION_JUMP",
+    "value": "To Summons"
+  },
+  {
+    "key": "MID_HOME_SUMMON_TICKET_NAVIGATION_MESSAGE",
+    "value": "You have a ticket you can use for a\n4★ Special Rate Hero. Summon now?"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202212",
+    "value": "New Awakening"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65542",
+    "value": "Luminous Castle"
+  },
+  {
+    "key": "MID_SCF_光の女神の像",
+    "value": "Icon of Light"
+  },
+  {
+    "key": "MID_SCF_光の女神の像_HELP",
+    "value": "A statue of a goddess from Vanaheimr, the\nrealm of light. It radiates a hopeful aura.\nIt's an event item."
+  },
+  {
+    "key": "MID_SCF_光の国の植物",
+    "value": "Light-Realm Flora"
+  },
+  {
+    "key": "MID_SCF_光の国の植物_HELP",
+    "value": "Plant life from Vanaheimr, the realm of light.\nIts brilliance is soothing. It's an event item."
+  },
+  {
+    "key": "MID_SCF_黄金の蛇の呪い",
+    "value": "Serpent's Curse"
+  },
+  {
+    "key": "MID_SCF_黄金の蛇の呪い_HELP",
+    "value": "A statue of a snake wrapped around a golden\ncrystal. The ethereal light is unsettling. It's an\nevent item."
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_1",
+    "value": "Full-Bodied"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_2",
+    "value": "Filling"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_3",
+    "value": "Nutritious"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_1",
+    "value": "Earthy"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_2",
+    "value": "Starchy"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_3",
+    "value": "Fluffy"
+  },
+  {
+    "key": "MID_DISHES_フライドポテト",
+    "value": "French Fries"
+  },
+  {
+    "key": "MID_DISHES_焼きキノコ",
+    "value": "Grilled Mushrooms"
+  },
+  {
+    "key": "MID_DISHES_ポテトチップス",
+    "value": "Potato Chips"
+  },
+  {
+    "key": "MID_DISHES_ポテトとキノコ炒め",
+    "value": "Potato-Shroom Fry"
+  },
+  {
+    "key": "MID_DISHES_ポテトパン",
+    "value": "Potato Bread"
+  },
+  {
+    "key": "MID_DISHES_かぼちゃポテトサラダ",
+    "value": "Pumpkin-Potato Salad"
+  },
+  {
+    "key": "MID_DISHES_ポテトサラダ",
+    "value": "Potato Salad"
+  },
+  {
+    "key": "MID_DISHES_フルーツポテトサラダ",
+    "value": "Fruit and Potato Salad"
+  },
+  {
+    "key": "MID_DISHES_ベーコンポテト",
+    "value": "Bacon and Potato"
+  },
+  {
+    "key": "MID_DISHES_卵ポテトサラダ",
+    "value": "Egg and Potato Salad"
+  },
+  {
+    "key": "MID_DISHES_芋のトマト煮込み",
+    "value": "Potato-Tomato Soup"
+  },
+  {
+    "key": "MID_DISHES_スパイシーポテト",
+    "value": "Spicy Potatoes"
+  },
+  {
+    "key": "MID_DISHES_大盛りキノコ",
+    "value": "Mushroom Plate"
+  },
+  {
+    "key": "MID_DISHES_キノコパスタ",
+    "value": "Mushrooms Pasta"
+  },
+  {
+    "key": "MID_DISHES_秋の香りスープ",
+    "value": "Autumnal Soup"
+  },
+  {
+    "key": "MID_DISHES_キノコの包み焼き",
+    "value": "Mushroom en Papillote"
+  },
+  {
+    "key": "MID_DISHES_ベリーのキノコあえ",
+    "value": "Shrooms and Berries"
+  },
+  {
+    "key": "MID_DISHES_キノコソースのステーキ",
+    "value": "Shroom-Sauce Steak"
+  },
+  {
+    "key": "MID_DISHES_キノコのオムレツ",
+    "value": "Mushroom Omelet"
+  },
+  {
+    "key": "MID_DISHES_キノコとトマトのスープ",
+    "value": "Tomato-Shroom Soup"
+  },
+  {
+    "key": "MID_DISHES_キノコの香り焼き",
+    "value": "Spiced Mushrooms"
+  },
+  {
+    "key": "MID_DISHES_マッシュポテト",
+    "value": "Mashed Potatoes"
+  },
+  {
+    "key": "MID_DISHES_ポテトチップスキノコ味",
+    "value": "Umami Potato Chips"
+  },
+  {
+    "key": "MID_DISHES_もちもちパン",
+    "value": "Soft Bread"
+  },
+  {
+    "key": "MID_DISHES_ズッパ・グジボヴァ",
+    "value": "Zupa Grzybowa"
+  },
+  {
+    "key": "MID_DISHES_きのこといもの肉巻",
+    "value": "Savory Roll"
+  },
+  {
+    "key": "MID_DISHES_ポテトパイ",
+    "value": "Potato Pie"
+  },
+  {
+    "key": "MID_DISHES_ピーテパルト",
+    "value": "Pitepalt"
+  },
+  {
+    "key": "MID_DISHES_ポテトパンケーキ",
+    "value": "Potato Pancakes"
+  },
+  {
+    "key": "MID_DISHES_トマトソースのニョッキ",
+    "value": "Gnocchi in Red Sauce"
+  },
+  {
+    "key": "MID_DISHES_サモサ",
+    "value": "Samosa"
+  },
+  {
+    "key": "MID_DISHES_肉じゃが",
+    "value": "Meat and Potato Soup"
+  },
+  {
+    "key": "MID_DISHES_野菜スープ",
+    "value": "Vegetable Soup"
+  },
+  {
+    "key": "MID_DISHES_農夫の朝食",
+    "value": "Farmer's Breakfast"
+  },
+  {
+    "key": "MID_DISHES_アルーゴーシュト",
+    "value": "Aloo Gosht"
+  },
+  {
+    "key": "MID_DISHES_山盛りキノコ",
+    "value": "Mushroom Meal"
+  },
+  {
+    "key": "MID_DISHES_キノコたっぷりサラダ",
+    "value": "Mushroom Salad"
+  },
+  {
+    "key": "MID_DISHES_キノコのてんぷら",
+    "value": "Mushroom Tempura"
+  },
+  {
+    "key": "MID_DISHES_収穫祭のスープ",
+    "value": "Harvest Soup"
+  },
+  {
+    "key": "MID_DISHES_水炊き",
+    "value": "Stew"
+  },
+  {
+    "key": "MID_DISHES_キノコ野菜炒め",
+    "value": "Green Shroom Stir Fry"
+  },
+  {
+    "key": "MID_DISHES_きのことトマトの卵炒め",
+    "value": "Red Shroom Stir Fry"
+  },
+  {
+    "key": "MID_DISHES_キノコと卵の鉄板焼き",
+    "value": "Mushroom Scramble"
+  },
+  {
+    "key": "MID_DISHES_きのこカレー",
+    "value": "Mushroom Curry"
+  },
+  {
+    "key": "MID_DISHES_ポテトのフルコース",
+    "value": "Multi-Course Potatoes"
+  },
+  {
+    "key": "MID_DISHES_収穫祭のプレート",
+    "value": "Harvest-Festival Plate"
+  },
+  {
+    "key": "MID_DISHES_ミネストローネ",
+    "value": "Minestrone"
+  },
+  {
+    "key": "MID_DISHES_ポテトコロッケ",
+    "value": "Potato Croquette"
+  },
+  {
+    "key": "MID_DISHES_ポトフ",
+    "value": "Pot-au-Feu"
+  },
+  {
+    "key": "MID_DISHES_野菜カレー",
+    "value": "Vegetable Curry"
+  },
+  {
+    "key": "MID_DISHES_田舎のカレー",
+    "value": "Country Curry"
+  },
+  {
+    "key": "MID_DISHES_クロップカーカ",
+    "value": "Kroppkaka"
+  },
+  {
+    "key": "MID_DISHES_夢盛りキノコ",
+    "value": "Mushroom Mountain"
+  },
+  {
+    "key": "MID_DISHES_ステーキの希少キノコ乗せ",
+    "value": "Steak Delicacy"
+  },
+  {
+    "key": "MID_DISHES_きのこのフリカッセ",
+    "value": "Mushroom Fricassee"
+  },
+  {
+    "key": "MID_DISHES_きのこバーガー",
+    "value": "Mushroom Burger"
+  },
+  {
+    "key": "MID_DISHES_キノコのピザ",
+    "value": "Mushroom Pizza"
+  },
+  {
+    "key": "MID_DISHES_ハンバーグのキノコ乗せ",
+    "value": "Mushroom-Bun Burger"
+  },
+  {
+    "key": "MID_DISHES_きのこジャルフレージー",
+    "value": "Mushroom Jalfrezi"
+  },
+  {
+    "key": "MID_DISHES_滋養強壮ドリンク＋",
+    "value": "Supplemental Drink+"
+  },
+  {
+    "key": "MID_DISHES_きのこのボルガノン焼き",
+    "value": "Bolganone Mushrooms"
+  },
+  {
+    "key": "MID_FOODS_きのこ",
+    "value": "Mushroom"
+  },
+  {
+    "key": "MID_FOODS_いも",
+    "value": "Potato"
+  },
+  {
+    "key": "MID_FOODS_きのこ_HELP",
+    "value": "Hearty and packed with nutrition!\nThe texture complements everything!"
+  },
+  {
+    "key": "MID_FOODS_いも_HELP",
+    "value": "An incredibly versatile ingredient!\nPairs with meat, greens, and more."
+  },
+  {
+    "key": "MID_SCH_水浴びユンヌ",
+    "value": "Floating Yune"
+  },
+  {
+    "key": "MID_SCH_水浴びユンヌ_HOLIDAYHELP",
+    "value": "A bath item that floats on water."
+  },
+  {
+    "key": "MID_SCH_じんわり回復薬",
+    "value": "Restorative Potion"
+  },
+  {
+    "key": "MID_SCH_じんわり回復薬_HOLIDAYHELP",
+    "value": "A bath item that floats on water."
+  },
+  {
+    "key": "MID_SCH_入浴中の局長",
+    "value": "Bath-Time Chief"
+  },
+  {
+    "key": "MID_SCH_入浴中の局長_HOLIDAYHELP",
+    "value": "A bath item that floats on water."
+  },
+  {
+    "key": "MID_SCH_おやすみフェー",
+    "value": "Sleepy-Time Feh"
+  },
+  {
+    "key": "MID_SCH_おやすみフェー_HOLIDAYHELP",
+    "value": "A stuffed toy meant to be placed on a bed."
+  },
+  {
+    "key": "MID_SCH_すやすやベレト",
+    "value": "Bedtime Byleth"
+  },
+  {
+    "key": "MID_SCH_すやすやベレト_HOLIDAYHELP",
+    "value": "A stuffed toy meant to be placed on a bed."
+  },
+  {
+    "key": "MID_SCH_ふわふわ神竜ファ",
+    "value": "Fae Plush"
+  },
+  {
+    "key": "MID_SCH_ふわふわ神竜ファ_HOLIDAYHELP",
+    "value": "A stuffed toy meant to be placed on a bed."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202212",
+    "value": "Frosty Aether Stones"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202212",
+    "value": "Used in Aether Raids to build structures that\nare available for a limited time. If that period\nhas elapsed, these stones will be lost."
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_4",
+    "value": "Ascended"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_5",
+    "value": "Rearmed"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202212",
+    "value": "Life & Death Finale"
+  },
+  {
+    "key": "MID_VOTE_TERM_202212_01",
+    "value": "Snowball Fight!"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202301",
+    "value": "Archive of the West"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_Title",
+    "value": "Frozen Fishing"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_Common",
+    "value": "They decided to fish the frozen lake.\nWill they be able to catch anything?"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_3",
+    "value": "That fish fought well, despite its size!\nThe two admitted defeat, this time..."
+  },
+  {
+    "key": "MID_WIN05_IceFishing_4",
+    "value": "Despite the freeze, they caught some!\nSome penguins even came to see!"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_5",
+    "value": "Their fishing hole was full of fish!\nThey almost couldn't believe it!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202301R",
+    "value": "Revival: Beyond Control"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202301",
+    "value": "Renewing Gifts"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202301_2",
+    "value": "Daughters of the Black Fang"
+  },
+  {
+    "key": "MID_SHOP_ERROR_PURCHASE_DISABLED",
+    "value": "Ability to purchase may be restricted.\nPlease check your device settings."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202301",
+    "value": "Emblems, Heroes"
+  },
+  {
+    "key": "MID_DISHES_AUTHORITY_14_1",
+    "value": "Elyos-Style"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_AUTHORITY_14",
+    "value": "Engage"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202301_01",
+    "value": "Archive of the North"
+  },
+  {
+    "key": "MID_AUT04_Wood_Title",
+    "value": "Chopping Wood"
+  },
+  {
+    "key": "MID_AUT04_Wood_Common",
+    "value": "They're practicing splitting firewood!\nDo they have the chops for it?"
+  },
+  {
+    "key": "MID_AUT04_Wood_3",
+    "value": "The stump itself cracked in two!\nMore careful swings are in order..."
+  },
+  {
+    "key": "MID_AUT04_Wood_4",
+    "value": "A woodpecker showed them a trick!\nLessons can come from anywhere!"
+  },
+  {
+    "key": "MID_AUT04_Wood_5",
+    "value": "They have mastered the splitting arts!\nNo wood can withstand their swings!"
+  },
+  {
+    "key": "MID_SCF_６周年ケーキ",
+    "value": "Anniversary Cakes"
+  },
+  {
+    "key": "MID_SCF_６周年ケーキ_HELP",
+    "value": "A lavish tea set put together to celebrate\nthe sixth anniversary. It's an event item."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202302",
+    "value": "SP Aether Stones"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202302",
+    "value": "Used in Aether Raids to build structures that\nare available for a limited time. If that period\nhas elapsed, these stones will be lost."
+  },
+  {
+    "key": "MID_VOTE_TERM_202301",
+    "value": "Natural Competition"
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_09",
+    "value": "Bonus Legendary Heroes:\n\nIncluding one of these Heroes\non your team will grant you the\nfollowing effects:\n - Highest score effect\n - Insurance effect when losing"
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_10",
+    "value": "Highest Score Effect:\nIncluding a Bonus Legendary Hero\non your team allows you to face\nthe enemy teams with the highest\npossible strength, allowing you to\nearn the highest possible score."
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_11",
+    "value": "Insurance Effect When Losing:\nIncluding a Bonus Legendary Hero\non your team allows you to avoid\nlosing points if one of your units\nis defeated. (When you lose units,\nyour score will be decreased as if\nyou lost one fewer units.)"
+  },
+  {
+    "key": "MID_REALTIME_PVP_HELP_DIALOG_1_03_v0702",
+    "value": "Special Tier Conditions:\nTier will not drop in the event\nof losses. (Tiers above the Tier\nthreshold may still decrease\nduring the reset before the\nnext event.)"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202302",
+    "value": "The Prince's Secret"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TITLE",
+    "value": "Perk 1: Special Focus Charge"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT",
+    "value": "Grants the ability to use Focus Charge\nfor Special Heroes."
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_MISSION_TITLE_V7_2",
+    "value": "Perk 2: Special Feh Pass Quests"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RELIANCE_TITLE_V7_2",
+    "value": "Perk 3: Expanded Summoner Support"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_UNDO_TITLE_V7_2",
+    "value": "Perk 4: Re-Act"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_AUTO_PLAY_TITLE_V7_2",
+    "value": "Perk 5: Auto-Start"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_REMAINING_POINT",
+    "value": "$aNon-focus 5★ Hero summons\nleft until Focus Charge: $a0"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_REMAINING_POINT_FEH_PASS",
+    "value": "$aNon-focus 5★ Hero summons\nleft until Focus Charge: $a0,\nwith a Feh Pass subscription."
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE",
+    "value": "Focus Charge available!\nEnsures your next 5★\nsummon is a focus Hero!"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_FEH_PASS",
+    "value": "Focus Charge available with a Feh\nPass subscription! Ensures your\nnext 5★ summon is a focus Hero!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202302",
+    "value": "Deciding the Future"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_3",
+    "value": "Devotion Venue"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_3",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202302",
+    "value": "Archive of the East"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_Title",
+    "value": "Raging Blizzard"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_Common",
+    "value": "They crossed a snowfield in a storm!\nIt got too dangerous to continue on..."
+  },
+  {
+    "key": "MID_WIN14_Blizzard_3",
+    "value": "Their tent was blown away by winds!\nThe two both rushed to retrieve it!"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_4",
+    "value": "They packed snow to make a hut!\nOut of the wind, they finally relaxed!"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_5",
+    "value": "They made a stunning ice shelter!\nForgetting the cold, they just had fun!"
+  },
+  {
+    "key": "MID_VOTE_TERM_202303",
+    "value": "AHR 2023 Finals"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202303",
+    "value": "Annand and Company 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202303",
+    "value": "True Luxury?"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_FEH_PASS_AVAILABLE",
+    "value": "Focus Charge available! Your next\n5★summon will be a focus Hero!\n(Focus Charge available only with\nan active Feh Pass subscription.)"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_0",
+    "value": "Heroes / Mystery / Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_1",
+    "value": "Genealogy / Thracia 776"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_2",
+    "value": "Binding / Blazing / Sacred Stones"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_3",
+    "value": "Heroes / Radiance"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_4",
+    "value": "Awakening / Fates"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_5",
+    "value": "Three Houses / Three Hopes"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202303",
+    "value": "Archive of the South"
+  },
+  {
+    "key": "MID_SPR14_Incubation_Title",
+    "value": "Sounds of Life"
+  },
+  {
+    "key": "MID_SPR14_Incubation_Common",
+    "value": "They found an egg starting to hatch!\nThe pair decided to watch the event..."
+  },
+  {
+    "key": "MID_SPR14_Incubation_3",
+    "value": "The hatchling's mother found them!\nThey fled from its threatening cries!"
+  },
+  {
+    "key": "MID_SPR14_Incubation_4",
+    "value": "The hatchling was born full of spirit!\nThey listened in on its first sounds."
+  },
+  {
+    "key": "MID_SPR14_Incubation_5",
+    "value": "Oh! A dragon hatched from the egg!\nThey crept away, roars behind them..."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202303",
+    "value": "Her Shining Future"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202304R",
+    "value": "Revival: Heart and Soul"
+  },
+  {
+    "key": "MID_VOTE_TERM_202304",
+    "value": "Divine Hair Duels"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202304",
+    "value": "Promising Youth"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT_V7_4",
+    "value": "Use Focus Charges in Special Heroes\n& Hero Fests (excl. Starter Support)."
+  },
+  {
+    "key": "MID_TWIN_WORLD_AUTHORITY_14",
+    "value": "Engage"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202304",
+    "value": "New World of Study"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202304",
+    "value": "Archive of the West"
+  },
+  {
+    "key": "MID_AUT10_Training_Title",
+    "value": "Training Partners"
+  },
+  {
+    "key": "MID_AUT10_Training_Common",
+    "value": "The two were chilled by the cold!\nThey began training to warm up..."
+  },
+  {
+    "key": "MID_AUT10_Training_3",
+    "value": "They each practiced their techniques!\nA warmth filled both their bodies..."
+  },
+  {
+    "key": "MID_AUT10_Training_4",
+    "value": "They sparred to test one another...\nImprovement and warmth at once!"
+  },
+  {
+    "key": "MID_AUT10_Training_5",
+    "value": "They got serious with their sparring.\nThe whole area started heating up!"
+  },
+  {
+    "key": "MID_VOTE_TERM_202305",
+    "value": "Field Day"
+  },
+  {
+    "key": "MID_HOME_EXPLORER_MISSION_NOTIFICATION",
+    "value": "Earn a reward once each day.\nGo to Seer's Snare?"
+  },
+  {
+    "key": "MID_HOME_EXPLORER_NAVIGATION_JUMP",
+    "value": "Seer's Snare"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_EXPLORER",
+    "value": "Seer's Snare\nHome Notification"
+  },
+  {
+    "key": "MID_EXPLORER_TITLE",
+    "value": "Seer's Snare"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_DAYS",
+    "value": "$aDays left: $a0"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_HOURS",
+    "value": "$aHours left: $a0"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_MINUTES",
+    "value": "$aMinutes left: $a0"
+  },
+  {
+    "key": "MID_EXPLORER_STAMINA",
+    "value": "Stamina"
+  },
+  {
+    "key": "MID_EXPLORER_CLOSED",
+    "value": "Event is now closed."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_WORLD_MAP",
+    "value": "Timeless Rift"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_SYSTEM_MENU",
+    "value": "Unwind Time"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_REWARD",
+    "value": "Rewards"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BONUS_AUTHORITY",
+    "value": "Bonus Titles"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_CONFIRM",
+    "value": "Start the event?"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_WARNING",
+    "value": "You cannot change your team during\nthe event except when you've started\nagain by returning to the beginning.\nHero levels will remain at 40. Empty\nA, B, and C Skill slots will be filled\nwith randomly selected skills."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_DECIDE",
+    "value": "Start"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_FAILED",
+    "value": "Unable to start event."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_FAILED_WARNING_TROOP_RESTRICTION",
+    "value": "Every slot on your team must be\nfilled by a Hero.\n\nDuplicate Heroes are not allowed.\n\nYou can include only one ally\nthat can use Sing or Dance\non your team.\n\nYou can include only one ally that\ncan use Savior."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT",
+    "value": "Return to Sub-boss"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_CONFIRM",
+    "value": "Go to the last sub-boss defeated?"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_WARNING",
+    "value": "All non-reward progress will be lost.\nConsumed stamina will be restored."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_DECIDE",
+    "value": "Unwind Time"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST",
+    "value": "Return to Beginning"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_CONFIRM",
+    "value": "Go back to the beginning?"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_WARNING",
+    "value": "$aAll non-reward progress will be lost.\nConsumed stamina will be restored.\nOf the Rift Vessels collected so far,\n$a0% (max $a1) will be carried over."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_DECIDE",
+    "value": "Unwind Time"
+  },
+  {
+    "key": "MID_EXPLORER_WORLD_MAP_TITLE",
+    "value": "Timeless Rift"
+  },
+  {
+    "key": "MID_EXPLORER_WORLD_MAP_BUTTON_SKILL_EQUIP",
+    "value": "Skills"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_TITLE",
+    "value": "$aTimeless Rift $a0"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_FINAL_BOSS",
+    "value": "Final Boss"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_MID_BOSS",
+    "value": "Sub-boss"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_A",
+    "value": "A Skill"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_B",
+    "value": "B Skill"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_C",
+    "value": "C Skill"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_SHOP",
+    "value": "Vanir Seal"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_INN",
+    "value": "Safe Haven"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_0",
+    "value": "Beginner"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_1",
+    "value": "Intermediate"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_2",
+    "value": "Advanced"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_CONNECT_NAME_AND_DIFFICULTY",
+    "value": "$a$a0 - $a1"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DAILY_BONUS_REWARD",
+    "value": "Play daily to earn rewards!"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DAILY_BONUS_INFO",
+    "value": "Clear a map to earn a reward once\na day for up to five days."
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_REWARD",
+    "value": "First-Time Reward"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_ADVANCED_REWARD",
+    "value": "Advanced Reward"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_REWARD_AND_FIRST_ADVANCED_REWARD",
+    "value": "First-Time + Advanced Reward"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_BATTLE_START",
+    "value": "Fight!"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_SHOP",
+    "value": "Enter Vanir Seal"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_INN",
+    "value": "Enter Safe Haven"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_CONFIRM",
+    "value": "Unable to advance."
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_WARNING_TERM_EXPIRED",
+    "value": "Event is now closed."
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_WARNING_NO_STAMINA",
+    "value": "You do not have enough stamina."
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_A",
+    "value": "A Skill"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_B",
+    "value": "B Skill"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_C",
+    "value": "C Skill"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_REMOVE",
+    "value": "Remove"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_TITLE",
+    "value": "Change Skills"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_DIALOG_DECIDE",
+    "value": "Change"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_DIALOG_CONFIRM",
+    "value": "Change your equipped skills?"
+  },
+  {
+    "key": "MID_EXPLORER__SKILL_EQUIP_CANCEL_DIALOG_CONFIRM",
+    "value": "Discard skill changes?"
+  },
+  {
+    "key": "MID_EXPLORER__SKILL_EQUIP_CANCEL_DIALOG_WARNING",
+    "value": "Unsaved changes will be lost."
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_CANCEL_DIALOG_DECIDE",
+    "value": "Discard"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_RANDOM_ORIGINAKL_SKILL",
+    "value": "Random Slot Unlock"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_RANDOM_ORIGINAKL_SKILL_RESULT",
+    "value": "$aSkill unlocked for\n$a0."
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_EXTENDED_SKILL",
+    "value": "Team Slot Unlock"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_OMIT",
+    "value": "$aand $a0 more"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_TITLE",
+    "value": "Battle Rewards"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_HELP",
+    "value": "Choose a reward."
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_DIALOG_CONFIRM",
+    "value": "Is this the reward you want?"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_DIALOG_DECIDE",
+    "value": "Accept"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_0",
+    "value": "$WmMPID_アルフォンス,ch00_01_Alfons_M_Normal,Face|Let's rest here for today. It seems our\nfight will continue for some time yet,\n$Nu.$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_1",
+    "value": "$WmMPID_シャロン,ch00_02_Sharon_F_Normal,Face|Let's rest here for today, everyone!\nI'll start preparing a meal for us!$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_2",
+    "value": "$WmMPID_アンナ,ch00_03_Anna_F_Normal,Face|Let's camp here. We'll hold this\nposition for the day!$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_3",
+    "value": "$WmMPID_セイズ,ch00_46_Seith_F_Normal,Face|Please rest, children of Midgard.\nThis place has a restorative aura\nthat will likely soothe your wounds...$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_DIALOG_CONFIRM",
+    "value": "HP restored."
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_TITLE",
+    "value": "Vanir Seal"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_HELP",
+    "value": "Select a skill to unlock."
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_EMPTY",
+    "value": "There are no unlockable skills."
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_PURCHASE",
+    "value": "Unlock"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_FINISH",
+    "value": "Exit"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_DESELECT",
+    "value": "Deselect"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_PURCHASE_DIALOG_CONFIRM",
+    "value": "Unlock selection?"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_PURCHASE_DIALOG_DECIDE",
+    "value": "Unlock"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_CONFIRM",
+    "value": "Do you want to cancel and exit?"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_WARNING",
+    "value": "You cannot return once you exit."
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_DECIDE",
+    "value": "Exit"
+  },
+  {
+    "key": "MID_EXPLORER_ENDING_TELOP",
+    "value": "You crossed the Timeless Rift\nand returned to your own time!"
+  },
+  {
+    "key": "MID_EXPLORER_ENDING_DIALOG_CONFIRM",
+    "value": "Congratulations on escaping the\nSeer's Snare! The event will now\nend. You can review your journey\non this screen. If there are any\nrewards you have yet to collect,\nyou can also use Unwind Time\nto make another crossing."
+  },
+  {
+    "key": "MID_EXPLORER_H_COMPATIBILITY",
+    "value": "Time Traveler seals give units special\nadvantages. For colorless, the icon on\nthe left is foes and the right is allies."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_00",
+    "value": "Use your skills, defeat your foes!"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_01",
+    "value": "Seer's Snare:\nMake your way across the\nTimeless Rift and return to your\nown time. Within the Timeless\nRift, fluctuations in time allow\nyour Heroes to equip lots of\ndifferent skills!"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_02",
+    "value": "Stamina:\n・ Moving between locations will\nconsume 1 stamina.\n・ Stamina will be restored in the\ncase of defeat only when in a\nsub-boss or final-boss area.\n(If you already have maximum\nstamina, none will be restored.)"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_03",
+    "value": "Event Details:\nThe Sacred Seals foes have\nequipped cause the effects of\nweapon-triangle advantage to be\nmore pronounced—and colorless\nunits will have both advantages\nand disadvantages. Also, Hero HP\nis carried over between maps."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_04",
+    "value": "Editing Your Teams:\n・Duplicate Heroes aren't allowed.\n・Each team can include only one\nally that can use Sing or Dance\nand one ally with Savior.\n・All Heroes will have a static\nlevel of 40."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_05",
+    "value": "Skills:\n・ If a Hero does not have an\nA, B, C, or S Skill equipped, they\nwill be equipped with a random\nA, B, or C Skill.\n・ A, B, C, and S Skills start sealed\nand are unlocked via either\nrewards or a Vanir Seal."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_06",
+    "value": "Expanded Skill Slots:\nIn addition to the normal set of\nskill slots, all Heroes get three\nextra levels of A, B, and C Skill\nslots. The first level starts\nunlocked, and the rest are\nunlocked via rewards."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_07",
+    "value": "Bonus Heroes:\nIn addition to expanded skill\nslots, Bonus Heroes get HP+10,\nAtk/Spd/Def/Res+4, and free\nS Skill slots that can be equipped\nwith A, B, or C Skills."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_08",
+    "value": "Change Skills:\nYou can equip skills you've\nunlocked to open skill slots."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_09",
+    "value": "Unwind Time:\n・ Return to Sub-boss: returns\nyou to just after the last sub-boss\nyou defeated, as well as the\nstamina you've consumed since.\n・ Return to Beginning: returns all\nyour stamina you consumed, and\nyou keep some Rift Vessels too."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_10",
+    "value": "Vanir Seals:\nConsume Rift Vessels here to\nunlock skills and skill slots.\n\nSafe Havens:\nRestore Hero HP here."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_11",
+    "value": "More Information:\n・ Legendary and Mythic Hero\nseasonal effects are deactivated.\n・ Neither Duo Skills nor\nHarmonized Skills can be used.\n・ You do not get EXP or SP.\n・ You can obtain Hero Merit."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202305",
+    "value": "Depths of Despair"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202305",
+    "value": "Archive of the North"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_Title",
+    "value": "A Dark Summer Night"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_Common",
+    "value": "They ventured deep into the forest.\nThe sky grew dark and foreboding..."
+  },
+  {
+    "key": "MID_SUM15_SummerNight_3",
+    "value": "Did something move in the bushes?!\nTheir reflexes kicked in and they hid!"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_4",
+    "value": "An enemy? Oh, it was just a frog!\nThey both heaved a sigh of relief."
+  },
+  {
+    "key": "MID_SUM15_SummerNight_5",
+    "value": "Fireflies gently flittered around them.\nWhat an ethereal, soothing sight!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202305R",
+    "value": "Revival: The Path's End"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202305",
+    "value": "Bridal Business"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_4",
+    "value": "Bridal Festival Hall"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_4",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202306",
+    "value": "Pervading Darkness"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7_2",
+    "value": "Mid-Book VII movie"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202306",
+    "value": "Strength in Service"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202306",
+    "value": "Archive of the East"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_Title",
+    "value": "Sunflower Fields"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_Common",
+    "value": "The two traveled during midsummer.\nOne disappeared in the sunflowers..."
+  },
+  {
+    "key": "MID_SUM16_Sunflower_3",
+    "value": "They ran out fleeing a swarm of bees!\nBoth of them bolted, shouting \"RUN!\""
+  },
+  {
+    "key": "MID_SUM16_Sunflower_4",
+    "value": "They reappeared in a sunflower hat!\nA truly dazzling look, worthy of envy!"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_5",
+    "value": "They reappeared with...a bouquet!\nTheir smiles shone like the sun!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202306",
+    "value": "Summer Lifestyle"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202306R",
+    "value": "Revival: Flow of Power"
+  },
+  {
+    "key": "MID_VOTE_TERM_202307",
+    "value": "Hats in the Ring"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202307",
+    "value": "Nihility & Dream 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_1",
+    "value": "Book IV Opening Movie"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_2",
+    "value": "Mid-Book IV Movie"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_3",
+    "value": "Book IV Epilogue"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_4",
+    "value": "The Álfar Special"
+  },
+  {
+    "key": "MID_SKYCASTLE_RATE_UNINITIALIZED",
+    "value": "???"
+  },
+  {
+    "key": "MID_SKYCASTLE_GRADE_UNINITIALIZED",
+    "value": "???"
+  },
+  {
+    "key": "MID_SKYCASTLE_RANKING_UNINITIALIZED",
+    "value": "Lift not set"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202307",
+    "value": "Unworked Pride"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202307",
+    "value": "Archive of the South"
+  },
+  {
+    "key": "MID_WIN09_Clean_Title",
+    "value": "Deep-Clean Heroes"
+  },
+  {
+    "key": "MID_WIN09_Clean_Common",
+    "value": "The two took shelter in an old house...\nAn urge to clean took hold of them!"
+  },
+  {
+    "key": "MID_WIN09_Clean_3",
+    "value": "They found a diary and read from it...\nHardly any cleaning got done at all!"
+  },
+  {
+    "key": "MID_WIN09_Clean_4",
+    "value": "They focused on cleaning until sunup!\nSatisfied, they continued on the road!"
+  },
+  {
+    "key": "MID_WIN09_Clean_5",
+    "value": "They returned the house to its glory!\nEven the floors shone and sparkled!"
+  },
+  {
+    "key": "MID_SCF_真夏の貝とフェー",
+    "value": "Sea-Foam Feh"
+  },
+  {
+    "key": "MID_SCF_真夏の貝とフェー_HELP",
+    "value": "A statue of Feh atop a seashell that radiates\na summery aura. It depicts Feh rising from the\nsea and exudes a sense of love and beauty."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202308",
+    "value": "SP Aether Stones"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202308",
+    "value": "Used in Aether Raids to build structures that\nare available for a limited time. If that period\nhas elapsed, these stones will be lost."
+  },
+  {
+    "key": "MID_VOTE_TERM_202308",
+    "value": "Beachside Brouhaha"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202308",
+    "value": "Nihility & Dream 2"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT_V7_8",
+    "value": "Focus Charge can be used for Special\nHero summons and Hero Fest events."
+  },
+  {
+    "key": "MID_SCH_クークーソラ",
+    "value": "Belly-Rub Sommie"
+  },
+  {
+    "key": "MID_SCH_クークーソラ_HOLIDAYHELP",
+    "value": "A stuffed toy meant to be placed on a bed."
+  },
+  {
+    "key": "MID_SCF_K0016",
+    "value": "Opened-Up Castle"
+  },
+  {
+    "key": "MID_SCF_K0016_Ex",
+    "value": "Feature: defensive terrain"
+  },
+  {
+    "key": "MID_SCF_K0017",
+    "value": "Closed-Off Castle"
+  },
+  {
+    "key": "MID_SCF_K0017_Ex",
+    "value": "Feature: crumbling walls"
+  },
+  {
+    "key": "MID_SKYCASTLE_DISPATCH_ENTRANCE_UNINITIALIZED",
+    "value": "Auto-Dispatch (?? left)"
+  },
+  {
+    "key": "MID_SKYCASTLE_DISPATCH_UNABLE_UNINITIALIZED",
+    "value": "To use Auto-Dispatch, you must\nfirst create a team of Heroes."
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202308",
+    "value": "Archive of the West"
+  },
+  {
+    "key": "MID_SPR15_Meditation_Title",
+    "value": "Meditation Retreat"
+  },
+  {
+    "key": "MID_SPR15_Meditation_Common",
+    "value": "They're meditating far from society!\nTogether, they focus in silence..."
+  },
+  {
+    "key": "MID_SPR15_Meditation_3",
+    "value": "A growling stomach pierces the quiet.\nForced to stop, they share a meal!"
+  },
+  {
+    "key": "MID_SPR15_Meditation_4",
+    "value": "The pair reaches their spiritual cores...\nThey both shed their concept of self!"
+  },
+  {
+    "key": "MID_SPR15_Meditation_5",
+    "value": "A cat distracts from their focus...\nBut in their play, they find true bliss!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202308",
+    "value": "Turn of Fate"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_5",
+    "value": "Teatime Elegance"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_5",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202309",
+    "value": "Battle Beyond Time"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202309",
+    "value": "Nihility & Dream 3"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202309",
+    "value": "Archive of the North"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_Title",
+    "value": "Sandy Footrace"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_Common",
+    "value": "A single flag blows in the sea breeze...\nWhoever gets there first wins!"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_3",
+    "value": "They couldn't agree who got it first...\nNothing 30 rematches can't settle!"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_4",
+    "value": "Surprise twist ending! ...A crab won?!\nNo one can know their secret shame."
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_5",
+    "value": "They kept running past the flag...\nThe real victory was friendship!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202309",
+    "value": "Carrying the Torch"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202309R",
+    "value": "Revival: Emblems, Heroes"
+  },
+  {
+    "key": "MID_VOTE_TERM_202309_01",
+    "value": "Wrath of Winds"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202310",
+    "value": "Nihility & Dream 4"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202310",
+    "value": "Archive of the East"
+  },
+  {
+    "key": "MID_AUT14_Wallet_Title",
+    "value": "Wandering Wallet?"
+  },
+  {
+    "key": "MID_AUT14_Wallet_Common",
+    "value": "Uh-oh! Someone lost their wallet...\nIt had all the funds for the trip inside!"
+  },
+  {
+    "key": "MID_AUT14_Wallet_3",
+    "value": "Wait—they BOTH lost their wallets!\nThe pair continued on in silence..."
+  },
+  {
+    "key": "MID_AUT14_Wallet_4",
+    "value": "Luckily it was held for safekeeping!\nPhew! What a thing to forget..."
+  },
+  {
+    "key": "MID_AUT14_Wallet_5",
+    "value": "It was returned to them by a kind owl!\nThey thanked it as it went on its way."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202310",
+    "value": "Guiding Vision"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_EQUIP_WARNING_RESONATE",
+    "value": "Inherited Attuned Skills cannot be\nequipped with exclusive skills other\nthan weapon skills (with exceptions)."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_WARNING_INHERITED_RESONATE",
+    "value": "Inherited Attuned Skills can't be inherited again."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_PERSON",
+    "value": "Since the source ally is an Attuned\nHero, they will not be lost, but you\nwill no longer be able to use them\nas a source ally when inheriting skills\nor when creating Combat Manuals."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_SKILL",
+    "value": "Inherited Attuned Skills cannot be\ninherited again, nor can they be\nequipped with exclusive skills other\nthan weapon skills (with exceptions)."
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_RESONATE",
+    "value": "When merging two Attuned Heroes, the target\nally will not gain an additional Attuned Skill."
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_6",
+    "value": "Attuned"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_04_v0710",
+    "value": "Rearmed/Attuned Heroes:\nRearmed Heroes and Attuned\nHeroes can use a special type of\nskill inheritance that differs from\nthe inheritance used by Heroes\nunder typical circumstances."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_05_v0710",
+    "value": "Elite Inheritance:\nIn contrast with inheritance as it\nusually occurs, when performing\nelite inheritance, the source ally\nwill not be lost (once for each\neligible summoned Hero, and\nthe eligible Hero cannot create\nCombat Manuals afterward)."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_06_v0710",
+    "value": "Inheritance Limits:\n・ Once a skill like an arcane\nweapon or Attuned Skill has been\ninherited, it cannot be inherited\nagain by any other Hero."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_08",
+    "value": "Attuned Skills Restrictions:\nOnly Attuned Heroes can equip\nboth their Attuned Skill and\nan exclusive skill (such as Gray\nWaves, etc.) other than Sing,\nDance, or Play at the same time."
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_RESONATE",
+    "value": "Attuned Heroes - Pre-Inheritance:\nIn contrast with standard inheritance,\nAttuned Skills can be inherited\nand the source ally will not be lost in\nthe process. This can be performed\nonly once for each Attuned Hero\nsummoned. (See the Inherit Skills\nmenu Help messages to learn more.)"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_RESONATE_LOST_RIGHT_OF_SKILL_INHERIT_SOURCE",
+    "value": "Attuned Heroes - Elite Inheritance:\nIn contrast with standard inheritance,\nAttuned Skills can be inherited\nand the source ally will not be lost in\nthe process. This can be performed\nonly once for each Attuned Hero\nsummoned. (See the Inherit Skills\nmenu Help messages to learn more.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202311",
+    "value": "Harvest Bash"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202311",
+    "value": "Ishtar and Company 1"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202311R",
+    "value": "Revival: New Awakening"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202311",
+    "value": "Nihility & Dream 5"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7_3",
+    "value": "Book VII ending"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202311",
+    "value": "Entrusted Hope"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_6",
+    "value": "Ninja Village"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_6",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202311",
+    "value": "Archive of the South"
+  },
+  {
+    "key": "MID_WIN15_LostChild_Title",
+    "value": "Lost Little One"
+  },
+  {
+    "key": "MID_WIN15_LostChild_Common",
+    "value": "They come across a sad little girl!\nWill they be able to make her smile?"
+  },
+  {
+    "key": "MID_WIN15_LostChild_3",
+    "value": "Silly poses fail to make her feel better.\nNo one seems impressed either..."
+  },
+  {
+    "key": "MID_WIN15_LostChild_4",
+    "value": "Singing gets her back to smiling again!\nThey fill the area with a warm energy."
+  },
+  {
+    "key": "MID_WIN15_LostChild_5",
+    "value": "A lively song and dance is in order!\nThey reunite child and mother too!"
+  },
+  {
+    "key": "MID_VOTE_TERM_202311_01",
+    "value": "Past Meets Future"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0800",
+    "value": "Recruitable Heroes:\nYou can only recruit Heroes that\nwere released between Ver. 1.0\nand Ver. 5.11.\n\nYou cannot recruit Heroes you\ndispatch, or the Alfonse, Sharena,\nor Anna from another world."
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8",
+    "value": "Book VIII opening"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A",
+    "value": "To celebrate the arrival of\nBook VIII, a new castle design\nis ready for you to use!\n\nTake a look!"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A_DIALOG",
+    "value": "Having checked out the\nYggdrasill Castle design,\ndo you want to use it?"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A_REVERT_AFTER",
+    "value": "If you change your mind, tap\nUpgrade Castle, then Change\nDesign, then Yggdrasill Castle."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202312",
+    "value": "Hope Held High"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65543",
+    "value": "Yggdrasill Castle"
+  },
+  {
+    "key": "MID_SCF_世界樹の聖獣の像",
+    "value": "Tree-Hand Statue"
+  },
+  {
+    "key": "MID_SCF_世界樹の聖獣の像_HELP",
+    "value": "A statue of a denizen of Yggdrasill, the realm\nof the World-Tree. You feel its healing power\nwash over you when nearby. It's an event item."
+  },
+  {
+    "key": "MID_SCF_世界樹の門",
+    "value": "World-Tree Gate"
+  },
+  {
+    "key": "MID_SCF_世界樹の門_HELP",
+    "value": "Gate of Yggdrasill, realm of the World-Tree.\nThe silence that surrounds the mystical tree\ncalms the heart. It's an event item."
+  },
+  {
+    "key": "MID_SCF_掲示された手配書",
+    "value": "Wanted Poster"
+  },
+  {
+    "key": "MID_SCF_掲示された手配書_HELP",
+    "value": "A wanted poster from Yggdrasill, realm of the\nWorld-Tree. Who put it up, and why? It's an\nevent item."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202312",
+    "value": "Frosty Aether Stones"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202312",
+    "value": "Used in Aether Raids to build structures that\nare available for a limited time. If that period\nhas elapsed, these stones will be lost."
+  },
+  {
+    "key": "MID_AUTO_COOP_TITLE",
+    "value": "Affinity Auto-Battles"
+  },
+  {
+    "key": "MID_AUTO_COOP_CLOSED",
+    "value": "Event is now closed."
+  },
+  {
+    "key": "MID_AUTO_COOP_SCORE",
+    "value": "Score"
+  },
+  {
+    "key": "MID_AUTO_COOP_BONUS_AUTHORITY",
+    "value": "Bonus Titles"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_BONUS_INFO",
+    "value": "$aBONUS: $a1x points! Times left today: $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_REWARD_INFO",
+    "value": "$aClear a map to earn the below rewards\nonce a day for up to $a0 days."
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION",
+    "value": "Select Team"
+  },
+  {
+    "key": "MID_AUTO_COOP_REWARD_CONFIRM",
+    "value": "Check Rewards"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_DAYS",
+    "value": "$aDays left: $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_HOURS",
+    "value": "$aHours left: $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_MINUTES",
+    "value": "$aMinutes left: $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_REWARD_SCORE",
+    "value": "Score"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_INFO",
+    "value": "Choose a partner army to battle alongside."
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_STAMINA",
+    "value": "$aStamina to be used: $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_FRIEND",
+    "value": "Friends"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_CONFIRM_DIALOG_TEXT",
+    "value": "Fight alongside this army?"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_CONFIRM_DIALOG_OK",
+    "value": "Proceed"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_INFO",
+    "value": "Test team affinities! Random affinities each time!"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_VALUE_TITLE",
+    "value": "Affinity"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_VALUE",
+    "value": "$a$a0%"
+  },
+  {
+    "key": "MID_AUTO_COOP_DIFFICULTY_TITLE",
+    "value": "Affinity Auto-Battles"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_WITHOUT_BONUS",
+    "value": "$aAffinity: $a0%"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_INFO_WITH_BONUS",
+    "value": "$aAffinity: $a0%\nYour team's Heroes get +$a1 to stats!"
+  },
+  {
+    "key": "MID_AUTO_COOP_DETAIL_DIALOG_DAILY_REWARD_INFO",
+    "value": "$aClear a map to earn a reward once\na day for up to $a0 days."
+  },
+  {
+    "key": "MID_AUTO_COOP_DETAIL_DIALOG_SCORE",
+    "value": "High Score"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_BONUS_REWARD",
+    "value": "Play daily to earn rewards!"
+  },
+  {
+    "key": "MID_AUTO_COOP_SCORE_REWARD",
+    "value": "$aCumulative Score Rewards $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT",
+    "value": "Results"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_TELOP",
+    "value": "Score Achieved!"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_KILL",
+    "value": "Foes Defeated"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_ALIVE",
+    "value": "Survival"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_AFFINITY",
+    "value": "Affinity Bonus"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_DAILY_BONUS",
+    "value": "$aGet $a0x points once a day"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_CURRENT_SCORE",
+    "value": "Score"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_TOTAL_SCORE",
+    "value": "Cumulative Score"
+  },
+  {
+    "key": "MID_AUTO_COOP_DIALOG_END_OF_TERM",
+    "value": "Because the battle lasted past the\nend of the season, the results\nwere not counted."
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_00",
+    "value": "What is their affinity?"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_01",
+    "value": "Affinity Auto-Battles:\nYou dispatch a team alongside\nthe team of another player to\ncomplete cooperative missions.\nThe score you earn depends on\nthe affinity of the two teams!"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_02",
+    "value": "Choose Your Allies:\nFrom the list of three, select\na player whose team you want\nto fight alongside."
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_03",
+    "value": "Affinity:\nDiscover the affinity of your team\nwith the allied forces you chose!\nAffinity is strange and cannot be\npredicted. It should not be read as\nthe true feelings between Heroes.\nA better affinity makes your team\nstronger and your score higher!"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_04",
+    "value": "Hints for Affinity:\nYou are more likely to earn a high\naffinity if both teams include four\nHeroes from the two bonus titles.\nAffinity also has an element of\nluck to it. It's possible to get\ndifferent results when using the\nsame two teams multiple times."
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_05",
+    "value": "Battles:\nBattles take place automatically.\nYou earn a score based on the\nresults of each battle, and then\nyou get rewards based on your\ncumulative score. Legendary\nEffects are nullified during the\nautomatic battles."
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_AUTO_COOP",
+    "value": "Aff. Auto-Battles\nHome Notification"
+  },
+  {
+    "key": "MID_HOME_AUTO_COOP_NOTIFICATION",
+    "value": "Earn a reward once each day.\nGo to Affinity Auto-Battles?"
+  },
+  {
+    "key": "MID_HOME_AUTO_COOP_NAVIGATION_JUMP",
+    "value": "Affinity Auto-Battles"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202312",
+    "value": "Nihility & Dream Finale"
+  },
+  {
+    "key": "MID_VOTE_TERM_202312",
+    "value": "Riches or Stitches!"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202401",
+    "value": "Archive of the West"
+  },
+  {
+    "key": "MID_SPR16_Picnic_Title",
+    "value": "Picnic"
+  },
+  {
+    "key": "MID_SPR16_Picnic_Common",
+    "value": "One invited the other out for a picnic!\nThey even prepared a packed lunch..."
+  },
+  {
+    "key": "MID_SPR16_Picnic_3",
+    "value": "One dropped their tasty sandwich...\nThe loss is almost too much to bear."
+  },
+  {
+    "key": "MID_SPR16_Picnic_4",
+    "value": "Sharing the meal made it taste better!\nBoth bellies and hearts were satisfied."
+  },
+  {
+    "key": "MID_SPR16_Picnic_5",
+    "value": "So much food, the basket overflowed!\nThey can snack and talk for hours!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202401",
+    "value": "Entrusted Dream"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202401",
+    "value": "Crossing Paths"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202401R",
+    "value": "Revival: Depths of Despair"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202401_2",
+    "value": "Building a Utopia"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202402",
+    "value": "Archive of the North"
+  },
+  {
+    "key": "MID_SUM18_Thunder_Title",
+    "value": "Thunderstorm"
+  },
+  {
+    "key": "MID_SUM18_Thunder_Common",
+    "value": "They take shelter from the downpour.\nThunder only unnerves them a little..."
+  },
+  {
+    "key": "MID_SUM18_Thunder_3",
+    "value": "A lightning bolt reduces a tree to ruin!\nThe two cower away from the blast."
+  },
+  {
+    "key": "MID_SUM18_Thunder_4",
+    "value": "The lightning defeats a foe! What luck!\nTheir reward for good deeds done?"
+  },
+  {
+    "key": "MID_SUM18_Thunder_5",
+    "value": "Everyone made it through unharmed!\nEven the bunny they heroically saved!"
+  },
+  {
+    "key": "MID_SCF_７周年ケーキ",
+    "value": "Anniversary Cake"
+  },
+  {
+    "key": "MID_SCF_７周年ケーキ_HELP",
+    "value": "A massive cake baked to celebrate the\nseventh anniversary. It's an event item."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202401",
+    "value": "SP Aether Stones"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202401",
+    "value": "Used in Aether Raids to build structures that\nare available for a limited time. If that period\nhas elapsed, these stones will be lost."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_LOAD_WARNING_ENGAGED_RESET",
+    "value": "Other Heroes will be disengaged."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_LOAD_WARNING_ENGAGED_DUPLICATION",
+    "value": "Heroes cannot engage with multiple\nEmblem Heroes. Hero cannot engage."
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_7",
+    "value": "Emblem"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE",
+    "value": "Engage"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP1",
+    "value": "Select an Emblem Hero."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP2",
+    "value": "Select unit to engage."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BEFORE",
+    "value": "Before"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_AFTER",
+    "value": "After"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_CONFIRM",
+    "value": "$aOnce engaged, target Hero will gain\nenhancements to their Special from\nthe Emblem Hero as well as stat\nincreases based on the Emblem\nHero's merge count.\n\nWant to engage $a0\nand $a1?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_WARNING",
+    "value": "Emblem Heroes can engage with one\nHero at a time, maximum. The Hero\nbeing engaged with can be changed\nat any time."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BUTTON_DECIDE",
+    "value": "Engage"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_RESET",
+    "value": "$aDisengage $a0\nand $a1?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BUTTON_RESET",
+    "value": "Disengage"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_SUCCESS",
+    "value": "Engage complete."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_EMPTY",
+    "value": "No Emblem Heroes."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_00",
+    "value": "Engaging with Emblems"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_01",
+    "value": "Engage:\nEmblem Heroes can engage with\nother Heroes. By engaging with\nanother Hero, an Emblem Hero\nis able to grant that other Hero\nspecial powers."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_02",
+    "value": "Engage Effect - Enhance Special:\nEngaged Hero's Special enhanced.\n(Enhancement varies for each\nEmblem Hero.)"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_03",
+    "value": "Engage Effect - Enhance Stats:\nGrants engaged unit stat increases\nbased on the Emblem Hero's\nmerge count. Every merge grants\nthe effect of a Dragonflower.\nThese increases do not impact\nhow stats influence opponent\nselection in modes like Arena."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_04",
+    "value": "More Information:\nEmblem Heroes cannot engage\nwith duplicates of themselves."
+  },
+  {
+    "key": "MID_VOTE_TERM_202401",
+    "value": "Motherly Meet"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202402",
+    "value": "Blossoming Bonds"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_CEIL_TEXT_V8_2",
+    "value": "5★ Hero from Special, Hero Fest, Legendary,\nMythic, and Emblem events after 40 summons."
+  },
+  {
+    "key": "MID_SUMMON_CEILING_PICKUP_UNIT_LIST_ONLY_FEHPASS",
+    "value": "Get a Hero listed below for free\nwhen subscribed to Feh Pass."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_DIABOLOS_SKILL_NO_DISPARITY_LIMIT",
+    "value": "Once inherited, an arcane weapon\ncan't be re-inherited by another Hero."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_SKILL_NO_DISPARITY_LIMIT",
+    "value": "Attuned Skills can be inherited once."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_00_v0802",
+    "value": "Inheriting Skills:\nAn ally can inherit up to five\nskills at a time from another\nally. You'll lose the ally\ndonating any skills.\n\nInherited skills are added to\nthe recipient's skill list. They\nare learned like any other skill\nbut require 1.5x the usual SP."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_03__v0802",
+    "value": "Warning:\nWhen transferring skills that have\nprerequisite skills via Inherit Skills,\nprerequisite skills must also be\ntransferred. For example, if you\nwish to transfer Life and Death 4,\ntarget Hero must already have the\nskills Life and Death 1, 2, and 3."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_07_v0802",
+    "value": "Elite-Inheritance Restrictions:\nOnly Rearmed Heroes and\nAttuned Heroes can equip both\ntheir arcane weapon and an\nexclusive skill (such as Gray\nWaves, etc.) other than Sing,\nDance, or Play at the same time."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_08_v0802",
+    "value": "Elite-Inheritance Restrictions:\nOnly Rearmed Heroes and\nAttuned Heroes can equip both\ntheir Attuned Skill and an\nexclusive skill (such as Gray\nWaves, etc.) other than Sing,\nDance, or Play at the same time."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_5_HELP2",
+    "value": "Select up to five skills to inherit."
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202402_01",
+    "value": "Archive of the East"
+  },
+  {
+    "key": "MID_AUT15_Wall_Title",
+    "value": "Spiraling Labyrinth"
+  },
+  {
+    "key": "MID_AUT15_Wall_Common",
+    "value": "The two explored a dark labyrinth.\nIn the depths, they found a lever..."
+  },
+  {
+    "key": "MID_AUT15_Wall_3",
+    "value": "A trap! They muscled their way out...\nThank goodness they had each other!"
+  },
+  {
+    "key": "MID_AUT15_Wall_4",
+    "value": "A trap! They artfully evade danger.\nThe labyrinth is theirs before long!"
+  },
+  {
+    "key": "MID_AUT15_Wall_5",
+    "value": "Trapped! ...And having fun with it!\nThey played to their heart's content."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202402",
+    "value": "Thaw of Knowledge"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_7",
+    "value": "Nostalgic Snowfall"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_7",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202403",
+    "value": "AHR 2024 Finals"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_SKILL_KEYWORD",
+    "value": "Display Skill\nKeywords"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06",
+    "value": "About Shaping Your Forma:\n・ At Chamber 13 and chambers\nbeyond, two skills above a set SP\nthreshold will be shown per slot.\n・ At Chamber 25, skills above\na particularly high SP threshold\nwill be displayed."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202403",
+    "value": "Chasing a Tale"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_0",
+    "value": "Heroes / Mystery / Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_1",
+    "value": "Genealogy / Thracia 776"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_2",
+    "value": "Binding / Blazing / Sacred Stones"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_3",
+    "value": "Heroes / Radiance"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_4",
+    "value": "Awakening / Fates"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_5",
+    "value": "Three Houses / Engage"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202403",
+    "value": "Archive of the South"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_Title",
+    "value": "Chilly Peppers"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_Common",
+    "value": "An eerie chill gives rise to hunger.\nThey satisfy it with a fiery pepper."
+  },
+  {
+    "key": "MID_WIN16_Capsicum_3",
+    "value": "They dash for relief from the heat.\nBut snow reminds them of the cold!"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_4",
+    "value": "They endure the flames of spice...\nCozy inner fires warm their bellies."
+  },
+  {
+    "key": "MID_WIN16_Capsicum_5",
+    "value": "Heat exudes from their every pore.\nIt melts the winter away for good!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202403",
+    "value": "Hope's Flame"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202403R",
+    "value": "Revival: Unworked Pride"
+  },
+  {
+    "key": "MID_VOTE_TERM_202403_01",
+    "value": "The Bun-Bun Rankings"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202404",
+    "value": "Young Exalt"
+  },
+  {
+    "key": "MID_SKILL_SET_EDIT_HELP_DIALOG_00_v0804",
+    "value": "Edit/Equip Skill Sets:\nSkill sets allow you to quickly\nswap out skills and Sacred Seals.\n\nYou can save up to 10 skill sets\nfor each ally."
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_DIALOG_WARNING_DIABOLOS",
+    "value": "You will lose an elite inheritance."
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_DIALOG_RECONFIRM_WARNING_DIABOLOS",
+    "value": "You will lose an elite inheritance.\n\nDo you really want to merge?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_DIALOG_RECONFIRM_WARNING_DIABOLOS",
+    "value": "You can't equip both an inherited\narcane weapon and an exclusive\nskill (with some exceptions) at\nthe same time.\n\nDo you really want to inherit?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_DIALOG_RECONFIRM_WARNING_RESONATE",
+    "value": "You can't equip both an inherited\nAttuned Skill and a non-weapon\nexclusive skill (with some exceptions)\nat the same time.\n\nDo you really want to inherit?"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202404",
+    "value": "Archive of the West"
+  },
+  {
+    "key": "MID_SPR17_Fountain_Title",
+    "value": "Fountain Court"
+  },
+  {
+    "key": "MID_SPR17_Fountain_Common",
+    "value": "They agree to meet at the fountain.\nBut it appears only one shows up..."
+  },
+  {
+    "key": "MID_SPR17_Fountain_3",
+    "value": "It's like they're on parallel paths.\nHow long until they find each other?"
+  },
+  {
+    "key": "MID_SPR17_Fountain_4",
+    "value": "The water stops and they lock eyes!\nThey blush with embarrassment."
+  },
+  {
+    "key": "MID_SPR17_Fountain_5",
+    "value": "The fountain mesmerizes them both...\nA lovely sight thanks to the confusion."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202404",
+    "value": "Will into Action"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_DIABOLOS_FOR_IDOL",
+    "value": "Forma units cannot be used as source Heroes\nfor skill inheritance, including Rearmed Heroes."
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_RESONATE_FOR_IDOL",
+    "value": "Forma units cannot be used as source Heroes\nfor skill inheritance, including Attuned Heroes."
+  },
+  {
+    "key": "MID_HERO_TRIAL_HELP_DIALOG_06",
+    "value": "Merged Ordeals:\nSpecial Ordeals that require\nLegendary, Mythic, or Emblem\nHeroes added to the game since\nversion 8.4 who have also been\nmerged. Merged Ordeals are\nmore difficult, and you can earn\n600 Dragonflowers from them."
+  },
+  {
+    "key": "MID_STAGE_SELECT_HERO_TRIAL_LIMIT_BREAK",
+    "value": "Merged Ordeals"
+  },
+  {
+    "key": "MID_VOTE_TERM_202405",
+    "value": "Masters of Magic"
+  },
+  {
+    "key": "MID_CONFIG_TAP_DELAY_PROTECTION",
+    "value": "Lower Tap-Input\nDelay Time"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202405",
+    "value": "Gate to Oblivion"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202405",
+    "value": "Archive of the North"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_Title",
+    "value": "Fireworks"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_Common",
+    "value": "The grand finale fireworks to close\nout the festival will begin soon!"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_3",
+    "value": "A dud? What a disappointment!\nInstead of fireworks, it's just smoke."
+  },
+  {
+    "key": "MID_SUM19_Fireworks_4",
+    "value": "A heart-shaped firework lights the sky!\nCheeks blush with embarrassment."
+  },
+  {
+    "key": "MID_SUM19_Fireworks_5",
+    "value": "Fireworks of Feh light up the sky.\nExcitement erupts through the town!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202405R",
+    "value": "Revival: Turn of Fate"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202405",
+    "value": "Just for Today"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_8",
+    "value": "Askran Camp"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_8",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202406",
+    "value": "Clash of Darkness"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_COOP_TRIAL",
+    "value": "United Warfront\nHome Notification"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TITLE",
+    "value": "United Warfront"
+  },
+  {
+    "key": "MID_COOP_TRIAL_CLOSED",
+    "value": "Event is now closed."
+  },
+  {
+    "key": "MID_COOP_TRIAL_REWARD_CONFIRM",
+    "value": "Rewards"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_DISPATCH",
+    "value": "Set Proxies"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_DAYS",
+    "value": "$aDays left: $a0"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_HOURS",
+    "value": "$aHours left: $a0"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_MINUTES",
+    "value": "$aMinutes left: $a0"
+  },
+  {
+    "key": "MID_COOP_TRIAL_FIRST_REWARD_INFO",
+    "value": "Available Rewards"
+  },
+  {
+    "key": "MID_COOP_TRIAL_START_BATTLE",
+    "value": "Fight!"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TOP_INFO",
+    "value": "$aUnite Heroes from your army and another's\nproxy team to fight through $a0 battles!"
+  },
+  {
+    "key": "MID_COOP_TRIAL_AUTHORITY_BONUS_TITLE",
+    "value": "Bonus"
+  },
+  {
+    "key": "MID_COOP_TRIAL_AUTHORITY_BONUS",
+    "value": "Heroes from your army and another's that are from\nthe same title get HP+10 and Atk/Spd/Def/Res+4."
+  },
+  {
+    "key": "MID_COOP_TRIAL_FIRST_REWARD",
+    "value": "Reward for First Clear:"
+  },
+  {
+    "key": "MID_COOP_TRIAL_MAP_REWARD",
+    "value": "$a$a0 Clear Rewards"
+  },
+  {
+    "key": "MID_COOP_TRIAL_DIALOG_END_OF_TERM",
+    "value": "Because the battle lasted past the\nend of the event period, the results\nare not counted."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_CAPTION",
+    "value": "Choose the summoner whose Heroes will fight."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_WIN_COUNT",
+    "value": "$aCleared $a0/$a1"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_DECIDE",
+    "value": "Select Team"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_CONFIRM_TEXT",
+    "value": "Fight alongside these Heroes?"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_CONFIRM_OK",
+    "value": "Proceed"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER",
+    "value": "Surrender"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SUSPEND",
+    "value": "Suspend"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM",
+    "value": "Are you sure you want to surrender?\nIf so, you will not be able to continue."
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM_YES",
+    "value": "Confirm Surrender"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM_NO",
+    "value": "Return to Battle"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_DISPATCH_INFO",
+    "value": "Set the team you want to send as a proxy."
+  },
+  {
+    "key": "MID_COOP_TRIAL_ASSIGN_MY_UNITS",
+    "value": "Add Your Heroes"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_EMPTY",
+    "value": "・ Team has insufficient number\nof Heroes."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_GUEST_COUNT",
+    "value": "・ Must add two or more of\nanother's Heroes."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_PERSON_COUNT",
+    "value": "・ Duplicate Heroes are not allowed\non the same team."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_AGAINER_COUNT",
+    "value": "・ Your team can include only one\nally that can use Sing or Dance."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_GUARDIAN_COUNT",
+    "value": "・ Your team can include only one\nally that can use Savior."
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_INFO",
+    "value": "Add up to two of your own Heroes to your team."
+  },
+  {
+    "key": "MID_COOP_TRIAL_RESULT_TITLE",
+    "value": "Results"
+  },
+  {
+    "key": "MID_COOP_TRIAL_FAILED_TERM_END",
+    "value": "Unable to advance."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_00",
+    "value": "Work together to make it through!"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_01",
+    "value": "United Warfront:\nForm a team to battle powerful\nfoes, selecting Heroes both from\nyour own army as well as from\nanother player's."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_02",
+    "value": "Choose Whose Team to Utilize:\nFrom the list of three, select a\nplayer whose Heroes you want\nas part of your team."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_03",
+    "value": "Choose Your Difficulty:\nClearing a higher difficulty level\nwill earn you the rewards from all\nthe levels below that level."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_04",
+    "value": "Form Your Team:\nSelect four Heroes to fight as a\nteam, two or more of which must\nbe from another player's army."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_05",
+    "value": "Edit Your Team:\nYour team can only include one\nally that can use Sing or Dance\nand one ally with Savior."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_06",
+    "value": "Rules:\n・ Duplicate Heroes are not\nallowed on the same team.\n・ Heroes who participate in one\nbattle cannot participate in later\nmaps in a set, including duplicate\nHeroes."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_07",
+    "value": "Bonus Tip:\nIf your team contains a Hero\nfrom your army and one from the\nother player's that are from the\nsame title, those Heroes will\nget a bonus of Atk/Spd/Def/Res+4\nand +10 to their maximum HP."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_08",
+    "value": "More Information:\nLegendary and Mythic Hero\nseasonal effects are deactivated.\nNeither Duo Skills nor Harmonized\nSkills can be used. No EXP or SP\nwill be awarded, and you cannot\nuse a Light's Blessing."
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8_2",
+    "value": "Mid-Book VIII movie"
+  },
+  {
+    "key": "MID_HOME_COOP_TRIAL_NOTIFICATION",
+    "value": "First-play rewards are available.\nGo to United Warfront?"
+  },
+  {
+    "key": "MID_HOME_COOP_TRIAL_NAVIGATION_JUMP",
+    "value": "United Warfront"
+  },
+  {
+    "key": "MID_IDOL_TICKET_HELP_DIALOG_05_v0806",
+    "value": "Forma Restrictions:\n- Forma cannot be used as the\nsource for merges or Inherit Skill,\nthe source of a Rearmed or\nAttuned Hero elite inheritance, or\nthe source of a Combat Manual."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202406",
+    "value": "Dawning Future"
+  },
+  {
+    "key": "MID_SCF_K0018",
+    "value": "Luminous Castle"
+  },
+  {
+    "key": "MID_SCF_K0018_Ex",
+    "value": "Feature: defensive terrain and forests"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202406",
+    "value": "Archive of the East"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_Title",
+    "value": "Fallen Tree"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_Common",
+    "value": "A fallen tree blocks their way.\nWe must do something to clear it!"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_3",
+    "value": "They successfully clear the tree, but\nnow they're too exhausted to move."
+  },
+  {
+    "key": "MID_AUT16_FallenTree_4",
+    "value": "A little bird spawns from the trunk!\nThis hidden talent truly impresses."
+  },
+  {
+    "key": "MID_AUT16_FallenTree_5",
+    "value": "Wow! A sculpture of Feh?! All flutter\nwith joy, even the owl of the hour!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202406",
+    "value": "Summertime Gift"
+  },
+  {
+    "key": "MID_VOTE_TERM_202406_01",
+    "value": "Sword Showdown"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202407",
+    "value": "Raigh and Company 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202407",
+    "value": "Past King, Future Queen 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_1",
+    "value": "Book V Opening Movie"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_2",
+    "value": "Mid-Book V Movie"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_3",
+    "value": "Book V Epilogue"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_EDIT_HELP5",
+    "value": "Choose an Emblem Hero."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_EDIT_SELECT_ENGAGE",
+    "value": "Select Emblem"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202407",
+    "value": "Devotion to Protect"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202407",
+    "value": "Archive of the South"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_Title",
+    "value": "Rocky Escape"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_Common",
+    "value": "There's a noise beneath that boulder.\nThey quickly decide to investigate!"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_3",
+    "value": "An enemy pops out from the ground!\nTime to flee—um...casually leave..."
+  },
+  {
+    "key": "MID_WIN17_UnderRock_4",
+    "value": "Bravery rescues the trapped traveler.\nAn escort to the village is all that's left."
+  },
+  {
+    "key": "MID_WIN17_UnderRock_5",
+    "value": "Cats? A dog? A bunny?! How cute!\nNow there's a new kind of trap..."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202407R",
+    "value": "Revival: Guiding Vision"
+  },
+  {
+    "key": "MID_SCF_ビーチとフェー",
+    "value": "Beach and Feh"
+  },
+  {
+    "key": "MID_SCF_ビーチとフェー_HELP",
+    "value": "A statue of Feh enjoying a summer vacation at\nthe beach, feet outstretched and relaxing.\nIt's an event item."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202408",
+    "value": "SP Aether Stones"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202408",
+    "value": "Used in Aether Raids to build structures that\nare available for a limited time. If that period\nhas elapsed, these stones will be lost."
+  },
+  {
+    "key": "MID_VOTE_TERM_202408",
+    "value": "Refreshing Rencontres"
+  },
+  {
+    "key": "MID_JOURNEY_HELP_DIALOG_03_03_v0808",
+    "value": "Available Memento Events:\nYou can unlock a Memento Event\nby using 10 Memory Fragments.\n\nYou can unlock Memento Events\nup to six times per Heroes\nJourney event."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202408",
+    "value": "Past King, Future Queen 2"
+  },
+  {
+    "key": "MID_CAPABILITY_LARGE_VESSEL",
+    "value": "Great Talent"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202408",
+    "value": "Archive of the West"
+  },
+  {
+    "key": "MID_SPR18_Alone_Title",
+    "value": "Never Alone"
+  },
+  {
+    "key": "MID_SPR18_Alone_Common",
+    "value": "Early in the morning, late at night...\nOne of them sneaks off to— Hm?"
+  },
+  {
+    "key": "MID_SPR18_Alone_3",
+    "value": "To eat a cookie?! That's not fair!\nThat makes things a little awkward..."
+  },
+  {
+    "key": "MID_SPR18_Alone_4",
+    "value": "To train alone?! A great idea!\nTwo can train at night, you know..."
+  },
+  {
+    "key": "MID_SPR18_Alone_5",
+    "value": "The rising sun paints the sky beautiful.\nIt's a joyous gift for nighttime training!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202408",
+    "value": "In Those We Hope"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_9",
+    "value": "Hoshidan Festival"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_9",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202408_01",
+    "value": "Gathering of Greats"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202409",
+    "value": "Past King, Future Queen 3"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_04_v0809a",
+    "value": "More Information:\nEmblem Heroes cannot engage\nwith duplicates of themselves.\n\nEmblem Heroes can only engage\nwith one Hero, even if you have\ntwo or more of the same one."
+  },
+  {
+    "key": "MID_CONFIG_SHOW_TAMER_ACCESSORY",
+    "value": "Display Aide"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05_v0809b",
+    "value": "What Forma Do Not Inherit:\n・ Merges\n・ Ascended Assets\n・ Resplendent Attire\n・ Aide's Essences\n・ Blessings\n・ Sacred Seals\n・ Accessories"
+  },
+  {
+    "key": "MID_ITEM_TAMER_SOUL",
+    "value": "Aide's Essence"
+  },
+  {
+    "key": "MID_ITEM_HELP_TAMER_SOUL",
+    "value": "After using an Aide's Essence on a Hero, that\nHero is able to equip Aide accessories and\ngets +1 to HP, Atk, Spd, Def, and Res."
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202409",
+    "value": "Archive of the North"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_Title",
+    "value": "Waterfall Training"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_Common",
+    "value": "They meditate under rushing waters!\nThe ferocity sharpens their minds."
+  },
+  {
+    "key": "MID_AUT17_Waterfall_3",
+    "value": "Something hard crashes down! Ouch!\nI guess they'll need more training..."
+  },
+  {
+    "key": "MID_AUT17_Waterfall_4",
+    "value": "One quickly pulls the other to safety!\nSaved by keen sense and swift action."
+  },
+  {
+    "key": "MID_AUT17_Waterfall_5",
+    "value": "The water makes them ultra-aware...\nIt's as if...they dance through danger!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202409",
+    "value": "Spirits Ablaze"
+  },
+  {
+    "key": "MID_SKYCASTLE_EDIT_ADDFACILITY_HELP_DIALOG_03",
+    "value": "Aether Cap Bonus:\nWhen Aether Amphorae reach\nLV. 4 their Aether storage limit\nincreases to 400. (At season\nstart, Aether is at 250.)"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_8",
+    "value": "Aided"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SELL_USED_TAMER_SOUL_WARNING",
+    "value": "You are about to use Send Home on\na Hero with an Aide's Essence.\n\nAre you sure you want to send this\nHero home?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_USED_TAMER_SOUL_WARNING",
+    "value": "You are about to use Inherit Skill on\na Hero with an Aide's Essence.\n\nAre you sure you want to inherit the\nskill of this Hero?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_USED_TAMER_SOUL_WARNING",
+    "value": "You are about to merge a Hero with\nan Aide's Essence.\n\nAre you sure you want to merge\nthis Hero?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_GENERATE_USED_TAMER_SOUL_WARNING",
+    "value": "You are about to compile a Combat\nManual from a Hero with an\nAide's Essence.\n\nAre you sure you want to compile\na Combat Manual using this Hero?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL",
+    "value": "Use Aide's Essence"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_CONFIRM",
+    "value": "Use Aide's Essence?\n\nHeroes on whom Aide's Essence is\nused can equip Aides. And they will\nget +1 to HP, Atk, Spd, Def, and Res."
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_CONFIRM_DECIDE",
+    "value": "Use Aide's Essence"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_INFO",
+    "value": "Choose the Hero to receive an Aide's Essence."
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_TAMER",
+    "value": "Aided Hero\n\nHP, Atk, Spd, Def, Res +1\n\nUse Aide's Essences on Heroes other than the\nAided Hero and they will receive +1 to HP, Atk,\nSpd, Def, and Res. Plus they will be able to\nequip Aides as accessories."
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_00",
+    "value": "Using Aide's Essences:\nWhen you use an Aide's Essence\non a Hero they receive +1 to HP,\nAtk, Spd, Def, and Res, and they\ngain the ability to equip Aides\nas accessories."
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_01",
+    "value": "Arena Effects:\nIncreases from Aide's Essences do\nnot influence how stats are treated\nfor opponent selection in modes\nlike Arena."
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_02",
+    "value": "More Information:\nYou can equip Heroes other than\nthe Aided Heroes with Aides.\nAny one Aide can be equipped to\nany number of Heroes who have\nbeen given an Aide's Essence."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202409R",
+    "value": "Revival: Hope Held High"
+  },
+  {
+    "key": "MID_VOTE_TERM_202409",
+    "value": "Akin to Ice"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202410",
+    "value": "Past King, Future Queen 4"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_1",
+    "value": "Book V Opening Movie"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_2",
+    "value": "Mid-Book V Movie"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_3",
+    "value": "Book V Epilogue"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_4",
+    "value": "An Everyday Aide: Part 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_5",
+    "value": "An Everyday Aide: Part 2"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202410",
+    "value": "Archive of the East"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_Title",
+    "value": "Volcanic Bombs"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_Common",
+    "value": "Traversing the volcanic foothills... AH!\nA lava bomb plummets toward them!"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_3",
+    "value": "It strikes them, sending them flying!\nFrozen by fear, then ruined by nature."
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_4",
+    "value": "At the last second...they dodge it!\nWhew... What a relief!"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_5",
+    "value": "They deflect it with a quick reaction.\nWow! It's like the volcano forfeits!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202410",
+    "value": "Hint of Potential"
+  },
+  {
+    "key": "MID_VOTE_TERM_202410",
+    "value": "Talent in Bloom"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202411R",
+    "value": "Revival: Thaw of Knowledge"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202411",
+    "value": "Past King, Future Queen 5"
+  },
+  {
+    "key": "MID_UNIT_EDIT_CHANGING",
+    "value": "Selected"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8_3",
+    "value": "Book VIII Ending"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202411",
+    "value": "Archive of the South"
+  },
+  {
+    "key": "MID_WIN18_Library_Title",
+    "value": "The Library"
+  },
+  {
+    "key": "MID_WIN18_Library_Common",
+    "value": "One brings the other a book to read!\nWhat could the story be about..."
+  },
+  {
+    "key": "MID_WIN18_Library_3",
+    "value": "So engrossed, the two quarrel over it.\nAnd in the end, no one gets the book."
+  },
+  {
+    "key": "MID_WIN18_Library_4",
+    "value": "It's a romantic love story! Aww...\nTheir hearts burst with emotion."
+  },
+  {
+    "key": "MID_WIN18_Library_5",
+    "value": "It was only the hook! They keep on...\nuntil time and awareness elude them."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202411",
+    "value": "Inspiring Beacon"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_10",
+    "value": "Early Tidings"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_10",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202411",
+    "value": "Gather, All Ye Ninja!"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0900",
+    "value": "Recruitable Heroes:\nYou can only recruit Heroes that\nwere released between Ver. 1.0\nand Ver. 6.11.\n\nYou cannot recruit Heroes you\ndispatch, or the Alfonse, Sharena,\nor Anna from another world."
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9",
+    "value": "Book IX opening"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A",
+    "value": "To celebrate the arrival of\nBook IX, a new castle design\nis ready for you to use!\n\nTake a look!"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A_DIALOG",
+    "value": "Having checked out the\nCelestial Castle design,\ndo you want to use it?"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A_REVERT_AFTER",
+    "value": "If you change your mind, tap\nUpgrade Castle, then Change\nDesign, then Celestial Castle."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202412",
+    "value": "Gust of Ostia"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65544",
+    "value": "Celestial Castle"
+  },
+  {
+    "key": "MID_SCF_防増援魔法陣",
+    "value": "Calling Circle (D)"
+  },
+  {
+    "key": "MID_SCF_防増援魔法陣_HELP",
+    "value": "$aA reinforcement appears on turn $a0 if a\nMythic Hero with Defensive Team Call is on\nyour defensive team.\nNote: See the Edit Defensive Team help menu\nin the Aether Keep for details."
+  },
+  {
+    "key": "MID_SCF_攻増援魔法陣",
+    "value": "Calling Circle (O)"
+  },
+  {
+    "key": "MID_SCF_攻増援魔法陣_HELP",
+    "value": "$aA reinforcement appears on turn $a0 and gets\nan extra action once per turn if a Mythic Hero\nwith Raiding Party Call is in your raiding party.\nNote: See the Edit Raiding Parties help menu in\nthe Battle menu for details."
+  },
+  {
+    "key": "MID_SCF_増援魔法陣",
+    "value": "Calling Circle"
+  },
+  {
+    "key": "MID_SCF_増援魔法陣_HOLIDAYHELP",
+    "value": "A magical circle that summons a reinforcement."
+  },
+  {
+    "key": "MID_SCF_天の国の玉座",
+    "value": "Celestial Throne"
+  },
+  {
+    "key": "MID_SCF_天の国の玉座_HELP",
+    "value": "On this noble throne sits the Celestial King.\nIt has pointed legs, and something is hidden\nwithin its black base, but what could it be?"
+  },
+  {
+    "key": "MID_SCF_天の国の旗",
+    "value": "Celestial Flag"
+  },
+  {
+    "key": "MID_SCF_天の国の旗_HELP",
+    "value": "Flag of Ásgarðr, origin of Rune and the gods."
+  },
+  {
+    "key": "MID_SCF_不思議な石板",
+    "value": "Mysterious Tablet"
+  },
+  {
+    "key": "MID_SCF_不思議な石板_HELP",
+    "value": "A stone tablet in the same design as Rune's.\nA kind of mysterious power emanates from it."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_09_v0900a",
+    "value": "Raiding Party Mythic Effect 2:\nIf a Hero with the Mythic Effect:\nRaiding Party Bonus is in a\nraiding party (including in a\nspecial or reinforcement slot)\nduring the corresponding season,\nthen the special slot can be used."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_16",
+    "value": "Raiding Party Mythic Effect 3:\nIf a Mythic Hero with the Mythic\nEffect: Raiding Party Call is in a\nraiding party (including in a\nspecial or reinforcement slot)\nduring the corresponding season,\nthen the reinforcement slot can\nbe used.\nNote: These slots have the same\ncriteria for Heroes as special slots\nand do not impact Lift."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_17",
+    "value": "Reinforcements' stats increase\nbased on the Mythic Hero's total\nnumber of merges, equivalent to\n+2 Dragonflower per merge."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_18",
+    "value": "You must have a Calling Circle (O)\nto use the reinforcement slot.\n\nCalling Circle (O) cannot\nbe destroyed."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_08_v0900a",
+    "value": "Defensive Team Mythic Effect 2:\nIf a Hero with the Mythic Effect:\nDefensive Team Bonus is on a\ndefensive team (including in a\nspecial or reinforcement slot)\nduring the corresponding season,\nthen the special slot can be used."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_16",
+    "value": "Defensive Team Mythic Effect 3:\nIf a Mythic Hero with the Mythic\nEffect: Defensive Team Call is\non a defensive team (including in\na special or reinforcement slot)\nduring the corresponding season,\nthen the reinforcement slot can\nbe used.\nNote: These slots have the same\ncriteria for Heroes as special slots\nand do not impact Lift."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_17",
+    "value": "Reinforcements' stats increase\nbased on the Mythic Hero's total\nnumber of merges, equivalent to\n+2 Dragonflower per merge."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_18",
+    "value": "You must have a Calling Circle (D)\nto use the reinforcement slot.\n\nCalling Circle (D) cannot\nbe destroyed."
+  },
+  {
+    "key": "MID_SKYCASTLE_BATTLE_TOP_HELP_DIALOG_22_v0900a",
+    "value": "Disabled Effects in Chaos Season:\nThese seasonal Legendary and\nMythic effects will be disabled\nduring Chaos season:\n・ Effects that boost ally's stats\n・ Effects that change Lift gain or\nLift loss via blessings or merges\n・ Special and reinforcement slots"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_14_v0900a",
+    "value": "Disabled Effects in Chaos Season:\nThese seasonal Legendary and\nMythic effects will be disabled\nduring Chaos season:\n・ Effects that boost ally's stats\n・ Effects that change Lift gain or\nLift loss via blessings or merges\n・ Special and reinforcement slots"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_14_v0900a",
+    "value": "Disabled Effects in Chaos Season:\nThese seasonal Legendary and\nMythic effects will be disabled\nduring Chaos season:\n・ Effects that boost ally's stats\n・ Effects that change Lift gain or\nLift loss via blessings or merges\n・ Special and reinforcement slots"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202412",
+    "value": "Frosty Aether Stones"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202412",
+    "value": "Used in Aether Raids to build structures that\nare available for a limited time. If that period\nhas elapsed, these stones will be lost."
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_BATTLE",
+    "value": "Start the battle?"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_TESTPLAY",
+    "value": "Start the mock battle?"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_DISPATCH",
+    "value": "Start the battle?"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND",
+    "value": "This team does not include a Hero\nthat fulfills the requirements to be\nable to use the reinforcement slot.\n(More detail can be found in the Help\nmessages within Form Raiding Party.)"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_BLESSED",
+    "value": "This team does not include a Hero\nthat fulfills these requirements to be\nable to use the reinforcement slot:\n\n* Seasonal Legendary Hero\n* Light/Astra seasonal Mythic\nHero and blessed Hero"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND",
+    "value": "A Calling Circle (O), which enables\nthe Hero in your raiding party's\nreinforcement slot to appear, has not\nbeen placed."
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED",
+    "value": "A Calling Circle (O) has been placed,\nbut no Hero is in your raiding party's\nreinforcement slot."
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_UNABLE",
+    "value": "The reinforcement slot is unavailable\nduring this season, and the Hero\nplaced in it will be disabled."
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_BATTLE",
+    "value": "Proceed"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_TESTPLAY",
+    "value": "Fight!"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_DISPATCH",
+    "value": "Dispatch"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_TROOP_ONLY_MAGIC_CIRCLE_UNIT_WARNING",
+    "value": "No Heroes remain in your team\noutside of your reinforcement slot."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT",
+    "value": "Stop editing the map?"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND",
+    "value": "This team does not include a Hero\nthat fulfills the requirements to be\nable to use the reinforcement slot."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED",
+    "value": "A Calling Circle (D) has been placed,\nbut no Hero is in your defensive\nteam's reinforcement slot."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND",
+    "value": "A Calling Circle (D), which enables\nthe Hero in your defensive team's\nreinforcement slot to appear, has\nnot been placed."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE",
+    "value": "Stop"
+  },
+  {
+    "key": "MID_SKYCASTLE_TROOP_REINFORCEMENT",
+    "value": "Reinforcement"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202412",
+    "value": "Archive of the West"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_Title",
+    "value": "Downstream"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_Common",
+    "value": "The warm spring sun, a flowing river...\nThe atmosphere soothes their hearts."
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_3",
+    "value": "What is that washing downstream?\nThey are taken aback at the sight of it."
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_4",
+    "value": "Oh! Beautiful petals blanket the river...\nCherry blossoms await upstream."
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_5",
+    "value": "Treasure?! One jumps in to save it.\nNow that's something to be proud of!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202412",
+    "value": "Past King, Future Queen Finale"
+  },
+  {
+    "key": "MID_VOTE_TERM_202412",
+    "value": "Snowfield Warm-Up"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202501",
+    "value": "Becoming Me"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202501",
+    "value": "Fiora and Sisters 1"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202501",
+    "value": "Light Seekers"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_17_2_v0901a",
+    "value": "Reinforcements can receive the\nstat bonuses from Mythic Effects,\neven if they are a Mythic Hero.\n\nIf the reinforcement is a Mythic\nHero, they do not receive the stat\nbonus of their own Mythic Effect,\nnor do they grant it to their allies."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_17_2_v0901a",
+    "value": "Reinforcements can receive the\nstat bonuses from Mythic Effects,\neven if they are a Mythic Hero.\n\nIf the reinforcement is a Mythic\nHero, they do not receive the stat\nbonus of their own Mythic Effect,\nnor do they grant it to their allies."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_ONLY_MAGIC_CIRCLE_SLOT",
+    "value": "$aIn setup $a0, if no Heroes remain on\nyour Defensive Team outside of your\nreinforcement slot, level 40 Alfonse,\nSharena, and Anna will defend, and\nthe reinforcement Hero will appear."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND_MAP_INDEX",
+    "value": "$aThe Defensive Team in setup $a0\ndoes not include a Mythic Hero who\ncan activate the reinforcement slot, so\nthe reinforcement slot is inactive."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED_MAP_INDEX",
+    "value": "$aA Calling Circle (D) has been placed\nin setup $a0, but no Hero is in your\nDefensive Team's reinforcement slot."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND_MAP_INDEX",
+    "value": "$aA Calling Circle (D), which enables\nthe Hero in your Defensive Team's\nreinforcement slot in setup $a0 to\nappear, has not been placed."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_BLESSED",
+    "value": "$aThe Hero in the reinforcement slot\nfor defensive team setup $a0 does\nnot fulfill either of the conditions\nbelow, so the slot will not activate:\n・ Seasonal Legendary Heroes\n・ Dark/Anima seasonal Mythic\nHeroes and blessed Heroes"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202501R",
+    "value": "Revival: Gate to Oblivion"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202501_2",
+    "value": "A Future Gift"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202501",
+    "value": "Archive of the North"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_Title",
+    "value": "Surprise Coronation"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_Common",
+    "value": "One has a great idea for a surprise!\nPreparing in secret will add to the gift."
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_3",
+    "value": "The crown is ready to be shown off...\nBut no! The wind caught it just right..."
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_4",
+    "value": "Aha! A floral coronation ensues.\nThat smile is prettier than any flower!"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_5",
+    "value": "Aww... They both had the same idea!\nBirds flit happily as the two celebrate."
+  },
+  {
+    "key": "MID_SCF_８周年ケーキ",
+    "value": "Anniversary Cake"
+  },
+  {
+    "key": "MID_SCF_８周年ケーキ_HELP",
+    "value": "A massive cake baked to celebrate the\neighth anniversary. It's an event item."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202502",
+    "value": "SP Aether Stones"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202502",
+    "value": "Used in Aether Raids to build structures that\nare available for a limited time. If that period\nhas elapsed, these stones will be lost."
+  },
+  {
+    "key": "MID_VOTE_TERM_202502",
+    "value": "Desert Survivalists"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_SCOUTED_PERSON",
+    "value": "This Hero is already an ally."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_09",
+    "value": "・You cannot recruit the same\nHero more than once during the\nsame event. For example, if you\nrecruit Takumi: Wild Card during\nthe event, you cannot recruit\nTakumi: Wild Card again.\n・In the next event onward, you\ncan recruit the Hero again."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202502",
+    "value": "Eternity for You"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202502",
+    "value": "Archive of the East"
+  },
+  {
+    "key": "MID_AUT18_Water_Title",
+    "value": "Life Beneath the Sand"
+  },
+  {
+    "key": "MID_AUT18_Water_Common",
+    "value": "It's hot, and they are craving water!\nTime to dig beneath the dry sand..."
+  },
+  {
+    "key": "MID_AUT18_Water_3",
+    "value": "Oh no! It's not water; it's a scorpion!\nOnly their sweat saturates the sand..."
+  },
+  {
+    "key": "MID_AUT18_Water_4",
+    "value": "A small puddle of water surfaces.\nFinally, they quench their thirst. Ah..."
+  },
+  {
+    "key": "MID_AUT18_Water_5",
+    "value": "Surprisingly, a desert oasis appears!\nTheir bodies and spirits are refreshed."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202502",
+    "value": "Beyond the Mirror"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_11",
+    "value": "Sunny Greenhouse"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_11",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202503",
+    "value": "AHR 2025 Finals"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202503",
+    "value": "Archive of the South"
+  },
+  {
+    "key": "MID_WIN19_Wind_Title",
+    "value": "Switching Course"
+  },
+  {
+    "key": "MID_WIN19_Wind_Common",
+    "value": "A gale prevents people's advances...\nThey're certain that switch calms it!"
+  },
+  {
+    "key": "MID_WIN19_Wind_3",
+    "value": "Unable to withstand the wind...\nThey are blown away. So close..."
+  },
+  {
+    "key": "MID_WIN19_Wind_4",
+    "value": "One acts quickly and saves the other!\nBut the gust sweeps them away."
+  },
+  {
+    "key": "MID_WIN19_Wind_5",
+    "value": "It so happens it switches the direction!\nSo they flee with the help of the wind."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202503",
+    "value": "Friends Now?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_0",
+    "value": "Heroes / Mystery / Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_1",
+    "value": "Heroes / Genealogy / Thracia 776"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_2",
+    "value": "Binding / Blazing / Sacred Stones"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_3",
+    "value": "Path of Radiance / Radiant Dawn"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_4",
+    "value": "Fates / Three Houses"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_5",
+    "value": "Awakening / Engage"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202503",
+    "value": "Resisting Chaos"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202503R",
+    "value": "Revival: Devotion to Protect"
+  },
+  {
+    "key": "MID_VOTE_TERM_202503_01",
+    "value": "En Garde, Ready..."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202504",
+    "value": "Little Heroes"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504",
+    "value": "To celebrate Fire Emblem's 35th\nanniversary, a new 8-Bit Castle\ndesign is ready for you to use!\n\nTake a look!"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504_DIALOG",
+    "value": "Having checked out the 8-Bit\nCastle design, do you want to\nuse it?"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504_REVERT_AFTER",
+    "value": "If you change your mind, tap\nUpgrade Castle, then Change\nDesign, then 8-Bit Castle."
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202504",
+    "value": "Archive of the West"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_Title",
+    "value": "Hungry Hero"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_Common",
+    "value": "\"No eating while walking!\" one scolds.\nBut hunger had set in and taken over."
+  },
+  {
+    "key": "MID_SPR20_EatWalking_3",
+    "value": "The hungry one eats it all on the spot.\nBut chokes! Phew, that was close..."
+  },
+  {
+    "key": "MID_SPR20_EatWalking_4",
+    "value": "Ever grateful for the reminder, the\nhungry one offers the larger piece."
+  },
+  {
+    "key": "MID_SPR20_EatWalking_5",
+    "value": "Continuous chomps attract animals.\nTill belly and heart are warm and full..."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202504",
+    "value": "Dragon Legacy"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65545",
+    "value": "8-Bit Castle"
+  },
+  {
+    "key": "MID_SCF_マルスの像",
+    "value": "Marth Statue"
+  },
+  {
+    "key": "MID_SCF_マルスの像_HELP",
+    "value": "Fire Emblem: Shadow Dragon or Fire Emblem:\nMystery of the Emblem is your favorite? Then\nplace this 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_アルムの像",
+    "value": "Alm Statue"
+  },
+  {
+    "key": "MID_SCF_アルムの像_HELP",
+    "value": "Fire Emblem Echoes: Shadows of Valentia is\nyour favorite? Then place this 8-bit statue in\nyour Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_セリカの像",
+    "value": "Celica Statue"
+  },
+  {
+    "key": "MID_SCF_セリカの像_HELP",
+    "value": "Fire Emblem Echoes: Shadows of Valentia is\nyour favorite? Then place this 8-bit statue in\nyour Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_シグルドの像",
+    "value": "Sigurd Statue"
+  },
+  {
+    "key": "MID_SCF_シグルドの像_HELP",
+    "value": "Fire Emblem: Genealogy of the Holy War is\nyour favorite? Then place this 8-bit statue in\nyour Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_セリスの像",
+    "value": "Seliph Statue"
+  },
+  {
+    "key": "MID_SCF_セリスの像_HELP",
+    "value": "Fire Emblem: Genealogy of the Holy War is\nyour favorite? Then place this 8-bit statue in\nyour Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_リーフの像",
+    "value": "Leif Statue"
+  },
+  {
+    "key": "MID_SCF_リーフの像_HELP",
+    "value": "Fire Emblem: Thracia 776 is your favorite?\nThen place this 8-bit statue in your\nAether Keep!"
+  },
+  {
+    "key": "MID_SCF_ロイの像",
+    "value": "Roy Statue"
+  },
+  {
+    "key": "MID_SCF_ロイの像_HELP",
+    "value": "Fire Emblem: The Binding Blade is your\nfavorite? Then place this 8-bit statue in\nyour Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_リンの像",
+    "value": "Lyn Statue"
+  },
+  {
+    "key": "MID_SCF_リンの像_HELP",
+    "value": "Fire Emblem: The Blazing Blade is your\nfavorite? Then place this 8-bit statue in\nyour Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_エリウッドの像",
+    "value": "Eliwood Statue"
+  },
+  {
+    "key": "MID_SCF_エリウッドの像_HELP",
+    "value": "Fire Emblem: The Blazing Blade is your\nfavorite? Then place this 8-bit statue in\nyour Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_ヘクトルの像",
+    "value": "Hector Statue"
+  },
+  {
+    "key": "MID_SCF_ヘクトルの像_HELP",
+    "value": "Fire Emblem: The Blazing Blade is your\nfavorite? Then place this 8-bit statue in\nyour Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_エイリークの像",
+    "value": "Eirika Statue"
+  },
+  {
+    "key": "MID_SCF_エイリークの像_HELP",
+    "value": "Fire Emblem: The Sacred Stones is your\nfavorite? Then place this 8-bit statue in\nyour Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_エフラムの像",
+    "value": "Ephraim Statue"
+  },
+  {
+    "key": "MID_SCF_エフラムの像_HELP",
+    "value": "Fire Emblem: The Sacred Stones is your\nfavorite? Then place this 8-bit statue in\nyour Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_アイクの像",
+    "value": "Ike Statue"
+  },
+  {
+    "key": "MID_SCF_アイクの像_HELP",
+    "value": "Fire Emblem: Path of Radiance or Fire Emblem:\nRadiant Dawn is your favorite? Then place this\n8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_ミカヤの像",
+    "value": "Micaiah Statue"
+  },
+  {
+    "key": "MID_SCF_ミカヤの像_HELP",
+    "value": "Fire Emblem: Radiant Dawn is your favorite?\nThen place this 8-bit statue in your\nAether Keep!"
+  },
+  {
+    "key": "MID_SCF_サザの像",
+    "value": "Sothe Statue"
+  },
+  {
+    "key": "MID_SCF_サザの像_HELP",
+    "value": "Fire Emblem: Radiant Dawn is your favorite?\nThen place this 8-bit statue in your\nAether Keep!"
+  },
+  {
+    "key": "MID_SCF_クロムの像",
+    "value": "Chrom Statue"
+  },
+  {
+    "key": "MID_SCF_クロムの像_HELP",
+    "value": "Fire Emblem Awakening is your favorite? Then\nplace this 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_ルキナの像",
+    "value": "Lucina Statue"
+  },
+  {
+    "key": "MID_SCF_ルキナの像_HELP",
+    "value": "Fire Emblem Awakening is your favorite? Then\nplace this 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_ルフレ男の像",
+    "value": "Robin M Statue"
+  },
+  {
+    "key": "MID_SCF_ルフレ男の像_HELP",
+    "value": "Fire Emblem Awakening is your favorite? Then\nplace this 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_ルフレ女の像",
+    "value": "Robin F Statue"
+  },
+  {
+    "key": "MID_SCF_ルフレ女の像_HELP",
+    "value": "Fire Emblem Awakening is your favorite? Then\nplace this 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_カムイ男の像",
+    "value": "Corrin M Statue"
+  },
+  {
+    "key": "MID_SCF_カムイ男の像_HELP",
+    "value": "Fire Emblem Fates is your favorite? Then place\nthis 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_カムイ女の像",
+    "value": "Corrin F Statue"
+  },
+  {
+    "key": "MID_SCF_カムイ女の像_HELP",
+    "value": "Fire Emblem Fates is your favorite? Then place\nthis 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_ベレトの像",
+    "value": "Byleth M Statue"
+  },
+  {
+    "key": "MID_SCF_ベレトの像_HELP",
+    "value": "Fire Emblem: Three Houses is your favorite?\nThen place this 8-bit statue in your\nAether Keep!"
+  },
+  {
+    "key": "MID_SCF_ベレスの像",
+    "value": "Byleth F Statue"
+  },
+  {
+    "key": "MID_SCF_ベレスの像_HELP",
+    "value": "Fire Emblem: Three Houses is your favorite?\nThen place this 8-bit statue in your\nAether Keep!"
+  },
+  {
+    "key": "MID_SCF_エーデルの像",
+    "value": "Edelgard Statue"
+  },
+  {
+    "key": "MID_SCF_エーデルの像_HELP",
+    "value": "Fire Emblem: Three Houses is your favorite?\nThen place this 8-bit statue in your\nAether Keep!"
+  },
+  {
+    "key": "MID_SCF_ディミトリの像",
+    "value": "Dimitri Statue"
+  },
+  {
+    "key": "MID_SCF_ディミトリの像_HELP",
+    "value": "Fire Emblem: Three Houses is your favorite?\nThen place this 8-bit statue in your\nAether Keep!"
+  },
+  {
+    "key": "MID_SCF_クロードの像",
+    "value": "Claude Statue"
+  },
+  {
+    "key": "MID_SCF_クロードの像_HELP",
+    "value": "Fire Emblem: Three Houses is your favorite?\nThen place this 8-bit statue in your\nAether Keep!"
+  },
+  {
+    "key": "MID_SCF_リュール男の像",
+    "value": "Alear M Statue"
+  },
+  {
+    "key": "MID_SCF_リュール男の像_HELP",
+    "value": "Fire Emblem Engage is your favorite? Then\nplace this 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_リュール女の像",
+    "value": "Alear F Statue"
+  },
+  {
+    "key": "MID_SCF_リュール女の像_HELP",
+    "value": "Fire Emblem Engage is your favorite? Then\nplace this 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_樹の像",
+    "value": "Itsuki Statue"
+  },
+  {
+    "key": "MID_SCF_樹の像_HELP",
+    "value": "Tokyo Mirage Sessions ♯FE Encore is your\nfavorite? Then place this 8-bit statue in\nyour Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_アルフォンスの像",
+    "value": "Alfonse Statue"
+  },
+  {
+    "key": "MID_SCF_アルフォンスの像_HELP",
+    "value": "Fire Emblem Heroes is your favorite? Then\nplace this 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_シャロンの像",
+    "value": "Sharena Statue"
+  },
+  {
+    "key": "MID_SCF_シャロンの像_HELP",
+    "value": "Fire Emblem Heroes is your favorite? Then\nplace this 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_SCF_アンナの像",
+    "value": "Anna Statue"
+  },
+  {
+    "key": "MID_SCF_アンナの像_HELP",
+    "value": "Fire Emblem Heroes is your favorite? Then\nplace this 8-bit statue in your Aether Keep!"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202504",
+    "value": "SP Aether Stones"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202504",
+    "value": "Used in Aether Raids to build structures that\nare available for a limited time. If that period\nhas elapsed, these stones will be lost."
+  },
+  {
+    "key": "MID_VOTE_TERM_202505",
+    "value": "Entrusted Future"
+  },
+  {
+    "key": "MID_CHAIN_ARENA_HELP_DIALOG_10_v0905",
+    "value": "Tactical Retreat:\nThrice per chain of wins, you can\nreturn to the previous screen\nwithout losing your score or your\nchain. If you reset your chain,\nhowever, your tactical retreats\nwill become available again."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0905",
+    "value": "Recruitable Heroes:\nYou can only recruit Heroes that\nwere released between Ver. 1.0\nand Ver. 6.11.\n\nYou cannot recruit Heroes you\ndispatch, or the Alfonse, Sharena,\nAnna, or Ash you begin with."
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06_v0905",
+    "value": "About Shaping Your Forma:\n・ At Chamber 13 and chambers\nbeyond, two skills above a set SP\nthreshold will be shown per slot.\n・ At Chamber 25, three skills\nabove a particularly high SP\nthreshold will be displayed."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202505",
+    "value": "Dark Overlap"
+  },
+  {
+    "key": "MID_RESERVE_BARRACKS_TOP_HELP_DIALOG_03_v0905",
+    "value": "More Information:\nHeroes moved into the reserves\nwill have their seals, accessories,\nPair Ups, Summoner Supports,\nand engages removed."
+  },
+  {
+    "key": "MID_HOME_YOU_ARE_HERO_MISSION_NOTIFICATION",
+    "value": "Earn a reward each day during\nYour Time to Shine."
+  },
+  {
+    "key": "MID_HOME_YOU_ARE_HERO_NAVIGATION_JUMP",
+    "value": "Your Time to Shine"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_YOU_ARE_HERO",
+    "value": "Your Time to Shine\nHome Notification"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_TITLE",
+    "value": "Your Time to Shine"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_DAYS",
+    "value": "$aEnds in $a0 day(s)."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_HOURS",
+    "value": "$aEnds in $a0 hr(s)."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_MINUTES",
+    "value": "$aEnds in $a0 min(s)."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_CLOSED",
+    "value": "Event is now closed."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_STAMINA",
+    "value": "Hero Stamina"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_WARNING_NO_STAMINA",
+    "value": "Not enough Hero Stamina."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_WARNING_TERM_EXPIRED",
+    "value": "Event is now closed."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_DAILY_BONUS_REWARD",
+    "value": "Play daily to earn rewards!"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_DAILY_BONUS_INFO",
+    "value": "Clear a map to earn a reward each\nday for up to five days."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_FIRST_REWARD",
+    "value": "Reward for First Clear:"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_STAGE_SELECT",
+    "value": "Select Stage"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_GAIN_ENHANCE",
+    "value": "Get Status Effect"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_SYSTEM_MENU",
+    "value": "Restart"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_REWARD",
+    "value": "Check Rewards"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BONUS_TITLE",
+    "value": "Bonus Hero"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BONUS_VERSION",
+    "value": "$aVersion: $a0"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_CONFIRM",
+    "value": "Start the event?"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_WARNING",
+    "value": "You cannot change your team during\nthe event unless you start over by\nselecting Restart."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_DECIDE",
+    "value": "Start"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_FAILED",
+    "value": "Unable to start event."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_FAILED_WARNING_TROOP_RESTRICTION",
+    "value": "Every slot on your team must be\nfilled by a Hero.\n\nDuplicate Heroes are not allowed.\n\nYou can include only one ally\nthat can use Sing or Dance\non your team.\n\nYou can include only one ally that\ncan use Savior."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_GAIN_BONUS_ENHANCE_DIALOG_CONFIRM",
+    "value": "Version Bonus Heroes have\nreceived positive status effects."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST",
+    "value": "Restart"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_CONFIRM",
+    "value": "Start again from the beginning?"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_WARNING",
+    "value": "All non-reward progress will be lost.\nConsumed Hero Stamina will\nbe restored."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_DECIDE",
+    "value": "Restart"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_STAGE",
+    "value": "$aStratum $a0"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_HELP",
+    "value": "$aSelect a status effect to obtain. (remaining: $a0)"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_NONE",
+    "value": "Don't Obtain"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_CONFIRM",
+    "value": "Obtain this status effect?"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_DECIDE",
+    "value": "Obtain"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_NONE_CONFIRM",
+    "value": "Close without obtaining?"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_NONE_DECIDE",
+    "value": "Close"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_00",
+    "value": "Your favorite Heroes fight with\npositive status effects!"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_01",
+    "value": "Your Time to Shine:\nDispatch your favorite Heroes.\n\nHeroes stack positive status\neffects to make them stronger."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_02",
+    "value": "Dispatching:\n・ 1 Hero Stamina is consumed\nwhen you dispatch Heroes.\n\n・ Hero Stamina is restored to full\nwhen you lose in the Stratum with\nthe final boss. (It is not restored if\nyour Hero Stamina is already full.)"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_03",
+    "value": "Event Details:\nStarting each turn, every Hero is\nbestowed with all status effects\nobtained from clearing maps\nand receiving bonuses."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_04",
+    "value": "Forming your Team:\n・ Duplicate Heroes are not\nallowed.\n・ You can include only one ally\nthat can use Sing or Dance.\n・ You can include only one ally\nthat can use Savior."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_05",
+    "value": "Version Bonus Heroes:\nHeroes from versions of the game\nthat fall into the Version Bonus\ncan receive three positive status\neffects at the start of the event.\n\n(Status effects are random and\ndecided automatically.)"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_06",
+    "value": "Chance for Bonuses:\nAfter clearing maps, you can grant\nstatus effects to Heroes by\nchoosing from the options shown."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_07",
+    "value": "Gain Strength with Bonuses:\nUpon dispatching on each map,\nHeroes' HP, Atk, Spd, Def, and\nRes each increase by 2 times the\nnumber of status effects obtained\nup until that point.\n(Version Bonus Heroes: max 26;\nother Heroes: max 20)"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_08",
+    "value": "More Information:\n・ Legendary and Mythic Hero\nseasonal effects are deactivated.\n・ Neither Duo Skills nor\nHarmonized Skills can be used.\n・ You do not get EXP or SP.\n・ You can obtain Hero Merit."
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202505",
+    "value": "Archive of the North"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_Title",
+    "value": "Leaky Roof"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_Common",
+    "value": "The roof of the storeroom leaks\nterribly into a large bucket..."
+  },
+  {
+    "key": "MID_SUM22_RainLeak_3",
+    "value": "Wherever they go, the water follows.\nIs someone controlling the trajectory?"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_4",
+    "value": "A frog comes out of nowhere! *gasp*\nOn close inspection, it's kind of cute..."
+  },
+  {
+    "key": "MID_SUM22_RainLeak_5",
+    "value": "Rainwater leaks from all over. It's on!\nThey have a blast catching the drops!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202505R",
+    "value": "Revival: Spirits Ablaze"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202505",
+    "value": "Lonely Brides"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_12",
+    "value": "Seafaring Ship"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_12",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202505_01",
+    "value": "Submitting to Darkness"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9_2",
+    "value": "Mid-Book IX movie"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202506",
+    "value": "Wakened Dark"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202506",
+    "value": "Archive of the East"
+  },
+  {
+    "key": "MID_AUT19_Turnip_Title",
+    "value": "Colossal Turnip"
+  },
+  {
+    "key": "MID_AUT19_Turnip_Common",
+    "value": "A huge turnip grows in the field!\nHarvesting it will take might and wit."
+  },
+  {
+    "key": "MID_AUT19_Turnip_3",
+    "value": "They can't budge it! It's too big...\nFrustration overtakes them."
+  },
+  {
+    "key": "MID_AUT19_Turnip_4",
+    "value": "They'll have to work together...\nAll they manage to pull out is one leaf!"
+  },
+  {
+    "key": "MID_AUT19_Turnip_5",
+    "value": "Just when they are about to give up,\nFeh swoops down and pulls it out."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202506",
+    "value": "A Model Sister"
+  },
+  {
+    "key": "MID_VOTE_TERM_202507",
+    "value": "My Sister Is the Best!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202507R",
+    "value": "Revival: In Those We Hope"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202507",
+    "value": "Askr's Kin, Pt. 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_1",
+    "value": "Book VI Opening Movie"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_2",
+    "value": "Mid-Book VI Movie"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_3",
+    "value": "Book VI Epilogue"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202507",
+    "value": "Archive of the South"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_Title",
+    "value": "Whiteout"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_Common",
+    "value": "It's a raging blizzard, a whiteout! Hm...\nWhere could the other one be?"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_3",
+    "value": "The blizzard ends, but one is all alone.\nThis world is a vast, harsh place..."
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_4",
+    "value": "The blizzard ends... It's a hot spring!\nWhat wonderful blessings from nature."
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_5",
+    "value": "Penguins gather to survive the cold!\nHuddling together, they stay warm."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202507",
+    "value": "Hope to Liberate"
+  },
+  {
+    "key": "MID_SCF_向日葵畑とフェー",
+    "value": "Feh's Sunflowers"
+  },
+  {
+    "key": "MID_SCF_向日葵畑とフェー_HELP",
+    "value": "A statue of Feh looking very happy on a\nvacation among sunflowers in full bloom."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202508",
+    "value": "SP Aether Stones"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202508",
+    "value": "Used in Aether Raids to build structures that\nare available for a limited time. If that period\nhas elapsed, these stones will be lost."
+  },
+  {
+    "key": "MID_VOTE_TERM_202508",
+    "value": "Staving Off a Sunburn"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06_v0908",
+    "value": "About Shaping Your Forma:\n・ At Chambers 13 to 20, two\nskills above a set SP threshold\nwill be shown per slot.\n・ At Chambers 21 to 24, two\nskills above a particularly high SP\nthreshold will be displayed."
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_07_v0908",
+    "value": "・ At Chamber 25, three skills\nabove a particularly high SP\nthreshold, appearing during or\nafter Version 8, will be displayed."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202508",
+    "value": "Askr's Kin, Pt. 2"
+  },
+  {
+    "key": "MID_SKYCASTLEHOLIDAY_EXCHANGE_CATEGORY_TITLE_MISC",
+    "value": "Ornaments"
+  },
+  {
+    "key": "MID_SKYCASTLEHOLIDAY_EXCHANGE_CATEGORY_HELP_MISC",
+    "value": "Decorative structures."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202508",
+    "value": "Shining Resolve"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_13",
+    "value": "Desert Palace"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_13",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202508_01",
+    "value": "Be Brave, Great Hero!"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202509",
+    "value": "Ross and the Rest 1"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202509R",
+    "value": "Revival: Hint of Potential"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202509",
+    "value": "Askr's Kin, Pt. 3"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_CONNECT",
+    "value": "$aEntwined Hero\n\n・ Ally and Summoner Support Ranks increase\nwith each deployment, up to Support Rank S+,\nsurpassing S.\n・ When an Entwined Hero and their support\npartner are receiving support benefits, they also\ngain $a0/$a1+$a2 during combat.\n・ When you give it to a Hero other than the\nEntwined Hero, they receive the above benefits\nof $a3."
+  },
+  {
+    "key": "MID_ITEM_BOUQUET",
+    "value": "$a$a0's Bouquet"
+  },
+  {
+    "key": "MID_ITEM_HELP_BOUQUET",
+    "value": "$a・ Ally and Summoner Support Ranks increase\nwith each deployment, up to Support Rank S+,\nsurpassing S.\n・ When an Entwined Hero and their support\npartner are receiving support benefits, they also\ngain $a0/$a1+$a2 during combat."
+  },
+  {
+    "key": "MID_ITEM_HELP_TAMER_SOUL_FOR_INFO",
+    "value": "・ The Hero can equip an Aide.\n・ The Hero gains HP/Atk/Spd/Def/Res+1."
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_9",
+    "value": "Entwined"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SELL_USED_BOUQUET_WARNING",
+    "value": "You are about to use Send Home on\na Hero with a Bouquet.\n\nAre you sure you want to send this\nHero home?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_USED_BOUQUET_WARNING",
+    "value": "You are about to use Inherit Skill on\na Hero with a Bouquet.\n\nAre you sure you want to inherit the\nskill of this Hero?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_USED_BOUQUET_WARNING",
+    "value": "You are about to merge a Hero with\na Bouquet.\n\nAre you sure you want to merge\nthis Hero?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_GENERATE_USED_BOUQUET_WARNING",
+    "value": "You are about to compile a Combat\nManual from a Hero with a Bouquet.\n\nAre you sure you want to compile\na Combat Manual using this Hero?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_RECOLLECTION_5",
+    "value": "View Rank S+"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_EMPTY",
+    "value": "No Bouquets."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET",
+    "value": "Give Bouquet"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP1",
+    "value": "Choose a Bouquet."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP2",
+    "value": "Select the Hero to receive a Bouquet."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_SELECT_LEFT",
+    "value": "Lose"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_SELECT_RIGHT",
+    "value": "Give"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_CONFIRM",
+    "value": "$aGive $a0?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_WARNING",
+    "value": "The current Bouquet effect will be\nremoved if a new Bouquet is given."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_BUTTON_DECIDE",
+    "value": "Give"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_RANK_5",
+    "value": "S+"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_EFFECT_PAIR_5",
+    "value": "If support partner is on player team,\ngain Atk/Spd/Def/Res+2\nduring combat."
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_EFFECT_PLAYER_5",
+    "value": "HP+7, Atk/Spd/Def/Res+2"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_00",
+    "value": "Giving Bouquets:\nWhen you give a Bouquet to a\nHero, they gain the effects of the\nEntwined Hero."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_01",
+    "value": "Effect 1:\nAlly and Summoner Support\nRanks increase with each\ndeployment, up to a maximum\nSupport Rank of S+, surpassing S."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_02",
+    "value": "Summoner Support Rank S+ adds\nHP+2, and Ally Support Rank S+\nremoves the distance requirement\nof the Rank S support benefit that\ngrants Atk/Spd/Def/Res+2 when\nthey fight right next to each other."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_03",
+    "value": "Effect 2:\nWhen an Entwined Hero and their\nsupport partner are receiving\nsupport benefits, they also gain a\nstat boost during combat (differs\nbased on the Bouquet)."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_04",
+    "value": "More Information:\nBouquets can be given to Heroes\nother than Entwined Heroes.\n\nIf a Hero gains stat boosts from\ntheirs and their support partner's\nBouquets, only the highest value\nboost for each stat will apply."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05_v0909b",
+    "value": "What Forma Do Not Inherit:\n・ Merges\n・ Ascended Assets\n・ Resplendent Attire\n・ Aide's Essences\n・ Bouquets\n・ Blessings\n・ Sacred Seals\n・ Accessories"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202509",
+    "value": "Archive of the West"
+  },
+  {
+    "key": "MID_SPR21_Feast_Title",
+    "value": "Doughnut Feast"
+  },
+  {
+    "key": "MID_SPR21_Feast_Common",
+    "value": "Three days without a proper meal...\nI wonder, who will claim what's left?"
+  },
+  {
+    "key": "MID_SPR21_Feast_3",
+    "value": "A mouse stealing the food? Oh no...\nQuick reflexes never cease to amaze."
+  },
+  {
+    "key": "MID_SPR21_Feast_4",
+    "value": "Do we have a doughnut hog?\nWhy not share food so delicious?!"
+  },
+  {
+    "key": "MID_SPR21_Feast_5",
+    "value": "Wow! A whole tower of doughnuts?!\nThey'll surely stave off hunger now."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202509",
+    "value": "To Bring Smiles"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_PROCESS_RANK_S_PLUS",
+    "value": "The allies share a bond beyond measure!\nFighting at any distance yields a stat boost."
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_PROCESS_RANK_S_PLUS_WITH_USER",
+    "value": "You share a bond beyond measure!\nYour ally's stats are further increased."
+  },
+  {
+    "key": "MID_VOTE_TERM_202510",
+    "value": "En Garde!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202510",
+    "value": "Askr's Kin, Pt. 4"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202510",
+    "value": "Archive of the North"
+  },
+  {
+    "key": "MID_SUM23_Ship_Title",
+    "value": "Sea Sickness"
+  },
+  {
+    "key": "MID_SUM23_Ship_Common",
+    "value": "Feeling sick from the turbulent waves,\none looks toward the other..."
+  },
+  {
+    "key": "MID_SUM23_Ship_3",
+    "value": "An apple should cure the illness!\nInstead, it turns all attention out to sea."
+  },
+  {
+    "key": "MID_SUM23_Ship_4",
+    "value": "In one fell swoop, the apple vanishes!\nA bird has snatched it away!"
+  },
+  {
+    "key": "MID_SUM23_Ship_5",
+    "value": "A barrel is no match for a good friend!\nThe illness ebbs and gratitude flows!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202510",
+    "value": "Team Huddle"
+  },
+  {
+    "key": "MID_VOTE_TERM_202510_01",
+    "value": "Trick or Beast!"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN",
+    "value": "Divine Vein Display"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_RICH",
+    "value": "Full"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_SIMPLE_WITHOUT_ICE",
+    "value": "Simple, Except Ice"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_SIMPLE",
+    "value": "Simple"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202511",
+    "value": "Archive of the East"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_Title",
+    "value": "When the Leaves Fall"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_Common",
+    "value": "The leaves' graceful descent inspires...\nA forest fairy, dancing uninhibited..."
+  },
+  {
+    "key": "MID_AUT20_Defoliation_3",
+    "value": "Watchful eyes illicit embarrassment.\nIs it possible to forget such a sight?"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_4",
+    "value": "Partners dance with each other?\nOf course! And a happy dance it is."
+  },
+  {
+    "key": "MID_AUT20_Defoliation_5",
+    "value": "For two? Why not the whole forest?!\nWhat a wonderful shared moment!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202511",
+    "value": "Askr's Kin, Pt. 5"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9_3",
+    "value": "Book IX Ending"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202511R",
+    "value": "Revival: Beyond the Mirror"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_14",
+    "value": "Hoshidan Bathhouse"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_14",
+    "value": "$aFoes grant 5x SP for the next $a0,\nand then 2x SP thereafter! (Only highest\nvalue applied. Does not stack.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202511",
+    "value": "Muscles Don't Betray"
   }
 ]

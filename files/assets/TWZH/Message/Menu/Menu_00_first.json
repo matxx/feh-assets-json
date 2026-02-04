@@ -765,11 +765,11 @@
   },
   {
     "key": "MID_CHAIN_ARENA_DIALOG_BATTLE_CONFIRM_WARNING",
-    "value": "縛鎖鬥技場不會耗費對戰權。\n\n只有在每天第一次挑戰時，\n才能取得經驗值、SP及英雄。"
+    "value": "縛鎖鬥技場不會耗費對戰權。\n\n只有在每天第一次挑戰時，\n才能取得經驗值、SP及英雄值。"
   },
   {
     "key": "MID_CHAIN_ARENA_DIALOG_BATTLE_CONFIRM_WARNING_TWICE",
-    "value": "縛鎖鬥技場不會耗費對戰權。\n\n由於今天已重複挑戰，\n因此無法取得經驗值、SP及英雄。"
+    "value": "縛鎖鬥技場不會耗費對戰權。\n\n由於今天已重複挑戰，\n因此無法取得經驗值、SP及英雄值。"
   },
   {
     "key": "MID_CHAIN_ARENA_DIALOG_GIVEUP_TEXT",
@@ -3049,7 +3049,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_TEXT_IOS",
-    "value": "目前使用的Apple ID以及儲存資料\n並非當初加入FEH PASS時的組合。\n要使用目前的儲存資料\n恢復FEH PASS的使用權嗎？"
+    "value": "目前使用的Apple 帳號以及儲存資料\n並非當初加入FEH PASS時的組合。\n要使用目前的儲存資料\n恢復FEH PASS的使用權嗎？"
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_TEXT_ANDROID",
@@ -3057,7 +3057,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_IOS",
-    "value": "※如要恢復加入FEH PASS時的\nApple ID與儲存資料的組合，\n請至「常見問題」進行確認。"
+    "value": "※如要恢復加入FEH PASS時的\nApple 帳號與儲存資料的組合，\n請至「常見問題」進行確認。"
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_ANDROID",
@@ -3085,7 +3085,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_UNSIGNED_IOS",
-    "value": "目前使用的Apple ID\n尚未加入FEH PASS\n因此無法恢復。\n\n關於加入FEH PASS與恢復使用權的詳情，\n請至「常見問題」進行確認。"
+    "value": "目前使用的Apple 帳號\n尚未加入FEH PASS\n因此無法恢復。\n\n關於加入FEH PASS與恢復使用權的詳情，\n請至「常見問題」進行確認。"
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_UNSIGNED_ANDROID",
@@ -3165,7 +3165,7 @@
   },
   {
     "key": "MID_ERROR_SUBSCRIPTION_DIALOG_WARNING_LOCKED_IOS",
-    "value": "加入FEH PASS時的AppleID\n以及儲存資料的資訊與目前不一致，\n因此無法確認加入情況。\n\n可於「商店」＞「恢復FEH PASS」\n恢復FEH PASS的使用權。"
+    "value": "加入FEH PASS時的Apple 帳號\n以及儲存資料的資訊與目前不一致，\n因此無法確認加入情況。\n\n可於「商店」＞「恢復FEH PASS」\n恢復FEH PASS的使用權。"
   },
   {
     "key": "MID_ERROR_SUBSCRIPTION_DIALOG_WARNING_LOCKED_ANDROID",
@@ -6845,7 +6845,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_CONTINUATION_IOS",
-    "value": "※請事先於「常見問題」\n確認恢復FEH PASS後的\n連續加入期間計算說明。\n\n※如要恢復加入FEH PASS時的\nApple ID與儲存資料的組合，\n請至「常見問題」進行確認。"
+    "value": "※請事先於「常見問題」\n確認恢復FEH PASS後的\n連續加入期間計算說明。\n\n※如要恢復加入FEH PASS時的\nApple 帳號與儲存資料的組合，\n請至「常見問題」進行確認。"
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_CONTINUATION_ANDROID",
@@ -7921,7 +7921,7 @@
   },
   {
     "key": "MID_JOURNEY_SELECTABLE_DIALOG",
-    "value": "要消費日記的碎片×２０\n解鎖旅行的回憶嗎？"
+    "value": "要消費日記的碎片×１０\n解鎖旅行的回憶嗎？"
   },
   {
     "key": "MID_JOURNEY_SELECTABLE_DIALOG_WARNING",
@@ -13281,7 +13281,7 @@
   },
   {
     "key": "MID_SCF_落雷の罠A_HELP",
-    "value": "$a若敵人結束移動時位於設置的格子內，\n將給予敵人和周圍３格內的敵我雙方$a0傷害\n（敵方的攻擊、使用輔助技能的行動將被取消）"
+    "value": "$a若敵人結束移動時位於設置的格子內，\n將給予敵人和周圍３格內的敵我雙方$a0傷害\n（敵方的攻擊、使用輔助技能等行動將被取消）"
   },
   {
     "key": "MID_SCF_落雷の罠A_BATTLEHELP",
@@ -13297,7 +13297,7 @@
   },
   {
     "key": "MID_SCF_重圧の罠A_HELP",
-    "value": "$a若敵人結束移動時位於設置的格子內，\n將敵人和周圍２格內ＨＰ$a0以下的\n敵我雙方移動範圍限為最大１格\n（直到敵人下次行動結束）\n（敵方的攻擊、使用輔助技能的行動將被取消）"
+    "value": "$a若敵人結束移動時位於設置的格子內，\n將敵人和周圍２格內ＨＰ$a0以下的\n敵我雙方移動範圍限為最大１格\n（直到敵人下次行動結束）\n（敵方的攻擊、使用輔助技能等行動將被取消）"
   },
   {
     "key": "MID_SCF_重圧の罠A_BATTLEHELP",
@@ -19657,7 +19657,7 @@
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_1_05",
-    "value": "◆獎勵傳承神階英雄◆\n將本賽季的獎勵傳承神階英雄\n編入部隊後，敗北時可抑制評價的減少。\n抑制的減少數值為４０。\n\n此外，第一次敗北時，不會視為敗北。\n（可敗北次數為平常的３次＋１次，\n　因此可戰鬥至敗北４次為止）"
+    "value": "◆獎勵角色◆\n將本賽季的獎勵角色\n編入部隊後，敗北時可抑制評價的減少。\n抑制的減少數值為４０。\n\n此外，第一次敗北時，不會視為敗北。\n（可敗北次數為平常的３次＋１次，\n　因此可戰鬥至敗北４次為止）"
   },
   {
     "key": "MID_UNIT_EDIT_SELL_BLOOMED_WARNING",
@@ -20473,11 +20473,11 @@
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_2_07",
-    "value": "◆獎勵傳承神階英雄◆\n將本賽季的獎勵傳承神階英雄\n編入部隊後，敗北時可抑制評價的減少。\n抑制的減少數值為４０。\n\n此外，第一次敗北時，不會視為敗北。\n（可敗北次數為平常的３次＋１次，\n　因此可戰鬥至敗北４次為止）"
+    "value": "◆獎勵角色◆\n將本賽季的獎勵角色\n編入部隊後，敗北時可抑制評價的減少。\n抑制的減少數值為４０。\n\n此外，第一次敗北時，不會視為敗北。\n（可敗北次數為平常的３次＋１次，\n　因此可戰鬥至敗北４次為止）"
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_2_08",
-    "value": "◆獎勵傳承神階英雄　其他◆\n４個部隊中只要任一個部隊內\n有１名本賽季的獎勵傳承神階英雄，\n就會發動獎勵傳承神階英雄的效果。\n\n（即使該部隊被封印，\n　或是未以該部隊進行戰鬥，\n　都會發動效果）"
+    "value": "◆獎勵角色　其他◆\n４個部隊中只要任一個部隊內\n有１名本賽季的獎勵角色，\n就會發動獎勵角色的效果。\n\n（即使該部隊被封印，\n　或是未以該部隊進行戰鬥，\n　都會發動效果）"
   },
   {
     "key": "MID_SEQUENTIAL_MAP_TERM_202202",
@@ -20705,7 +20705,7 @@
   },
   {
     "key": "MID_SCF_停止の罠A_HELP",
-    "value": "$a若敵人結束移動時位於設置的格子內，將發動效果\n若該敵人ＨＰ為$a0以下，\n則取消其攻擊、使用輔助技能的行動，\n並視為已行動狀態\n（無法以解除陷阱解除魔法陷阱）"
+    "value": "$a若敵人結束移動時位於設置的格子內，將發動效果\n若該敵人ＨＰ為$a0以下，\n則取消其攻擊、使用輔助技能等行動，\n並視為已行動狀態\n（無法以解除陷阱解除魔法陷阱）"
   },
   {
     "key": "MID_SCF_停止の罠A_BATTLEHELP",
@@ -21413,7 +21413,7 @@
   },
   {
     "key": "MID_ARENA_DIALOG_HELP_08_0608",
-    "value": "◆暫時撤退◆\n連戰中僅限兩次，敗北時\n可保留目前的連勝數及得分\n回到鬥技場首頁。\n\n但若是結束目前的挑戰\n並重新進行挑戰，\n可暫時撤退的次數將會重置。"
+    "value": "◆暫時撤退◆\n連戰中僅限３次，敗北時\n可保留目前的連勝數及得分\n回到鬥技場首頁。\n\n但若是結束目前的挑戰\n並重新進行挑戰，\n可暫時撤退的次數將會重置。"
   },
   {
     "key": "MID_HOME_CONNECT_BONDS_MISSION_NOTIFICATION",
@@ -21998,5 +21998,4449 @@
   {
     "key": "MID_VOTE_TERM_202212",
     "value": "忍者的修行道場"
+  },
+  {
+    "key": "MID_ARENA_BONUS_VERSION",
+    "value": "版本\n(登場時期)"
+  },
+  {
+    "key": "MID_ARENA_BONUS_VERSION_HELP",
+    "value": "$a版本（登場時期）為$a0的所有角色\n為追加獎勵角色。"
+  },
+  {
+    "key": "MID_BOARD_GAME_HELP_DIALOG_14",
+    "value": "◆其他　「無法反擊」「已行動」◆\n在洛基的棋盤遊戲中，\n因我軍所受到之狀態而造成的\n「無法反擊」效果不會發動。\n\n此外，使我軍被視為已行動狀態的\n敵軍技能效果不會發動。"
+  },
+  {
+    "key": "MID_CONFIG_ANIME_AUTO",
+    "value": "自動戰鬥時的動畫"
+  },
+  {
+    "key": "MID_CONFIG_IDOL_SOURCE_USER_NAME",
+    "value": "顯示自己擁有之偶像的\n使用者名稱"
+  },
+  {
+    "key": "MID_CONFIG_KEEP",
+    "value": "維持原狀"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_TITLE",
+    "value": "以和異界的羈絆成為夥伴"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_WARNING",
+    "value": "突破極限、開花擅長、神裝、\n祝福、聖印、飾品都會消失。\n神龍之花會變為使之成為夥伴時的最大值。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_TEXT",
+    "value": "$a是否要消費$a0\n使偶像成為夥伴？"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_WARNING",
+    "value": "・突破極限、開花擅長、神裝、\n　祝福、聖印、飾品都會消失。\n・神龍之花會變為\n　使之成為夥伴時的最大值。\n・偶像無法設定為\n　繼承技能、突破極限時的消滅方。\n・偶像無法轉換為秘傳書。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_DECIDE",
+    "value": "使之成為夥伴"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_SHORTAGE_WARNING",
+    "value": "$a$a0不足，\n無法使之成為夥伴。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_EXPIRED",
+    "value": "以和異界的羈絆成為夥伴的期間已結束。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_DAYS",
+    "value": "$a可使之成為夥伴的次數還剩$a1次　距離結束還有$a0天"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_HOURS",
+    "value": "$a可使之成為夥伴的次數還剩$a1次　距離結束還有$a0小時"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_MINUTES",
+    "value": "$a可使之成為夥伴的次數還剩$a1次　距離結束還有$a0分鐘"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REACHED_LIMIT",
+    "value": "使之成為夥伴的次數已達上限"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_EXPIRED",
+    "value": "可使之成為夥伴的期間已結束"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_ENABLE",
+    "value": "使之成為夥伴"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_DISABLE",
+    "value": "此英雄無法成為夥伴"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_OUT_OF_VERSION_RANGE",
+    "value": "$a此為版本1～$a0以外的英雄"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_00",
+    "value": "◆在相連的羈絆使偶像成為夥伴◆\n在相連的羈絆舉辦期間或結束後，\n可以消費「和異界的羈絆」，\n使好友或其他玩家的英雄\n以偶像身分成為夥伴。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_01",
+    "value": "◆和異界的羈絆◆\n和異界的羈絆會在商店中販售。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02",
+    "value": "◆可成為夥伴的英雄◆\n僅可讓版本「１」～「４」的英雄\n成為夥伴。\n\n自己派遣的英雄、\n阿爾馮斯、夏蓉、安娜\n無法成為夥伴。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_03",
+    "value": "◆偶像會獲得的事物◆\n偶像會以神龍之花的提升能力值次數\n達到當時極限的狀態下成為夥伴。\n（若極限為＋１５，則會達到＋１５）\n\n（與其他玩家原先\n　使用了幾次神龍之花無關）"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_04",
+    "value": "◆偶像會繼承的事物◆\n會繼承下列事物。\n\n・現在裝備中的技能\n・個性"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05",
+    "value": "◆偶像不會繼承的事物◆\n下列的事物會消失。\n\n・突破極限\n・開花擅長、神裝\n・祝福、聖印、飾品"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_06",
+    "value": "◆偶像的限制◆\n・偶像無法設定為\n　繼承技能、突破極限時的消滅方。\n・偶像無法轉換為秘傳書。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_07",
+    "value": "◆偶像間的突破極限◆\n・突破極限時，\n　若消滅方及培育方皆為偶像，\n　可破例進行突破極限。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_08",
+    "value": "◆其他◆\n・★１～４的英雄會變成★５。\n・會以最高等級４０成為夥伴。\n\n・無法獲得祝福等，\n　與特定英雄有關聯的道具。"
+  },
+  {
+    "key": "MID_ITEM_BOND_TICKET",
+    "value": "和異界的羈絆"
+  },
+  {
+    "key": "MID_ITEM_HELP_BOND_TICKET",
+    "value": "在「以和異界的羈絆成為夥伴」中使用，\n能讓異界英雄以偶像身分成為夥伴的祕寶"
+  },
+  {
+    "key": "MID_SHOP_ORB_CAUTION2_WITH_BOND_TICKET",
+    "value": "$a・請注意，購買的寶珠及附贈的和異界的羈絆\n　無法用於$a0以外的作業系統。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_SCOUT_IDOLIZE_ICON_HELP",
+    "value": "於「讓英雄成為夥伴」中，\n能永遠成為夥伴的英雄"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_SCOUT_LOG_IDOLIZE",
+    "value": "讓英雄成為夥伴"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_DAYS",
+    "value": "$a讓英雄成為夥伴　距離結束還有$a0天"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_HOURS",
+    "value": "$a讓英雄成為夥伴　距離結束還有$a0小時"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_MINUTES",
+    "value": "$a讓英雄成為夥伴　距離結束還有$a0分鐘"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_BUY_BOND_TICKET",
+    "value": "購買和異界的羈絆禮包"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_PURCHASED_BOND_TICKET",
+    "value": "已購買"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_PURCHASE_NOTICE",
+    "value": "購買後，和異界的羈絆可於禮物盒中取得。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REWARD",
+    "value": "讓英雄成為夥伴　開跑報酬"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING6_3",
+    "value": "第６部結束劇情"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7",
+    "value": "第７部開頭影片"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A",
+    "value": "為紀念第７部開始，\n已贈送城堡畫面特殊主題\n「光之王國之城」\n給各位玩家作為紀念！\n\n請確認本次贈送的新主題外觀。"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A_DIALOG",
+    "value": "要將城堡畫面變更為確認中的主題\n「光之王國之城」嗎？"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A_REVERT_AFTER",
+    "value": "於之後想變更時，\n請從「菁英之城」＞「變更主題」中，\n選擇「光之王國之城」進行變更。"
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_MESSAGE_ANDROID",
+    "value": "基於為客戶提供個人化服務、\n發送廣告及分析當機資料等目的，\n「Fire Emblem Heroes」\n將蒐集客戶使用本應用程式時\n所使用之資料。\n\n要開始傳送使用資料嗎？\n\n※您必須重新啟動本應用程式，\n才能夠套用變更後的設定。\n\n※您可以隨時停止傳送使用資料。\n於「其他」的「客戶支援服務等」\n選擇「關於資料的使用」，\n便能以「停止傳送使用資料」來停止傳送。\n\n※如欲終止本應用程式以外的廣告發送服務，\n請變更您使用的裝置的設定。"
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_MESSAGE_IOS",
+    "value": "基於為客戶提供個人化服務\n及分析當機資料等目的，\n「Fire Emblem Heroes」\n將蒐集客戶使用本應用程式時\n所使用之資料。\n\n要開始傳送使用資料嗎？\n\n※您必須重新啟動本應用程式，\n才能夠套用變更後的設定。\n\n※您可以隨時停止傳送使用資料。\n於「其他」的「客戶支援服務等」\n選擇「關於資料的使用」，\n便能以「停止傳送使用資料」來停止傳送。\n\n※如欲終止本應用程式以外的廣告發送服務，\n請變更您使用的裝置的設定。"
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_DECIDE",
+    "value": "開始傳送使用資料"
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_CANCEL",
+    "value": "關閉"
+  },
+  {
+    "key": "MID_HOME_SUMMON_TICKET_NAVIGATION_JUMP",
+    "value": "前往召喚"
+  },
+  {
+    "key": "MID_HOME_SUMMON_TICKET_NAVIGATION_MESSAGE",
+    "value": "有可召喚\n★４特別機會的英雄的召喚券。\n要移動至召喚嗎？"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202212",
+    "value": "甦醒的新星們"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65542",
+    "value": "光之王國之城"
+  },
+  {
+    "key": "MID_SCF_光の女神の像",
+    "value": "光之女神像"
+  },
+  {
+    "key": "MID_SCF_光の女神の像_HELP",
+    "value": "飛空城特別活動的物品\n光之王國華納的光之女神像\n給人一種充滿希望的感覺"
+  },
+  {
+    "key": "MID_SCF_光の国の植物",
+    "value": "光之王國的植物"
+  },
+  {
+    "key": "MID_SCF_光の国の植物_HELP",
+    "value": "飛空城特別活動的物品\n生長在光之王國華納的植物\n外觀閃爍著獨特的光芒，能夠療癒人心"
+  },
+  {
+    "key": "MID_SCF_黄金の蛇の呪い",
+    "value": "黃金蛇的詛咒"
+  },
+  {
+    "key": "MID_SCF_黄金の蛇の呪い_HELP",
+    "value": "飛空城特別活動的物品\n蛇纏繞著金色結晶的雕像\n散發著神聖感，卻也能感受到詭異的氛圍"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_1",
+    "value": "菇味濃郁的"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_2",
+    "value": "低卡路里的"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_3",
+    "value": "維他命滿滿的"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_1",
+    "value": "讓人感受到大地的"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_2",
+    "value": "能感受到甘藷甜味的"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_3",
+    "value": "熱騰騰的"
+  },
+  {
+    "key": "MID_DISHES_フライドポテト",
+    "value": "薯條"
+  },
+  {
+    "key": "MID_DISHES_焼きキノコ",
+    "value": "烤香菇"
+  },
+  {
+    "key": "MID_DISHES_ポテトチップス",
+    "value": "薯片"
+  },
+  {
+    "key": "MID_DISHES_ポテトとキノコ炒め",
+    "value": "馬鈴薯炒鮮菇"
+  },
+  {
+    "key": "MID_DISHES_ポテトパン",
+    "value": "馬鈴薯麵包"
+  },
+  {
+    "key": "MID_DISHES_かぼちゃポテトサラダ",
+    "value": "南瓜馬鈴薯沙拉"
+  },
+  {
+    "key": "MID_DISHES_ポテトサラダ",
+    "value": "馬鈴薯沙拉"
+  },
+  {
+    "key": "MID_DISHES_フルーツポテトサラダ",
+    "value": "水果馬鈴薯沙拉"
+  },
+  {
+    "key": "MID_DISHES_ベーコンポテト",
+    "value": "培根馬鈴薯"
+  },
+  {
+    "key": "MID_DISHES_卵ポテトサラダ",
+    "value": "馬鈴薯蛋沙拉"
+  },
+  {
+    "key": "MID_DISHES_芋のトマト煮込み",
+    "value": "番茄燉馬鈴薯"
+  },
+  {
+    "key": "MID_DISHES_スパイシーポテト",
+    "value": "香辣馬鈴薯"
+  },
+  {
+    "key": "MID_DISHES_大盛りキノコ",
+    "value": "菇菇拼盤"
+  },
+  {
+    "key": "MID_DISHES_キノコパスタ",
+    "value": "鮮菇義大利麵"
+  },
+  {
+    "key": "MID_DISHES_秋の香りスープ",
+    "value": "秋季珍味湯品"
+  },
+  {
+    "key": "MID_DISHES_キノコの包み焼き",
+    "value": "紙包菇"
+  },
+  {
+    "key": "MID_DISHES_ベリーのキノコあえ",
+    "value": "莓果拌鮮菇"
+  },
+  {
+    "key": "MID_DISHES_キノコソースのステーキ",
+    "value": "牛排佐蘑菇醬"
+  },
+  {
+    "key": "MID_DISHES_キノコのオムレツ",
+    "value": "菇菇蛋包飯"
+  },
+  {
+    "key": "MID_DISHES_キノコとトマトのスープ",
+    "value": "鮮菇番茄湯"
+  },
+  {
+    "key": "MID_DISHES_キノコの香り焼き",
+    "value": "香烤鮮菇"
+  },
+  {
+    "key": "MID_DISHES_マッシュポテト",
+    "value": "馬鈴薯泥"
+  },
+  {
+    "key": "MID_DISHES_ポテトチップスキノコ味",
+    "value": "蕈菇風味薯片"
+  },
+  {
+    "key": "MID_DISHES_もちもちパン",
+    "value": "嚼勁十足的麵包"
+  },
+  {
+    "key": "MID_DISHES_ズッパ・グジボヴァ",
+    "value": "蘑菇濃湯"
+  },
+  {
+    "key": "MID_DISHES_きのこといもの肉巻",
+    "value": "鮮菇馬鈴薯肉捲"
+  },
+  {
+    "key": "MID_DISHES_ポテトパイ",
+    "value": "馬鈴薯派"
+  },
+  {
+    "key": "MID_DISHES_ピーテパルト",
+    "value": "馬鈴薯球"
+  },
+  {
+    "key": "MID_DISHES_ポテトパンケーキ",
+    "value": "馬鈴薯鬆餅"
+  },
+  {
+    "key": "MID_DISHES_トマトソースのニョッキ",
+    "value": "馬鈴薯餃佐番茄醬汁"
+  },
+  {
+    "key": "MID_DISHES_サモサ",
+    "value": "咖哩餃"
+  },
+  {
+    "key": "MID_DISHES_肉じゃが",
+    "value": "馬鈴薯燉肉"
+  },
+  {
+    "key": "MID_DISHES_野菜スープ",
+    "value": "蔬菜湯"
+  },
+  {
+    "key": "MID_DISHES_農夫の朝食",
+    "value": "農夫早餐"
+  },
+  {
+    "key": "MID_DISHES_アルーゴーシュト",
+    "value": "馬鈴薯燉羊肉"
+  },
+  {
+    "key": "MID_DISHES_山盛りキノコ",
+    "value": "大份量菇菇拼盤"
+  },
+  {
+    "key": "MID_DISHES_キノコたっぷりサラダ",
+    "value": "蕈菇滿載沙拉"
+  },
+  {
+    "key": "MID_DISHES_キノコのてんぷら",
+    "value": "蕈菇天婦羅"
+  },
+  {
+    "key": "MID_DISHES_収穫祭のスープ",
+    "value": "收穫祭湯品"
+  },
+  {
+    "key": "MID_DISHES_水炊き",
+    "value": "水炊鍋"
+  },
+  {
+    "key": "MID_DISHES_キノコ野菜炒め",
+    "value": "鮮菇炒蔬菜"
+  },
+  {
+    "key": "MID_DISHES_きのことトマトの卵炒め",
+    "value": "鮮菇番茄炒蛋"
+  },
+  {
+    "key": "MID_DISHES_キノコと卵の鉄板焼き",
+    "value": "鮮菇煎蛋鐵板燒"
+  },
+  {
+    "key": "MID_DISHES_きのこカレー",
+    "value": "菇菇咖哩"
+  },
+  {
+    "key": "MID_DISHES_ポテトのフルコース",
+    "value": "馬鈴薯全餐"
+  },
+  {
+    "key": "MID_DISHES_収穫祭のプレート",
+    "value": "收穫祭盤餐"
+  },
+  {
+    "key": "MID_DISHES_ミネストローネ",
+    "value": "雜菜湯"
+  },
+  {
+    "key": "MID_DISHES_ポテトコロッケ",
+    "value": "馬鈴薯可樂餅"
+  },
+  {
+    "key": "MID_DISHES_ポトフ",
+    "value": "燉菜鍋"
+  },
+  {
+    "key": "MID_DISHES_野菜カレー",
+    "value": "蔬菜咖哩"
+  },
+  {
+    "key": "MID_DISHES_田舎のカレー",
+    "value": "鄉村風咖哩"
+  },
+  {
+    "key": "MID_DISHES_クロップカーカ",
+    "value": "馬鈴薯餃"
+  },
+  {
+    "key": "MID_DISHES_夢盛りキノコ",
+    "value": "巨無霸菇菇拼盤"
+  },
+  {
+    "key": "MID_DISHES_ステーキの希少キノコ乗せ",
+    "value": "牛排佐稀有蕈菇"
+  },
+  {
+    "key": "MID_DISHES_きのこのフリカッセ",
+    "value": "白酒蘑菇燉雞"
+  },
+  {
+    "key": "MID_DISHES_きのこバーガー",
+    "value": "鮮菇漢堡"
+  },
+  {
+    "key": "MID_DISHES_キノコのピザ",
+    "value": "蕈菇披薩"
+  },
+  {
+    "key": "MID_DISHES_ハンバーグのキノコ乗せ",
+    "value": "漢堡排佐蕈菇"
+  },
+  {
+    "key": "MID_DISHES_きのこジャルフレージー",
+    "value": "辣炒鮮菇咖哩"
+  },
+  {
+    "key": "MID_DISHES_滋養強壮ドリンク＋",
+    "value": "能量飲料＋"
+  },
+  {
+    "key": "MID_DISHES_きのこのボルガノン焼き",
+    "value": "火山爆焰烤鮮菇"
+  },
+  {
+    "key": "MID_FOODS_きのこ",
+    "value": "蕈菇"
+  },
+  {
+    "key": "MID_FOODS_いも",
+    "value": "馬鈴薯"
+  },
+  {
+    "key": "MID_FOODS_きのこ_HELP",
+    "value": "低卡路里卻營養滿分！\n口感獨特，超級美味的食材"
+  },
+  {
+    "key": "MID_FOODS_いも_HELP",
+    "value": "可以燉煮、搗碎等，料理方式多變！\n和肉還有蔬菜也能完美搭配的食材"
+  },
+  {
+    "key": "MID_SCH_水浴びユンヌ",
+    "value": "戲水芸娜"
+  },
+  {
+    "key": "MID_SCH_水浴びユンヌ_HOLIDAYHELP",
+    "value": "可以浮在熱水上玩的泡澡小物"
+  },
+  {
+    "key": "MID_SCH_じんわり回復薬",
+    "value": "舒緩回復藥"
+  },
+  {
+    "key": "MID_SCH_じんわり回復薬_HOLIDAYHELP",
+    "value": "可以浮在熱水上玩的泡澡小物"
+  },
+  {
+    "key": "MID_SCH_入浴中の局長",
+    "value": "泡澡中的局長"
+  },
+  {
+    "key": "MID_SCH_入浴中の局長_HOLIDAYHELP",
+    "value": "可以浮在熱水上玩的泡澡小物"
+  },
+  {
+    "key": "MID_SCH_おやすみフェー",
+    "value": "晚安菲"
+  },
+  {
+    "key": "MID_SCH_おやすみフェー_HOLIDAYHELP",
+    "value": "於枕邊追加的布偶"
+  },
+  {
+    "key": "MID_SCH_すやすやベレト",
+    "value": "熟睡的貝雷特"
+  },
+  {
+    "key": "MID_SCH_すやすやベレト_HOLIDAYHELP",
+    "value": "於枕邊追加的布偶"
+  },
+  {
+    "key": "MID_SCH_ふわふわ神竜ファ",
+    "value": "軟綿綿的神龍法"
+  },
+  {
+    "key": "MID_SCH_ふわふわ神竜ファ_HOLIDAYHELP",
+    "value": "於枕邊追加的布偶"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202212",
+    "value": "冬之飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202212",
+    "value": "用於「飛空城」\n可以製造期間限定的設備\n期間一過，將會全數消失。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_4",
+    "value": "開花"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_5",
+    "value": "魔器"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202212",
+    "value": "生與死的公主　結"
+  },
+  {
+    "key": "MID_VOTE_TERM_202212_01",
+    "value": "英雄們的雪球大戰"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202301",
+    "value": "「西方之記」"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_Title",
+    "value": "釣得到魚嗎？"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_Common",
+    "value": "試著在結冰的湖釣魚的兩人。\n究竟釣不釣得到魚呢？"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_3",
+    "value": "與小小的身體不符的強大意志！\n兩人向逃走的魚認輸！"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_4",
+    "value": "釣到的魚引來了企鵝，\n兩人冰冷的身心都溫暖了起來！"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_5",
+    "value": "洞中湧出了大量的魚！\n這出乎意料的狀況讓兩人瞪大了眼睛！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202301R",
+    "value": "復刻・不順從的靈魂們"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202301",
+    "value": "壓歲錢的去向"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202301_2",
+    "value": "黑牙的女兒們"
+  },
+  {
+    "key": "MID_SHOP_ERROR_PURCHASE_DISABLED",
+    "value": "可能受到購買限制，\n請確認裝置的設定。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202301",
+    "value": "紋章士與英雄"
+  },
+  {
+    "key": "MID_DISHES_AUTHORITY_14_1",
+    "value": "艾雷歐斯式"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_AUTHORITY_14",
+    "value": "『ENGAGE』"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202301_01",
+    "value": "「北方之記」"
+  },
+  {
+    "key": "MID_AUT04_Wood_Title",
+    "value": "劈柴修行"
+  },
+  {
+    "key": "MID_AUT04_Wood_Common",
+    "value": "兩人開始了劈柴的鍛鍊！\n是否能夠順利完成呢？"
+  },
+  {
+    "key": "MID_AUT04_Wood_3",
+    "value": "沒劈到木柴，卻劈開了樹樁……！\n兩人反省著自己還不夠精進！"
+  },
+  {
+    "key": "MID_AUT04_Wood_4",
+    "value": "路過的啄木鳥展現了高超技巧……！\n人外有人，天外有天……兩人深受感動！"
+  },
+  {
+    "key": "MID_AUT04_Wood_5",
+    "value": "領會到了劈柴的秘訣！\n兩人不斷地劈柴，劈得欲罷不能……！"
+  },
+  {
+    "key": "MID_SCF_６周年ケーキ",
+    "value": "６週年蛋糕"
+  },
+  {
+    "key": "MID_SCF_６周年ケーキ_HELP",
+    "value": "飛空城特別活動的物品\n為了慶祝６週年而製作的\n豪華下午茶套餐"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202302",
+    "value": "記念用飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202302",
+    "value": "用於「飛空城」\n可以製造期間限定的設備\n期間一過，將會全數消失。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202301",
+    "value": "與自然共存之人"
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_09",
+    "value": "◆獎勵傳承英雄◆\n編入部隊後，\n就能獲得下述效果。\n\n・１．最高得分值效果\n・２．被擊敗時的保險效果"
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_10",
+    "value": "◆１．最高得分值效果◆\n將獎勵傳承英雄\n編入部隊後，\n依該部隊和對手強度\n而相對應的獲得分數將\n固定為變動幅度中的最高值。"
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_11",
+    "value": "◆２．被擊敗時的保險效果◆\n將獎勵傳承英雄\n編入部隊後，\n就算有１名英雄被擊敗，\n獲得的得分也不會減少。\n（英雄被擊敗時所減少的得分\n　會少算１名英雄）"
+  },
+  {
+    "key": "MID_REALTIME_PVP_HELP_DIALOG_1_03_v0702",
+    "value": "◆維持鬥位的特別條件◆\n即使敗北，\n也不會降至現在的鬥位之下。\n\n（若在一定鬥位以上\n　可能會因為下次活動\n　開始時的評價重置\n　而導致鬥位下降）"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202302",
+    "value": "王子殿下的秘密"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TITLE",
+    "value": "【超值功能１】加入者限定精選蓄能"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT",
+    "value": "可在超英雄召喚中\n利用「精選蓄能」。"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_MISSION_TITLE_V7_2",
+    "value": "【超值功能２】加入者限定任務"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RELIANCE_TITLE_V7_2",
+    "value": "【超值功能３】增加與召喚師的羈絆誓約的人數"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_UNDO_TITLE_V7_2",
+    "value": "【超值功能４】回到行動前"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_AUTO_PLAY_TITLE_V7_2",
+    "value": "【超值功能５】連續自動戰鬥攻略"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_REMAINING_POINT",
+    "value": "$a再召喚$a0次\n★５（非精選）\n即可利用「精選蓄能」！"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_REMAINING_POINT_FEH_PASS",
+    "value": "$a加入FEH PASS後，\n再召喚$a0次\n★５（非精選）\n即可利用「精選蓄能」！"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE",
+    "value": "可利用「精選蓄能」！\n下次召喚的★５必定為精選英雄！"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_FEH_PASS",
+    "value": "加入FEH PASS後，\n可利用「精選蓄能」！\n下次召喚的★５必定為精選英雄！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202302",
+    "value": "通往未來的決定"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_3",
+    "value": "愛之祭典的會場"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_3",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202302",
+    "value": "「東方之記」"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_Title",
+    "value": "白銀的兇猛威勢"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_Common",
+    "value": "暴風雪襲向了在雪原行走的兩人！\n就這樣繼續前進的話會很危險……！"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_3",
+    "value": "一陣狂風吹走了帳篷！\n兩人急急忙忙地追了上去！"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_4",
+    "value": "將雪壓實做成了雪洞！抵禦了強風，\n兩人終於鬆了一口氣！"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_5",
+    "value": "蓋了一座壯觀的大冰屋！做工完美到\n讓兩人忘了寒冷，到處嬉戲！"
+  },
+  {
+    "key": "MID_VOTE_TERM_202303",
+    "value": "國民投票決勝錦標賽"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202303",
+    "value": "瑪妮婭等人　１"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202303",
+    "value": "最奢侈的享受？"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_FEH_PASS_AVAILABLE",
+    "value": "可利用「精選蓄能」！\n下次召喚的★５必定為精選英雄！\n※若為未加入FEH PASS的狀態，\n精選蓄能也會隨之無效。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_0",
+    "value": "Heroes・紋章の謎・Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_1",
+    "value": "聖戦の系譜・トラキア７７６"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_2",
+    "value": "封印の剣・烈火の剣・聖魔の光石"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_3",
+    "value": "Heroes・蒼炎の軌跡・暁の女神"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_4",
+    "value": "覚醒・ｉｆ"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_5",
+    "value": "風花雪月"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202303",
+    "value": "「南方之記」"
+  },
+  {
+    "key": "MID_SPR14_Incubation_Title",
+    "value": "初啼之聲"
+  },
+  {
+    "key": "MID_SPR14_Incubation_Common",
+    "value": "找到了看起來正要孵化的蛋！\n兩人決定見證孵化瞬間的初啼聲！"
+  },
+  {
+    "key": "MID_SPR14_Incubation_3",
+    "value": "被憤怒的親鳥發現了！\n兩人被威嚇聲嚇得逃離現場！"
+  },
+  {
+    "key": "MID_SPR14_Incubation_4",
+    "value": "充滿活力的雛鳥誕生了！\n兩人傾聽了親子之間的首次對話！"
+  },
+  {
+    "key": "MID_SPR14_Incubation_5",
+    "value": "孵化的居然是龍的孩子！兩人將\n龍的咆嘯置於身後，連滾帶爬地逃走了！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202303",
+    "value": "映照在雙眸深處的明天"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202304R",
+    "value": "復刻・與絕不退讓的意志同在"
+  },
+  {
+    "key": "MID_VOTE_TERM_202304",
+    "value": "以自己的髮型為榮吧！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202304",
+    "value": "有前途的新人"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT_V7_4",
+    "value": "可在超英雄・英雄祭（新手支援除外）召喚中\n利用「精選蓄能」。"
+  },
+  {
+    "key": "MID_TWIN_WORLD_AUTHORITY_14",
+    "value": "『ENGAGE』"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202304",
+    "value": "嶄新的學習之地"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202304",
+    "value": "「西方之記」"
+  },
+  {
+    "key": "MID_AUT10_Training_Title",
+    "value": "互相切磋的兩人"
+  },
+  {
+    "key": "MID_AUT10_Training_Common",
+    "value": "為了溫暖被秋風吹涼的身子，\n兩人開始了鍛鍊！成果會如何呢……？"
+  },
+  {
+    "key": "MID_AUT10_Training_3",
+    "value": "各自磨練了技巧！\n兩人確實感覺到體內湧現了一股熱流！"
+  },
+  {
+    "key": "MID_AUT10_Training_4",
+    "value": "兩人透過對打來磨練技巧！\n彼此都獲得了未曾感受過的熱流和新發現！"
+  },
+  {
+    "key": "MID_AUT10_Training_5",
+    "value": "兩人在對打時動了真格，無形中帶起熱氣！\n特訓不斷持續，連周遭的氣溫也隨之上升！"
+  },
+  {
+    "key": "MID_VOTE_TERM_202305",
+    "value": "年輕英雄們的運動會"
+  },
+  {
+    "key": "MID_HOME_EXPLORER_MISSION_NOTIFICATION",
+    "value": "可獲得每日限定１次遊玩報酬。\n要移動至倒轉時間、黃金魔女嗎？"
+  },
+  {
+    "key": "MID_HOME_EXPLORER_NAVIGATION_JUMP",
+    "value": "前往倒轉時間、黃金魔女"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_EXPLORER",
+    "value": "倒轉時間、黃金魔女\n城堡通知"
+  },
+  {
+    "key": "MID_EXPLORER_TITLE",
+    "value": "倒轉時間、黃金魔女"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_DAYS",
+    "value": "$a距離結束還有$a0天"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_HOURS",
+    "value": "$a距離結束還有$a0小時"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_MINUTES",
+    "value": "$a距離結束還有$a0分鐘"
+  },
+  {
+    "key": "MID_EXPLORER_STAMINA",
+    "value": "體力"
+  },
+  {
+    "key": "MID_EXPLORER_CLOSED",
+    "value": "目前未舉辦。"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_WORLD_MAP",
+    "value": "前往時間縫隙"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_SYSTEM_MENU",
+    "value": "倒轉時間"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_REWARD",
+    "value": "檢視報酬"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BONUS_AUTHORITY",
+    "value": "獎勵出處"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_CONFIRM",
+    "value": "要開始活動嗎？"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_WARNING",
+    "value": "在活動中\n除了「將時間倒轉至一開始」的情況之外\n將無法變更部隊。\n等級將會變為40。\n部分尚未裝備技能的技能欄位\n將會隨機設置技能。"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_DECIDE",
+    "value": "開始活動"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_FAILED",
+    "value": "無法開始活動"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_FAILED_WARNING_TROOP_RESTRICTION",
+    "value": "所有欄位皆須編入英雄。\n\n加入部隊裡的英雄不能重複。\n\n最多只能在隊伍中編入１名\n可使用歌唱或起舞的英雄。\n\n最多只能在隊伍中編入１名\n可使用守護人的英雄。"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT",
+    "value": "將時間倒轉至擊敗中BOSS後"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_CONFIRM",
+    "value": "要將時間倒轉至擊敗中BOSS後嗎？"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_WARNING",
+    "value": "報酬以外的進度將會消失。\n消費的體力將會回復。"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_DECIDE",
+    "value": "倒轉時間"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST",
+    "value": "將時間倒轉至一開始"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_CONFIRM",
+    "value": "要將時間倒轉至一開始嗎？"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_WARNING",
+    "value": "$a報酬以外的進度將會消失。\n消費的體力將會回復。\n將會繼承目前為止獲得的\n時間之沙的$a0%（上限$a1）。"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_DECIDE",
+    "value": "倒轉時間"
+  },
+  {
+    "key": "MID_EXPLORER_WORLD_MAP_TITLE",
+    "value": "時間縫隙"
+  },
+  {
+    "key": "MID_EXPLORER_WORLD_MAP_BUTTON_SKILL_EQUIP",
+    "value": "變更裝備"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_TITLE",
+    "value": "$a第$a0個時間縫隙"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_FINAL_BOSS",
+    "value": "BOSS"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_MID_BOSS",
+    "value": "中BOSS"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_A",
+    "value": "A技能"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_B",
+    "value": "B技能"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_C",
+    "value": "C技能"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_SHOP",
+    "value": "華納紋章"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_INN",
+    "value": "回復之地"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_0",
+    "value": "初級"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_1",
+    "value": "中級"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_2",
+    "value": "上級"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_CONNECT_NAME_AND_DIFFICULTY",
+    "value": "$a$a0　$a1"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DAILY_BONUS_REWARD",
+    "value": "每日限定１次遊玩報酬"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DAILY_BONUS_INFO",
+    "value": "每日限定１次，首次遊玩時\n可獲得報酬。（最多領取５次）"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_REWARD",
+    "value": "首次到達報酬"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_ADVANCED_REWARD",
+    "value": "首次到達上級報酬"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_REWARD_AND_FIRST_ADVANCED_REWARD",
+    "value": "首次到達＋首次到達上級報酬"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_BATTLE_START",
+    "value": "開始戰鬥"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_SHOP",
+    "value": "進入華納紋章"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_INN",
+    "value": "進入回復之地"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_CONFIRM",
+    "value": "無法繼續前進。"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_WARNING_TERM_EXPIRED",
+    "value": "目前未舉辦。"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_WARNING_NO_STAMINA",
+    "value": "體力不足。"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_A",
+    "value": "A技能"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_B",
+    "value": "B技能"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_C",
+    "value": "C技能"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_REMOVE",
+    "value": "移除"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_TITLE",
+    "value": "變更裝備"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_DIALOG_DECIDE",
+    "value": "變更裝備"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_DIALOG_CONFIRM",
+    "value": "要變更裝備技能嗎？"
+  },
+  {
+    "key": "MID_EXPLORER__SKILL_EQUIP_CANCEL_DIALOG_CONFIRM",
+    "value": "要中止變更裝備技能嗎？"
+  },
+  {
+    "key": "MID_EXPLORER__SKILL_EQUIP_CANCEL_DIALOG_WARNING",
+    "value": "將不會儲存編輯的內容。"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_CANCEL_DIALOG_DECIDE",
+    "value": "中止"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_RANDOM_ORIGINAKL_SKILL",
+    "value": "解放封印技能（隨機）"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_RANDOM_ORIGINAKL_SKILL_RESULT",
+    "value": "$a$a0的\n技能解放了。"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_EXTENDED_SKILL",
+    "value": "解放技能欄位（全角色）"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_OMIT",
+    "value": "$a其餘$a0個項目"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_TITLE",
+    "value": "戰鬥報酬"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_HELP",
+    "value": "請選擇１個要領取的報酬。"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_DIALOG_CONFIRM",
+    "value": "要領取報酬嗎？"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_DIALOG_DECIDE",
+    "value": "領取"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_0",
+    "value": "$WmMPID_アルフォンス,ch00_01_Alfons_M_Normal,Face|看來之後戰鬥還會持續下去。\n$Nu，\n我們今天就先在這裡休息吧。$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_1",
+    "value": "$WmMPID_シャロン,ch00_02_Sharon_F_Normal,Face|各位，我們今天\n就在這邊稍作休息吧！\n我來做飯！$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_2",
+    "value": "$WmMPID_アンナ,ch00_03_Anna_F_Normal,Face|大家，停下來！\n今天就行軍到這裡。\n準備野營吧！$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_3",
+    "value": "$WmMPID_セイズ,ch00_46_Seith_F_Normal,Face|人子啊，稍微休息一下。\n我們可以在這個地方療傷，\n讓身體休息。$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_DIALOG_CONFIRM",
+    "value": "HP已回復。"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_TITLE",
+    "value": "華納紋章"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_HELP",
+    "value": "請選擇要購買的技能。"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_EMPTY",
+    "value": "沒有可購買的技能。"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_PURCHASE",
+    "value": "購買"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_FINISH",
+    "value": "結束"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_DESELECT",
+    "value": "解除選擇"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_PURCHASE_DIALOG_CONFIRM",
+    "value": "要購買嗎？"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_PURCHASE_DIALOG_DECIDE",
+    "value": "購買"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_CONFIRM",
+    "value": "要結束嗎？"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_WARNING",
+    "value": "無法再次入場。"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_DECIDE",
+    "value": "結束"
+  },
+  {
+    "key": "MID_EXPLORER_ENDING_TELOP",
+    "value": "跨越時間縫隙，\n返回原來時間的世界了！"
+  },
+  {
+    "key": "MID_EXPLORER_ENDING_DIALOG_CONFIRM",
+    "value": "恭喜您完成活動。\n活動到此結束。\n\n您可於本畫面\n繼續確認至今為止的旅途。\n\n若有未獲得的報酬，\n您也可於首頁使用倒轉時間功能，\n再次挑戰。"
+  },
+  {
+    "key": "MID_EXPLORER_H_COMPATIBILITY",
+    "value": "與裝備聖印「徘徊於時間之人」的敵人\n戰鬥時，會發生特別的互克關係\n無屬性左邊紅框為敵人，右邊藍框為我方"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_00",
+    "value": "運用眾多技能突破強敵吧"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_01",
+    "value": "◆倒轉時間、黃金魔女◆\n突破時間縫隙的世界，\n返回原來時間的世界吧。\n\n由於受到時間之力的影響，\n在這裡可以裝備許多技能。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_02",
+    "value": "◆體力◆\n・每當進入下個區域時，消費１體力。\n\n・僅在中BOSS區域、最終BOSS區域\n　敗北時會退還體力。\n（體力已經全滿時不會退還）"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_03",
+    "value": "◆戰鬥的特徵◆\n根據敵人裝備的聖印效果\n各屬性有利・不利的互克效果會更強烈，\n無屬性也會產生有利・不利的互克關係。\n\n此外，過關地圖時的ＨＰ\n將會繼承到下一張地圖。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_04",
+    "value": "◆編組◆\n・加入的英雄不能重複。\n・１個部隊中最多只能編入１名\n　持有歌唱或起舞技能的英雄。\n・１個部隊中最多只能編入１名\n　持有守護人技能的英雄。\n・等級固定為４０。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_05",
+    "value": "◆技能◆\n・若未裝備ＡＢＣＳ技能，\n　將會隨機裝備某個技能。\n\n・ＡＢＣＳ技能一開始會被封印，\n　在戰鬥報酬或華納紋章\n　獲得「解放封印技能」\n　就會發動效果。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_06",
+    "value": "◆擴張技能欄位◆\n除了原本的ＡＢＣＳ技能欄位之外，\n也可以用此欄位額外裝備ＡＢＣ技能。\n\n一開始只會解放第１行，\n每當在「戰鬥報酬（一部分中BOSS）」\n獲得「解放技能欄位」\n就會再解放１行。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_07",
+    "value": "◆獎勵英雄的技能數量提升◆\n獎勵英雄\nＨＰ＋１０，攻擊速度防守魔防＋４，\n擴張技能欄位將附加【自由欄位】。\n\n自由欄位是可裝備\nＡＢＣ任一種技能的特別技能欄位。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_08",
+    "value": "◆變更裝備◆\n可將得到的技能\n裝備到已解放的技能欄位。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_09",
+    "value": "◆倒轉時間◆\n・「將時間倒轉至擊敗中BOSS後」\n　將會返回至擊敗前一個中BOSS後，\n　並退還先前在此時間點後消費的體力。\n\n・「將時間倒轉至一開始」\n　將會退還所消費的體力。\n　將會繼承部分「時間之沙」。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_10",
+    "value": "◆華納紋章◆\n在此處可消費「時間之沙」，\n購買技能和解放封印技能。\n\n◆回復之地◆\n在此處可回復ＨＰ。"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_11",
+    "value": "◆其他◆\n・傳承英雄、神階英雄的\n　季節效果無效。\n・無法使用連翼或雙界技能。\n・無法獲得經驗值和ＳＰ。\n・可獲得英雄值。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202305",
+    "value": "在深淵蠢動的絕望"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202305",
+    "value": "「北方之記」"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_Title",
+    "value": "盛夏夜晚的黑暗"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_Common",
+    "value": "探索樹海時，在樹海深處迷路了。\n夜也深了，感覺隨時會出現些什麼……！"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_3",
+    "value": "眼前的樹叢傳來動靜！\n兩人靠著英雄的反應速度從現場消失！"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_4",
+    "value": "是敵人！？本來這麼以為……結果是青蛙。\n兩人鬆了一口氣，緊張的心情緩解了。"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_5",
+    "value": "飛舞的螢火蟲溫柔地包圍了兩人！\n內心的不安也在夢幻般的光景中逐漸消散！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202305R",
+    "value": "復刻・在所選的道路盡頭"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202305",
+    "value": "新娘擅長做生意？"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_4",
+    "value": "新娘祭典的婚禮會場"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_4",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202306",
+    "value": "受黑暗擺布之人"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7_2",
+    "value": "第７部後半段開頭影片"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202306",
+    "value": "為何而用的力量"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202306",
+    "value": "「東方之記」"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_Title",
+    "value": "向日葵田的兩人"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_Common",
+    "value": "兩人在盛夏的田園地區旅行。\n好像在向日葵田裡跟搭檔失散了……"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_3",
+    "value": "搭檔帶著蜂群一起衝了出來！\n兩人尖叫著「不要過來～！」並逃跑了……"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_4",
+    "value": "戴著大朵向日葵的搭檔出現了！\n不禁對那絢爛的身姿投以羨慕的目光！"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_5",
+    "value": "搭檔突然出現了……還捧著花束！\n搭檔的笑容看起來像太陽一樣燦爛！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202306",
+    "value": "偶爾過這樣的夏天也不錯"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202306R",
+    "value": "復刻・力量的象徵"
+  },
+  {
+    "key": "MID_VOTE_TERM_202307",
+    "value": "脫帽致意"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202307",
+    "value": "虛無將惡夢……　１"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_1",
+    "value": "第４部前半段影片"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_2",
+    "value": "第４部後半段影片"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_3",
+    "value": "第４部結局"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_4",
+    "value": "妖精們的特別影片"
+  },
+  {
+    "key": "MID_SKYCASTLE_RATE_UNINITIALIZED",
+    "value": "???"
+  },
+  {
+    "key": "MID_SKYCASTLE_GRADE_UNINITIALIZED",
+    "value": "???"
+  },
+  {
+    "key": "MID_SKYCASTLE_RANKING_UNINITIALIZED",
+    "value": "評價未定"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202307",
+    "value": "榮耀如礦石"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202307",
+    "value": "「南方之記」"
+  },
+  {
+    "key": "MID_WIN09_Clean_Title",
+    "value": "英雄們的大掃除"
+  },
+  {
+    "key": "MID_WIN09_Clean_Common",
+    "value": "為了躲避寒風而來到廢棄房屋的兩人……\n現在克制不住想要打掃的衝動！"
+  },
+  {
+    "key": "MID_WIN09_Clean_3",
+    "value": "兩人找到了古老的日記，不禁看得入迷。\n結果就這樣度過了冬夜，屋內依舊髒亂不堪。"
+  },
+  {
+    "key": "MID_WIN09_Clean_4",
+    "value": "打掃到渾然忘我，回過神來已經天亮了！\n兩人急急忙忙地離開了廢棄房屋！"
+  },
+  {
+    "key": "MID_WIN09_Clean_5",
+    "value": "兩人以驚人的速度令屋子重現往日輝煌！\n擦得亮晶晶的地板映照出了兩人的笑臉！"
+  },
+  {
+    "key": "MID_SCF_真夏の貝とフェー",
+    "value": "盛夏的貝殼與菲"
+  },
+  {
+    "key": "MID_SCF_真夏の貝とフェー_HELP",
+    "value": "飛空城特別活動的物品\n菲窩在貝殼上的雕像，散發著夏日氛圍\n有如從海中誕生的姿態，呈現出感動人心的愛與美"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202308",
+    "value": "記念用飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202308",
+    "value": "用於「飛空城」\n可以製造期間限定的設備\n期間一過，將會全數消失。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202308",
+    "value": "亞斯克王國的沙灘運動會"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202308",
+    "value": "虛無將惡夢……　２"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT_V7_8",
+    "value": "可在超英雄・英雄祭召喚中\n利用「精選蓄能」。"
+  },
+  {
+    "key": "MID_SCH_クークーソラ",
+    "value": "睡得四腳朝天的索拉"
+  },
+  {
+    "key": "MID_SCH_クークーソラ_HOLIDAYHELP",
+    "value": "於枕邊追加的布偶"
+  },
+  {
+    "key": "MID_SCF_K0016",
+    "value": "開啟王國之城"
+  },
+  {
+    "key": "MID_SCF_K0016_Ex",
+    "value": "特徵：防禦地形"
+  },
+  {
+    "key": "MID_SCF_K0017",
+    "value": "封閉帝國之城"
+  },
+  {
+    "key": "MID_SCF_K0017_Ex",
+    "value": "特徵：斷垣殘壁"
+  },
+  {
+    "key": "MID_SKYCASTLE_DISPATCH_ENTRANCE_UNINITIALIZED",
+    "value": "自動派遣（使用次數剩餘？次）"
+  },
+  {
+    "key": "MID_SKYCASTLE_DISPATCH_UNABLE_UNINITIALIZED",
+    "value": "戰鬥後或在飛空城中編組後，\n即可派遣。"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202308",
+    "value": "「西方之記」"
+  },
+  {
+    "key": "MID_SPR15_Meditation_Title",
+    "value": "冥想"
+  },
+  {
+    "key": "MID_SPR15_Meditation_Common",
+    "value": "在毫無人跡的洞窟中訓練意志力！\n和夥伴一起冥想！兩人靜靜地聚精會神……"
+  },
+  {
+    "key": "MID_SPR15_Meditation_3",
+    "value": "肚子咕嚕咕嚕的聲音響徹洞窟！兩人餓得\n只好中斷冥想！之後一起用餐加深了情誼！"
+  },
+  {
+    "key": "MID_SPR15_Meditation_4",
+    "value": "意識逐漸下沉……感知變得清晰無比……\n兩人達到了忘我的境界！"
+  },
+  {
+    "key": "MID_SPR15_Meditation_5",
+    "value": "被貓分散了注意力，冥想失敗……\n但也得以盡情享受和貓玩耍的幸福時光！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202308",
+    "value": "輪迴的命運之輪"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_5",
+    "value": "優雅的茶會"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_5",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202309",
+    "value": "穿越時空的偉大英雄"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202309",
+    "value": "虛無將惡夢……　３"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202309",
+    "value": "「北方之記」"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_Title",
+    "value": "沙灘搶旗大賽"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_Common",
+    "value": "一面旗子在沙灘上飄揚！\n誰能率先得到它，誰就是贏家！"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_3",
+    "value": "兩人不滿意只用一次比賽定勝負！\n在此之後還進行了三十次比賽……！"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_4",
+    "value": "分出勝負了！贏家……居然是螃蟹！？\n兩人將這個結果當作彼此之間的秘密！"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_5",
+    "value": "兩人忘記了比賽，不停跑下去……\n兩人得到的不是旗子，而是友誼！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202309",
+    "value": "繼承的心願"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202309R",
+    "value": "復刻・紋章士與英雄"
+  },
+  {
+    "key": "MID_VOTE_TERM_202309_01",
+    "value": "託身於風"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202310",
+    "value": "虛無將惡夢……　４"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202310",
+    "value": "「東方之記」"
+  },
+  {
+    "key": "MID_AUT14_Wallet_Title",
+    "value": "錢包掉在哪了？"
+  },
+  {
+    "key": "MID_AUT14_Wallet_Common",
+    "value": "裝著旅行資金的錢包好像掉了……\n怎麼辦才好……"
+  },
+  {
+    "key": "MID_AUT14_Wallet_3",
+    "value": "什麼！夥伴的錢包好像也掉了！\n在接下來的旅程中，兩人沉默不語……"
+  },
+  {
+    "key": "MID_AUT14_Wallet_4",
+    "value": "完全忘了是自己把錢包交給\n夥伴保管……真丟人……"
+  },
+  {
+    "key": "MID_AUT14_Wallet_5",
+    "value": "有隻貓頭鷹幫忙撿回了錢包，\n兩人心懷感謝地目送牠離去！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202310",
+    "value": "夢境盡頭的光"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_EQUIP_WARNING_RESONATE",
+    "value": "無法同時裝備已繼承的\n響心技能及武器以外的\n專用技能（部分技能除外）。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_WARNING_INHERITED_RESONATE",
+    "value": "已繼承的響心技能無法再次繼承。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_PERSON",
+    "value": "因被繼承的角色為響心英雄，\n故將留下不會消失，\n但無法再次設定為被繼承的角色，\n也無法留下秘傳書。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_SKILL",
+    "value": "已繼承的響心技能無法再次繼承。\n\n無法同時裝備已繼承的\n響心技能及武器以外的\n專用技能（部分技能除外）。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_RESONATE",
+    "value": "培育及消滅的響心英雄皆可進行「特殊繼承」。\n突破後次數僅剩１次（不會增加至２次以上）。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_6",
+    "value": "響心"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_04_v0710",
+    "value": "◆魔器英雄、響心英雄◆\n魔器英雄、響心英雄\n會進行特殊繼承，\n而不是進行一般的繼承技能。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_05_v0710",
+    "value": "◆特殊繼承◆\n與繼承技能不同，\n「消滅」方的英雄不會消失，\n但次數僅限１次。\n\n進行特殊繼承的英雄\n無法轉換為秘傳書。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_06_v0710",
+    "value": "◆無法再次繼承◆\n・已繼承的魔器技能、響心技能\n　無法以繼承技能再次繼承。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_08",
+    "value": "◆裝備響心技能的限制◆\n・除原本持有該響心技能的響心英雄\n　本人外，無法同時裝備\n　響心技能及專用技能。\n　（但武器技能及\n　　「歌唱」「起舞」「奏樂」\n　　為對象外）\n（「悠悠搖曳」等為對象內）"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_RESONATE",
+    "value": "響心英雄：使用「特殊繼承」前\n\n「特殊繼承」與繼承技能不同，\n「消滅」方的英雄不會消失\n另外響心技能可被繼承\n但特殊繼承的次數僅限１次\n（※詳情記載於「繼承技能」內的說明）"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_RESONATE_LOST_RIGHT_OF_SKILL_INHERIT_SOURCE",
+    "value": "響心英雄：使用「特殊繼承」後\n\n「特殊繼承」與繼承技能不同，\n「消滅」方的英雄不會消失\n另外響心技能可被繼承\n但特殊繼承的次數僅限１次\n（※詳情記載於「繼承技能」內的說明）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202311",
+    "value": "收穫祭盛宴"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202311",
+    "value": "伊修達爾等人　１"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202311R",
+    "value": "復刻・甦醒的新星們"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202311",
+    "value": "虛無將惡夢……　５"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7_3",
+    "value": "第７部結束劇情"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202311",
+    "value": "受託之志"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_6",
+    "value": "忍者村"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_6",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202311",
+    "value": "「南方之記」"
+  },
+  {
+    "key": "MID_WIN15_LostChild_Title",
+    "value": "迷路的孩子"
+  },
+  {
+    "key": "MID_WIN15_LostChild_Common",
+    "value": "遇見了在哭泣的女孩子！\n真想設法讓她展露笑容……"
+  },
+  {
+    "key": "MID_WIN15_LostChild_3",
+    "value": "淘氣地試著擺出姿勢逗她笑，但徹底失敗！\n旁人的視線也……讓人感覺如芒刺背。"
+  },
+  {
+    "key": "MID_WIN15_LostChild_4",
+    "value": "聽到英雄的歌聲，女孩子恢復了笑容！\n周遭的氣氛變得相當溫馨。"
+  },
+  {
+    "key": "MID_WIN15_LostChild_5",
+    "value": "兩人的歌聲和舞蹈讓鎮上充滿活力！\n看到重逢的親子露出笑容，也讓人嘴角上揚！"
+  },
+  {
+    "key": "MID_VOTE_TERM_202311_01",
+    "value": "過去與未來交匯之時"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0800",
+    "value": "◆可成為夥伴的英雄◆\n僅可讓版本「１」～「５」的英雄\n成為夥伴。\n\n自己派遣的英雄、\n阿爾馮斯、夏蓉、安娜\n無法成為夥伴。"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8",
+    "value": "第８部開頭影片"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A",
+    "value": "為紀念第８部開始，\n已贈送城堡畫面特殊主題\n「世界樹王國之城」\n給各位玩家作為紀念！\n\n請確認本次贈送的新主題外觀。"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A_DIALOG",
+    "value": "要將城堡畫面變更為確認中的主題\n「世界樹王國之城」嗎？"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A_REVERT_AFTER",
+    "value": "於之後想變更時，\n請從「菁英之城」＞「變更主題」中，\n選擇「世界樹王國之城」進行變更。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202312",
+    "value": "與宣揚的希望同在"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65543",
+    "value": "世界樹王國之城"
+  },
+  {
+    "key": "MID_SCF_世界樹の聖獣の像",
+    "value": "世界樹神獸像"
+  },
+  {
+    "key": "MID_SCF_世界樹の聖獣の像_HELP",
+    "value": "飛空城特別活動的物品\n住在世界樹尤克特拉希爾的神獸像\n光是看著就能感受到一股神秘的療癒之力"
+  },
+  {
+    "key": "MID_SCF_世界樹の門",
+    "value": "世界樹之門"
+  },
+  {
+    "key": "MID_SCF_世界樹の門_HELP",
+    "value": "飛空城特別活動的物品\n世界樹王國尤克特拉希爾中的樹門\n神秘的樹與寂靜的氛圍相輔相成，讓人心靜"
+  },
+  {
+    "key": "MID_SCF_掲示された手配書",
+    "value": "張貼的通緝令"
+  },
+  {
+    "key": "MID_SCF_掲示された手配書_HELP",
+    "value": "飛空城特別活動的物品\n張貼在世界樹王國尤克特拉希爾的通緝令\n是誰為了什麼而張貼的呢……"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202312",
+    "value": "冬之飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202312",
+    "value": "用於「飛空城」\n可以製造期間限定的設備\n期間一過，將會全數消失。"
+  },
+  {
+    "key": "MID_AUTO_COOP_TITLE",
+    "value": "自動契合度大戰"
+  },
+  {
+    "key": "MID_AUTO_COOP_CLOSED",
+    "value": "目前未舉辦。"
+  },
+  {
+    "key": "MID_AUTO_COOP_SCORE",
+    "value": "得分"
+  },
+  {
+    "key": "MID_AUTO_COOP_BONUS_AUTHORITY",
+    "value": "獎勵出處"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_BONUS_INFO",
+    "value": "$a今天還剩$a0次　得分$a1倍！"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_REWARD_INFO",
+    "value": "$a每日限定１次，首次遊玩時\n可獲得下列報酬。（最多領取$a0次）"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION",
+    "value": "選擇共同戰鬥的夥伴"
+  },
+  {
+    "key": "MID_AUTO_COOP_REWARD_CONFIRM",
+    "value": "檢視報酬"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_DAYS",
+    "value": "$a距離結束還有$a0天"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_HOURS",
+    "value": "$a距離結束還有$a0小時"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_MINUTES",
+    "value": "$a距離結束還有$a0分鐘"
+  },
+  {
+    "key": "MID_AUTO_COOP_REWARD_SCORE",
+    "value": "累計"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_INFO",
+    "value": "請選擇要共同戰鬥的夥伴。"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_STAMINA",
+    "value": "$a消費$a0體力"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_FRIEND",
+    "value": "好友"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_CONFIRM_DIALOG_TEXT",
+    "value": "要和這位玩家共同戰鬥嗎？"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_CONFIRM_DIALOG_OK",
+    "value": "進行占卜"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_INFO",
+    "value": "兩隊隊長的契合度（每次均有可能變動）"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_VALUE_TITLE",
+    "value": "契合度"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_VALUE",
+    "value": "$a$a0％"
+  },
+  {
+    "key": "MID_AUTO_COOP_DIFFICULTY_TITLE",
+    "value": "自動契合度大戰"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_WITHOUT_BONUS",
+    "value": "$a契合度　$a0％"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_INFO_WITH_BONUS",
+    "value": "$a契合度　$a0％\n出擊時我軍全員所有能力＋$a1！"
+  },
+  {
+    "key": "MID_AUTO_COOP_DETAIL_DIALOG_DAILY_REWARD_INFO",
+    "value": "$a每日限定１次，首次遊玩時\n可獲得報酬。（最多領取$a0次）"
+  },
+  {
+    "key": "MID_AUTO_COOP_DETAIL_DIALOG_SCORE",
+    "value": "最高得分"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_BONUS_REWARD",
+    "value": "每日限定１次遊玩報酬"
+  },
+  {
+    "key": "MID_AUTO_COOP_SCORE_REWARD",
+    "value": "$a累計得分報酬　$a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT",
+    "value": "本次結果"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_TELOP",
+    "value": "獲得得分！"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_KILL",
+    "value": "擊敗評價"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_ALIVE",
+    "value": "生存評價"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_AFFINITY",
+    "value": "契合度獎勵"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_DAILY_BONUS",
+    "value": "$a每日限定１次得分$a0倍"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_CURRENT_SCORE",
+    "value": "本次得分"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_TOTAL_SCORE",
+    "value": "累計得分"
+  },
+  {
+    "key": "MID_AUTO_COOP_DIALOG_END_OF_TERM",
+    "value": "已超過賽季結束時間，\n無法計入本次結果。"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_00",
+    "value": "跟那個人的契合度如何……？"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_01",
+    "value": "◆自動契合度大戰◆\n你將與其他玩家\n各自派遣部隊至異界，\n合作執行任務。\n\n獲得的得分將會隨著\n兩部隊的契合度而變化。"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_02",
+    "value": "◆選擇共同戰鬥的玩家◆\n將從３位其他玩家中選擇１人，\n並與該玩家的部隊共同戰鬥。"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_03",
+    "value": "◆契合度占卜◆\n將會占卜自己與其他玩家\n所派出部隊之間的契合度。\n（純粹只是占卜結果，\n　並不代表英雄的實際想法）\n契合度越高，\n全體英雄在戰鬥中的能力值提升越多。\n此外，也會有額外的得分獎勵。"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_04",
+    "value": "◆契合度占卜小提示◆\n本活動將有兩個獎勵出處，\n若來自兩個出處的英雄各有４位，\n在占卜時最容易出現好的結果。\n\n占卜結果也會受當下運氣影響，\n即使是以相同的組合去占卜，\n每次占卜的結果可能也會有所不同。"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_05",
+    "value": "◆會戰◆\n將「自動」進行戰鬥。\n\n會依據過關時的結果獲得得分，\n並根據累計得分獲得報酬。\n\n傳承效果於本戰鬥中無效。"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_AUTO_COOP",
+    "value": "自動契合度大戰\n城堡通知"
+  },
+  {
+    "key": "MID_HOME_AUTO_COOP_NOTIFICATION",
+    "value": "可獲得每日限定１次遊玩報酬。\n要移動至自動契合度大戰嗎？"
+  },
+  {
+    "key": "MID_HOME_AUTO_COOP_NAVIGATION_JUMP",
+    "value": "前往自動契合度大戰"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202312",
+    "value": "虛無將惡夢……　結"
+  },
+  {
+    "key": "MID_VOTE_TERM_202312",
+    "value": "那個寶物是我的了！"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202401",
+    "value": "「西方之記」"
+  },
+  {
+    "key": "MID_SPR16_Picnic_Title",
+    "value": "野餐"
+  },
+  {
+    "key": "MID_SPR16_Picnic_Common",
+    "value": "在搭檔的邀請下一同前來野餐！\n對方似乎還幫忙準備了午餐……"
+  },
+  {
+    "key": "MID_SPR16_Picnic_3",
+    "value": "不小心把三明治掉在地上了。\n沒能吃到讓人非常遺憾……"
+  },
+  {
+    "key": "MID_SPR16_Picnic_4",
+    "value": "和搭檔一起吃的三明治特別美味！\n肚子和心靈都得到了滿足。"
+  },
+  {
+    "key": "MID_SPR16_Picnic_5",
+    "value": "超出籃子容量的豐盛款待！\n歡樂派對要開始了！！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202401",
+    "value": "寄託夢想"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202401",
+    "value": "終將交會的道路"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202401R",
+    "value": "復刻・在深淵蠢動的絕望"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202401_2",
+    "value": "理想國度的藍圖"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202402",
+    "value": "「北方之記」"
+  },
+  {
+    "key": "MID_SUM18_Thunder_Title",
+    "value": "打雷"
+  },
+  {
+    "key": "MID_SUM18_Thunder_Common",
+    "value": "突如其來的大雨讓兩人躲在岩蔭下避雨，\n其實兩人有點怕打雷，要保密喔……"
+  },
+  {
+    "key": "MID_SUM18_Thunder_3",
+    "value": "樹木被雷擊中後變得慘不忍睹，\n那強大的威力震懾了兩人！"
+  },
+  {
+    "key": "MID_SUM18_Thunder_4",
+    "value": "雷很幸運地擊中了敵人！！\n兩人覺得是因為平時有做好事才獲得善報！"
+  },
+  {
+    "key": "MID_SUM18_Thunder_5",
+    "value": "兔子跟搭檔都平安無事！這固然可喜可賀，\n但挺身保護兔子的搭檔也很令人感到驕傲。"
+  },
+  {
+    "key": "MID_SCF_７周年ケーキ",
+    "value": "７週年蛋糕"
+  },
+  {
+    "key": "MID_SCF_７周年ケーキ_HELP",
+    "value": "飛空城特別活動的物品\n為了慶祝７週年而製作的巨大蛋糕"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202401",
+    "value": "記念用飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202401",
+    "value": "用於「飛空城」\n可以製造期間限定的設備\n期間一過，將會全數消失。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_LOAD_WARNING_ENGAGED_RESET",
+    "value": "其他角色將與紋章士解除結合。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_LOAD_WARNING_ENGAGED_DUPLICATION",
+    "value": "因會發生重複結合的情況，\n故有角色無法進行結合。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_7",
+    "value": "紋章士"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE",
+    "value": "結合"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP1",
+    "value": "請選擇紋章士英雄。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP2",
+    "value": "請選擇要結合的對象。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BEFORE",
+    "value": "變更前"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_AFTER",
+    "value": "變更後"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_CONFIRM",
+    "value": "$a結合後，將根據所選的紋章士英雄\n強化結合對象的奧義，\n並根據紋章士英雄突破極限的次數，\n強化結合對象的能力值。\n要讓$a0與$a1\n結合嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_WARNING",
+    "value": "每位紋章士英雄\n只能與１位英雄結合，\n結合對象隨時可以變更。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BUTTON_DECIDE",
+    "value": "結合"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_RESET",
+    "value": "$a要讓$a0與$a1\n解除結合嗎？\n"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BUTTON_RESET",
+    "value": "解除結合"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_SUCCESS",
+    "value": "已變更結合對象。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_EMPTY",
+    "value": "沒有紋章士英雄。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_00",
+    "value": "與紋章士結合吧"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_01",
+    "value": "◆結合◆\n紋章士英雄能\n與其他英雄結合。\n\n紋章士英雄能\n賦予結合對象特殊的力量。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_02",
+    "value": "◆結合效果１　強化奧義◆\n將強化結合對象的奧義。\n\n強化的內容，\n將根據紋章士英雄有所不同。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_03",
+    "value": "◆結合效果２　提升能力◆\n將根據紋章士英雄突破極限的次數，\n強化結合對象的能力值。\n（每＋１相當於神龍之花＋１）\n\n提升的能力值並不影響在鬥技場等處\n配對對手的強度以及可獲得的得分。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_04",
+    "value": "◆其他◆\n紋章士英雄無法與自己結合。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202401",
+    "value": "對孩子的思念"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202402",
+    "value": "將心意寄託於花"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_CEIL_TEXT_V8_2",
+    "value": "在超英雄・W超英雄・\n紋章士/傳承/神階英雄・英雄祭召喚中\n進行４０次召喚後即可「任選召喚」。"
+  },
+  {
+    "key": "MID_SUMMON_CEILING_PICKUP_UNIT_LIST_ONLY_FEHPASS",
+    "value": "加入FEH PASS後，\n即可於以下角色中進行「任選」"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_DIABOLOS_SKILL_NO_DISPARITY_LIMIT",
+    "value": "已繼承的魔器無法再次繼承。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_SKILL_NO_DISPARITY_LIMIT",
+    "value": "已繼承的響心技能無法再次繼承。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_00_v0802",
+    "value": "◆繼承技能◆\n一次最多可繼承\n其他夥伴的５個技能。\n被繼承的夥伴將會消失。\n\n繼承到的技能\n在學習技能之後即可使用。\n（學習所需的ＳＰ是１．５倍）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_03__v0802",
+    "value": "◆注意◆\n繼承需要技能資質的技能時，\n必須學習・繼承指定的技能。\n例如：若想繼承「死線４」，\n必須已學習・繼承\n「死線１」「死線２」「死線３」，\n或同時繼承。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_07_v0802",
+    "value": "◆裝備魔器技能的限制◆\n・除魔器英雄、響心英雄外\n　無法同時裝備\n　魔器及專用技能。\n　（但僅「歌唱」「起舞」「奏樂」\n　　為對象外）\n　（「悠悠搖曳」等為對象內）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_08_v0802",
+    "value": "◆裝備響心技能的限制◆\n・除魔器英雄、響心英雄外\n　無法同時裝備\n　響心技能及專用技能。\n　（但武器技能及\n　　「歌唱」「起舞」「奏樂」\n　　為對象外）\n　（「悠悠搖曳」等為對象內）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_5_HELP2",
+    "value": "請選擇５個要繼承的技能。"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202402_01",
+    "value": "「東方之記」"
+  },
+  {
+    "key": "MID_AUT15_Wall_Title",
+    "value": "二續・迷宮陷阱"
+  },
+  {
+    "key": "MID_AUT15_Wall_Common",
+    "value": "兩人在漆黑的迷宮進行探索時，\n發現了在牆壁上的可疑拉桿……！"
+  },
+  {
+    "key": "MID_AUT15_Wall_3",
+    "value": "後來，兩人一點點地推動牆壁，\n在八小時後才成功脫險。幸好有搭檔在……"
+  },
+  {
+    "key": "MID_AUT15_Wall_4",
+    "value": "多虧搭檔的迅速判斷，成功避開了陷阱！\n兩人順利地攻略了迷宮。"
+  },
+  {
+    "key": "MID_AUT15_Wall_5",
+    "value": "這個陷阱……很有趣！！\n兩人盡情地玩著陷阱。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202402",
+    "value": "化雪的睿智"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_7",
+    "value": "玩雪的回憶"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_7",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202403",
+    "value": "國民投票決勝錦標賽"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_SKILL_KEYWORD",
+    "value": "顯示技能用語說明"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06",
+    "value": "◆強化偶像的機會的獎勵◆\n・到第１３層以上，\n　會選出２個\n　SP有一定程度的技能。\n\n・到第２５層，\n　會選出２個\n　SP較高的技能。"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202403",
+    "value": "名作誕生？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_0",
+    "value": "Heroes・紋章の謎・Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_1",
+    "value": "聖戦の系譜・トラキア７７６"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_2",
+    "value": "封印の剣・烈火の剣・聖魔の光石"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_3",
+    "value": "Heroes・蒼炎の軌跡・暁の女神"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_4",
+    "value": "覚醒・ｉｆ"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_5",
+    "value": "風花雪月・ENGAGE"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202403",
+    "value": "「南方之記」"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_Title",
+    "value": "辣椒"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_Common",
+    "value": "天寒地凍，冷到渾身發抖……\n找到了，就是這個！只要吃了這個……"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_3",
+    "value": "雖然辣椒的辣味漸退，\n但卻比之前更冷了！"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_4",
+    "value": "勉強忍耐了辣椒的辣味！\n兩人的身體暖和了起來。"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_5",
+    "value": "兩人散發出的熱氣將雪融化，\n提前迎來了春天！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202403",
+    "value": "希望燈火的連繫者"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202403R",
+    "value": "復刻・榮耀如礦石"
+  },
+  {
+    "key": "MID_VOTE_TERM_202403_01",
+    "value": "逐二兔者，兩兔皆失"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202404",
+    "value": "年幼的聖王"
+  },
+  {
+    "key": "MID_SKILL_SET_EDIT_HELP_DIALOG_00_v0804",
+    "value": "◆編輯・裝備技能組◆\n每個角色可登錄１０種\n欲裝備的技能・聖印組合。\n\n只要先編輯完成技能組，\n之後即可一次裝備\n登錄的技能・聖印組合。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_DIALOG_WARNING_DIABOLOS",
+    "value": "將會失去１次「特殊繼承」。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_DIALOG_RECONFIRM_WARNING_DIABOLOS",
+    "value": "將會失去１次「特殊繼承」。\n\n確定要突破極限嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_DIALOG_RECONFIRM_WARNING_DIABOLOS",
+    "value": "無法同時裝備已繼承的\n魔器及專用技能（部分技能除外）。\n\n確定要繼承技能嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_DIALOG_RECONFIRM_WARNING_RESONATE",
+    "value": "無法同時裝備已繼承的\n響心技能及武器以外的\n專用技能（部分技能除外）。\n\n確定要繼承技能嗎？"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202404",
+    "value": "「西方之記」"
+  },
+  {
+    "key": "MID_SPR17_Fountain_Title",
+    "value": "相約見面"
+  },
+  {
+    "key": "MID_SPR17_Fountain_Common",
+    "value": "和夥伴約在噴水池前碰面！\n但夥伴似乎還沒來……"
+  },
+  {
+    "key": "MID_SPR17_Fountain_3",
+    "value": "兩人完美地錯過！\n之後也遲遲未能見到彼此……"
+  },
+  {
+    "key": "MID_SPR17_Fountain_4",
+    "value": "噴水池停止了噴水，兩人互相發現了對方！\n四目相交的瞬間，兩人都感到有些害羞……"
+  },
+  {
+    "key": "MID_SPR17_Fountain_5",
+    "value": "水舞表演讓兩人看得入迷，忘了時間……\n托夥伴遲到的福，才能看到精采的表演！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202404",
+    "value": "將決心化為力量"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_DIABOLOS_FOR_IDOL",
+    "value": "由於無法將偶像設定為繼承技能的消滅方，\n將會失去魔器英雄的「特殊繼承」。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_RESONATE_FOR_IDOL",
+    "value": "由於無法將偶像設定為繼承技能的消滅方，\n將會失去響心英雄的「特殊繼承」。"
+  },
+  {
+    "key": "MID_HERO_TRIAL_HELP_DIALOG_06",
+    "value": "◆突破極限考驗◆\n僅限於擁有版本8.4後\n突破極限的傳承、神階、紋章士英雄時\n才可挑戰的特殊考驗關卡。\n\n比一般的考驗難度更高，\n可獲得６００個「神龍之花」。"
+  },
+  {
+    "key": "MID_STAGE_SELECT_HERO_TRIAL_LIMIT_BREAK",
+    "value": "突破極限考驗"
+  },
+  {
+    "key": "MID_VOTE_TERM_202405",
+    "value": "魔道登峰造極之人"
+  },
+  {
+    "key": "MID_CONFIG_TAP_DELAY_PROTECTION",
+    "value": "防止點觸時的延遲"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202405",
+    "value": "通向末日的門"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202405",
+    "value": "「北方之記」"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_Title",
+    "value": "煙火"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_Common",
+    "value": "祭典的壓軸好戲——\n煙火秀馬上就要開始了！"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_3",
+    "value": "沒想到煙火竟然沒成功綻放……\n滿心期待卻落空，令人有些遺憾……"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_4",
+    "value": "看著愛心造型的煙火，讓人有些害羞！\n一定是煙火把臉頰照紅的吧……"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_5",
+    "value": "壯觀的貓頭鷹造型煙火在夜空中綻放！\n耀眼奪目的光景讓鎮上一片歡聲雷動！！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202405R",
+    "value": "復刻・輪迴的命運之輪"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202405",
+    "value": "今天就坦率一點吧"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_8",
+    "value": "亞斯克王國的野營地"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_8",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202406",
+    "value": "目睹黑暗之人"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_COOP_TRIAL",
+    "value": "連戰！共同會戰\n城堡通知"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TITLE",
+    "value": "連戰！共同會戰"
+  },
+  {
+    "key": "MID_COOP_TRIAL_CLOSED",
+    "value": "目前未舉辦。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REWARD_CONFIRM",
+    "value": "檢視報酬"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_DISPATCH",
+    "value": "設定派遣部隊"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_DAYS",
+    "value": "$a距離結束還有$a0天"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_HOURS",
+    "value": "$a距離結束還有$a0小時"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_MINUTES",
+    "value": "$a距離結束還有$a0分鐘"
+  },
+  {
+    "key": "MID_COOP_TRIAL_FIRST_REWARD_INFO",
+    "value": "首次遊玩時可獲得報酬。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_START_BATTLE",
+    "value": "開始戰鬥"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TOP_INFO",
+    "value": "$a從自己與其他玩家的部隊中選擇英雄，\n一起奮戰到底，打贏$a0連戰吧！"
+  },
+  {
+    "key": "MID_COOP_TRIAL_AUTHORITY_BONUS_TITLE",
+    "value": "獎勵"
+  },
+  {
+    "key": "MID_COOP_TRIAL_AUTHORITY_BONUS",
+    "value": "若編組的部隊中，自己的角色與共同戰鬥的玩家的角色來自相同的出處，\n出擊時ＨＰ＋１０，攻擊、速度、防守、魔防＋４。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_FIRST_REWARD",
+    "value": "首次遊玩報酬"
+  },
+  {
+    "key": "MID_COOP_TRIAL_MAP_REWARD",
+    "value": "$a$a0　過關報酬"
+  },
+  {
+    "key": "MID_COOP_TRIAL_DIALOG_END_OF_TERM",
+    "value": "已超過結束時間，\n無法計入本次結果。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_CAPTION",
+    "value": "請選擇共同戰鬥的玩家。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_WIN_COUNT",
+    "value": "$a過關數 $a0/$a1"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_DECIDE",
+    "value": "選擇部隊"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_CONFIRM_TEXT",
+    "value": "要和這位玩家共同戰鬥嗎？"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_CONFIRM_OK",
+    "value": "進行戰鬥"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER",
+    "value": "投降"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SUSPEND",
+    "value": "暫時中斷"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM",
+    "value": "要放棄挑戰連戰！共同會戰，\n棄權投降嗎？"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM_YES",
+    "value": "投降"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM_NO",
+    "value": "重新考慮"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_DISPATCH_INFO",
+    "value": "請設定要作為援軍派遣出去的部隊。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ASSIGN_MY_UNITS",
+    "value": "編入自己的英雄"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_EMPTY",
+    "value": "・部隊人數不足。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_GUEST_COUNT",
+    "value": "・請在部隊裡編組兩位以上\n　共同戰鬥的玩家的英雄。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_PERSON_COUNT",
+    "value": "・加入部隊裡的英雄不能重複。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_AGAINER_COUNT",
+    "value": "・部隊中最多只能編入１名\n　可使用歌唱或起舞的英雄。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_GUARDIAN_COUNT",
+    "value": "・部隊中最多只能編入１名\n　可使用守護人的英雄。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_INFO",
+    "value": "最多可以編組２位自己的英雄。"
+  },
+  {
+    "key": "MID_COOP_TRIAL_RESULT_TITLE",
+    "value": "本次結果"
+  },
+  {
+    "key": "MID_COOP_TRIAL_FAILED_TERM_END",
+    "value": "無法繼續前進。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_00",
+    "value": "同心協力突破難關吧！"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_01",
+    "value": "◆連戰！共同會戰◆\n從自己的部隊與\n其他玩家的部隊中選擇英雄，\n同心協力挑戰強敵。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_02",
+    "value": "◆選擇共同戰鬥的玩家◆\n將從３位其他玩家中選擇１人，\n並與該玩家的部隊共同戰鬥。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_03",
+    "value": "◆選擇難度◆\n・可選擇難度。\n\n・過關較高的難度後，\n　也會一併獲得\n　較低難度的所有報酬。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_04",
+    "value": "◆編組部隊◆\n・以自己和共同戰鬥的玩家的英雄\n　編組部隊。\n\n・必須編組兩位以上\n　共同戰鬥的玩家的英雄。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_05",
+    "value": "◆編組◆\n・１個部隊中最多只能編入１名\n　持有歌唱或起舞技能的英雄。\n・１個部隊中最多只能編入１名\n　持有守護人技能的英雄。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_06",
+    "value": "◆縛鎖規則◆\n・加入部隊裡的英雄\n　不能重複。\n\n・在連戰中，戰鬥過的英雄\n　無法參與後續地圖的戰鬥。\n（若有複數同樣的英雄時，\n　其中一位已經戰鬥過的話，\n　則其餘英雄皆無法戰鬥。）"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_07",
+    "value": "◆相同出處獎勵◆\n・若編組的部隊中，自己的英雄\n　與共同戰鬥的玩家的英雄\n　來自相同的出處，\n　出擊時可獲得以下獎勵：\n　最高ＨＰ＋１０，\n　攻擊、速度、防守、魔防＋４。"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_08",
+    "value": "◆其他◆\n・傳承英雄、神階英雄的\n　季節效果無效。\n・無法使用連翼或雙界技能。\n・無法獲得經驗值和ＳＰ。\n・無法使用光之加護。"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8_2",
+    "value": "第８部後半段開頭影片"
+  },
+  {
+    "key": "MID_HOME_COOP_TRIAL_NOTIFICATION",
+    "value": "可獲得首次遊玩報酬。\n要移動至連戰！共同會戰嗎？"
+  },
+  {
+    "key": "MID_HOME_COOP_TRIAL_NAVIGATION_JUMP",
+    "value": "前往連戰！共同會戰"
+  },
+  {
+    "key": "MID_IDOL_TICKET_HELP_DIALOG_05_v0806",
+    "value": "◆偶像的限制◆\n・偶像無法設定為\n　繼承技能、突破極限時的消滅方。\n（也無法使用於\n　魔器、響心英雄等的特殊繼承）\n・偶像無法轉換為秘傳書。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202406",
+    "value": "破曉照耀的未來"
+  },
+  {
+    "key": "MID_SCF_K0018",
+    "value": "光之王國之城"
+  },
+  {
+    "key": "MID_SCF_K0018_Ex",
+    "value": "特徵：防禦地形＋林地"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202406",
+    "value": "「東方之記」"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_Title",
+    "value": "路樹倒塌"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_Common",
+    "value": "倒塌的巨樹堵住了道路……\n得想想辦法才行！！"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_3",
+    "value": "順利把倒塌的樹處理掉了！\n不過兩人都筋疲力盡，快走不動了……"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_4",
+    "value": "夥伴用餘下的木頭做了隻小鳥當禮物！\n被夥伴不為人知的才藝給深深打動了！"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_5",
+    "value": "什麼！居然用倒塌的樹做了菲的巨大雕像！！\n做得太好了，兩人加……一鳥都非常開心！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202406",
+    "value": "盛夏贈禮"
+  },
+  {
+    "key": "MID_VOTE_TERM_202406_01",
+    "value": "劍術高手們"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202407",
+    "value": "雷伊等人　１"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202407",
+    "value": "過去的王、未來的女王　１"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_1",
+    "value": "第５部前半段影片"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_2",
+    "value": "第５部後半段影片"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_3",
+    "value": "第５部結局"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_EDIT_HELP5",
+    "value": "請選擇要編入技能組中的紋章士英雄。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_EDIT_SELECT_ENGAGE",
+    "value": "選擇紋章士英雄"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202407",
+    "value": "變強的決心"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202407",
+    "value": "「南方之記」"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_Title",
+    "value": "岩石下有什麼？"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_Common",
+    "value": "岩石下方傳來了聲響……\n得趕快挪開岩石確認一下才行！！"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_3",
+    "value": "敵人自岩石下竄出！！趕快追上夥伴吧！\n……這絕對不是逃跑……不是喔！！！"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_4",
+    "value": "成功救出了被困的旅人！\n之後將旅人平安送回村子了。"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_5",
+    "value": "原來是有動物被困在底下！\n被纏著想一起玩，動彈不得……"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202407R",
+    "value": "復刻・夢境盡頭的光"
+  },
+  {
+    "key": "MID_SCF_ビーチとフェー",
+    "value": "海灘與菲"
+  },
+  {
+    "key": "MID_SCF_ビーチとフェー_HELP",
+    "value": "飛空城特別活動的物品\n菲在夏日海灘上愉快享受假期的雕像\n聽說牠伸出雙腳放鬆的模樣能讓人們展露笑容"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202408",
+    "value": "記念用飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202408",
+    "value": "用於「飛空城」\n可以製造期間限定的設備\n期間一過，將會全數消失。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202408",
+    "value": "天氣炎熱才更需要清爽一下！"
+  },
+  {
+    "key": "MID_JOURNEY_HELP_DIALOG_03_03_v0808",
+    "value": "◆任選回憶活動◆\n若要解鎖旅行的回憶，\n需消費「日記的碎片」×１０。\n\n在舉辦期間內最多可解鎖\n６次旅行的回憶。"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202408",
+    "value": "過去的王、未來的女王　２"
+  },
+  {
+    "key": "MID_CAPABILITY_LARGE_VESSEL",
+    "value": "大器"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202408",
+    "value": "「西方之記」"
+  },
+  {
+    "key": "MID_SPR18_Alone_Title",
+    "value": "獨處時光"
+  },
+  {
+    "key": "MID_SPR18_Alone_Common",
+    "value": "深夜裡夥伴悄悄地一個人外出，\n這麼晚了，是有什麼事呢……"
+  },
+  {
+    "key": "MID_SPR18_Alone_3",
+    "value": "啊！過分！！居然一個人偷吃餅乾！！\n後來幾天，兩人的旅行變得有些尷尬……"
+  },
+  {
+    "key": "MID_SPR18_Alone_4",
+    "value": "看到夥伴獨自鍛鍊，心裡大受感動！\n忍不住跑出來一起揮灑汗水！"
+  },
+  {
+    "key": "MID_SPR18_Alone_5",
+    "value": "神清氣爽的早晨！日出看起來真耀眼！！\n這真是辛勤鍛鍊後最美好的回報！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202408",
+    "value": "背負希望的人們"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_9",
+    "value": "白夜的祭典"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_9",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202408_01",
+    "value": "偉大英雄齊聚一堂"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202409",
+    "value": "過去的王、未來的女王　３"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_04_v0809a",
+    "value": "◆其他◆\n紋章士英雄無法與自己結合。\n\n即使有２位以上相同的紋章士英雄，\n也只能與１位英雄結合。"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_TAMER_ACCESSORY",
+    "value": "顯示攜伴飾品"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05_v0809b",
+    "value": "◆偶像不會繼承的事物◆\n下列的事物會消失。\n\n・突破極限\n・開花擅長、神裝、攜伴之心\n・祝福、聖印、飾品"
+  },
+  {
+    "key": "MID_ITEM_TAMER_SOUL",
+    "value": "攜伴之心"
+  },
+  {
+    "key": "MID_ITEM_HELP_TAMER_SOUL",
+    "value": "用於「賦予攜伴之心」\n使用後的英雄可裝備攜伴飾品，\n使ＨＰ、攻擊、速度、防守、魔防＋１"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202409",
+    "value": "「北方之記」"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_Title",
+    "value": "瀑布修行"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_Common",
+    "value": "搭檔約了今天一起去瀑布修行！\n身心彷彿也被洗滌得更加敏銳……"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_3",
+    "value": "不知道被什麼直擊了頭部！好痛！！\n似乎修行的火候還不夠……"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_4",
+    "value": "突然被拉開，嚇了一大跳！\n感謝察覺到危險而出手相助的搭檔！"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_5",
+    "value": "是瀑布修行的成果嗎？\n像在跳舞一樣輕鬆地躲過了危機！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202409",
+    "value": "無拘無束的熱沙"
+  },
+  {
+    "key": "MID_SKYCASTLE_EDIT_ADDFACILITY_HELP_DIALOG_03",
+    "value": "◆能量上限獎勵◆\n在能量水瓶達到LV.4時，\n可儲存的能量上限\n將增加至４００。\n（賽季開始時的能量\n　為２５０）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_8",
+    "value": "攜伴"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SELL_USED_TAMER_SOUL_WARNING",
+    "value": "將要送回\n已使用攜伴之心的角色。\n\n確定要送回嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_USED_TAMER_SOUL_WARNING",
+    "value": "將要消費\n已使用攜伴之心的角色。\n\n確定要繼承技能嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_USED_TAMER_SOUL_WARNING",
+    "value": "將要消費\n已使用攜伴之心的角色。\n\n確定要突破極限嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_GENERATE_USED_TAMER_SOUL_WARNING",
+    "value": "將要以已使用攜伴之心的角色\n製作秘傳書。\n\n確定要製作秘傳書嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL",
+    "value": "賦予攜伴之心"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_CONFIRM",
+    "value": "要賦予攜伴之心嗎？\n\n被賦予攜伴之心的英雄\n可裝備「攜伴飾品」，\n且使ＨＰ、攻擊、速度、\n防守、魔防＋１。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_CONFIRM_DECIDE",
+    "value": "賦予攜伴之心"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_INFO",
+    "value": "請選擇要賦予攜伴之心的角色。"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_TAMER",
+    "value": "攜伴英雄\n\nＨＰ、攻擊、速度、防守、魔防＋１\n\n對攜伴英雄以外的英雄\n使用「攜伴之心」後，\n其ＨＰ、攻擊、速度、防守、魔防也可＋１，\n並可裝備攜伴飾品"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_00",
+    "value": "◆賦予攜伴之心◆\n賦予攜伴之心後，\n可裝備攜伴飾品，\n且使ＨＰ、攻擊、速度、\n防守、魔防＋１。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_01",
+    "value": "◆對鬥技場登場敵方得分的影響◆\n「賦予攜伴之心」提升的能力值\n並不影響在鬥技場等處\n配對對手的強度以及可獲得的得分。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_02",
+    "value": "◆其他◆\n・能將攜伴之心賦予給\n　攜伴英雄以外的英雄。\n\n・攜伴飾品沒有數量限制，\n　被賦予攜伴之心的複數英雄\n　也能裝備相同種類的攜伴飾品。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202409R",
+    "value": "復刻・與宣揚的希望同在"
+  },
+  {
+    "key": "MID_VOTE_TERM_202409",
+    "value": "凜冽如冰"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202410",
+    "value": "過去的王、未來的女王　４"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_1",
+    "value": "第５部前半段影片"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_2",
+    "value": "第５部後半段影片"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_3",
+    "value": "第５部結局"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_4",
+    "value": "雷金和無人機的特別影片①"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_5",
+    "value": "雷金和無人機的特別影片②"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202410",
+    "value": "「東方之記」"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_Title",
+    "value": "火山彈"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_Common",
+    "value": "在前行的途中，火山彈突然襲來！！\n面對逼近的威脅，兩人心跳加速！！"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_3",
+    "value": "火山彈來得猝不及防，只能任由自己被擊飛！\n在大自然的力量下，兩人毫無招架之力！"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_4",
+    "value": "在將要被擊中的瞬間成功躲過了火山彈！\n兩人露出了安心的笑容！"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_5",
+    "value": "在剎那間將火山彈打回原本的火山口中！\n出乎意料的發展讓兩人興奮不已！！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202410",
+    "value": "可能性的氣息"
+  },
+  {
+    "key": "MID_VOTE_TERM_202410",
+    "value": "才能開花的瞬間"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202411R",
+    "value": "復刻・化雪的睿智"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202411",
+    "value": "過去的王、未來的女王　５"
+  },
+  {
+    "key": "MID_UNIT_EDIT_CHANGING",
+    "value": "變更中"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8_3",
+    "value": "第８部結束劇情"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202411",
+    "value": "「南方之記」"
+  },
+  {
+    "key": "MID_WIN18_Library_Title",
+    "value": "圖書館"
+  },
+  {
+    "key": "MID_WIN18_Library_Common",
+    "value": "夥伴拿來了一本書！\n究竟會是什麼樣的故事呢……"
+  },
+  {
+    "key": "MID_WIN18_Library_3",
+    "value": "兩個人看書看得入迷，最後居然\n搶奪了起來。結果自然是自作自受……"
+  },
+  {
+    "key": "MID_WIN18_Library_4",
+    "value": "原來這是本浪漫的愛情小說！\n兩人不禁♡噗通♡噗通♡臉紅心跳！！"
+  },
+  {
+    "key": "MID_WIN18_Library_5",
+    "value": "看完了一集後……很好奇後續的劇情！！\n因為太想看續集，兩人完全忘了時間……"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202411",
+    "value": "照耀未來的光明"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_10",
+    "value": "稍早一步的冬祭"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_10",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202411",
+    "value": "集合！忍者們！"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0900",
+    "value": "◆可成為夥伴的英雄◆\n僅可讓版本「１」～「６」的英雄\n成為夥伴。\n\n自己派遣的英雄、\n阿爾馮斯、夏蓉、安娜\n無法成為夥伴。"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9",
+    "value": "第９部開頭影片"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A",
+    "value": "為紀念第９部開始，\n已贈送城堡畫面特殊主題\n「天之王國之城」\n給各位玩家作為紀念！\n\n請確認本次贈送的新主題外觀。"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A_DIALOG",
+    "value": "要將城堡畫面變更為確認中的主題\n「天之王國之城」嗎？"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A_REVERT_AFTER",
+    "value": "於之後想變更時，\n請從「菁英之城」＞「變更主題」中，\n選擇「天之王國之城」進行變更。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202412",
+    "value": "奧斯提亞的雄風"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65544",
+    "value": "天之王國之城"
+  },
+  {
+    "key": "MID_SCF_防増援魔法陣",
+    "value": "防衛・轉移魔法陣"
+  },
+  {
+    "key": "MID_SCF_防増援魔法陣_HELP",
+    "value": "$a增援將於第$a0回合登場\n此設備必須要防衛部隊中有\n擁有「增援欄位」神階效果的神階英雄\n※詳情記載於「飛空城　編組防衛部隊」內的說明"
+  },
+  {
+    "key": "MID_SCF_攻増援魔法陣",
+    "value": "攻擊・轉移魔法陣"
+  },
+  {
+    "key": "MID_SCF_攻増援魔法陣_HELP",
+    "value": "$a增援將於第$a0回合登場\n該回合內，增援在行動後可再次行動（僅限１次）\n此設備必須要攻擊部隊中有\n擁有「增援欄位」神階效果的神階英雄\n※詳情記載於「飛空城　編組攻擊部隊」內的說明"
+  },
+  {
+    "key": "MID_SCF_増援魔法陣",
+    "value": "轉移魔法陣"
+  },
+  {
+    "key": "MID_SCF_増援魔法陣_HOLIDAYHELP",
+    "value": "召喚增援英雄的魔法陣"
+  },
+  {
+    "key": "MID_SCF_天の国の玉座",
+    "value": "天之王國的寶座"
+  },
+  {
+    "key": "MID_SCF_天の国の玉座_HELP",
+    "value": "飛空城特別活動的物品\n天之王國阿斯嘉特的國王專用的高貴寶座\n底部有尖銳的腳和黑色物體，那是什麼呢？"
+  },
+  {
+    "key": "MID_SCF_天の国の旗",
+    "value": "天之王國的旗幟"
+  },
+  {
+    "key": "MID_SCF_天の国の旗_HELP",
+    "value": "飛空城特別活動的物品\n盧恩等人的國家——天之王國阿斯嘉特的旗幟"
+  },
+  {
+    "key": "MID_SCF_不思議な石板",
+    "value": "不可思議的石板"
+  },
+  {
+    "key": "MID_SCF_不思議な石板_HELP",
+    "value": "飛空城特別活動的物品\n和盧恩帶著的石板有著相同設計\n能感覺到石板中有著不可思議的力量"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_09_v0900a",
+    "value": "◆神階效果２　攻擊部隊特別欄位◆\n將處於現在季節，並持有\n此效果的神階英雄編入攻擊部隊\n（含特別欄位、增援欄位），\n即可使用特別欄位。\n\n（詳情請參考下一頁）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_16",
+    "value": "◆神階效果３　攻擊部隊增援欄位◆\n將處於現在季節，並持有\n此效果的神階英雄編入攻擊部隊\n（含特別欄位、增援欄位），\n即可使用增援欄位。\n\n能使欄位有效的英雄\n以及不會影響獲得的評價的特點\n與「特別欄位」相同。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_17",
+    "value": "此外，\n根據該神階英雄突破極限的最大次數，\n強化增援英雄的能力值。\n（每＋１相當於神龍之花＋２）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_18",
+    "value": "使用增援欄位\n需要「攻擊・轉移魔法陣」。\n\n「攻擊・轉移魔法陣」\n不會被破壞。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_08_v0900a",
+    "value": "◆神階效果２　防衛部隊特別欄位◆\n將處於現在季節，並持有\n此效果的神階英雄編入防衛部隊\n（含特別欄位、增援欄位），\n即可使用特別欄位。\n\n（詳情請參考下一頁）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_16",
+    "value": "◆神階效果３　防衛部隊增援欄位◆\n將處於現在季節，並持有\n此效果的神階英雄編入防衛部隊\n（含特別欄位、增援欄位），\n即可使用增援欄位。\n\n能使欄位有效的英雄\n以及不會影響獲得的評價的特點\n與「特別欄位」相同。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_17",
+    "value": "此外，\n根據該神階英雄突破極限的最大次數，\n強化增援英雄的能力值。\n（每＋１相當於神龍之花＋２）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_18",
+    "value": "使用增援欄位\n需要「防衛・轉移魔法陣」。\n\n「防衛・轉移魔法陣」\n不會被破壞。"
+  },
+  {
+    "key": "MID_SKYCASTLE_BATTLE_TOP_HELP_DIALOG_22_v0900a",
+    "value": "◆在混沌季節中無效的項目◆\n・季節的傳承效果、神階效果\n　・我方的能力值上升效果\n　・透過賦予祝福及突破極限\n　　獲得評價的提升、下降評價的抑制\n　・特別欄位、增援欄位"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_14_v0900a",
+    "value": "◆在混沌季節中無效的項目◆\n・季節的傳承效果、神階效果\n　・我方的能力值上升效果\n　・透過賦予祝福及突破極限\n　　獲得評價的提升、下降評價的抑制\n　・特別欄位、增援欄位"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_14_v0900a",
+    "value": "◆在混沌季節中無效的項目◆\n・季節的傳承效果、神階效果\n　・我方的能力值上升效果\n　・透過賦予祝福及突破極限\n　　獲得評價的提升、下降評價的抑制\n　・特別欄位、增援欄位"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202412",
+    "value": "冬之飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202412",
+    "value": "用於「飛空城」\n可以製造期間限定的設備\n期間一過，將會全數消失。"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_BATTLE",
+    "value": "要進行戰鬥嗎？"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_TESTPLAY",
+    "value": "要進行模擬戰嗎？"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_DISPATCH",
+    "value": "要進行派遣嗎？"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND",
+    "value": "由於未編組處於現在季節，並擁有\n「攻擊部隊增援欄位」神階效果的\n神階英雄，因此增援欄位目前無效。\n\n（※詳情記載於「飛空城　編組攻擊部隊」\n　　內的說明）"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_BLESSED",
+    "value": "由於編組於增援欄位的英雄\n未滿足以下任一條件，\n因此增援欄位目前無效。\n・處於現在季節的傳承英雄\n・處於現在季節的光、\n　天屬性的神階英雄\n・被賦予與現在季節\n　相同屬性光、天之祝福的英雄"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND",
+    "value": "未設置攻擊・轉移魔法陣，\n故編組於攻擊部隊增援欄位的\n英雄無法登場。"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED",
+    "value": "已設置攻擊・轉移魔法陣，\n但攻擊部隊增援欄位中\n未編組英雄。"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_UNABLE",
+    "value": "被編組至增援欄位的英雄\n於本季節中無效。"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_BATTLE",
+    "value": "進行戰鬥"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_TESTPLAY",
+    "value": "開始戰鬥"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_DISPATCH",
+    "value": "派遣"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_TROOP_ONLY_MAGIC_CIRCLE_UNIT_WARNING",
+    "value": "除了增援欄位以外未編組英雄。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT",
+    "value": "要結束編輯地圖嗎？"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND",
+    "value": "由於未編組處於現在季節，並擁有\n「防衛部隊增援欄位」神階效果的\n神階英雄，因此增援欄位目前無效。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED",
+    "value": "已設置防衛・轉移魔法陣，\n但防衛部隊增援欄位中\n未編組英雄。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND",
+    "value": "未設置防衛・轉移魔法陣，\n故編組於防衛部隊增援欄位的\n英雄無法登場。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE",
+    "value": "結束"
+  },
+  {
+    "key": "MID_SKYCASTLE_TROOP_REINFORCEMENT",
+    "value": "增援"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202412",
+    "value": "「西方之記」"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_Title",
+    "value": "順流而下之物"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_Common",
+    "value": "和煦的春日和潺潺流水\n令人感到心曠神怡！"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_3",
+    "value": "沒想到會有出乎意料的漂流物如此開心地\n順流而下……兩人為此感到驚訝不已。"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_4",
+    "value": "河面上滿滿的花瓣美不勝收！\n兩人一起前往上游賞櫻！"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_5",
+    "value": "從水中撈起寶箱的搭檔看起來相當得意！\n搭檔好厲害！真是太帥氣了！！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202412",
+    "value": "過去的王、未來的女王　結"
+  },
+  {
+    "key": "MID_VOTE_TERM_202412",
+    "value": "雪上的熱身運動"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202501",
+    "value": "成為理想中的自己"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202501",
+    "value": "菲奧拉等人　１"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202501",
+    "value": "邁向光明的人們"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_17_2_v0901a",
+    "value": "增援英雄也可獲得\n神階效果加持而提升能力。\n（增援英雄為神階英雄時也可獲得加持）\n\n此外，當增援英雄為神階英雄時，\n不會賦予自己及夥伴增援英雄本身的\n神階效果的提升能力效果。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_17_2_v0901a",
+    "value": "增援英雄也可獲得\n神階效果加持而提升能力。\n（增援英雄為神階英雄時也可獲得加持）\n\n此外，當增援英雄為神階英雄時，\n不會賦予自己及夥伴增援英雄本身的\n神階效果的提升能力效果。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_ONLY_MAGIC_CIRCLE_SLOT",
+    "value": "$a組合$a0的防衛部隊\n除了增援欄位以外未編組英雄。\n將由等級４０的\n阿爾馮斯、夏蓉、安娜\n代為防衛，且編組於\n增援欄位的英雄不會登場。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND_MAP_INDEX",
+    "value": "$a由於組合$a0中未編組\n處於現在季節，並擁有\n「防衛部隊增援欄位」神階效果的\n神階英雄，因此增援欄位目前無效。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED_MAP_INDEX",
+    "value": "$a組合$a0已設置防衛・轉移魔法陣，\n但防衛部隊增援欄位中\n未編組英雄。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND_MAP_INDEX",
+    "value": "$a組合$a0的防衛部隊\n未設置防衛・轉移魔法陣，\n故編組於防衛部隊增援欄位的\n英雄無法登場。"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_BLESSED",
+    "value": "$a由於組合$a0的防衛部隊中\n編組於增援欄位的英雄\n未滿足以下任一條件，\n因此增援欄位目前無效。\n・處於現在季節的傳承英雄\n・處於現在季節的闇、\n　理屬性的神階英雄\n・被賦予與現在季節\n　相同屬性闇、理之祝福的英雄"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202501R",
+    "value": "復刻・通向末日的門"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202501_2",
+    "value": "總有一天要帶著伴手禮"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202501",
+    "value": "「北方之記」"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_Title",
+    "value": "花冠"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_Common",
+    "value": "想到了一個非常好的點子！\n得悄悄準備，不讓搭檔發現。"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_3",
+    "value": "做了個花冠想讓搭檔看看，\n結果被風吹走了，真是遺憾……"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_4",
+    "value": "悄悄把花冠送給了搭檔！\n搭檔開心的笑容比任何花朵都美！"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_5",
+    "value": "沒想到搭檔也送了花冠當回禮！！\n鳥兒們圍繞著兩人飛舞獻上祝福！"
+  },
+  {
+    "key": "MID_SCF_８周年ケーキ",
+    "value": "８週年蛋糕"
+  },
+  {
+    "key": "MID_SCF_８周年ケーキ_HELP",
+    "value": "飛空城特別活動的物品\n為了慶祝８週年而製作的巨大蛋糕"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202502",
+    "value": "記念用飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202502",
+    "value": "用於「飛空城」\n可以製造期間限定的設備\n期間一過，將會全數消失。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202502",
+    "value": "沙漠中的存活者"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_SCOUTED_PERSON",
+    "value": "相同的英雄已成為夥伴"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_09",
+    "value": "・在１次活動內，\n　無法使相同的英雄重複成為夥伴。\n\n・例如，使１名「神弓射手　拓海」\n　成為夥伴後，無法再使更多的\n　「神弓射手　拓海」成為夥伴。\n・於下次活動舉辦時，可重新使\n　最多１名「神弓射手　拓海」成為夥伴。"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202502",
+    "value": "送上永恆"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202502",
+    "value": "「東方之記」"
+  },
+  {
+    "key": "MID_AUT18_Water_Title",
+    "value": "尋求水源"
+  },
+  {
+    "key": "MID_AUT18_Water_Common",
+    "value": "好熱……發燙的身體亟需水份！\n設法挖出水源吧！！"
+  },
+  {
+    "key": "MID_AUT18_Water_3",
+    "value": "竟然挖出了蠍子！\n兩人在逃跑過程中流了更多的汗……"
+  },
+  {
+    "key": "MID_AUT18_Water_4",
+    "value": "聽見了湧泉的潺潺水聲！\n兩人帶著滿臉的笑容滋潤了喉嚨。"
+  },
+  {
+    "key": "MID_AUT18_Water_5",
+    "value": "沙漠竟然出現了綠洲！！\n度過了愉快時光，身心都得到了滋潤！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202502",
+    "value": "來自倒映的世界"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_11",
+    "value": "午後的溫室"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_11",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202503",
+    "value": "國民投票決勝錦標賽"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202503",
+    "value": "「南方之記」"
+  },
+  {
+    "key": "MID_WIN19_Wind_Title",
+    "value": "強風開關"
+  },
+  {
+    "key": "MID_WIN19_Wind_Common",
+    "value": "在地下城被機關的強風吹得無法前進！\n那邊的開關想必能讓風停下來！！"
+  },
+  {
+    "key": "MID_WIN19_Wind_3",
+    "value": "抵擋不住強風，被吹飛了……\n只差一點……明明就只差一點……"
+  },
+  {
+    "key": "MID_WIN19_Wind_4",
+    "value": "搭檔馬上伸出了援手！！\n因為高興而一時鬆懈，兩人都被吹飛了……"
+  },
+  {
+    "key": "MID_WIN19_Wind_5",
+    "value": "原來是能改變風向的開關！\n被風推著順利逃離了地下城。"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202503",
+    "value": "春祭的朋友？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_0",
+    "value": "Heroes・紋章の謎・Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_1",
+    "value": "Heroes・聖戦の系譜・トラキア７７６"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_2",
+    "value": "封印の剣・烈火の剣・聖魔の光石"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_3",
+    "value": "蒼炎の軌跡・暁の女神"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_4",
+    "value": "ｉｆ・風花雪月"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_5",
+    "value": "覚醒・ENGAGE"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202503",
+    "value": "抵抗動亂漩渦之人"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202503R",
+    "value": "復刻・變強的決心"
+  },
+  {
+    "key": "MID_VOTE_TERM_202503_01",
+    "value": "拿好手中的武器！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202504",
+    "value": "幼小的英雄們"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504",
+    "value": "為紀念ＦＥ３５週年，\n已贈送城堡畫面特殊主題\n「馬賽克磚之城」\n給各位玩家作為紀念！\n\n請確認本次贈送的新主題外觀。"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504_DIALOG",
+    "value": "要將城堡畫面變更為確認中的主題\n「馬賽克磚之城」嗎？"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504_REVERT_AFTER",
+    "value": "於之後想變更時，\n請從「菁英之城」＞「變更主題」中，\n選擇「馬賽克磚之城」進行變更。"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202504",
+    "value": "「西方之記」"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_Title",
+    "value": "麵包"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_Common",
+    "value": "邊走邊吃時，被搭檔提醒了。\n可是，實在飢餓難耐……"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_3",
+    "value": "打算在原地快快吃完，卻噎到了！\n……差點以為要死掉！"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_4",
+    "value": "與提醒自己的搭檔共享麵包！\n為表謝意，大的一半給搭檔！"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_5",
+    "value": "繼續吃著吃著，動物都聚集過來了！\n既填飽了肚子，心靈也得到了治癒！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202504",
+    "value": "神龍的血脈"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65545",
+    "value": "馬賽克磚之城"
+  },
+  {
+    "key": "MID_SCF_マルスの像",
+    "value": "馬爾斯像"
+  },
+  {
+    "key": "MID_SCF_マルスの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「暗黒竜と光の剣」「紋章の謎」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_アルムの像",
+    "value": "阿雷武像"
+  },
+  {
+    "key": "MID_SCF_アルムの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「外伝」「Echoes」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_セリカの像",
+    "value": "賽莉卡像"
+  },
+  {
+    "key": "MID_SCF_セリカの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「外伝」「Echoes」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_シグルドの像",
+    "value": "西格爾特像"
+  },
+  {
+    "key": "MID_SCF_シグルドの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「聖戦の系譜」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_セリスの像",
+    "value": "賽列斯像"
+  },
+  {
+    "key": "MID_SCF_セリスの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「聖戦の系譜」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_リーフの像",
+    "value": "里弗像"
+  },
+  {
+    "key": "MID_SCF_リーフの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「トラキア７７６」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_ロイの像",
+    "value": "羅伊像"
+  },
+  {
+    "key": "MID_SCF_ロイの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「封印の剣」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_リンの像",
+    "value": "琳像"
+  },
+  {
+    "key": "MID_SCF_リンの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「烈火の剣」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_エリウッドの像",
+    "value": "艾利烏德像"
+  },
+  {
+    "key": "MID_SCF_エリウッドの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「烈火の剣」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_ヘクトルの像",
+    "value": "海克托爾像"
+  },
+  {
+    "key": "MID_SCF_ヘクトルの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「烈火の剣」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_エイリークの像",
+    "value": "艾莉可像"
+  },
+  {
+    "key": "MID_SCF_エイリークの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「聖魔の光石」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_エフラムの像",
+    "value": "艾夫拉姆像"
+  },
+  {
+    "key": "MID_SCF_エフラムの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「聖魔の光石」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_アイクの像",
+    "value": "艾克像"
+  },
+  {
+    "key": "MID_SCF_アイクの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「蒼炎の軌跡」「暁の女神」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_ミカヤの像",
+    "value": "米卡雅像"
+  },
+  {
+    "key": "MID_SCF_ミカヤの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「暁の女神」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_サザの像",
+    "value": "薩札像"
+  },
+  {
+    "key": "MID_SCF_サザの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「暁の女神」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_クロムの像",
+    "value": "庫洛武像"
+  },
+  {
+    "key": "MID_SCF_クロムの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「覚醒」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_ルキナの像",
+    "value": "露琪娜像"
+  },
+  {
+    "key": "MID_SCF_ルキナの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「覚醒」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_ルフレ男の像",
+    "value": "魯弗萊(男)像"
+  },
+  {
+    "key": "MID_SCF_ルフレ男の像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「覚醒」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_ルフレ女の像",
+    "value": "魯弗萊(女)像"
+  },
+  {
+    "key": "MID_SCF_ルフレ女の像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「覚醒」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_カムイ男の像",
+    "value": "神威(男)像"
+  },
+  {
+    "key": "MID_SCF_カムイ男の像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「ｉｆ」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_カムイ女の像",
+    "value": "神威(女)像"
+  },
+  {
+    "key": "MID_SCF_カムイ女の像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「ｉｆ」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_ベレトの像",
+    "value": "貝雷特像"
+  },
+  {
+    "key": "MID_SCF_ベレトの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「風花雪月」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_ベレスの像",
+    "value": "貝雷絲像"
+  },
+  {
+    "key": "MID_SCF_ベレスの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「風花雪月」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_エーデルの像",
+    "value": "艾黛爾賈特像"
+  },
+  {
+    "key": "MID_SCF_エーデルの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「風花雪月」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_ディミトリの像",
+    "value": "帝彌托利像"
+  },
+  {
+    "key": "MID_SCF_ディミトリの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「風花雪月」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_クロードの像",
+    "value": "庫羅德像"
+  },
+  {
+    "key": "MID_SCF_クロードの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「風花雪月」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_リュール男の像",
+    "value": "琉爾(男)像"
+  },
+  {
+    "key": "MID_SCF_リュール男の像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「ENGAGE」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_リュール女の像",
+    "value": "琉爾(女)像"
+  },
+  {
+    "key": "MID_SCF_リュール女の像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「ENGAGE」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_樹の像",
+    "value": "樹像"
+  },
+  {
+    "key": "MID_SCF_樹の像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「♯ＦＥ Encore」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_アルフォンスの像",
+    "value": "阿爾馮斯像"
+  },
+  {
+    "key": "MID_SCF_アルフォンスの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「Heroes」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_シャロンの像",
+    "value": "夏蓉像"
+  },
+  {
+    "key": "MID_SCF_シャロンの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「Heroes」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_SCF_アンナの像",
+    "value": "安娜像"
+  },
+  {
+    "key": "MID_SCF_アンナの像_HELP",
+    "value": "飛空城特別活動的馬賽克磚塑像\n喜愛「Heroes」的話\n就配置在飛空城吧！"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202504",
+    "value": "記念用飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202504",
+    "value": "用於「飛空城」\n可以製造期間限定的設備\n期間一過，將會全數消失。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202505",
+    "value": "被託付未來的英雄們"
+  },
+  {
+    "key": "MID_CHAIN_ARENA_HELP_DIALOG_10_v0905",
+    "value": "◆暫時撤退◆\n連戰中僅限３次，敗北時\n可保留目前的連勝數及得分\n回到敗北前的狀態。\n\n但若是結束目前的挑戰\n並重新進行挑戰，\n可暫時撤退的次數將會重置。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0905",
+    "value": "◆可成為夥伴的英雄◆\n僅可讓版本「１」～「６」的英雄\n成為夥伴。\n\n自己派遣的英雄，\n以及活動開始時最初的４人\n（阿爾馮斯、夏蓉、安娜、艾緒）\n無法成為夥伴。"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06_v0905",
+    "value": "◆強化偶像的機會的獎勵◆\n・到第１３層以上，\n　會選出２個\n　SP有一定程度的技能。\n\n・到第２５層，\n　會選出３個\n　SP較高的技能。"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202505",
+    "value": "交錯的闇路"
+  },
+  {
+    "key": "MID_RESERVE_BARRACKS_TOP_HELP_DIALOG_03_v0905",
+    "value": "◆其他◆\n移動至預備軍營的夥伴\n將會移除聖印、飾品、雙人組合、\n與召喚師的羈絆誓約，以及結合。"
+  },
+  {
+    "key": "MID_HOME_YOU_ARE_HERO_MISSION_NOTIFICATION",
+    "value": "可獲得每日限定１次遊玩報酬。\n要移動至你是英雄！嗎？"
+  },
+  {
+    "key": "MID_HOME_YOU_ARE_HERO_NAVIGATION_JUMP",
+    "value": "前往你是英雄！"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_YOU_ARE_HERO",
+    "value": "你是英雄！\n城堡通知"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_TITLE",
+    "value": "你是英雄！"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_DAYS",
+    "value": "$a距離結束還有$a0天"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_HOURS",
+    "value": "$a距離結束還有$a0小時"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_MINUTES",
+    "value": "$a距離結束還有$a0分鐘"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_CLOSED",
+    "value": "目前未舉辦。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_STAMINA",
+    "value": "英雄體力"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_WARNING_NO_STAMINA",
+    "value": "英雄體力不足。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_WARNING_TERM_EXPIRED",
+    "value": "目前未舉辦。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_DAILY_BONUS_REWARD",
+    "value": "每日限定１次遊玩報酬"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_DAILY_BONUS_INFO",
+    "value": "每日限定１次，首次遊玩時\n可獲得報酬。（最多領取５次）"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_FIRST_REWARD",
+    "value": "首次過關報酬"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_STAGE_SELECT",
+    "value": "選擇關卡"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_GAIN_ENHANCE",
+    "value": "獲得有利的狀態"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_SYSTEM_MENU",
+    "value": "重新挑戰"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_REWARD",
+    "value": "檢視報酬"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BONUS_TITLE",
+    "value": "獎勵角色"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BONUS_VERSION",
+    "value": "$a版本　$a0"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_CONFIRM",
+    "value": "要開始活動嗎？"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_WARNING",
+    "value": "在活動中\n除了「從頭開始挑戰」的情況之外\n將無法變更部隊。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_DECIDE",
+    "value": "開始活動"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_FAILED",
+    "value": "無法開始活動"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_FAILED_WARNING_TROOP_RESTRICTION",
+    "value": "所有欄位皆須編入英雄。\n\n加入部隊裡的英雄不能重複。\n\n最多只能在隊伍中編入１名\n可使用歌唱或起舞的英雄。\n\n最多只能在隊伍中編入１名\n可使用守護人的英雄。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_GAIN_BONUS_ENHANCE_DIALOG_CONFIRM",
+    "value": "獎勵版本的英雄\n獲得了有利的狀態。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST",
+    "value": "從頭開始挑戰"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_CONFIRM",
+    "value": "要從頭開始挑戰嗎？"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_WARNING",
+    "value": "報酬以外的進度將會消失。\n消費的英雄體力將會回復。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_DECIDE",
+    "value": "重新挑戰"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_STAGE",
+    "value": "$a第$a0層"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_HELP",
+    "value": "$a請選擇要獲得的有利的狀態。（剩餘$a0次）"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_NONE",
+    "value": "不獲得"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_CONFIRM",
+    "value": "要獲得此有利的狀態嗎？"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_DECIDE",
+    "value": "獲得"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_NONE_CONFIRM",
+    "value": "是否不獲得並結束？"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_NONE_DECIDE",
+    "value": "結束"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_00",
+    "value": "喜歡的英雄以「有利的狀態」大展身手！"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_01",
+    "value": "◆你是英雄！◆\n讓喜愛的英雄出擊吧。\n\n在這裡，英雄們能透過獲得\n並疊加大量「有利的狀態」\n而變得強大。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_02",
+    "value": "◆英雄體力◆\n・出擊時，消費１體力。\n\n・僅在最終BOSS樓層\n　敗北時會退還體力。\n（體力已經全滿時不會退還）"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_03",
+    "value": "◆戰鬥的特徵◆\n在本活動中，每回合開始時，\n每位英雄都會被賦予\n透過獎勵及過關地圖時\n獲得的所有「有利的狀態」。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_04",
+    "value": "◆編組◆\n・加入的英雄不能重複。\n・１個部隊中最多只能編入１名\n　持有歌唱或起舞技能的英雄。\n・１個部隊中最多只能編入１名\n　持有守護人技能的英雄。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_05",
+    "value": "◆獎勵英雄◆\n版本與獎勵版本一致的英雄，\n在活動開始時，\n可以獲得３個「有利的狀態」。\n\n（獲得的狀態\n　將隨機自動決定）"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_06",
+    "value": "◆獲得狀態機會◆\n過關地圖後，\n英雄可獲得「有利的狀態」。\n可從選項中選擇其中一個。"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_07",
+    "value": "◆「有利的狀態」越多就會變得越強◆\n於各地圖出擊時，英雄的\nＨＰ、攻擊、速度、防守、魔防\n將依自己至今獲得的\n「有利的狀態」的數量×２提升。\n（獎勵英雄：上限２６\n　上述之外的英雄：上限２０）"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_08",
+    "value": "◆其他◆\n・傳承英雄、神階英雄的\n　季節效果無效。\n・無法使用連翼或雙界技能。\n・無法獲得經驗值和ＳＰ。\n・可獲得英雄值。"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202505",
+    "value": "「北方之記」"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_Title",
+    "value": "漏雨"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_Common",
+    "value": "進了倉庫裡面躲雨，\n漏雨卻很嚴重……"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_3",
+    "value": "無論怎麼躲都被滲漏的雨水擊中！\n難道有人在刻意瞄準？"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_4",
+    "value": "突然有青蛙冒出！嚇到心臟都快跳出來！\n但仔細一看……還挺可愛的……"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_5",
+    "value": "到處都在漏雨！兩人拚命地接雨水！！\n感覺就好像遊戲一樣，玩得非常開心！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202505R",
+    "value": "復刻・無拘無束的熱沙"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202505",
+    "value": "害怕寂寞的新娘"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_12",
+    "value": "渡海之船"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_12",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202505_01",
+    "value": "墮入黑暗之後"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9_2",
+    "value": "第９部後半段開頭影片"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202506",
+    "value": "闇色的覺醒"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202506",
+    "value": "「東方之記」"
+  },
+  {
+    "key": "MID_AUT19_Turnip_Title",
+    "value": "大頭菜"
+  },
+  {
+    "key": "MID_AUT19_Turnip_Common",
+    "value": "培育出大得驚人的大頭菜！\n希望設法把這個拔出來並收穫。"
+  },
+  {
+    "key": "MID_AUT19_Turnip_3",
+    "value": "不行！它實在太大了，\n怎麼拔都紋風不動，真不甘心……"
+  },
+  {
+    "key": "MID_AUT19_Turnip_4",
+    "value": "雖然很努力，但只拔掉了葉子！\n既然這樣，無論如何都要把這大頭菜拔出來。"
+  },
+  {
+    "key": "MID_AUT19_Turnip_5",
+    "value": "在差點放棄收穫之際！\n從天而降的貓頭鷹把大頭菜拔了出來！！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202506",
+    "value": "要成為最棒的大姊姊"
+  },
+  {
+    "key": "MID_VOTE_TERM_202507",
+    "value": "姊姊最棒了！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202507R",
+    "value": "復刻・背負希望的人們"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202507",
+    "value": "開神的女兒們　１"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_1",
+    "value": "第６部前半段影片"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_2",
+    "value": "第６部後半段影片"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_3",
+    "value": "第６部結局"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202507",
+    "value": "「南方之記」"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_Title",
+    "value": "白曚天"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_Common",
+    "value": "暴風雪使眼前一片白！而且還動彈不得……\n不知道搭檔人有沒有事……"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_3",
+    "value": "雖然暴風雪停了，但搭檔到底跑去哪了？\n親身體會到大自然有多麼嚴峻了……"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_4",
+    "value": "暴風雪停息後，眼前竟出現了溫泉！\n從大自然的恩惠當中，看到了搭檔的笑容。"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_5",
+    "value": "企鵝為了禦寒而聚集了過來！\n將身體互相依偎著，與搭檔一起取暖了！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202507",
+    "value": "胸懷解放的希望"
+  },
+  {
+    "key": "MID_SCF_向日葵畑とフェー",
+    "value": "向日葵田與菲"
+  },
+  {
+    "key": "MID_SCF_向日葵畑とフェー_HELP",
+    "value": "飛空城特別活動的物品\n菲在盛夏的向日葵田裡享受假期的雕像\n看來菲也因這些漂亮的花兒們而非常高興"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202508",
+    "value": "記念用飛空石"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202508",
+    "value": "用於「飛空城」\n可以製造期間限定的設備\n期間一過，將會全數消失。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202508",
+    "value": "希望不會被曬傷"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06_v0908",
+    "value": "◆強化偶像的機會的獎勵◆\n・到第１３～２０層，\n　會選出２個\n　SP有一定程度的技能。\n\n・到第２１～２４層，\n　會選出２個\n　SP較高的技能。"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_07_v0908",
+    "value": "・到第２５層，\n　會選出３個\n　版本８以後登場\n　且SP較高的技能。"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202508",
+    "value": "開神的女兒們　２"
+  },
+  {
+    "key": "MID_SKYCASTLEHOLIDAY_EXCHANGE_CATEGORY_TITLE_MISC",
+    "value": "裝飾"
+  },
+  {
+    "key": "MID_SKYCASTLEHOLIDAY_EXCHANGE_CATEGORY_HELP_MISC",
+    "value": "觀賞用的設備"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202508",
+    "value": "與耀眼的決心同在"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_13",
+    "value": "沙漠的離宮"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_13",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202508_01",
+    "value": "偉大的英雄啊，燃起鬥志吧！"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202509",
+    "value": "羅斯等人　１"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202509R",
+    "value": "復刻・可能性的氣息"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202509",
+    "value": "開神的女兒們　３"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_CONNECT",
+    "value": "$a相連英雄\n\n・每次出擊均會提升\n　「支援」「與召喚師的羈絆誓約」等級，\n　且能超越等級「Ｓ」，提升至「Ｓ＋」\n・自己和支援對象獲得支援效果時，\n　自己和支援對象\n　戰鬥中，$a0、$a1再＋$a2\n\n對相連英雄以外的英雄\n使用「$a3」後，\n可獲得與其相同的加持"
+  },
+  {
+    "key": "MID_ITEM_BOUQUET",
+    "value": "$a$a0的花束"
+  },
+  {
+    "key": "MID_ITEM_HELP_BOUQUET",
+    "value": "$a・每次出擊均會提升\n　「支援」「與召喚師的羈絆誓約」等級，\n　且能超越等級「Ｓ」，提升至「Ｓ＋」\n・自己和支援對象獲得支援效果時，\n　自己和支援對象\n　戰鬥中，$a0、$a1再＋$a2"
+  },
+  {
+    "key": "MID_ITEM_HELP_TAMER_SOUL_FOR_INFO",
+    "value": "・可裝備攜伴飾品\n・HP、攻擊、速度、防守、魔防＋１"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_9",
+    "value": "相連"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SELL_USED_BOUQUET_WARNING",
+    "value": "將要送回\n已使用花束的角色。\n\n確定要送回嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_USED_BOUQUET_WARNING",
+    "value": "將要消費\n已使用花束的角色。\n\n確定要繼承技能嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_USED_BOUQUET_WARNING",
+    "value": "將要消費\n已使用花束的角色。\n\n確定要突破極限嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_GENERATE_USED_BOUQUET_WARNING",
+    "value": "將要以已使用花束的角色\n製作秘傳書。\n\n確定要製作秘傳書嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_RECOLLECTION_5",
+    "value": "支援 S+ 回顧"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_EMPTY",
+    "value": "目前未持有任何花束。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET",
+    "value": "贈送花束"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP1",
+    "value": "請選擇花束。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP2",
+    "value": "請選擇要贈送花束的對象。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_SELECT_LEFT",
+    "value": "消滅"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_SELECT_RIGHT",
+    "value": "贈送"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_CONFIRM",
+    "value": "$a要贈送\n$a0嗎？"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_WARNING",
+    "value": "贈送新的花束後，\n過去獲得的花束效果將會消失。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_BUTTON_DECIDE",
+    "value": "贈送"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_RANK_5",
+    "value": "S+"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_EFFECT_PAIR_5",
+    "value": "有支援對象時，\n戰鬥中的攻擊速度防守魔防＋２"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_EFFECT_PLAYER_5",
+    "value": "ＨＰ＋７、攻擊速度防守魔防＋２"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_00",
+    "value": "◆贈送花束◆\n贈送花束後，\n其他英雄也可獲得\n相連英雄所持有的效果。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_01",
+    "value": "◆效果１◆\n每次出擊均會提升\n「支援」「與召喚師的羈絆誓約」等級，\n且能超越等級Ｓ，提升至Ｓ＋。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_02",
+    "value": "・「與召喚師的羈絆誓約」S＋\n　除了等級S的效果外，ＨＰ再＋２\n\n・「支援」S＋\n　等級為Ｓ的兩人\n　在戰鬥時相鄰所發動的支援效果\n　（攻擊速度防守魔防＋２），\n　變為無論兩人距離幾格均會發動"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_03",
+    "value": "◆效果２◆\n自己和支援對象獲得支援效果時，\n自己和支援對象\n戰鬥中的能力值再提升\n（提升的能力值\n　依花束而異）"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_04",
+    "value": "◆其他◆\n・能將花束贈送給\n　相連英雄以外的英雄。\n\n・以複數花束強化能力值時，\n　將依照各能力值的最大值\n　來進行判定。"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05_v0909b",
+    "value": "◆偶像不會繼承的事物◆\n下列的事物會消失。\n\n・突破極限\n・開花擅長、神裝、攜伴之心、花束\n・祝福、聖印、飾品"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202509",
+    "value": "「西方之記」"
+  },
+  {
+    "key": "MID_SPR21_Feast_Title",
+    "value": "飽餐一頓"
+  },
+  {
+    "key": "MID_SPR21_Feast_Common",
+    "value": "睽違三天，終於能吃到像樣的一餐！！\n剩下來的甜甜圈會歸於誰呢？？"
+  },
+  {
+    "key": "MID_SPR21_Feast_3",
+    "value": "被突然出現的老鼠給搶走了……\n搭檔的跳躍力也令人大吃一驚……真厲害！"
+  },
+  {
+    "key": "MID_SPR21_Feast_4",
+    "value": "差點以為搭檔想要獨吞……\n甜甜圈非常好吃。"
+  },
+  {
+    "key": "MID_SPR21_Feast_5",
+    "value": "什麼！新的甜甜圈上桌了！！\n兩人抬頭仰望著那座氣派的甜甜圈塔！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202509",
+    "value": "為了那樣的笑容"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_PROCESS_RANK_S_PLUS",
+    "value": "兩人締結了最強韌的羈絆！\n戰鬥時無論距離幾格，能力都會提升。"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_PROCESS_RANK_S_PLUS_WITH_USER",
+    "value": "兩人締結了最強韌的羈絆！\n夥伴的能力進一步提升。"
+  },
+  {
+    "key": "MID_VOTE_TERM_202510",
+    "value": "跟我切磋吧！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202510",
+    "value": "開神的女兒們　４"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202510",
+    "value": "「北方之記」"
+  },
+  {
+    "key": "MID_SUM23_Ship_Title",
+    "value": "暈船"
+  },
+  {
+    "key": "MID_SUM23_Ship_Common",
+    "value": "被波浪搖得很不舒服，肯定是暈船了……\n搭檔露出擔憂的表情看了過來……"
+  },
+  {
+    "key": "MID_SUM23_Ship_3",
+    "value": "搭檔遞出了用於止暈的蘋果！\n但連收下都做不到，只能眺望海面……"
+  },
+  {
+    "key": "MID_SUM23_Ship_4",
+    "value": "一隻老鷹在面前掠過的瞬間，\n搭檔手上那顆用於止暈的蘋果消失了！"
+  },
+  {
+    "key": "MID_SUM23_Ship_5",
+    "value": "搭檔擋下了差點滾過來的木桶！\n謝謝搭檔，暈船的症狀稍微緩和了！"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202510",
+    "value": "攜手合作"
+  },
+  {
+    "key": "MID_VOTE_TERM_202510_01",
+    "value": "不給糖就變身！"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN",
+    "value": "顯示天脈"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_RICH",
+    "value": "完整"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_SIMPLE_WITHOUT_ICE",
+    "value": "冰系以外簡略"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_SIMPLE",
+    "value": "簡略"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202511",
+    "value": "「東方之記」"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_Title",
+    "value": "落葉"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_Common",
+    "value": "在飛舞的落葉間，身心也跟著起舞！\n感覺就像是化成森林妖精了一樣……"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_3",
+    "value": "搭檔啊，要是你看見了請跟我說！\n可以的話，也請忘記看到的一切……"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_4",
+    "value": "什麼！搭檔也一起跳舞了！\n雖然難為情，但是非常開心！"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_5",
+    "value": "在飛舞的落葉之中，大家一起跳舞了！\n森林啊！感謝你讓我們度過了美好的時光！"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202511",
+    "value": "開神的女兒們　５"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9_3",
+    "value": "第９部結束劇情"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202511R",
+    "value": "復刻・來自倒映的世界"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_14",
+    "value": "白夜的大澡堂"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_14",
+    "value": "$a還有$a0，擊敗敵人時可獲得５倍ＳＰ！此後亦可永久\n獲得２倍！（若有多個相同系統城堡效果，僅取最大值）"
+  },
+  {
+    "key": "MID_VOTE_TERM_202511",
+    "value": "肌肉不會背叛自己"
   }
 ]

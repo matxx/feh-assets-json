@@ -3049,7 +3049,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_TEXT_IOS",
-    "value": "A combinação do arquivo de\ndados salvos e ID Apple em uso\nneste momento não confere com\na combinação usada para a\nassinatura do passe da Feh.\nReativar acesso aos benefícios\ndo passe da Feh para este\narquivo de dados salvos?"
+    "value": "A combinação do arquivo de\ndados salvos e da conta da Apple\nem uso neste momento não\nconfere com a combinação usada\npara a assinatura do passe da Feh.\nReativar acesso aos benefícios do\npasse da Feh para este arquivo de\ndados salvos?"
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_TEXT_ANDROID",
@@ -3057,7 +3057,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_IOS",
-    "value": "◆ Informações sobre como reativar\nos benefícios do passe da Feh para o\nID Apple e arquivo de dados salvos\nusados para comprar a assinatura\npodem ser encontradas nas perguntas\nfrequentes."
+    "value": "◆ Informações sobre como reativar\nos benefícios do passe da Feh para a\nconta da Apple e o arquivo de dados\nsalvos usados para comprar a\nassinatura podem ser encontradas\nnas perguntas frequentes."
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_ANDROID",
@@ -3085,7 +3085,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_UNSIGNED_IOS",
-    "value": "Este ID Apple não pode ser usado\npara reativar o acesso ao passe da\nFeh porque não está associado\nà assinatura do passe da Feh.\n\nPara mais informações sobre\ncomo comprar uma assinatura do\npasse da Feh ou como reativar os\nbenefícios do passe da Feh,\nconsulte as perguntas frequentes."
+    "value": "Esta conta da Apple não pode ser\nusada para reativar o acesso ao\npasse da Feh porque não está\nassociada à assinatura do passe\nda Feh.\n\nPara mais informações sobre\ncomo comprar uma assinatura do\npasse da Feh ou como reativar os\nbenefícios do passe da Feh,\nconsulte as perguntas frequentes."
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_UNSIGNED_ANDROID",
@@ -3165,7 +3165,7 @@
   },
   {
     "key": "MID_ERROR_SUBSCRIPTION_DIALOG_WARNING_LOCKED_IOS",
-    "value": "Não foi possível verificar o estado da\nsua assinatura, pois o ID Apple usado\nna compra da assinatura do passe\nda Feh e o arquivo de dados salvos\nem uso não correspondem.\n\nPara recuperar o acesso aos\nbenefícios do passe da Feh,\ntoque no botão \"Reativar passe\nda Feh\", na loja."
+    "value": "Não foi possível verificar o estado da\nsua assinatura, pois a conta da Apple\nusada na compra da assinatura do\npasse da Feh e o arquivo de dados\nsalvos em uso não correspondem.\n\nPara recuperar o acesso aos\nbenefícios do passe da Feh,\ntoque no botão \"Reativar passe\nda Feh\", na loja."
   },
   {
     "key": "MID_ERROR_SUBSCRIPTION_DIALOG_WARNING_LOCKED_ANDROID",
@@ -6005,7 +6005,7 @@
   },
   {
     "key": "MID_SCF_パワードスーツ_HELP",
-    "value": "Uma figura comemorativa para exibir o talento\nartístico dos dvergr. Ajuda na derrota de\ninimigos maiores. É um item de evento."
+    "value": "Uma figura comemorativa para exibir o talento\nartístico dos dvergar. Ajuda na derrota de\ninimigos maiores. É um item de evento."
   },
   {
     "key": "MID_SCF_ギア",
@@ -6845,7 +6845,7 @@
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_CONTINUATION_IOS",
-    "value": "◆ Saiba mais sobre como os períodos\nde assinatura são calculados após a\nreativação na seção de perguntas\nfrequentes.\n\n◆ Informações sobre como reativar os\nbenefícios do passe da Feh para o ID\nApple e para os dados salvos usados\nna assinatura também podem ser\nencontradas nas perguntas\nfrequentes."
+    "value": "◆ Saiba mais sobre como os períodos\nde assinatura são calculados após a\nreativação na seção de perguntas\nfrequentes.\n\n◆ Informações sobre como reativar os\nbenefícios do passe da Feh para a\nconta da Apple e para os dados salvos\nusados na assinatura também podem\nser encontradas nas perguntas\nfrequentes."
   },
   {
     "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RESTORE_WARNING_CONTINUATION_ANDROID",
@@ -7921,7 +7921,7 @@
   },
   {
     "key": "MID_JOURNEY_SELECTABLE_DIALOG",
-    "value": "Desbloquear esta memória requer\n20 fragmentos de memória.\nTem certeza?"
+    "value": "Desbloquear esta memória requer\n10 fragmentos de memória.\nTem certeza?"
   },
   {
     "key": "MID_JOURNEY_SELECTABLE_DIALOG_WARNING",
@@ -13281,7 +13281,7 @@
   },
   {
     "key": "MID_SCF_落雷の罠A_HELP",
-    "value": "$aSe o inimigo finaliza seu movimento no espaço\ndesta estrutura, inflige $a0 de dano ao alvo\ne em unidades em um raio de 3 espaços.\n(Anula as habilidades de ataque e de apoio do\ninimigo.)"
+    "value": "$aSe o inimigo finaliza seu movimento no espaço\ndesta estrutura, inflige $a0 de dano ao alvo\ne em unidades em um raio de 3 espaços.\n(Anula o ataque, as habilidades de apoio, etc.\ndo inimigo.)"
   },
   {
     "key": "MID_SCF_落雷の罠A_BATTLEHELP",
@@ -13297,7 +13297,7 @@
   },
   {
     "key": "MID_SCF_重圧の罠A_HELP",
-    "value": "$aSe o inimigo se move para esta estrutura,\nrestringe movimento do alvo e de unidades em\num raio de 2 espaços com PV ≤ $a0 para 1\nespaço nas suas próximas ações. (Anula\nhabilidades de ataque e de apoio do inimigo.)"
+    "value": "$aSe o inimigo se move para esta estrutura,\nrestringe movimento do alvo e de unidades em\num raio de 2 espaços com PV ≤ $a0 para 1\nespaço nas suas próximas ações. (Anula o\nataque, as habilidades de apoio, etc.\ndo inimigo.)"
   },
   {
     "key": "MID_SCF_重圧の罠A_BATTLEHELP",
@@ -19657,7 +19657,7 @@
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_1_05",
-    "value": "-Heróis lendários/míticos bônus-\nInclua um herói da temporada\natual na sua equipe para ignorar\na sua primeira derrota (você pode\nsofrer até quatro derrotas, em vez\nde três). Você também perde 40\npontos de glória a menos por cada\nderrota sofrida."
+    "value": "-Heróis bônus-\nInclua um herói da temporada\natual na sua equipe para ignorar\na sua primeira derrota (você pode\nsofrer até quatro derrotas, em vez\nde três). Você também perde 40\npontos de glória a menos por cada\nderrota sofrida."
   },
   {
     "key": "MID_UNIT_EDIT_SELL_BLOOMED_WARNING",
@@ -20473,11 +20473,11 @@
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_2_07",
-    "value": "-Heróis lendários/míticos bônus-\nInclua um herói da temporada\natual na sua equipe para ignorar\na sua primeira derrota (você pode\nsofrer até quatro derrotas, em vez\nde três). Você também perde 40\npontos de glória a menos por cada\nderrota sofrida."
+    "value": "-Heróis bônus-\nInclua um herói da temporada\natual na sua equipe para ignorar\na sua primeira derrota (você pode\nsofrer até quatro derrotas, em vez\nde três). Você também perde 40\npontos de glória a menos por cada\nderrota sofrida."
   },
   {
     "key": "MID_REALTIME_PVP_HELP_DIALOG_2_08",
-    "value": "-Heróis lendários/míticos bônus-\nSe apenas um herói lendário ou\nmítico bônus estiver em qualquer\numa das suas quatro equipes, o\nbônus desse herói terá efeito.\n\n(Mesmo que a equipe não seja\nusada ou tenha sido vetada, o\nbônus terá efeito.)"
+    "value": "-Heróis bônus-\nSe apenas um herói bônus estiver\nem qualquer uma das suas quatro\nequipes, o bônus desse herói terá\nefeito.\n\n(Mesmo que a equipe não seja\nusada ou tenha sido vetada, o\nbônus terá efeito.)"
   },
   {
     "key": "MID_SEQUENTIAL_MAP_TERM_202202",
@@ -20705,7 +20705,7 @@
   },
   {
     "key": "MID_SCF_停止の罠A_HELP",
-    "value": "$aSe o inimigo finaliza o movimento na estrutura\ne PV (ini.) ≤ $a0, cancela o ataque, as\nhabilidades de apoio etc. do inimigo e termina a\nação dele. (Armadilhas mágicas não podem ser\ndesarmadas com habilidades de Desarmadilha.)"
+    "value": "$aSe o inimigo finaliza o movimento na estrutura\ne PV (ini.) ≤ $a0, cancela o ataque, as\nhabilidades de apoio, etc. do inimigo e termina a\nação dele. (Armadilhas mágicas não podem ser\ndesarmadas com habilidades de Desarmadilha.)"
   },
   {
     "key": "MID_SCF_停止の罠A_BATTLEHELP",
@@ -21413,7 +21413,7 @@
   },
   {
     "key": "MID_ARENA_DIALOG_HELP_08_0608",
-    "value": "-Retirada tática-\nDuas vezes por cada sequência de\nvitórias, você pode retornar à tela\nda Arena sem perder sua\npontuação ou sua sequência de\nvitórias. Mas, se você reiniciar a\nsua sequência, as retiradas táticas\nficarão disponíveis novamente."
+    "value": "-Retirada tática-\nTrês vezes por cada sequência de\nvitórias, você pode retornar à tela\nda Arena sem perder sua\npontuação ou sua sequência de\nvitórias. Mas, se você reiniciar a\nsua sequência, as retiradas táticas\nficarão disponíveis novamente."
   },
   {
     "key": "MID_HOME_CONNECT_BONDS_MISSION_NOTIFICATION",
@@ -21998,5 +21998,4449 @@
   {
     "key": "MID_VOTE_TERM_202212",
     "value": "Dojô ninja"
+  },
+  {
+    "key": "MID_ARENA_BONUS_VERSION",
+    "value": "Ver. de lançam."
+  },
+  {
+    "key": "MID_ARENA_BONUS_VERSION_HELP",
+    "value": "$aTodos os heróis lançados na versão $a0.X\nestarão disponíveis como heróis bônus."
+  },
+  {
+    "key": "MID_BOARD_GAME_HELP_DIALOG_14",
+    "value": "-Contra-ataques/Ações completas-\nEm Peões da Loki, os efeitos que\nimpedem contra-ataques de\naliados são desativados. Efeitos\nde habilidades de inimigos que\nfazem as habilidades de aliados\ncontarem como completas\ntambém são desativados."
+  },
+  {
+    "key": "MID_CONFIG_ANIME_AUTO",
+    "value": "Animações de\ncombate autom."
+  },
+  {
+    "key": "MID_CONFIG_IDOL_SOURCE_USER_NAME",
+    "value": "Exibir nome de\nusuário em réplicas"
+  },
+  {
+    "key": "MID_CONFIG_KEEP",
+    "value": "Sim"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_TITLE",
+    "value": "Réplicas forâneas"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_WARNING",
+    "value": "Roupas respland., flores de dragão, selos sagr.,\npts. fortes ascend., dádivas e acessórios serão\nperdidos. Máx. de flores de dragão aplicado."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_TEXT",
+    "value": "$aUsar $a0 para\nobter uma réplica aliada?"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_WARNING",
+    "value": "・ A réplica perderá trajes\nresplandecentes, selos sagrados,\npontos fortes ascendentes, dádivas\ne acessórios ao se aliar.\n・ A réplica terá o número máximo\nde flores de dragão.\n・ Réplicas não podem ser usadas\ncomo origem em combinações ou\nao herdar habilidades.\n・ Réplicas não podem ser usadas\npara criar manuais de combate."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_CONFIRM_DECIDE",
+    "value": "Adicionar"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_SHORTAGE_WARNING",
+    "value": "$aVocê não tem $a0\nsuficientes."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_DIALOG_EXPIRED",
+    "value": "Não há laços forâneos disponíveis."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_DAYS",
+    "value": "$aRéplicas / dias restantes: $a1 / $a0"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_HOURS",
+    "value": "$aRéplicas / horas restantes: $a1 / $a0"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REMAINING_MINUTES",
+    "value": "$aRéplicas / minutos restantes: $a1 / $a0"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_REACHED_LIMIT",
+    "value": "Você não pode recrutar outra réplica."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_INFO_EXPIRED",
+    "value": "O período de recrutamento acabou."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_ENABLE",
+    "value": "Adicionar"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_DISABLE",
+    "value": "Herói não pode ser recrutado."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_OUT_OF_VERSION_RANGE",
+    "value": "$aHerói lançado após ver. $a0.0"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_00",
+    "value": "-Obter réplicas em mundos unidos-\nDurante e após os eventos de\nmundos unidos, você pode usar\num laço forâneo para obter heróis\ndos exércitos de outros jogadores\ncomo réplicas."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_01",
+    "value": "-Laços forâneos-\nLaços forâneos estão\nocasionalmente disponíveis\npara compra na loja."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02",
+    "value": "-Heróis recrutáveis-\nVocê só pode recrutar\nheróis lançados entre\na ver. 1.0 e a ver. 4.11.\n\nVocê não pode recrutar heróis\nque você enviar para a batalha,\nnem Alfonse, Sharena e Anna\nde outro mundo."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_03",
+    "value": "-O que as réplicas retêm-\nBônus de atributos obtidos com\nflores de dragão terão o valor\nmáximo permitido quando você\nadicionar a réplica à sua caserna.\n(Se o máximo é +15, a réplica terá\n+15.) A réplica recebe os bônus a\ndespeito das flores de dragão que\no herói recebeu."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_04",
+    "value": "-O que as réplicas herdam-\n・ Habilidades equipadas\n・ Aptidões"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05",
+    "value": "-O que as réplicas não herdam-\n・ Combinações\n・ Pontos fortes ascendentes\n・ Roupas resplandecentes\n・ Dádivas\n・ Selos sagrados\n・ Acessórios"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_06",
+    "value": "-Limitações das réplicas-\nRéplicas não podem ser usadas\ncomo origem em combinações\nou ao herdar habilidades, nem\npodem ser usadas para criar\nmanuais de combate."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_07",
+    "value": "-Combinar réplicas-\nPara combinar duas réplicas, tanto\na unidade de origem quanto a\nunidade alvo têm que ser réplicas."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_08",
+    "value": "-Outros-\n・ Heróis recrutados serão\nadicionados ao seu exército como\nunidades de 5 ★ de nível 40.\n・ Você não pode receber dádivas\nnem outros itens ligados a heróis\nespecíficos."
+  },
+  {
+    "key": "MID_ITEM_BOND_TICKET",
+    "value": "Laços forâneos"
+  },
+  {
+    "key": "MID_ITEM_HELP_BOND_TICKET",
+    "value": "Tesouros que permitem que você recrute\nheróis de outros mundos como réplicas em\nréplicas forâneas."
+  },
+  {
+    "key": "MID_SHOP_ORB_CAUTION2_WITH_BOND_TICKET",
+    "value": "$a· Orbes e laços forâneos que você\ncomprar estarão disponíveis para uso\napenas em dispositivos $a0."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_SCOUT_IDOLIZE_ICON_HELP",
+    "value": "Para ver os heróis disponíveis para recrutar,\ntoque em \"Rec. réplicas\"."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_SCOUT_LOG_IDOLIZE",
+    "value": "Rec. réplicas"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_DAYS",
+    "value": "$aMais $a0 d. para recrutar"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_HOURS",
+    "value": "$aMais $a0 h. para recrutar"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REMAINING_MINUTES",
+    "value": "$aMais $a0 min. para recrutar"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_BUY_BOND_TICKET",
+    "value": "Ir para a loja"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_PURCHASED_BOND_TICKET",
+    "value": "Recebido"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_PURCHASE_NOTICE",
+    "value": "Após a compra, receba seus laços\nforâneos na lista de presentes."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_REWARD",
+    "value": "Recrutar réplicas — recompensa inicial"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING6_3",
+    "value": "Final do Livro VI"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7",
+    "value": "Seq. inicial (Livro VII)"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A",
+    "value": "Para comemorar a chegada do\nLivro VII, um novo tipo de castelo\nestá ponto para você!\n\nConfira!"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A_DIALOG",
+    "value": "Agora que você viu o estilo de\ncastelo luminoso, você quer\nusá-lo?"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0700A_REVERT_AFTER",
+    "value": "Se você mudar de ideia, toque\nem \"Melhorar o castelo\", \"Mudar\nestilo\" e \"Castelo luminoso\"."
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_MESSAGE_ANDROID",
+    "value": "-Compartilhar dados de uso-\nColetamos e compartilhamos dados sobre\nseu uso deste jogo a fim de analisar\nrelatórios de falhas e personalizar sua\nexperiência com produtos e serviços da\nNintendo.\n\nÉ possível controlar a coleta e o\ncompartilhamento de dados usando os\nbotões abaixo.\n\nAs definições atualizadas entrarão em\nvigor quando você reiniciar o aplicativo.\n\nVocê pode parar de enviar dados\na qualquer momento acessando o menu\n\"Compartilhar dados de uso\" em \"Outros\",\n\"Atend., perguntas, etc.\" e mudando a\nconfiguração para \"Não permitir\".\n\nSe você não quiser ver notificações\nfora do aplicativo, você pode alterar\nas permissões para este aplicativo\nnas configurações do seu dispositivo."
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_MESSAGE_IOS",
+    "value": "-Compartilhar dados de uso-\nColetamos e compartilhamos dados sobre\nseu uso deste jogo a fim de analisar\nrelatórios de falhas e personalizar sua\nexperiência com produtos e serviços da\nNintendo.\n\nÉ possível controlar a coleta e o\ncompartilhamento de dados usando os\nbotões abaixo.\n\nAs definições atualizadas entrarão em\nvigor quando você reiniciar o aplicativo.\n\nVocê pode parar de enviar dados\na qualquer momento acessando o menu\n\"Compartilhar dados de uso\" em \"Outros\",\n\"Atend., perguntas, etc.\" e mudando a\nconfiguração para \"Não permitir\".\n\nSe você não quiser ver notificações\nfora do aplicativo, você pode alterar\nas permissões para este aplicativo\nnas configurações do seu dispositivo."
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_DECIDE",
+    "value": "Permitir"
+  },
+  {
+    "key": "MID_HOME_PERSONAL_ANALYTICS_OPTIN_NOTIFICATION_CANCEL",
+    "value": "Não permitir"
+  },
+  {
+    "key": "MID_HOME_SUMMON_TICKET_NAVIGATION_JUMP",
+    "value": "Invocar"
+  },
+  {
+    "key": "MID_HOME_SUMMON_TICKET_NAVIGATION_MESSAGE",
+    "value": "Você tem um bilhete para usar com\num herói de taxa especial 4 ★.\nQuer invocar agora?"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202212",
+    "value": "Novo despertar"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65542",
+    "value": "Castelo luminoso"
+  },
+  {
+    "key": "MID_SCF_光の女神の像",
+    "value": "Ícone da luz"
+  },
+  {
+    "key": "MID_SCF_光の女神の像_HELP",
+    "value": "Estátua de uma deusa de Vanaheimr, o reino\nda luz. Irradia uma aura esperançosa. É um\nitem de evento."
+  },
+  {
+    "key": "MID_SCF_光の国の植物",
+    "value": "Flora luminosa"
+  },
+  {
+    "key": "MID_SCF_光の国の植物_HELP",
+    "value": "Planta de Vanaheimr, o reino da luz. Seu\nbrilho é tranquilizante. É um item de evento."
+  },
+  {
+    "key": "MID_SCF_黄金の蛇の呪い",
+    "value": "Serpente maldita"
+  },
+  {
+    "key": "MID_SCF_黄金の蛇の呪い_HELP",
+    "value": "Estátua de uma serpente envolta em um cristal\ndourado. Sua luz etérea é perturbadora. É um\nitem de evento."
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_1",
+    "value": "encorpado"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_2",
+    "value": "saciante"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_きのこ_3",
+    "value": "nutritivo"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_1",
+    "value": "rústico"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_2",
+    "value": "massudo"
+  },
+  {
+    "key": "MID_DISHES_ARRANGE_いも_3",
+    "value": "aerado"
+  },
+  {
+    "key": "MID_DISHES_フライドポテト",
+    "value": "Batata frita"
+  },
+  {
+    "key": "MID_DISHES_焼きキノコ",
+    "value": "Cogumelos grelhados"
+  },
+  {
+    "key": "MID_DISHES_ポテトチップス",
+    "value": "Salgadinho de batata"
+  },
+  {
+    "key": "MID_DISHES_ポテトとキノコ炒め",
+    "value": "Batata com cogumelos"
+  },
+  {
+    "key": "MID_DISHES_ポテトパン",
+    "value": "Pão de batata"
+  },
+  {
+    "key": "MID_DISHES_かぼちゃポテトサラダ",
+    "value": "Abóbora e batata"
+  },
+  {
+    "key": "MID_DISHES_ポテトサラダ",
+    "value": "Salada de batata"
+  },
+  {
+    "key": "MID_DISHES_フルーツポテトサラダ",
+    "value": "Frutas e batatas"
+  },
+  {
+    "key": "MID_DISHES_ベーコンポテト",
+    "value": "Bacon e batata"
+  },
+  {
+    "key": "MID_DISHES_卵ポテトサラダ",
+    "value": "Pasta de ovo e batata"
+  },
+  {
+    "key": "MID_DISHES_芋のトマト煮込み",
+    "value": "Sopa de batata"
+  },
+  {
+    "key": "MID_DISHES_スパイシーポテト",
+    "value": "Batatas apimentadas"
+  },
+  {
+    "key": "MID_DISHES_大盛りキノコ",
+    "value": "Prato de cogumelos"
+  },
+  {
+    "key": "MID_DISHES_キノコパスタ",
+    "value": "Massa com cogumelos"
+  },
+  {
+    "key": "MID_DISHES_秋の香りスープ",
+    "value": "Sopa outonal"
+  },
+  {
+    "key": "MID_DISHES_キノコの包み焼き",
+    "value": "Papillote de cogumelos"
+  },
+  {
+    "key": "MID_DISHES_ベリーのキノコあえ",
+    "value": "Cogumelos e frutas"
+  },
+  {
+    "key": "MID_DISHES_キノコソースのステーキ",
+    "value": "Filé com cogumelos"
+  },
+  {
+    "key": "MID_DISHES_キノコのオムレツ",
+    "value": "Omelete de cogumelo"
+  },
+  {
+    "key": "MID_DISHES_キノコとトマトのスープ",
+    "value": "Sopa de cogumelo"
+  },
+  {
+    "key": "MID_DISHES_キノコの香り焼き",
+    "value": "Cogumelos temperados"
+  },
+  {
+    "key": "MID_DISHES_マッシュポテト",
+    "value": "Purê de batata"
+  },
+  {
+    "key": "MID_DISHES_ポテトチップスキノコ味",
+    "value": "Batatas umami"
+  },
+  {
+    "key": "MID_DISHES_もちもちパン",
+    "value": "Pão macio"
+  },
+  {
+    "key": "MID_DISHES_ズッパ・グジボヴァ",
+    "value": "Sopa polonesa"
+  },
+  {
+    "key": "MID_DISHES_きのこといもの肉巻",
+    "value": "Bife rolê recheado"
+  },
+  {
+    "key": "MID_DISHES_ポテトパイ",
+    "value": "Bolo de batata"
+  },
+  {
+    "key": "MID_DISHES_ピーテパルト",
+    "value": "Bolinho sueco"
+  },
+  {
+    "key": "MID_DISHES_ポテトパンケーキ",
+    "value": "Panqueca de batata"
+  },
+  {
+    "key": "MID_DISHES_トマトソースのニョッキ",
+    "value": "Nhoque com molho"
+  },
+  {
+    "key": "MID_DISHES_サモサ",
+    "value": "Samosa"
+  },
+  {
+    "key": "MID_DISHES_肉じゃが",
+    "value": "Sopa de carne e batata"
+  },
+  {
+    "key": "MID_DISHES_野菜スープ",
+    "value": "Sopa de legumes"
+  },
+  {
+    "key": "MID_DISHES_農夫の朝食",
+    "value": "Café da manhã da roça"
+  },
+  {
+    "key": "MID_DISHES_アルーゴーシュト",
+    "value": "Curry de carne"
+  },
+  {
+    "key": "MID_DISHES_山盛りキノコ",
+    "value": "Refeição de cogumelos"
+  },
+  {
+    "key": "MID_DISHES_キノコたっぷりサラダ",
+    "value": "Salada de cogumelos"
+  },
+  {
+    "key": "MID_DISHES_キノコのてんぷら",
+    "value": "Tempura de cogumelos"
+  },
+  {
+    "key": "MID_DISHES_収穫祭のスープ",
+    "value": "Sopa da colheita"
+  },
+  {
+    "key": "MID_DISHES_水炊き",
+    "value": "Cozido"
+  },
+  {
+    "key": "MID_DISHES_キノコ野菜炒め",
+    "value": "Salteado verde"
+  },
+  {
+    "key": "MID_DISHES_きのことトマトの卵炒め",
+    "value": "Salteado vermelho"
+  },
+  {
+    "key": "MID_DISHES_キノコと卵の鉄板焼き",
+    "value": "Mexidão de cogumelo"
+  },
+  {
+    "key": "MID_DISHES_きのこカレー",
+    "value": "Karê de cogumelo"
+  },
+  {
+    "key": "MID_DISHES_ポテトのフルコース",
+    "value": "Refeição de batatas"
+  },
+  {
+    "key": "MID_DISHES_収穫祭のプレート",
+    "value": "Prato da colheita"
+  },
+  {
+    "key": "MID_DISHES_ミネストローネ",
+    "value": "Minestrone"
+  },
+  {
+    "key": "MID_DISHES_ポテトコロッケ",
+    "value": "Croquete de batata"
+  },
+  {
+    "key": "MID_DISHES_ポトフ",
+    "value": "Guisado francês"
+  },
+  {
+    "key": "MID_DISHES_野菜カレー",
+    "value": "Karê de legumes"
+  },
+  {
+    "key": "MID_DISHES_田舎のカレー",
+    "value": "Karê campestre"
+  },
+  {
+    "key": "MID_DISHES_クロップカーカ",
+    "value": "Bolinho de batata sueco"
+  },
+  {
+    "key": "MID_DISHES_夢盛りキノコ",
+    "value": "Montanha de cogumelos"
+  },
+  {
+    "key": "MID_DISHES_ステーキの希少キノコ乗せ",
+    "value": "Petisco de filé"
+  },
+  {
+    "key": "MID_DISHES_きのこのフリカッセ",
+    "value": "Fricassê de cogumelos"
+  },
+  {
+    "key": "MID_DISHES_きのこバーガー",
+    "value": "Sanduíche de cogumelo"
+  },
+  {
+    "key": "MID_DISHES_キノコのピザ",
+    "value": "Pizza de champignon"
+  },
+  {
+    "key": "MID_DISHES_ハンバーグのキノコ乗せ",
+    "value": "Coguburguer"
+  },
+  {
+    "key": "MID_DISHES_きのこジャルフレージー",
+    "value": "Curry de cogumelo"
+  },
+  {
+    "key": "MID_DISHES_滋養強壮ドリンク＋",
+    "value": "Suplemento alimentar +"
+  },
+  {
+    "key": "MID_DISHES_きのこのボルガノン焼き",
+    "value": "Cogumelos Bolganone"
+  },
+  {
+    "key": "MID_FOODS_きのこ",
+    "value": "Cogumelo"
+  },
+  {
+    "key": "MID_FOODS_いも",
+    "value": "Batata"
+  },
+  {
+    "key": "MID_FOODS_きのこ_HELP",
+    "value": "Satisfatório e muito nutritivo!\nA textura combina com tudo!"
+  },
+  {
+    "key": "MID_FOODS_いも_HELP",
+    "value": "Um ingrediente incrivelmente versátil.\nCombina com carne, legumes e mais."
+  },
+  {
+    "key": "MID_SCH_水浴びユンヌ",
+    "value": "Yune flutuante"
+  },
+  {
+    "key": "MID_SCH_水浴びユンヌ_HOLIDAYHELP",
+    "value": "Um item de banho que boia na água."
+  },
+  {
+    "key": "MID_SCH_じんわり回復薬",
+    "value": "Poção restauradora"
+  },
+  {
+    "key": "MID_SCH_じんわり回復薬_HOLIDAYHELP",
+    "value": "Um item de banho que boia na água."
+  },
+  {
+    "key": "MID_SCH_入浴中の局長",
+    "value": "Chefe banhado"
+  },
+  {
+    "key": "MID_SCH_入浴中の局長_HOLIDAYHELP",
+    "value": "Um item de banho que boia na água."
+  },
+  {
+    "key": "MID_SCH_おやすみフェー",
+    "value": "Feh dorminhoca"
+  },
+  {
+    "key": "MID_SCH_おやすみフェー_HOLIDAYHELP",
+    "value": "Um bicho de pelúcia para colocar na cama."
+  },
+  {
+    "key": "MID_SCH_すやすやベレト",
+    "value": "Byleth de ninar"
+  },
+  {
+    "key": "MID_SCH_すやすやベレト_HOLIDAYHELP",
+    "value": "Um bicho de pelúcia para colocar na cama."
+  },
+  {
+    "key": "MID_SCH_ふわふわ神竜ファ",
+    "value": "Fae felpuda"
+  },
+  {
+    "key": "MID_SCH_ふわふわ神竜ファ_HOLIDAYHELP",
+    "value": "Um bicho de pelúcia para colocar na cama."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202212",
+    "value": "Pedras etéreas geladas"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202212",
+    "value": "Usadas nas Investidas etéreas para construir\nestruturas disponíveis por tempo limitado.\nApós esse período, as pedras serão perdidas."
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_4",
+    "value": "Ascendentes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_5",
+    "value": "Munidos"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202212",
+    "value": "Vida e Morte (Final)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202212_01",
+    "value": "Guerra de neve!"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202301",
+    "value": "Arquivo do oeste"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_Title",
+    "value": "Pescaria gélida"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_Common",
+    "value": "Decidiram pescar no lago congelado.\nSerá que fisgarão alguma coisa?"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_3",
+    "value": "O peixe lutou e ganhou, apesar do seu\ntamanho. A dupla admite a derrota..."
+  },
+  {
+    "key": "MID_WIN05_IceFishing_4",
+    "value": "Apesar do frio, pegaram alguns peixes!\nAté os pinguins vieram ver!"
+  },
+  {
+    "key": "MID_WIN05_IceFishing_5",
+    "value": "Quantos peixes no buraco no gelo!\nA dupla quase não acreditou!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202301R",
+    "value": "A volta de Fora de controle"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202301",
+    "value": "Presentes renovados"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202301_2",
+    "value": "Filhas da Presa Negra"
+  },
+  {
+    "key": "MID_SHOP_ERROR_PURCHASE_DISABLED",
+    "value": "As compras podem estar restringidas.\nVerifique as configurações do seu\ndispositivo."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202301",
+    "value": "Emblemas e heróis"
+  },
+  {
+    "key": "MID_DISHES_AUTHORITY_14_1",
+    "value": "À moda de Elyos"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_AUTHORITY_14",
+    "value": "Engage"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202301_01",
+    "value": "Arquivo do norte"
+  },
+  {
+    "key": "MID_AUT04_Wood_Title",
+    "value": "Cortar lenha"
+  },
+  {
+    "key": "MID_AUT04_Wood_Common",
+    "value": "Estão praticando como cortar lenha!\nSerá que levam jeito?"
+  },
+  {
+    "key": "MID_AUT04_Wood_3",
+    "value": "O toco se partiu em dois.\nTomem mais cuidado!"
+  },
+  {
+    "key": "MID_AUT04_Wood_4",
+    "value": "Um pica-pau deu umas aulinhas.\nPor essa ninguém esperava!"
+  },
+  {
+    "key": "MID_AUT04_Wood_5",
+    "value": "Aprenderam a arte de cortar lenha.\nNão vai sobrar nenhuma tora!"
+  },
+  {
+    "key": "MID_SCF_６周年ケーキ",
+    "value": "Bolos de aniversário"
+  },
+  {
+    "key": "MID_SCF_６周年ケーキ_HELP",
+    "value": "Um delicioso chá da tarde para celebrar o\nsexto aniversário. É um item de evento."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202302",
+    "value": "Pedras etéreas PH"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202302",
+    "value": "Usadas nas Investidas etéreas para construir\nestruturas disponíveis por tempo limitado.\nApós esse período, as pedras serão perdidas."
+  },
+  {
+    "key": "MID_VOTE_TERM_202301",
+    "value": "Competição natural"
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_09",
+    "value": "-Heróis lendários bônus-\n\nInclua um herói lendário na sua\nequipe para obter os seguintes\nefeitos:\n - Efeito de pontuação mais alta.\n - Efeito de proteção ao perder."
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_10",
+    "value": "-Efeito de pontuação mais alta-\nSe incluir um herói lendário\nbônus na sua equipe, você poderá\nenfrentar a equipe inimiga com a\nmaior potência possível, obtendo\nassim a maior pontuação possível."
+  },
+  {
+    "key": "MID_ARENA_DIALOG_HELP_11",
+    "value": "-Efeito de proteção ao perder-\nSe incluir um herói lendário\nbônus na sua equipe, você evitará\nperder pontos se uma das suas\nunidades for derrotada. (Ao perder\nunidades, sua pontuação diminuirá\ncomo se tivesse perdido uma\nunidade a menos.)"
+  },
+  {
+    "key": "MID_REALTIME_PVP_HELP_DIALOG_1_03_v0702",
+    "value": "-Condições especiais de grau-\nVocê não cairá de grau se sofrer\numa derrota. (Ainda é possível\ncair de grau durante o reinício\nantes do próximo evento se\nvocê superar o limite de grau)."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202302",
+    "value": "O segredo do príncipe"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TITLE",
+    "value": "1ª vantagem: Carga preferencial especial"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT",
+    "value": "Permite o uso da carga preferencial\npara conseguir heróis especiais."
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_MISSION_TITLE_V7_2",
+    "value": "2ª vantagem: Objetivos especiais"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_RELIANCE_TITLE_V7_2",
+    "value": "3ª vantagem: Apoio do invocador expandido"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_UNDO_TITLE_V7_2",
+    "value": "4ª vantagem: Refazer"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_AUTO_PLAY_TITLE_V7_2",
+    "value": "5ª vantagem: Início automático"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_REMAINING_POINT",
+    "value": "$aA carga preferencial será ativada\ndepois de $a0 invocações de\nheróis de 5 ★ sem preferência."
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_REMAINING_POINT_FEH_PASS",
+    "value": "$aCom a assinatura do passe da Feh\na carga preferencial será ativada\ndepois de $a0 invocações de\nheróis de 5 ★ sem preferência."
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE",
+    "value": "Carga preferencial disponível! O\npróximo herói invocado será da\ncategoria \"5 ★ (Preferência)\"."
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_FEH_PASS",
+    "value": "Carga preferencial disponível com\na assinatura do passe da Feh! O\npróximo herói invocado será da\ncategoria \"5 ★ (Preferência)\"."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202302",
+    "value": "Decidindo o futuro"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_3",
+    "value": "Local de devoção"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_3",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202302",
+    "value": "Arquivo do leste"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_Title",
+    "value": "Nevasca feroz"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_Common",
+    "value": "Cruzaram a tempestade de neve!\nEstá perigoso demais para continuar..."
+  },
+  {
+    "key": "MID_WIN14_Blizzard_3",
+    "value": "O vento derrubou a barraca! A dupla\ncorreu para resgatá-la!"
+  },
+  {
+    "key": "MID_WIN14_Blizzard_4",
+    "value": "Fizeram uma cabana de neve para se\nprotegerem! E finalmente relaxaram."
+  },
+  {
+    "key": "MID_WIN14_Blizzard_5",
+    "value": "Fizeram um abrigo de gelo incrível!\nEsqueceram do frio e se divertiram!"
+  },
+  {
+    "key": "MID_VOTE_TERM_202303",
+    "value": "OTDUH 2023: Final"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202303",
+    "value": "Annand e companhia 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202303",
+    "value": "Luxo supremo"
+  },
+  {
+    "key": "MID_SUMMON_PICKUP_CHARGE_FEH_PASS_AVAILABLE",
+    "value": "Carga preferencial disponível! O\npróximo herói invocado será de\n\"5 ★ (Preferência)\". (Requer uma\nassinatura ativa do passe da Feh.)"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_0",
+    "value": "Heroes / Mystery / Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_1",
+    "value": "Genealogy / Thracia 776"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_2",
+    "value": "Binding / Blazing / Sacred Stones"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_3",
+    "value": "Heroes / Radiance"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_4",
+    "value": "Awakening / Fates"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2023_5",
+    "value": "Three Houses / Three Hopes"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202303",
+    "value": "Arquivo do sul"
+  },
+  {
+    "key": "MID_SPR14_Incubation_Title",
+    "value": "Os sons da vida"
+  },
+  {
+    "key": "MID_SPR14_Incubation_Common",
+    "value": "Acharam um ovo que estava chocando!\nDecidiram observar o acontecimento..."
+  },
+  {
+    "key": "MID_SPR14_Incubation_3",
+    "value": "A mãe do filhote chegou e afugentou\na dupla com suas ameaças!"
+  },
+  {
+    "key": "MID_SPR14_Incubation_4",
+    "value": "O filhote é espirituoso! A dupla ouviu\nseus primeiros barulhinhos."
+  },
+  {
+    "key": "MID_SPR14_Incubation_5",
+    "value": "Oh! Nasceu um dragão! A dupla se\nesgueirou enquanto ouvia os rugidos..."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202303",
+    "value": "O futuro brilhante dela"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202304R",
+    "value": "A volta de Corpo e alma"
+  },
+  {
+    "key": "MID_VOTE_TERM_202304",
+    "value": "Cabelos divinos"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202304",
+    "value": "Juventude promissora"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT_V7_4",
+    "value": "Use a carga preferencial nos eventos\nde heróis especiais e nos festivais de\nheróis (exceto nos de ajuda inicial)."
+  },
+  {
+    "key": "MID_TWIN_WORLD_AUTHORITY_14",
+    "value": "Engage"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202304",
+    "value": "Um novo local de estudo"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202304",
+    "value": "Arquivo do oeste"
+  },
+  {
+    "key": "MID_AUT10_Training_Title",
+    "value": "Treino em dupla"
+  },
+  {
+    "key": "MID_AUT10_Training_Common",
+    "value": "A dupla estava com frio! Começaram\na treinar para se aquecer..."
+  },
+  {
+    "key": "MID_AUT10_Training_3",
+    "value": "Praticaram suas próprias técnicas!\nLogo começaram a sentir calor..."
+  },
+  {
+    "key": "MID_AUT10_Training_4",
+    "value": "Lutaram para testar suas habilidades...\nMelhorias na técnica e na temperatura!"
+  },
+  {
+    "key": "MID_AUT10_Training_5",
+    "value": "A luta ficou séria... Agora, a área em\nvolta da dupla também está quente!"
+  },
+  {
+    "key": "MID_VOTE_TERM_202305",
+    "value": "Dia de esporte"
+  },
+  {
+    "key": "MID_HOME_EXPLORER_MISSION_NOTIFICATION",
+    "value": "Obtenha uma recompensa a cada\ndia. Ir para a Tocaia de Gullveig?"
+  },
+  {
+    "key": "MID_HOME_EXPLORER_NAVIGATION_JUMP",
+    "value": "Tocaia de Gullveig"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_EXPLORER",
+    "value": "Notif. do castelo:\nTocaia de Gullveig"
+  },
+  {
+    "key": "MID_EXPLORER_TITLE",
+    "value": "Tocaia de Gullveig"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_DAYS",
+    "value": "$aDias restantes: $a0"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_HOURS",
+    "value": "$aHoras restantes: $a0"
+  },
+  {
+    "key": "MID_EXPLORER_REMAINING_MINUTES",
+    "value": "$aMinutos restantes: $a0"
+  },
+  {
+    "key": "MID_EXPLORER_STAMINA",
+    "value": "Energia"
+  },
+  {
+    "key": "MID_EXPLORER_CLOSED",
+    "value": "Evento encerrado."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_WORLD_MAP",
+    "value": "Falha temporal"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_SYSTEM_MENU",
+    "value": "Reversão"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BUTTON_REWARD",
+    "value": "Recompensas"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_BONUS_AUTHORITY",
+    "value": "Títulos de bônus"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_CONFIRM",
+    "value": "Iniciar evento?"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_WARNING",
+    "value": "Para trocar de equipe durante o\nevento, será preciso voltar ao início\ne recomeçar. O nível dos heróis será\n40 e não mudará. Espaços de\nhabilidades A, B e C vazios serão\npreenchidos com habilidades\nselecionadas aleatoriamente."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_DECIDE",
+    "value": "Iniciar"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_FAILED",
+    "value": "Não foi possível inciar o evento."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SET_TROOP_DIALOG_FAILED_WARNING_TROOP_RESTRICTION",
+    "value": "Cada espaço na sua equipe deve\nser ocupado por um herói.\n\nHeróis duplicados não são\npermitidos.\n\nVocê pode incluir apenas um\naliado que pode usar Canto\nou Dança na sua equipe.\n\nVocê pode incluir apenas um\naliado que pode usar Salvador."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT",
+    "value": "Voltar ao subchefão"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_CONFIRM",
+    "value": "Ir para o último subchefão\nderrotado?"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_WARNING",
+    "value": "Todo o progresso será perdido,\nexceto recompensas. A energia\nconsumida será restaurada."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_RESTORE_POINT_DIALOG_DECIDE",
+    "value": "Reversão"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST",
+    "value": "Voltar ao início"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_CONFIRM",
+    "value": "Voltar ao início?"
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_WARNING",
+    "value": "$aTodo o progresso será perdido,\nexceto recompensas. A energia\nconsumida será restaurada. $a0%\n(máx.: $a1) dos grãos temporais\ncoletados serão mantidos."
+  },
+  {
+    "key": "MID_EXPLORER_ENTRANCE_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_DECIDE",
+    "value": "Reversão"
+  },
+  {
+    "key": "MID_EXPLORER_WORLD_MAP_TITLE",
+    "value": "Falha temporal"
+  },
+  {
+    "key": "MID_EXPLORER_WORLD_MAP_BUTTON_SKILL_EQUIP",
+    "value": "Habilid."
+  },
+  {
+    "key": "MID_EXPLORER_AREA_TITLE",
+    "value": "$aFalha temporal $a0"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_FINAL_BOSS",
+    "value": "Chefão final"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_MID_BOSS",
+    "value": "Subchefão"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_A",
+    "value": "Habilidade A"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_B",
+    "value": "Habilidade B"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_PASSIVE_C",
+    "value": "Habilidade C"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_SHOP",
+    "value": "Selo vanir"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_NAME_INN",
+    "value": "Porto seguro"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_0",
+    "value": "Iniciante"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_1",
+    "value": "Intermediário"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIFFICULTY_2",
+    "value": "Avançado"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_CONNECT_NAME_AND_DIFFICULTY",
+    "value": "$a$a0 – $a1"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DAILY_BONUS_REWARD",
+    "value": "Receba recompensas diárias!"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DAILY_BONUS_INFO",
+    "value": "Complete um mapa e receba uma\nrecompensa por dia por até 5 dias."
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_REWARD",
+    "value": "Recompensa inicial"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_ADVANCED_REWARD",
+    "value": "Recompensa avançada"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_FIRST_REWARD_AND_FIRST_ADVANCED_REWARD",
+    "value": "Recompensa inicial + avançada"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_BATTLE_START",
+    "value": "Ao combate!"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_SHOP",
+    "value": "Entrar"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_DIALOG_DECIDE_INN",
+    "value": "Entrar"
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_CONFIRM",
+    "value": "Não foi possível avançar."
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_WARNING_TERM_EXPIRED",
+    "value": "Evento encerrado."
+  },
+  {
+    "key": "MID_EXPLORER_AREA_START_FAILED_DIALOG_WARNING_NO_STAMINA",
+    "value": "Você não tem energia suficiente."
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_A",
+    "value": "Habilidade A"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_B",
+    "value": "Habilidade B"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_PASSIVE_C",
+    "value": "Habilidade C"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_CATEGORY_REMOVE",
+    "value": "Remover"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_TITLE",
+    "value": "Mudar"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_DIALOG_DECIDE",
+    "value": "Confirmar"
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_DIALOG_CONFIRM",
+    "value": "Gerenciar habilidades equipadas?"
+  },
+  {
+    "key": "MID_EXPLORER__SKILL_EQUIP_CANCEL_DIALOG_CONFIRM",
+    "value": "Descartar alterações?"
+  },
+  {
+    "key": "MID_EXPLORER__SKILL_EQUIP_CANCEL_DIALOG_WARNING",
+    "value": "Alterações que não foram salvas\nserão descartadas."
+  },
+  {
+    "key": "MID_EXPLORER_SKILL_EQUIP_CANCEL_DIALOG_DECIDE",
+    "value": "Descartar"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_RANDOM_ORIGINAKL_SKILL",
+    "value": "Desbloq. espaço aleatório"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_RANDOM_ORIGINAKL_SKILL_RESULT",
+    "value": "$aHabilidade desbloqueada para\n$a0."
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_UNLOCK_EXTENDED_SKILL",
+    "value": "Desbloq. espaço da equipe"
+  },
+  {
+    "key": "MID_EXPLORER_EVENT_ITEM_OMIT",
+    "value": "$ae mais $a0"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_TITLE",
+    "value": "Recompensas"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_HELP",
+    "value": "Escolha uma recompensa."
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_DIALOG_CONFIRM",
+    "value": "Você quer esta recompensa?"
+  },
+  {
+    "key": "MID_EXPLORER_BATTLE_REWARD_DIALOG_DECIDE",
+    "value": "Aceitar"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_0",
+    "value": "$WmMPID_アルフォンス,ch00_01_Alfons_M_Normal,Face|Vamos descansar aqui por hoje.\nAcho que nossa luta ainda vai durar,\n$Nu.$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_1",
+    "value": "$WmMPID_シャロン,ch00_02_Sharon_F_Normal,Face|Pessoal, por hoje vamos descansar\naqui! Vou começar a preparar uma\nrefeição para todos nós!$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_2",
+    "value": "$WmMPID_アンナ,ch00_03_Anna_F_Normal,Face|Vamos acampar aqui e manter esta\nposição pelo resto do dia!$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_TALK_3",
+    "value": "$WmMPID_セイズ,ch00_46_Seith_F_Normal,Face|Descansem, criaturas de Midgard.\nA aura restauradora deste lugar\ncuidará dos seus ferimentos...$k$p"
+  },
+  {
+    "key": "MID_EXPLORER_INN_DIALOG_CONFIRM",
+    "value": "PV restaurados."
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_TITLE",
+    "value": "Selo vanir"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_HELP",
+    "value": "Selecione habilidade para desbloquear."
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_EMPTY",
+    "value": "Não há habilidades desbloqueáveis."
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_PURCHASE",
+    "value": "Desbloquear"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_FINISH",
+    "value": "Sair"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_BUTTON_DESELECT",
+    "value": "Desfazer"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_PURCHASE_DIALOG_CONFIRM",
+    "value": "Desbloquear seleção?"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_PURCHASE_DIALOG_DECIDE",
+    "value": "Desbloquear"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_CONFIRM",
+    "value": "Cancelar e sair?"
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_WARNING",
+    "value": "Se você sair, não poderá voltar."
+  },
+  {
+    "key": "MID_EXPLORER_SHOP_FINISH_DIALOG_DECIDE",
+    "value": "Sair"
+  },
+  {
+    "key": "MID_EXPLORER_ENDING_TELOP",
+    "value": "Você cruzou a falha temporal\ne voltou para o seu tempo!"
+  },
+  {
+    "key": "MID_EXPLORER_ENDING_DIALOG_CONFIRM",
+    "value": "Parabéns! Você escapou da\nTocaia de Gullveig! O evento\nacabou. Você pode rever a sua\njornada nesta tela. Se ainda houver\nrecompensas para coletar, você\npoderá usar \"Reversão\" para tentar\nnovamente."
+  },
+  {
+    "key": "MID_EXPLORER_H_COMPATIBILITY",
+    "value": "Unidades com selos Via temporal têm\nvantagens especiais. Em unidades\ncinza, o ícone à esquerda se refere\na inimigos, e o da direita, a aliados."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_00",
+    "value": "Use as suas habilidades e vença!"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_01",
+    "value": "-Tocaia de Gullveig-\nAtravesse a falha temporal\ne volte para o seu próprio tempo.\nFlutuações temporais permitem\nque seus heróis equipem diversas\nhabilidades diferentes!"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_02",
+    "value": "-Energia-\n・ Mudar de localização consome\n1 de energia.\n・ Sua energia será restaurada em\ncaso de derrota, mas só na área\nde um subchefão ou chefão.\n(Se sua energia já tiver atingido\no máximo, não será restaurada.)"
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_03",
+    "value": "-Detalhes do evento-\nOs selos sagrados equipados em\ninimigos intensificam os efeitos da\nvantagem do triângulo de armas e\nunidades cinza terão vantagens e\ndesvantagens. Além disso, os\nheróis mantêm seus PV de um\nmapa para o outro."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_04",
+    "value": "-Editar equipes-\n・ Heróis duplicados não são\npermitidos.\n・ Apenas um aliado que pode\nusar Canto ou Dança e um que\npode usar Salvador podem ser\nincluídos na sua equipe.\n・ O nível de todos os heróis\nserá 40 e não mudará."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_05",
+    "value": "-Habilidades-\n・ Heróis que não tiverem uma\nhabilidade A, B, C ou S equipada\nserão equipados com uma\nhabilidade A, B ou C aleatória.\n・ No início, habilidades A, B, C e\nS estão seladas, mas podem ser\ndesbloqueadas com recompensas\nou um selo vanir."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_06",
+    "value": "-Espaços de hab. adicionais-\nAlém dos espaços de habilidades\nnormais, todos os heróis recebem\ntrês níveis adicionais de espaços\nde habilidades A, B e C. O primeiro\nnível começa desbloqueado, e os\ndemais são desbloqueados com\nrecompensas."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_07",
+    "value": "-Heróis bônus-\nAlém dos espaços de habilidades\nadicionais, heróis bônus recebem\nPV +10, Atq./Vel./Def./Res. +4 e\nespaços de habilidades S livres\nque podem ser equipados\ncom habilidades A, B ou C."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_08",
+    "value": "-Mudar de habilidade-\nVocê pode equipar habilidades\ndesbloqueadas para abrir mais\nespaços."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_09",
+    "value": "-Reversão-\n・ Voltar ao subchefão: volta\nao momento logo após o último\nsubchefão que você derrotou e\nrestaura a energia que você\nconsumiu desde então.\n・ Voltar ao início: restaura toda\na energia consumida e você\ntambém pode manter alguns\ngrãos temporais."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_10",
+    "value": "-Selos vanir-\nConsuma grãos temporais aqui\npara destravar habilidades e\nespaços de habilidades.\n\n-Porto seguro-\nRestaure os PV dos heróis aqui."
+  },
+  {
+    "key": "MID_EXPLORER_HELP_DIALOG_11",
+    "value": "-Mais informações-\n・ Efeitos lendários e míticos de\ntemporada são desativados.\n・ Habilidades harmonizadas ou\nduplas não podem ser usadas.\n・ Não é possível obter EXP/PH.\n・ Você pode obter mérito\nde herói."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202305",
+    "value": "Desespero sem fim"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202305",
+    "value": "Arquivo do norte"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_Title",
+    "value": "Uma noite de verão"
+  },
+  {
+    "key": "MID_SUM15_SummerNight_Common",
+    "value": "A dupla entrou a fundo na floresta.\nO céu estava escuro e agourado."
+  },
+  {
+    "key": "MID_SUM15_SummerNight_3",
+    "value": "Algo se moveu nos arbustos?! A dupla\nreagiu rapidamente e se escondeu."
+  },
+  {
+    "key": "MID_SUM15_SummerNight_4",
+    "value": "Um inimigo? Ah, era só um sapo!\nA dupla respirou com alívio."
+  },
+  {
+    "key": "MID_SUM15_SummerNight_5",
+    "value": "Pirilampos voavam em torno da dupla.\nQue cena etérea e relaxante!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202305R",
+    "value": "A volta de Fim do caminho"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202305",
+    "value": "Negócio nupcial"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_4",
+    "value": "Salão matrimonial"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_4",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202306",
+    "value": "Escuridão alastrada"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7_2",
+    "value": "S. inicial (Livro VII 2ª p.)"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202306",
+    "value": "O serviço da força"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202306",
+    "value": "Arquivo do leste"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_Title",
+    "value": "Campos de girassol"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_Common",
+    "value": "A dupla viajou durante o verão, mas\nfoi separada pelos girassóis..."
+  },
+  {
+    "key": "MID_SUM16_Sunflower_3",
+    "value": "Correram para fugir de um enxame de\nabelhas e gritavam \"MAIS RÁPIDO!\""
+  },
+  {
+    "key": "MID_SUM16_Sunflower_4",
+    "value": "Reapareceram com chapéus de\ngirassol. Um adereço de causar inveja!"
+  },
+  {
+    "key": "MID_SUM16_Sunflower_5",
+    "value": "Reapareceram com um buquê! E seus\nsorrisos brilhavam como o sol!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202306",
+    "value": "Estilo de vida veranil"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202306R",
+    "value": "A volta de Fluxo do poder"
+  },
+  {
+    "key": "MID_VOTE_TERM_202307",
+    "value": "É de tirar o chapéu"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202307",
+    "value": "Nada e sonho 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_1",
+    "value": "Seq. inicial (Livro IV)"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_2",
+    "value": "S. inicial (Livro IV 2ª p.)"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_3",
+    "value": "Epílogo (Livro IV)"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202307_4",
+    "value": "Especial álfar"
+  },
+  {
+    "key": "MID_SKYCASTLE_RATE_UNINITIALIZED",
+    "value": "???"
+  },
+  {
+    "key": "MID_SKYCASTLE_GRADE_UNINITIALIZED",
+    "value": "???"
+  },
+  {
+    "key": "MID_SKYCASTLE_RANKING_UNINITIALIZED",
+    "value": "Altitude indefinida"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202307",
+    "value": "Orgulho em bruto"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202307",
+    "value": "Arquivo do sul"
+  },
+  {
+    "key": "MID_WIN09_Clean_Title",
+    "value": "Heróis da faxina"
+  },
+  {
+    "key": "MID_WIN09_Clean_Common",
+    "value": "Conseguiram se abrigar em uma casa\nantiga... E decidiram limpar tudo!"
+  },
+  {
+    "key": "MID_WIN09_Clean_3",
+    "value": "Encontraram e leram um diário...\nE não limparam quase nada!"
+  },
+  {
+    "key": "MID_WIN09_Clean_4",
+    "value": "Limparam até o amanhecer!\nSorridentes, seguiram o seu caminho!"
+  },
+  {
+    "key": "MID_WIN09_Clean_5",
+    "value": "Deixaram a casa como nova!\nAté o chão brilhava!"
+  },
+  {
+    "key": "MID_SCF_真夏の貝とフェー",
+    "value": "Feh de maresia"
+  },
+  {
+    "key": "MID_SCF_真夏の貝とフェー_HELP",
+    "value": "Estátua de Feh sobre uma concha que irradia\numa aura veranil. Retrata Feh saindo do mar\ne emana uma energia de amor e beleza."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202308",
+    "value": "Pedras etéreas PH"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202308",
+    "value": "Usadas nas Investidas etéreas para construir\nestruturas disponíveis por tempo limitado.\nApós esse período, as pedras serão perdidas."
+  },
+  {
+    "key": "MID_VOTE_TERM_202308",
+    "value": "Bafafá na praia"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202308",
+    "value": "Nada e sonho 2"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_PICKUP_CHARGE_TEXT_V7_8",
+    "value": "É possível usar a carga preferencial\nem eventos de invocação de heróis\nespeciais e festivais de heróis."
+  },
+  {
+    "key": "MID_SCH_クークーソラ",
+    "value": "Sommie barriguinha"
+  },
+  {
+    "key": "MID_SCH_クークーソラ_HOLIDAYHELP",
+    "value": "Um bicho de pelúcia para colocar na cama."
+  },
+  {
+    "key": "MID_SCF_K0016",
+    "value": "Castelo pérvio"
+  },
+  {
+    "key": "MID_SCF_K0016_Ex",
+    "value": "Inclui: terreno defensivo"
+  },
+  {
+    "key": "MID_SCF_K0017",
+    "value": "Castelo ocluso"
+  },
+  {
+    "key": "MID_SCF_K0017_Ex",
+    "value": "Inclui: muros em ruínas"
+  },
+  {
+    "key": "MID_SKYCASTLE_DISPATCH_ENTRANCE_UNINITIALIZED",
+    "value": "Envio auto. (?? rest.)"
+  },
+  {
+    "key": "MID_SKYCASTLE_DISPATCH_UNABLE_UNINITIALIZED",
+    "value": "Para usar o envio automático,\nprimeiro você precisa criar uma\nequipe de heróis."
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202308",
+    "value": "Arquivo do oeste"
+  },
+  {
+    "key": "MID_SPR15_Meditation_Title",
+    "value": "Retiro de meditação"
+  },
+  {
+    "key": "MID_SPR15_Meditation_Common",
+    "value": "Estão meditando longe da sociedade!\nE se concentram em silêncio..."
+  },
+  {
+    "key": "MID_SPR15_Meditation_3",
+    "value": "O ronco de uma barriga interrompe\no silêncio, então é hora de comer!"
+  },
+  {
+    "key": "MID_SPR15_Meditation_4",
+    "value": "Alcançam seu núcleo espiritual...\nE abandonam o seu conceito de ser!"
+  },
+  {
+    "key": "MID_SPR15_Meditation_5",
+    "value": "Um gato tira a sua concentração, mas,\nao brincar com ele, surge a felicidade!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202308",
+    "value": "Roda do destino"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_5",
+    "value": "Elegância do chá"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_5",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202309",
+    "value": "Batalha atemporal"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202309",
+    "value": "Nada e sonho 3"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202309",
+    "value": "Arquivo do norte"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_Title",
+    "value": "Corrida arenosa"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_Common",
+    "value": "A brisa do mar tremula uma bandeira...\nQuem chegar lá primeiro, vence!"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_3",
+    "value": "Estão discutindo sobre quem venceu...\nNada que 30 revanches não resolvam!"
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_4",
+    "value": "Que reviravolta: quem venceu foi um\ncaranguejo?! Mas que vexame..."
+  },
+  {
+    "key": "MID_SUM17_BeachFlags_5",
+    "value": "Continuaram correndo, mesmo depois\nda bandeira. A amizade é a vitoriosa!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202309",
+    "value": "Recebendo o bastão"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202309R",
+    "value": "A volta de Emblemas e heróis"
+  },
+  {
+    "key": "MID_VOTE_TERM_202309_01",
+    "value": "Fúria dos ventos"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202310",
+    "value": "Nada e sonho 4"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202310",
+    "value": "Arquivo do leste"
+  },
+  {
+    "key": "MID_AUT14_Wallet_Title",
+    "value": "Carteira desaparecida"
+  },
+  {
+    "key": "MID_AUT14_Wallet_Common",
+    "value": "Oh, não! Alguém perdeu a carteira...\nTodo o dinheiro da viagem estava lá!"
+  },
+  {
+    "key": "MID_AUT14_Wallet_3",
+    "value": "Argh! Perderam as DUAS carteiras!\nA dupla prosseguiu em silêncio..."
+  },
+  {
+    "key": "MID_AUT14_Wallet_4",
+    "value": "Ah, o montante estava guardado! Ufa!\nA dupla esqueceu deste detalhe..."
+  },
+  {
+    "key": "MID_AUT14_Wallet_5",
+    "value": "Uma coruja gentil devolveu os itens!\nA dupla agradeceu, e ela se foi."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202310",
+    "value": "Visão-guia"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_EQUIP_WARNING_RESONATE",
+    "value": "Habilidades em sintonia herdadas não\npodem ser equipadas com habilidades\nexclusivas que não sejam habilidades\nde armas (há exceções)."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_WARNING_INHERITED_RESONATE",
+    "value": "Habilidades em sintonia herdadas não podem ser\nherdadas novamente."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_PERSON",
+    "value": "Como o aliado de origem é um herói\nem sintonia, ele não desaparecerá, mas\nnão será mais possível usá-lo como\naliado de origem ao herdar\nhabilidades ou ao criar manuais de\ncombate."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_SKILL",
+    "value": "Habilidades em sintonia herdadas não\npodem ser herdadas novamente e não\npodem ser equipadas com habilidades\nexclusivas que não sejam habilidades\nde armas (há exceções)."
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_RESONATE",
+    "value": "Ao combinar dois heróis em sintonia, o alvo não\nreceberá uma habilidade em sintonia adicional."
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_6",
+    "value": "Sintonia"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_04_v0710",
+    "value": "-Heróis munidos/em sintonia-\nHeróis munidos e heróis em\nsintonia podem herdar habilidades\nde um jeito especial, diferente\ndaquele usado por heróis em\ncircunstâncias normais."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_05_v0710",
+    "value": "-Herança excepcional-\nNa herança excepcional, ao\ncontrário do que acontece na\nherança comum, o aliado de origem\nnão desaparece (uma vez a cada\ninvocação de herói qualificado e o\nherói qualificado não pode criar\nmanuais de combate depois disso)."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_06_v0710",
+    "value": "-Limites de herança-\n・ Uma vez herdada, uma\nhabilidade como uma arma arcana\nou uma habilidade em sintonia não\npode mais ser herdada por outro\nherói."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_08",
+    "value": "-Restrições de hab. em sintonia-\nSó heróis em sintonia podem\nequipar sua habilidade em sintonia\ne uma habilidade exclusiva (como\nOndas cinza, etc.) além de Canto,\nDança ou Tocar ao mesmo tempo."
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_RESONATE",
+    "value": "-Heróis em sintonia: antes de herdar-\nAo contrário do que acontece na\nherança comum, habilidades em\nsintonia podem ser herdadas e o aliado\nde origem não desaparece. Isso pode\nser feito apenas uma vez para cada\nherói em sintonia invocado. (Veja as\nmensagens de ajuda no menu \"Herde\nhabilidades\" para saber mais.)"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_RESONATE_LOST_RIGHT_OF_SKILL_INHERIT_SOURCE",
+    "value": "-Heróis em sintonia: herança excepcional-\nAo contrário do que acontece na\nherança comum, habilidades em\nsintonia podem ser herdadas e o aliado\nde origem não desaparece. Isso pode\nser feito apenas uma vez para cada\nherói em sintonia invocado. (Veja as\nmensagens de ajuda no menu \"Herde\nhabilidades\" para saber mais.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202311",
+    "value": "Patuscada da colheita"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202311",
+    "value": "Ishtar e companhia 1"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202311R",
+    "value": "A volta de Novo despertar"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202311",
+    "value": "Nada e sonho 5"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING7_3",
+    "value": "Final do Livro VII"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202311",
+    "value": "Desejo e fiúza"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_6",
+    "value": "Vilarejo ninja"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_6",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202311",
+    "value": "Arquivo do sul"
+  },
+  {
+    "key": "MID_WIN15_LostChild_Title",
+    "value": "Menina perdida"
+  },
+  {
+    "key": "MID_WIN15_LostChild_Common",
+    "value": "A dupla encontrou uma menina triste!\nSerá que vão conseguir fazê-la sorrir?"
+  },
+  {
+    "key": "MID_WIN15_LostChild_3",
+    "value": "Poses cômicas não animam a menina.\nAliás, ninguém parece ter gostado..."
+  },
+  {
+    "key": "MID_WIN15_LostChild_4",
+    "value": "A menina sorriu com uma cantoria!\nUma energia calorosa toma o local."
+  },
+  {
+    "key": "MID_WIN15_LostChild_5",
+    "value": "A ocasião pede uma dança e uma\ncanção! Mãe e filha foram reunidas!"
+  },
+  {
+    "key": "MID_VOTE_TERM_202311_01",
+    "value": "Passado ante o futuro"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0800",
+    "value": "-Heróis recrutáveis-\nVocê só pode recrutar\nheróis lançados entre\na ver. 1.0 e a ver. 5.11.\n\nVocê não pode recrutar heróis\nque você enviar para a batalha,\nnem Alfonse, Sharena e Anna\nde outro mundo."
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8",
+    "value": "Livro VIII, prólogo"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A",
+    "value": "Para comemorar a chegada do\nLivro VIII, um novo tipo de castelo\nestá pronto para você!\n\nConfira!"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A_DIALOG",
+    "value": "Agora que você viu o estilo de\ncastelo de Yggdrasill, você quer\nusá-lo?"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0800A_REVERT_AFTER",
+    "value": "Se você mudar de ideia, toque\nem \"Melhorar o castelo\", \"Mudar\nestilo\" e \"Castelo de Yggdrasill\"."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202312",
+    "value": "Grandes esperanças"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65543",
+    "value": "Castelo de Yggdrasill"
+  },
+  {
+    "key": "MID_SCF_世界樹の聖獣の像",
+    "value": "Estátua Yggdrasill"
+  },
+  {
+    "key": "MID_SCF_世界樹の聖獣の像_HELP",
+    "value": "Estátua de um habitante de Yggdrasill, o reino\nda árvore do mundo. Ao se aproximar, é\npossível sentir seu poder de cura. É um item\nde evento."
+  },
+  {
+    "key": "MID_SCF_世界樹の門",
+    "value": "Portal Yggdrasill"
+  },
+  {
+    "key": "MID_SCF_世界樹の門_HELP",
+    "value": "Portal de Yggdrasill, o reino da árvore do mundo.\nO silêncio ao redor da árvore mística acalma o\ncoração. É um item de evento."
+  },
+  {
+    "key": "MID_SCF_掲示された手配書",
+    "value": "Cartaz \"procura-se\""
+  },
+  {
+    "key": "MID_SCF_掲示された手配書_HELP",
+    "value": "Um cartaz de \"procura-se\" de Yggdrasill, o reino\nda árvore do mundo. Quem o colocou aqui,\ne por quê? É um item de evento."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202312",
+    "value": "Pedras etéreas geladas"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202312",
+    "value": "Usadas nas Investidas etéreas para construir\nestruturas disponíveis por tempo limitado.\nApós esse período, as pedras serão perdidas."
+  },
+  {
+    "key": "MID_AUTO_COOP_TITLE",
+    "value": "Batalhas auto. de afinidade"
+  },
+  {
+    "key": "MID_AUTO_COOP_CLOSED",
+    "value": "Evento encerrado."
+  },
+  {
+    "key": "MID_AUTO_COOP_SCORE",
+    "value": "Pontuação"
+  },
+  {
+    "key": "MID_AUTO_COOP_BONUS_AUTHORITY",
+    "value": "Títulos de bônus"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_BONUS_INFO",
+    "value": "$aBÔNUS: $a1x pontos! Vezes restantes hoje: $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_REWARD_INFO",
+    "value": "$aComplete um mapa e receba as recompensas\na seguir diariamente por até $a0 dias."
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION",
+    "value": "Selecionar equipe"
+  },
+  {
+    "key": "MID_AUTO_COOP_REWARD_CONFIRM",
+    "value": "Ver recompensas"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_DAYS",
+    "value": "$aDias restantes: $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_HOURS",
+    "value": "$aHoras restantes: $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_REMAINING_MINUTES",
+    "value": "$aMinutos restantes: $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_REWARD_SCORE",
+    "value": "Pontuação"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_INFO",
+    "value": "Escolha um exército aliado para o combate."
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_STAMINA",
+    "value": "$aEnergia a utilizar: $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_SELECTION_FRIEND",
+    "value": "Amigos"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_CONFIRM_DIALOG_TEXT",
+    "value": "Lutar ao lado deste exército?"
+  },
+  {
+    "key": "MID_AUTO_COOP_TROOP_CONFIRM_DIALOG_OK",
+    "value": "Continuar"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_INFO",
+    "value": "Verifique a afinidade das equipes! Ela sempre muda!"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_VALUE_TITLE",
+    "value": "Afinidade"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_VALUE",
+    "value": "$a$a0%"
+  },
+  {
+    "key": "MID_AUTO_COOP_DIFFICULTY_TITLE",
+    "value": "Batalhas auto. de afinidade"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_WITHOUT_BONUS",
+    "value": "$aAfinidade: $a0%"
+  },
+  {
+    "key": "MID_AUTO_COOP_AFFINITY_INFO_WITH_BONUS",
+    "value": "$aAfinidade: $a0%\nOs atributos dos seus heróis recebem +$a1!"
+  },
+  {
+    "key": "MID_AUTO_COOP_DETAIL_DIALOG_DAILY_REWARD_INFO",
+    "value": "$aComplete um mapa e receba uma\nrecompensa por dia por até $a0 dias."
+  },
+  {
+    "key": "MID_AUTO_COOP_DETAIL_DIALOG_SCORE",
+    "value": "Recorde"
+  },
+  {
+    "key": "MID_AUTO_COOP_DAILY_BONUS_REWARD",
+    "value": "Receba recompensas diárias!"
+  },
+  {
+    "key": "MID_AUTO_COOP_SCORE_REWARD",
+    "value": "$aRecomp. por pontos acumulados: $a0"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT",
+    "value": "Resultados"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_TELOP",
+    "value": "Pontuação obtida!"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_KILL",
+    "value": "Inimigos derrotados"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_ALIVE",
+    "value": "Sobrevivência"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_AFFINITY",
+    "value": "Bônus de afinidade"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_DAILY_BONUS",
+    "value": "$aPontos x $a0 diariamente"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_CURRENT_SCORE",
+    "value": "Pontuação"
+  },
+  {
+    "key": "MID_AUTO_COOP_RESULT_TOTAL_SCORE",
+    "value": "Pontuação acumulada"
+  },
+  {
+    "key": "MID_AUTO_COOP_DIALOG_END_OF_TERM",
+    "value": "Os resultados não serão contados\nporque a batalha terminou após o\nfim da temporada."
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_00",
+    "value": "Qual é a sua afinidade?"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_01",
+    "value": "Batalhas auto. de afinidade:\nVocê envia uma equipe junto com\na equipe de outro jogador para\nrealizar missões cooperativas.\nA pontuação varia de acordo com\na afinidade das duas equipes!"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_02",
+    "value": "Escolha seus aliados:\nDe uma lista de três, selecione o\njogador que tenha a equipe a qual\nvocê gostaria de se aliar durante\nas batalhas."
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_03",
+    "value": "Afinidade:\nDescubra a afinidade que há entre\na sua equipe e as tropas aliadas\nque você escolheu! A afinidade é\nmisteriosa, não é possível prevê-la.\nNão considere que se trata dos\nverdadeiros sentimentos dos heróis.\nQuanto maior for a afinidade, mais\nforte será a sua equipe e maior\nserá a sua pontuação!"
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_04",
+    "value": "Dicas para afinidade:\nÉ mais provável que sua afinidade\nseja alta se as duas equipes tiverem\nquatro heróis de dois títulos de\nbônus. A afinidade também\ndepende da sorte. É possível obter\nresultados diferentes ao utilizar as\nmesmas equipes várias vezes."
+  },
+  {
+    "key": "MID_AUTOCOOP_HELP_DIALOG_05",
+    "value": "Batalhas:\nAs batalhas acontecem de forma\nautomática. Você recebe uma\npontuação baseada no resultado\nde cada batalha, e as recompensas\nsão baseadas na pontuação que\nvocê acumulou. Os efeitos\nlendários são anulados durante as\nbatalhas automáticas."
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_AUTO_COOP",
+    "value": "Notif. do castelo:\nBat. auto. afinidade"
+  },
+  {
+    "key": "MID_HOME_AUTO_COOP_NOTIFICATION",
+    "value": "Ganhe uma recompensa a cada dia.\nIr para Batalhas auto. de afinidade?"
+  },
+  {
+    "key": "MID_HOME_AUTO_COOP_NAVIGATION_JUMP",
+    "value": "Bat. auto. afinidade"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202312",
+    "value": "Nada e sonho (Final)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202312",
+    "value": "O tesouro é meu!"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202401",
+    "value": "Arquivo do oeste"
+  },
+  {
+    "key": "MID_SPR16_Picnic_Title",
+    "value": "Piquenique"
+  },
+  {
+    "key": "MID_SPR16_Picnic_Common",
+    "value": "Combinaram fazer um piquenique!\nAté prepararam um almoço..."
+  },
+  {
+    "key": "MID_SPR16_Picnic_3",
+    "value": "Deixaram cair o delicioso sanduíche...\nEsta perda é inestimável."
+  },
+  {
+    "key": "MID_SPR16_Picnic_4",
+    "value": "Dividir a refeição a tornou mais gostosa!\nBarrigas e corações ficaram satisfeitos."
+  },
+  {
+    "key": "MID_SPR16_Picnic_5",
+    "value": "Tanta comida! A cesta está entupida!\nPoderão comer e conversar por horas!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202401",
+    "value": "Sonho confiado"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202401",
+    "value": "Rumos cruzados"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202401R",
+    "value": "A volta de Desespero sem fim"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202401_2",
+    "value": "Criar uma utopia"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202402",
+    "value": "Arquivo do norte"
+  },
+  {
+    "key": "MID_SUM18_Thunder_Title",
+    "value": "Trovoada"
+  },
+  {
+    "key": "MID_SUM18_Thunder_Common",
+    "value": "Eles se protegem da chuva torrencial.\nO trovão os assusta um pouco..."
+  },
+  {
+    "key": "MID_SUM18_Thunder_3",
+    "value": "Um raio reduz uma árvore à ruína!\nA dupla se protege da explosão."
+  },
+  {
+    "key": "MID_SUM18_Thunder_4",
+    "value": "O raio derrota um inimigo! Que sorte!\nSua recompensa pelas boas ações?"
+  },
+  {
+    "key": "MID_SUM18_Thunder_5",
+    "value": "Todos saíram ilesos! Até o coelho\nque eles salvaram heroicamente!"
+  },
+  {
+    "key": "MID_SCF_７周年ケーキ",
+    "value": "Bolo de aniversário"
+  },
+  {
+    "key": "MID_SCF_７周年ケーキ_HELP",
+    "value": "Um bolo enorme para celebrar o\nsétimo aniversário. É um item de evento."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202401",
+    "value": "Pedras etéreas PH"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202401",
+    "value": "Usadas nas Investidas etéreas para construir\nestruturas disponíveis por tempo limitado.\nApós esse período, as pedras serão perdidas."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_LOAD_WARNING_ENGAGED_RESET",
+    "value": "Outros heróis irão desengajar."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_LOAD_WARNING_ENGAGED_DUPLICATION",
+    "value": "Heróis não podem se engajar a vários\nheróis de emblema. Este herói não\npode se engajar."
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_7",
+    "value": "Emblema"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE",
+    "value": "Engajar"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP1",
+    "value": "Selecione um herói de emblema."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP2",
+    "value": "Selecione uma unidade para se engajar."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BEFORE",
+    "value": "Antes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_AFTER",
+    "value": "Depois"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_CONFIRM",
+    "value": "$aApós engajar, a habilidade especial do\nherói alvo receberá melhorias\nadvindas do herói de emblema, e os\nseus atributos receberão melhorias\ncom base no número de combinações\ndo herói de emblema.\n\nQuer engajar $a0\ne $a1?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_WARNING",
+    "value": "Heróis de emblema podem se engajar\na, no máximo, um herói por vez. O\nherói a ser engajado pode ser\nalterado a qualquer momento."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BUTTON_DECIDE",
+    "value": "Engajar"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_RESET",
+    "value": "$aDesengajar $a0\ne $a1?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_BUTTON_RESET",
+    "value": "Desengajar"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_DIALOG_SUCCESS",
+    "value": "Engajamento concluído."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_EMPTY",
+    "value": "Nenhum herói de emblema disponível."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_00",
+    "value": "Engajar a emblemas"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_01",
+    "value": "-Engajar-\nHeróis de emblema podem se\nengajar a outros heróis. Ao se\nengajar a outro herói, um herói de\nemblema pode conceder poderes\nespeciais a esse outro herói."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_02",
+    "value": "-Efeito: melhoria de hab. especial-\nHabilidade especial do herói\nengajado melhorada (as melhorias\nvariam de acordo com o herói de\nemblema)."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_03",
+    "value": "-Efeito: melhoria de atributos-\nConcede melhorias aos atributos\nda unidade engajada com base no\nnúmero de combinações do herói\nde emblema. Cada combinação\nconcede o efeito de uma flor de\ndragão. Essas melhorias não\nafetam como os atributos\ninfluenciam na seleção de\nadversários em modos como Arena."
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_04",
+    "value": "-Mais informações-\nHeróis de emblema não podem se\nengajar a cópias deles mesmos."
+  },
+  {
+    "key": "MID_VOTE_TERM_202401",
+    "value": "Encontro maternal"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202402",
+    "value": "Laços florescentes"
+  },
+  {
+    "key": "MID_SHOP_SUBSCRIPTION_DIALOG_CEIL_TEXT_V8_2",
+    "value": "Herói de 5 ★ após 40 invocações em eventos\nde heróis lendários, míticos, especiais, de\nemblema e no festival de heróis."
+  },
+  {
+    "key": "MID_SUMMON_CEILING_PICKUP_UNIT_LIST_ONLY_FEHPASS",
+    "value": "Ganhe um dos heróis listados\ncom a assinatura do passe da Feh."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_DIABOLOS_SKILL_NO_DISPARITY_LIMIT",
+    "value": "Uma vez herdada, uma arma arcana\nnão pode ser herdada de novo por\noutro herói."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_INHERIT_WARNING_RESONATE_SKILL_NO_DISPARITY_LIMIT",
+    "value": "Habilidades em sintonia podem ser\nherdadas uma vez."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_00_v0802",
+    "value": "-Herdando habilidades-\nUm aliado pode herdar até cinco\nhabilidades por vez de outro\naliado. Você perderá o aliado\nque tiver doando a habilidade.\n\nHabilidades herdadas são\nadicionadas à lista de habilidades\ndo aliado de destino. Elas são\naprendidas como qualquer outra\nhabilidade, mas exigem PH x 1,5."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_03__v0802",
+    "value": "-Aviso-\nAo transferir habilidades com\npré-requisitos usando \"Herdar\nhabilidades\", é preciso herdar os\npré-requisitos também. Por\nexemplo, se quiser herdar Vida e\nmorte 4, o herói alvo precisa ter\nVida e morte 1, 2 e 3."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_07_v0802",
+    "value": "-Restri. de herança excepcional-\nSó heróis munidos e heróis em\nsintonia podem equipar sua arma\narcana e uma habilidade exclusiva\n(como Ondas cinza, etc.) além de\nCanto, Dança ou Tocar ao mesmo\ntempo."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_HELP_DIALOG_08_v0802",
+    "value": "-Restri. de herança excepcional-\nSó heróis munidos e heróis em\nsintonia podem equipar sua\nhabilidade em sintonia e uma\nhabilidade exclusiva (como Ondas\ncinza, etc.) além de Canto, Dança\nou Tocar ao mesmo tempo."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_5_HELP2",
+    "value": "Selecione até 5 habilidades."
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202402_01",
+    "value": "Arquivo do leste"
+  },
+  {
+    "key": "MID_AUT15_Wall_Title",
+    "value": "Labirinto em espiral"
+  },
+  {
+    "key": "MID_AUT15_Wall_Common",
+    "value": "A dupla explorou um labirinto. Nas\nprofundezas, havia uma alavanca..."
+  },
+  {
+    "key": "MID_AUT15_Wall_3",
+    "value": "Uma armadilha! Com muito esforço,\nconseguiram escapar! Que belo par!"
+  },
+  {
+    "key": "MID_AUT15_Wall_4",
+    "value": "Uma armadilha! O par foge do perigo\ncom agilidade e domina o labirinto!"
+  },
+  {
+    "key": "MID_AUT15_Wall_5",
+    "value": "Armadilhas... Perigosas e divertidas!\nA dupla brinca até se cansar."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202402",
+    "value": "Degelo do conhecimento"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_7",
+    "value": "Nevasca nostálgica"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_7",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202403",
+    "value": "OTDUH 2024: Final"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_SKILL_KEYWORD",
+    "value": "Exibir palavras-\nchave de\nhabilidades"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06",
+    "value": "Como moldar sua réplica:\n・ Na câmara 13 e nas câmaras\nsuperiores, duas habilidades\nacima de um limite definido de PH\nserão exibidas por espaço.\n・ Na câmara 25, habilidades que\nestejam acima de um limite\nparticularmente alto de PH\nserão exibidas."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202403",
+    "value": "Um conto obstinado"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_0",
+    "value": "Heroes / Mystery / Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_1",
+    "value": "Genealogy / Thracia 776"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_2",
+    "value": "Binding / Blazing / Sacred Stones"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_3",
+    "value": "Heroes / Radiance"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_4",
+    "value": "Awakening / Fates"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2024_5",
+    "value": "Three Houses / Engage"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202403",
+    "value": "Arquivo do sul"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_Title",
+    "value": "Pimenta malagueta"
+  },
+  {
+    "key": "MID_WIN16_Capsicum_Common",
+    "value": "A brisa gelada abre o apetite. A fome\né contida com uma pimenta picante."
+  },
+  {
+    "key": "MID_WIN16_Capsicum_3",
+    "value": "É muito picante! A dupla acaba na\nneve e com mais frio do que antes."
+  },
+  {
+    "key": "MID_WIN16_Capsicum_4",
+    "value": "A dupla aguenta a picância... E uma\nsensação de calor invade seus corpos."
+  },
+  {
+    "key": "MID_WIN16_Capsicum_5",
+    "value": "Exalam calor por todos os poros...\nAbrindo o caminho para a primavera!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202403",
+    "value": "Labareda da esperança"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202403R",
+    "value": "A volta de Orgulho em bruto"
+  },
+  {
+    "key": "MID_VOTE_TERM_202403_01",
+    "value": "Classificação coelhal"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202404",
+    "value": "Jovem Venerável"
+  },
+  {
+    "key": "MID_SKILL_SET_EDIT_HELP_DIALOG_00_v0804",
+    "value": "-Editar conjuntos de habilidades-\nAqui é possível trocar rapidamente\nde habilidades e selos sagrados.\n\nVocê pode salvar até 10\nconjuntos de habilidades por\naliado."
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_DIALOG_WARNING_DIABOLOS",
+    "value": "A herança excepcional será perdida."
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_DIALOG_RECONFIRM_WARNING_DIABOLOS",
+    "value": "A herança excepcional será perdida.\n\nTem certeza de que quer continuar?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_DIALOG_RECONFIRM_WARNING_DIABOLOS",
+    "value": "Você não pode equipar uma arma\narcana herdada e uma habilidade\nexclusiva ao mesmo tempo, salvo\nalgumas exceções.\n\nTem certeza de que quer continuar?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_DIALOG_RECONFIRM_WARNING_RESONATE",
+    "value": "Você não pode equipar uma habilidade\nem sintonia herdada e uma habilidade\nexclusiva (que não será uma habilidade\nde arma) ao mesmo tempo, salvo\nalgumas exceções.\n\nTem certeza de que quer continuar?"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202404",
+    "value": "Arquivo do oeste"
+  },
+  {
+    "key": "MID_SPR17_Fountain_Title",
+    "value": "Encontro marcado"
+  },
+  {
+    "key": "MID_SPR17_Fountain_Common",
+    "value": "Combinaram de se encontrar na fonte.\nMas parece que alguém se atrasou..."
+  },
+  {
+    "key": "MID_SPR17_Fountain_3",
+    "value": "É como se caminhassem em paralelo.\nSerá que conseguirão se encontrar?"
+  },
+  {
+    "key": "MID_SPR17_Fountain_4",
+    "value": "A fonte é desligada e seus olhos se\nencontram. A dupla cora de vergonha."
+  },
+  {
+    "key": "MID_SPR17_Fountain_5",
+    "value": "O contratempo permitiu que a dupla\ndesfrutasse de um belo espetáculo."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202404",
+    "value": "Desejo em ação"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_DIABOLOS_FOR_IDOL",
+    "value": "Réplicas não podem ser usadas como heróis\nque transmitem habilidades herdáveis, isso\ninclui heróis munidos."
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMITBREAK_WARNING_RESONATE_FOR_IDOL",
+    "value": "Réplicas não podem ser usadas como heróis\nque transmitem habilidades herdáveis, isso\ninclui heróis em sintonia."
+  },
+  {
+    "key": "MID_HERO_TRIAL_HELP_DIALOG_06",
+    "value": "-Provas combinadas-\nProvas épicas especiais que\nrequerem heróis lendários, míticos\nou de emblema adicionados ao\njogo a partir da versão 8.4 que\ntambém foram combinados. As\nprovas combinadas são mais\ndifíceis, e você pode obter 600\nflores de dragão ao concluí-las."
+  },
+  {
+    "key": "MID_STAGE_SELECT_HERO_TRIAL_LIMIT_BREAK",
+    "value": "Provas combinadas"
+  },
+  {
+    "key": "MID_VOTE_TERM_202405",
+    "value": "Mestres da magia"
+  },
+  {
+    "key": "MID_CONFIG_TAP_DELAY_PROTECTION",
+    "value": "Reduzir atraso\ndo toque"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202405",
+    "value": "Portal do olvido"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202405",
+    "value": "Arquivo do norte"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_Title",
+    "value": "Fogos de artifício"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_Common",
+    "value": "Os fogos de artifício especiais que irão\nfechar o festival já vão começar!"
+  },
+  {
+    "key": "MID_SUM19_Fireworks_3",
+    "value": "Uma falha? Que decepção! Em vez\nde fogos de artifício, só havia fumaça."
+  },
+  {
+    "key": "MID_SUM19_Fireworks_4",
+    "value": "Fogos em formato de coração aclaram\no céu! Todos ficam envergonhados."
+  },
+  {
+    "key": "MID_SUM19_Fireworks_5",
+    "value": "O céu se ilumina com a imagem de\nFeh! A cidade está em êxtase!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202405R",
+    "value": "A volta de Roda do destino"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202405",
+    "value": "Só por hoje"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_8",
+    "value": "Camping de Askr"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_8",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202406",
+    "value": "Batalha sombria"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_COOP_TRIAL",
+    "value": "Notif. do castelo:\nFrente cooperativa"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TITLE",
+    "value": "Frente cooperativa"
+  },
+  {
+    "key": "MID_COOP_TRIAL_CLOSED",
+    "value": "Evento encerrado."
+  },
+  {
+    "key": "MID_COOP_TRIAL_REWARD_CONFIRM",
+    "value": "Recompensas"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_DISPATCH",
+    "value": "Definir emissários"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_DAYS",
+    "value": "$aDias restantes: $a0"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_HOURS",
+    "value": "$aHoras restantes: $a0"
+  },
+  {
+    "key": "MID_COOP_TRIAL_REMAINING_MINUTES",
+    "value": "$aMinutos restantes: $a0"
+  },
+  {
+    "key": "MID_COOP_TRIAL_FIRST_REWARD_INFO",
+    "value": "Recompensas disponíveis"
+  },
+  {
+    "key": "MID_COOP_TRIAL_START_BATTLE",
+    "value": "Ao combate!"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TOP_INFO",
+    "value": "$aUna heróis do seu exército e da equipe de\noutro jogador para lutar em $a0 batalhas!"
+  },
+  {
+    "key": "MID_COOP_TRIAL_AUTHORITY_BONUS_TITLE",
+    "value": "Bônus"
+  },
+  {
+    "key": "MID_COOP_TRIAL_AUTHORITY_BONUS",
+    "value": "Os seus heróis e os de outro jogador que sejam do\nmesmo título obtêm PV +10 e Atq./Vel./Def./Res. +4."
+  },
+  {
+    "key": "MID_COOP_TRIAL_FIRST_REWARD",
+    "value": "Recompensa (1ª vitória)"
+  },
+  {
+    "key": "MID_COOP_TRIAL_MAP_REWARD",
+    "value": "$a$a0 recompensas"
+  },
+  {
+    "key": "MID_COOP_TRIAL_DIALOG_END_OF_TERM",
+    "value": "Os resultados não serão contados\nporque a batalha terminou após o\nfim do período do evento."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_CAPTION",
+    "value": "Escolha o invocador cujos heróis lutarão."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_WIN_COUNT",
+    "value": "$aConcluída(s) $a0/$a1"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_SELECTION_DECIDE",
+    "value": "Selecionar equipe"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_CONFIRM_TEXT",
+    "value": "Lutar ao lado desses heróis?"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_CONFIRM_OK",
+    "value": "Continuar"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER",
+    "value": "Render-se"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SUSPEND",
+    "value": "Suspender"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM",
+    "value": "Tem certeza de que quer se render?\nSe sim, você não poderá continuar."
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM_YES",
+    "value": "Confirmar"
+  },
+  {
+    "key": "MID_COOP_TRIAL_SURRENDER_CONFIRM_NO",
+    "value": "Retornar à batalha"
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_DISPATCH_INFO",
+    "value": "Escolha uma equipe para enviar como emissária."
+  },
+  {
+    "key": "MID_COOP_TRIAL_ASSIGN_MY_UNITS",
+    "value": "Adicione seus heróis"
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_EMPTY",
+    "value": "・ A equipe tem um número\ninsuficiente de heróis."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_GUEST_COUNT",
+    "value": "・ É necessário adicionar dois ou mais\nheróis de outro jogador."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_PERSON_COUNT",
+    "value": "・ Heróis repetidos não são\npermitidos na mesma equipe."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_AGAINER_COUNT",
+    "value": "・ Você pode incluir apenas um aliado\nque pode usar Canto ou Dança na\nsua equipe."
+  },
+  {
+    "key": "MID_COOP_TRIAL_TROOP_RESTRICTION_GUARDIAN_COUNT",
+    "value": "・ Você pode incluir apenas um aliado\nque pode usar Salvador."
+  },
+  {
+    "key": "MID_COOP_TRIAL_ORGANIZE_INFO",
+    "value": "Adicione até dois de seus heróis à sua equipe."
+  },
+  {
+    "key": "MID_COOP_TRIAL_RESULT_TITLE",
+    "value": "Resultados"
+  },
+  {
+    "key": "MID_COOP_TRIAL_FAILED_TERM_END",
+    "value": "Não foi possível avançar."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_00",
+    "value": "Trabalhem juntos para sobreviver!"
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_01",
+    "value": "Frente cooperativa:\nForme uma equipe para combater\ninimigos poderosos, selecionando\nheróis do seu próprio exército e\ndo de outro jogador."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_02",
+    "value": "Escolha seu parceiro:\nVocê verá uma lista com três\njogadores. Selecione aquele que\ntenha os heróis que você gostaria\nque fizessem parte da sua equipe."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_03",
+    "value": "Escolha a dificuldade:\nVocê recebe as recompensas de\ntodos os níveis inferiores ao\ncompletar um nível de dificuldade\nmais alta."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_04",
+    "value": "Forme a sua equipe:\nSelecione quatro heróis para lutar\nem equipe, dois ou mais heróis\ndevem ser do exército de outro\njogador."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_05",
+    "value": "Edite a sua equipe:\nA sua sua equipe só pode incluir\num aliado que usa Canto ou\nDança e um que usa Salvador."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_06",
+    "value": "Regras:\n・ Heróis repetidos não são\npermitidos na mesma equipe.\n・ Heróis que participarem de uma\nbatalha não podem participar no\nresto dos mapas do mesmo\nassalto. Heróis duplicados também\nnão são permitidos."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_07",
+    "value": "Dica extra:\nSe a sua equipe incluir um herói\ndo seu exército e um herói do\nexército de outro jogador que\nsejam do mesmo título, esses\nheróis receberão um bônus de\nAtq./Vel./ Def./Res. +4 e +10 aos\nseus PV máximos."
+  },
+  {
+    "key": "MID_COOPTRIAL_HELP_DIALOG_08",
+    "value": "Mais informações:\nEfeitos da temporada dos heróis\nmíticos e lendários estão\ndesativados. As habilidades duplas\nou harmonizadas não podem ser\nusadas. Nenhuma recompensa de\nEXP ou PH será concedida e você\nnão pode usar a proteção de luz."
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8_2",
+    "value": "S. inicial (Liv. VIII 2ª p.)"
+  },
+  {
+    "key": "MID_HOME_COOP_TRIAL_NOTIFICATION",
+    "value": "Você pode obter recompensas ao\njogar pela primeira vez.\nIr para a Frente cooperativa?"
+  },
+  {
+    "key": "MID_HOME_COOP_TRIAL_NAVIGATION_JUMP",
+    "value": "Frente cooperativa"
+  },
+  {
+    "key": "MID_IDOL_TICKET_HELP_DIALOG_05_v0806",
+    "value": "-Limitações das réplicas-\nRéplicas não podem ser usadas\ncomo a origem em combinações\nou ao herdar habilidades, nem\ncomo a origem na herança\nexcepcional de heróis em sintonia\nou munidos e, também, não podem\nser usadas para criar manuais\nde combate."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202406",
+    "value": "A aurora do futuro"
+  },
+  {
+    "key": "MID_SCF_K0018",
+    "value": "Castelo luminoso"
+  },
+  {
+    "key": "MID_SCF_K0018_Ex",
+    "value": "Inclui: terreno defensivo e florestas"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202406",
+    "value": "Arquivo do leste"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_Title",
+    "value": "A árvore caída"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_Common",
+    "value": "Uma árvore caída bloqueia o caminho.\nPrecisamos fazer algo para tirá-la dali!"
+  },
+  {
+    "key": "MID_AUT16_FallenTree_3",
+    "value": "Conseguiram tirar a árvore, mas\nesgotaram todas as suas forças."
+  },
+  {
+    "key": "MID_AUT16_FallenTree_4",
+    "value": "Acabaram esculpindo um passarinho\nde madeira! Quanto talento."
+  },
+  {
+    "key": "MID_AUT16_FallenTree_5",
+    "value": "Uau! Uma escultura da Feh? Todos\nestão alegres, incluindo a Feh!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202406",
+    "value": "Presente de verão"
+  },
+  {
+    "key": "MID_VOTE_TERM_202406_01",
+    "value": "Confronto de espadas"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202407",
+    "value": "Raigh e companhia 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202407",
+    "value": "Rei do passado, rainha do futuro 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_1",
+    "value": "Seq. inicial (Livro V)"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_2",
+    "value": "S. inicial (Livro V 2ª p.)"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202407_3",
+    "value": "Epílogo (Livro V)"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_EDIT_HELP5",
+    "value": "Escolha um herói de emblema."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_SET_EDIT_SELECT_ENGAGE",
+    "value": "Sel. emblema"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202407",
+    "value": "Devoção por proteger"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202407",
+    "value": "Arquivo do sul"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_Title",
+    "value": "Fuga rochosa"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_Common",
+    "value": "Há um barulho vindo daquela pedra.\nA dupla decidiu ir investigar!"
+  },
+  {
+    "key": "MID_WIN17_UnderRock_3",
+    "value": "Um inimigo surge do solo! É hora de\nfugi... Hum, se retirar discretamente..."
+  },
+  {
+    "key": "MID_WIN17_UnderRock_4",
+    "value": "O viajante em apuros foi salvo e\nlevado de volta ao vilarejo."
+  },
+  {
+    "key": "MID_WIN17_UnderRock_5",
+    "value": "Gatos? Um cachorro? Um coelho?!\nQue fofo! A dupla está encantada..."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202407R",
+    "value": "A volta de Visão-guia"
+  },
+  {
+    "key": "MID_SCF_ビーチとフェー",
+    "value": "Feh na praia"
+  },
+  {
+    "key": "MID_SCF_ビーチとフェー_HELP",
+    "value": "Uma estátua da Feh aproveitando as férias\nde verão na praia, relaxando com as patas\nesticadas. É um item de evento."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202408",
+    "value": "Pedras etéreas PH"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202408",
+    "value": "Usadas nas Investidas etéreas para construir\nestruturas disponíveis por tempo limitado.\nApós esse período, as pedras serão perdidas."
+  },
+  {
+    "key": "MID_VOTE_TERM_202408",
+    "value": "Encontros revigorantes"
+  },
+  {
+    "key": "MID_JOURNEY_HELP_DIALOG_03_03_v0808",
+    "value": "-Eventos de memória disponíveis-\nVocê pode desbloquear um\nevento de memória usando 10\nfragmentos de memória.\n\nVocê pode desbloquear eventos\nde memória até seis vezes a cada\njornada dupla."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202408",
+    "value": "Rei do passado, rainha do futuro 2"
+  },
+  {
+    "key": "MID_CAPABILITY_LARGE_VESSEL",
+    "value": "Grande talento"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202408",
+    "value": "Arquivo do oeste"
+  },
+  {
+    "key": "MID_SPR18_Alone_Title",
+    "value": "Solidão jamais"
+  },
+  {
+    "key": "MID_SPR18_Alone_Common",
+    "value": "De manhã cedo, tarde da noite...\nAlguém saiu de mansinho para..."
+  },
+  {
+    "key": "MID_SPR18_Alone_3",
+    "value": "Para comer um biscoito?! Não é justo!\nEssa é uma situação constrangedora."
+  },
+  {
+    "key": "MID_SPR18_Alone_4",
+    "value": "Treinar por conta própria?! Boa ideia!\nMas com companhia é ainda melhor."
+  },
+  {
+    "key": "MID_SPR18_Alone_5",
+    "value": "O nascer do sol deixa o céu lindo. As\nmaravilhas de treinar tarde da noite."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202408",
+    "value": "Um raio de esperança"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_9",
+    "value": "Festival de Hoshido"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_9",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202408_01",
+    "value": "Encontro célebre"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202409",
+    "value": "Rei do passado, rainha do futuro 3"
+  },
+  {
+    "key": "MID_UNIT_EDIT_ENGAGE_HELP_DIALOG_04_v0809a",
+    "value": "-Mais informações-\nHeróis de emblema não podem se\nengajar a cópias deles mesmos.\n\nHeróis de emblema só podem se\nengajar a um herói, mesmo que\nvocê tenha duas ou mais cópias\ndo mesmo herói."
+  },
+  {
+    "key": "MID_CONFIG_SHOW_TAMER_ACCESSORY",
+    "value": "Exibir amparo"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05_v0809b",
+    "value": "-O que as réplicas não herdam-\n・ Combinações\n・ Pontos fortes ascendentes\n・ Trajes resplandecentes\n・ Essências de amparo\n・ Dádivas\n・ Selos sagrados\n・ Acessórios"
+  },
+  {
+    "key": "MID_ITEM_TAMER_SOUL",
+    "value": "Essência de amparo"
+  },
+  {
+    "key": "MID_ITEM_HELP_TAMER_SOUL",
+    "value": "Após usar a essência de amparo em um Herói,\nesse herói poderá equipar acessórios de\namparo e obterá PV, Atq., Vel., Def. e Res. +1."
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202409",
+    "value": "Arquivo do norte"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_Title",
+    "value": "Treino na cachoeira"
+  },
+  {
+    "key": "MID_AUT17_Waterfall_Common",
+    "value": "A dupla medita sob a cortina de água!\nA ferocidade aguça suas mentes."
+  },
+  {
+    "key": "MID_AUT17_Waterfall_3",
+    "value": "Um objeto duro cai! Ai!\nParece que precisam treinar mais..."
+  },
+  {
+    "key": "MID_AUT17_Waterfall_4",
+    "value": "Uma mão lava a outra! Sagacidade e\nreações rápidas salvaram o dia."
+  },
+  {
+    "key": "MID_AUT17_Waterfall_5",
+    "value": "A água aguça seus sentidos... Como\nse dançassem com o perigo!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202409",
+    "value": "Espíritos ardentes"
+  },
+  {
+    "key": "MID_SKYCASTLE_EDIT_ADDFACILITY_HELP_DIALOG_03",
+    "value": "-Bônus de limite de éter-\nQuando as ânforas de éter\nchegam ao nível 4, seu limite de\narmazenamento aumenta para\n400. (No início da temporada, o\néter está em 250.)"
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_8",
+    "value": "Amparado"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SELL_USED_TAMER_SOUL_WARNING",
+    "value": "Você está prestes a usar \"mandar\npara casa\" em um herói com uma\nessência de amparo.\n\nTem certeza de que quer mandar\neste herói para casa?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_USED_TAMER_SOUL_WARNING",
+    "value": "Você está prestes a usar \"herdar\nhabilidade\" em um herói com uma\nessência de amparo.\n\nTem certeza de que quer herdar a\nhabilidade deste herói?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_USED_TAMER_SOUL_WARNING",
+    "value": "Você está prestes combinar um\nherói com uma essência de amparo.\n\nTem certeza de que quer combinar\neste herói?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_GENERATE_USED_TAMER_SOUL_WARNING",
+    "value": "Você está prestes a compilar um\nmanual de combate de um herói\ncom uma essência de amparo.\n\nTem certeza de que quer compilar um\nmanual de combate com este herói?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL",
+    "value": "Essência de amparo"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_CONFIRM",
+    "value": "Usar a essência de amparo?\n\nHeróis nos quais a essência de\namparo é usada podem equipar\namparos, além de obter PV, Atq.,\nVel., Def. e Res. +1."
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_CONFIRM_DECIDE",
+    "value": "Usar essência"
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_INFO",
+    "value": "Escolha o herói que receberá a essência."
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_TAMER",
+    "value": "Herói amparado\n\nPV, Atq., Vel., Def. e Res. +1\n\nUse a essência de amparo em heróis que não\nsejam o herói amparado para conceder a esses\nheróis PV, Atq., Vel., Def. e Res. +1. Além disso,\neles poderão equipar amparos como acessórios."
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_00",
+    "value": "-Usar essência de amparo-\nAo usar a essência de amparo em\num Herói, ele obtém a habilidade\nde equipar acessórios de amparo,\nalém de obter PV, Atq., Vel., Def.\ne Res. +1."
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_01",
+    "value": "-Efeitos na Arena-\nMelhoras obtidas com essências\nde amparo não influenciam como\natributos são tratados na seleção\nde adversários em modos como\na Arena."
+  },
+  {
+    "key": "MID_UNIT_EDIT_TAMER_SOUL_HELP_DIALOG_02",
+    "value": "-Mais Informações-\nVocê pode equipar heróis que não\nsejam heróis amparados com\namparos. Qualquer amparo pode\nser equipado por um número\nindefinido de heróis aos quais\nvocê concedeu uma essência\nde amparo."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202409R",
+    "value": "A volta de Grandes esperanças"
+  },
+  {
+    "key": "MID_VOTE_TERM_202409",
+    "value": "Análogos ao gelo"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202410",
+    "value": "Rei do passado, rainha do futuro 4"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_1",
+    "value": "Seq. inicial (Livro V)"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_2",
+    "value": "S. inicial (Livro V 2ª p.)"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_3",
+    "value": "Epílogo (Livro V)"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_4",
+    "value": "Um amparo diário: Parte 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202410_5",
+    "value": "Um amparo diário: Parte 2"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202410",
+    "value": "Arquivo do leste"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_Title",
+    "value": "Bombas vulcânicas"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_Common",
+    "value": "Ao atravessar as encostas vulcânicas…\nAaah! Uma bomba de lava é lançada!"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_3",
+    "value": "A dupla voa para longe! O medo é\nparalisante e a natureza é destrutiva."
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_4",
+    "value": "No último segundo… Conseguiram\ndesviar! Ufa, que alívio!"
+  },
+  {
+    "key": "MID_SUM20_VolcanicBombs_5",
+    "value": "Com agilidade a mandam para longe.\nUau! Parece que o vulcão se rendeu!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202410",
+    "value": "Futuro latente"
+  },
+  {
+    "key": "MID_VOTE_TERM_202410",
+    "value": "Talento em flor"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202411R",
+    "value": "A volta de Degelo do conhecimento"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202411",
+    "value": "Rei do passado, rainha do futuro 5"
+  },
+  {
+    "key": "MID_UNIT_EDIT_CHANGING",
+    "value": "Escolhidos"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING8_3",
+    "value": "Final do Livro VIII"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202411",
+    "value": "Arquivo do sul"
+  },
+  {
+    "key": "MID_WIN18_Library_Title",
+    "value": "A biblioteca"
+  },
+  {
+    "key": "MID_WIN18_Library_Common",
+    "value": "Alguém traz um livro para lerem!\nSobre o que será a história..."
+  },
+  {
+    "key": "MID_WIN18_Library_3",
+    "value": "De tão fascinante, discutem pelo livro.\nMas, no final, ninguém fica com ele."
+  },
+  {
+    "key": "MID_WIN18_Library_4",
+    "value": "É uma história romântica! Ah... Seus\ncorações transbordaram de emoção."
+  },
+  {
+    "key": "MID_WIN18_Library_5",
+    "value": "Era só o começo! Continuam a ler\nabsortos... A se perder no tempo."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202411",
+    "value": "Farol inspirador"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_10",
+    "value": "Notícias frescas"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_10",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202411",
+    "value": "Ninjas, uni-vos!"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0900",
+    "value": "-Heróis recrutáveis-\nVocê só pode recrutar\nheróis lançados entre\na ver. 1.0 e a ver. 6.11.\n\nVocê não pode recrutar heróis\nque você enviar para a batalha,\nnem Alfonse, Sharena e Anna\nde outro mundo."
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9",
+    "value": "Livro IX, prólogo"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A",
+    "value": "Para comemorar a chegada do\nLivro IX, um novo estilo de castelo\nestá pronto para você!\n\nConfira!"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A_DIALOG",
+    "value": "Agora que você viu o estilo de\ncastelo celestial, você quer\nusá-lo?"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_V0900A_REVERT_AFTER",
+    "value": "Se você mudar de ideia, toque\nem \"Melhorar o castelo\", \"Mudar\nestilo\" e \"Castelo celestial\"."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202412",
+    "value": "Vento de Ositia"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65544",
+    "value": "Castelo celestial"
+  },
+  {
+    "key": "MID_SCF_防増援魔法陣",
+    "value": "Círculo mágico (D)"
+  },
+  {
+    "key": "MID_SCF_防増援魔法陣_HELP",
+    "value": "$aUm reforço aparece na rodada $a0 se um\nherói mítico com Chamado de equipe de\ndefesa está em sua equipe de defesa.\nObs.: veja o menu de ajuda \"Edit. equipe\ndefesa\" na torre etérea para mais detalhes."
+  },
+  {
+    "key": "MID_SCF_攻増援魔法陣",
+    "value": "Círculo mágico (A)"
+  },
+  {
+    "key": "MID_SCF_攻増援魔法陣_HELP",
+    "value": "$aObtenha reforço na rodada $a0 e uma ação\nextra uma vez por rodada se um herói mítico\ncom Chamada de grupo de ataque está no seu\ngrupo de ataque. Obs.: mais detalhes no menu\nde ajuda \"Edit. grupos ataque\" e \"Combate\"."
+  },
+  {
+    "key": "MID_SCF_増援魔法陣",
+    "value": "Círculo mágico"
+  },
+  {
+    "key": "MID_SCF_増援魔法陣_HOLIDAYHELP",
+    "value": "Um círculo mágico que invoca um reforço."
+  },
+  {
+    "key": "MID_SCF_天の国の玉座",
+    "value": "Trono celestial"
+  },
+  {
+    "key": "MID_SCF_天の国の玉座_HELP",
+    "value": "Neste nobre trono está sentado o rei celestial.\nCom pernas pontiagudas, algo está escondido\ndentro de sua base preta, mas o que será?"
+  },
+  {
+    "key": "MID_SCF_天の国の旗",
+    "value": "Estandarte celestial"
+  },
+  {
+    "key": "MID_SCF_天の国の旗_HELP",
+    "value": "Estandarte de Ásgarðr, origem de Rune\ne dos deuses."
+  },
+  {
+    "key": "MID_SCF_不思議な石板",
+    "value": "Tábua misteriosa"
+  },
+  {
+    "key": "MID_SCF_不思議な石板_HELP",
+    "value": "Uma tábua de pedra com o estilo similar a de\nRune. Um poder misterioso emana dela."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_09_v0900a",
+    "value": "-Efeito mítico do grupo de ataque\n(2)-\nSe um herói mítico com o efeito\nadicional: o Bônus de grupo de\nataque está em um grupo de\nataque (inclusive em espaço\nespecial ou de reforço) durante a\ntemporada correspondente, o\nespaço especial pode ser usado."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_16",
+    "value": "-Efeito mítico do grupo de ataque\n(3)-\nSe um herói mítico com efeito\nmítico: Chamada de grupo de\nataque está em um grupo de\nataque (inclusive em espaço\nespecial ou de reforço) durante a\ntemporada correspondente, o\nespaço de reforço pode ser usado.\nObs.: esses espaços têm os\nmesmos critérios para heróis dos\nespaços especiais e não impactam\naltitude."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_17",
+    "value": "Atributos de reforços crescem com\nbase no número total de vezes que\no herói mítico foi combinado,\nequivalente a +2 flores de dragão\npor combinação."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_18",
+    "value": "Para usar o espaço de reforço, é\npreciso ter um círculo mágico (A).\n\nO círculo mágico (A) não poderá\ndestruído."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_08_v0900a",
+    "value": "-Efeito mítico da equipe de defesa\n(2)-\nSe um herói com efeito mítico: o\nBônus de equipe de defesa está\nem uma equipe de defesa\n(inclusive em espaço especial\nou de reforço) durante a\ntemporada correspondente, o\nespaço especial pode ser usado."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_16",
+    "value": "-Efeito mítico da equipe de defesa\n(3)-\nSe um herói mítico com efeito\nmítico (3): Chamado de equipe\nde defesa está em uma equipe\nde defesa (inclusive em espaço\nespecial ou de reforço) durante a\ntemporada correspondente, o\nespaço de reforço pode ser usado.\nObs.: esses espaços têm os\nmesmos critérios para heróis dos\nespaços especiais e não impactam\naltitude."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_17",
+    "value": "Atributos de reforços crescem com\nbase no número total de vezes que\no herói mítico foi combinado,\nequivalente a +2 flores de dragão\npor combinação."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_18",
+    "value": "Para usar o espaço de reforço, é\npreciso ter um círculo mágico (D).\n\nO círculo mágico (D) não poderá\nser destruído."
+  },
+  {
+    "key": "MID_SKYCASTLE_BATTLE_TOP_HELP_DIALOG_22_v0900a",
+    "value": "-Efeitos desativados na temporada\nde caos-\nEstes efeitos lendários e míticos\nestarão desativados durante a\ntemporada de caos:\n・ Efeitos que melhoram os\natributos dos aliados.\n・ Efeitos que alteram o ganho e\na perda de altitude usando dádivas\ne combinações.\n・ Espaços especiais e de reforço"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_14_v0900a",
+    "value": "-Efeitos desativados na temporada\nde caos-\nEstes efeitos lendários e míticos\nestarão desativados durante a\ntemporada de caos:\n・ Efeitos que melhoram os\natributos dos aliados.\n・ Efeitos que alteram o ganho e\na perda de altitude usando dádivas\ne combinações.\n・ Espaços especiais e de reforço"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_14_v0900a",
+    "value": "-Efeitos desativados na temporada\nde caos-\nEstes efeitos lendários e míticos\nestarão desativados durante a\ntemporada de caos:\n・ Efeitos que melhoram os\natributos dos aliados.\n・ Efeitos que alteram o ganho e\na perda de altitude usando dádivas\ne combinações.\n・ Espaços especiais e de reforço"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202412",
+    "value": "Pedras etéreas geladas"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202412",
+    "value": "Usadas nas Investidas etéreas para construir\nestruturas disponíveis por tempo limitado.\nApós esse período, as pedras serão perdidas."
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_BATTLE",
+    "value": "Começar batalha?"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_TESTPLAY",
+    "value": "Iniciar luta amistosa?"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT_DISPATCH",
+    "value": "Começar batalha?"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND",
+    "value": "Esta equipe não inclui um herói que\npreencha os requisitos para poder\nusar o espaço de reforço.\n(Veja mais detalhes nas mensagens\nde ajuda em \"Criar grupo de ataque\".)"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_BLESSED",
+    "value": "Esta equipe não inclui um herói que\npreencha os requisitos para poder\nusar o espaço de reforço.\n\n* Herói lendário de temporada\n* Herói mítico de temporada de\nluz ou astro e herói abençoado"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND",
+    "value": "Um círculo mágico (A), que permite\nque o herói no espaço de reforço\ndo grupo de ataque apareça, não\nfoi colocado."
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED",
+    "value": "Um círculo mágico (A) foi colocado,\nmas nenhum herói está no seu espaço\nde reforço do grupo de ataque."
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_UNABLE",
+    "value": "O espaço de reforço não está\ndisponível nesta temporada, e o\nherói colocado nele será desabilitado."
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_BATTLE",
+    "value": "Continuar"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_TESTPLAY",
+    "value": "Ao combate!"
+  },
+  {
+    "key": "MID_SKYCASTLE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE_DISPATCH",
+    "value": "Enviar"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_TROOP_ONLY_MAGIC_CIRCLE_UNIT_WARNING",
+    "value": "Não há mais heróis em sua equipe\nfora do seu espaço de reforço."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_TEXT",
+    "value": "Parar de editar o mapa?"
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND",
+    "value": "Esta equipe não inclui um herói que\npreencha os requisitos para poder\nusar um espaço de reforço."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED",
+    "value": "Um círculo mágico (D) foi colocado,\nmas nenhum herói está no seu espaço\nde reforço da equipe de defesa."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND",
+    "value": "Um círculo mágico (D), que permite\nque o herói no espaço de reforço da\nsua equipe de defesa apareça, não\nfoi colocado."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_DECIDE",
+    "value": "Parar"
+  },
+  {
+    "key": "MID_SKYCASTLE_TROOP_REINFORCEMENT",
+    "value": "Reforço"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202412",
+    "value": "Arquivo do oeste"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_Title",
+    "value": "Rio abaixo"
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_Common",
+    "value": "O sol quente primaveril, o curso do\nrio... A paisagem lhes traz paz."
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_3",
+    "value": "O que é aquilo descendo rio abaixo?\nA dupla fica sem palavras."
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_4",
+    "value": "Ah! Lindas pétalas cobrem o rio...\nHá cerejeiras em flor rio acima."
+  },
+  {
+    "key": "MID_SPR19_RiverFlow_5",
+    "value": "Um tesouro? A dupla corre para\npegá-lo. Isso sim é motivo de orgulho!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202412",
+    "value": "Rei do passado, rainha do futuro (Final)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202412",
+    "value": "Aquecimento na neve"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202501",
+    "value": "Desvelando-me"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202501",
+    "value": "Fiora e irmãs 1"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202501",
+    "value": "Atrás da luz"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_OFFENSE_HELP_DIALOG_17_2_v0901a",
+    "value": "Os reforços podem obter o bônus\nde atributo dos efeitos míticos,\nmesmo que sejam heróis míticos.\n\nSe o reforço é um herói mítico, ele\nnão obtém o bônus de atributo de\nseu próprio efeito mítico, nem o\nconcede aos aliados."
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKYCASTLE_DEFENSE_HELP_DIALOG_17_2_v0901a",
+    "value": "Os reforços podem obter o bônus\nde atributo dos efeitos míticos,\nmesmo que sejam heróis míticos.\n\nSe o reforço é um herói mítico, ele\nnão obtém o bônus de atributo de\nseu próprio efeito mítico, nem o\nconcede aos aliados."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_ONLY_MAGIC_CIRCLE_SLOT",
+    "value": "$aNa configuração $a0, se nenhum\nherói permanecer em sua equipe de\ndefesa fora de seu espaço de reforço,\nAlfonse, Sharena e Anna em nível 40\nirão defender, e o herói de reforço\naparecerá."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_LEGEND_NOT_FOUND_MAP_INDEX",
+    "value": "$aA equipe de defesa na configuração\n$a0 não inclui um herói mítico que\npode ativar o espaço de reforço, então\no espaço de reforço está inativo."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_ORGANIZED_MAP_INDEX",
+    "value": "$aUm Círculo mágico (D) foi colocado\nna configuração $a0, mas nenhum\nherói está no seu espaço de reforço\nda equipe de defesa."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_FACILITY_NOT_FOUND_MAP_INDEX",
+    "value": "$aUm Círculo mágico (D), que faz\naparecer o herói no espaço de\nreforço da sua equipe de defesa\nna configuração $a0, não foi\ncolocado."
+  },
+  {
+    "key": "MID_SKYCASTLE_DEFENSE_MAGIC_CIRCLE_SLOT_CONFIRM_DIALOG_WARNING_NOT_BLESSED",
+    "value": "$aO herói no espaço de reforço da\nequipe defensiva na configuração\n$a0 não cumpre nenhuma das\ncondições a seguir:\n・ Heróis lendários de temporada\n・ Heróis míticos da temporada\nde trevas ou anima e heróis com\ndádivas"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202501R",
+    "value": "A volta de Portal do olvido"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202501_2",
+    "value": "Um presente futuro"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202501",
+    "value": "Arquivo do norte"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_Title",
+    "value": "Coroação surpresa"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_Common",
+    "value": "Boa ideia para uma surpresa! Preparar\nem segredo valorizará o presente."
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_3",
+    "value": "A coroa está pronta para ser exibida...\nMas não! O vento levou-a para longe."
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_4",
+    "value": "Ah! Uma coroação floral acontece. É o\nsorriso mais bonito que qualquer flor!"
+  },
+  {
+    "key": "MID_SUM21_FlowerCrown_5",
+    "value": "Ah... Ambos com a mesma ideia!\nAves voam felizes ao comemorar."
+  },
+  {
+    "key": "MID_SCF_８周年ケーキ",
+    "value": "Bolo de aniversário"
+  },
+  {
+    "key": "MID_SCF_８周年ケーキ_HELP",
+    "value": "Um bolo enorme feito para celebrar o\noitavo aniversário. É um item de evento."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202502",
+    "value": "Pedras etéreas PH"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202502",
+    "value": "Usadas nas Investidas etéreas para construir\nestruturas disponíveis por tempo limitado.\nApós esse período, as pedras serão perdidas."
+  },
+  {
+    "key": "MID_VOTE_TERM_202502",
+    "value": "Resistência do deserto"
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_BUTTON_SCOUTED_PERSON",
+    "value": "Este herói já é um aliado."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_09",
+    "value": "・Você não pode recrutar o\nmesmo herói mais de uma vez\ndurante o mesmo evento. Por\nexemplo, se você recrutar Takumi:\nO imprevisível durante o evento,\nvocê não poderá recrutá-lo\nnovamente.\n・No próximo evento, você poderá\nrecrutar esse herói novamente."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202502",
+    "value": "Espera eterna"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202502",
+    "value": "Arquivo do leste"
+  },
+  {
+    "key": "MID_AUT18_Water_Title",
+    "value": "A vida sob a areia"
+  },
+  {
+    "key": "MID_AUT18_Water_Common",
+    "value": "Está quente, e eles estão loucos por\nágua! Hora de cavar sob a areia seca..."
+  },
+  {
+    "key": "MID_AUT18_Water_3",
+    "value": "Ah, não! Não é água; é um escorpião!\nO suor é o único para saturar a areia..."
+  },
+  {
+    "key": "MID_AUT18_Water_4",
+    "value": "Uma pequena poça de água surge.\nFinalmente, eles matam a sede. Ah..."
+  },
+  {
+    "key": "MID_AUT18_Water_5",
+    "value": "Que surpresa, um oásis no deserto!\nUm frescor para o corpo e o espírito."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202502",
+    "value": "Além do espelho"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_11",
+    "value": "Estufa ensolarada"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_11",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202503",
+    "value": "OTDUH 2025: Final"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202503",
+    "value": "Arquivo do sul"
+  },
+  {
+    "key": "MID_WIN19_Wind_Title",
+    "value": "Mudando de curso"
+  },
+  {
+    "key": "MID_WIN19_Wind_Common",
+    "value": "Uma ventania impede o avanço... É\nclaro que esse botão pode acalmá-la!"
+  },
+  {
+    "key": "MID_WIN19_Wind_3",
+    "value": "Incapazes de suportar o vento... As\npessoas voaram para longe. Tão perto..."
+  },
+  {
+    "key": "MID_WIN19_Wind_4",
+    "value": "Um age rápido e salva o outro!\nMas a rajada os leva."
+  },
+  {
+    "key": "MID_WIN19_Wind_5",
+    "value": "A direção muda! Então, o par\nfoge com a ajuda do vento."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202503",
+    "value": "Finalmente amigos?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_0",
+    "value": "Heroes / Mystery / Echoes"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_1",
+    "value": "Heroes / Genealogy / Thracia 776"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_2",
+    "value": "Binding / Blazing / Sacred Stones"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_3",
+    "value": "Path of Radiance / Radiant Dawn"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_4",
+    "value": "Fates / Three Houses"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_SHOP_TREE_2025_5",
+    "value": "Awakening / Engage"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202503",
+    "value": "Resistir ao caos"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202503R",
+    "value": "A volta de Devoção por proteger"
+  },
+  {
+    "key": "MID_VOTE_TERM_202503_01",
+    "value": "Em guarda, sentido..."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202504",
+    "value": "Pequenos heróis"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504",
+    "value": "Para comemorar o 35º aniversário\nde Fire Emblem, um novo estilo\nde castelo 8 bits está pronto\npara você!\n\nConfira!"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504_DIALOG",
+    "value": "Após ver o estilo de castelo\n8 bits, você quer usá-lo?\n"
+  },
+  {
+    "key": "MID_HOME_PRESENT_ELITE_CASTLE_202504_REVERT_AFTER",
+    "value": "Se mudar de ideia, toque em\n\"Melhorar o castelo\", depois em\n\"Mudar estilo\" e \"Castelo 8 bits\"."
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202504",
+    "value": "Arquivo do oeste"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_Title",
+    "value": "Herói faminto"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_Common",
+    "value": "Não se deve comer ao caminhar! Mas\na fome chegou e assumiu o controle."
+  },
+  {
+    "key": "MID_SPR20_EatWalking_3",
+    "value": "O faminto come tudo rapidamente.\nMas engasga! Ufa! Essa foi por pouco!"
+  },
+  {
+    "key": "MID_SPR20_EatWalking_4",
+    "value": "Sempre grato pelo lembrete,\no faminto oferece a metade maior."
+  },
+  {
+    "key": "MID_SPR20_EatWalking_5",
+    "value": "A comida atrai os animais. Ambos\nsaem satisfeitos: barriga e coração."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202504",
+    "value": "Legado de dragão"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_LV65545",
+    "value": "Castelo 8 bits"
+  },
+  {
+    "key": "MID_SCF_マルスの像",
+    "value": "Estátua de Marth"
+  },
+  {
+    "key": "MID_SCF_マルスの像_HELP",
+    "value": "Qual o seu favorito? Fire Emblem: Shadow\nDragon ou Fire Emblem: Mystery of the\nEmblem? Então, coloque essa estátua de\n8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_アルムの像",
+    "value": "Estátua de Alm"
+  },
+  {
+    "key": "MID_SCF_アルムの像_HELP",
+    "value": "Fire Emblem Echoes: Shadows of Valentia é o\nseu favorito? Então, coloque essa estátua de\n8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_セリカの像",
+    "value": "Estátua de Celica"
+  },
+  {
+    "key": "MID_SCF_セリカの像_HELP",
+    "value": "Fire Emblem Echoes: Shadows of Valentia é\no seu favorito? Então, coloque essa estátua\nde 8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_シグルドの像",
+    "value": "Estátua de Sigurd"
+  },
+  {
+    "key": "MID_SCF_シグルドの像_HELP",
+    "value": "Fire Emblem: Genealogy of the Holy War é\no seu favorito? Então, coloque essa estátua\nde 8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_セリスの像",
+    "value": "Estátua de Seliph"
+  },
+  {
+    "key": "MID_SCF_セリスの像_HELP",
+    "value": "Fire Emblem: Genealogy of the Holy War é\no seu favorito? Então, coloque essa estátua\nde 8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_リーフの像",
+    "value": "Estátua de Leif"
+  },
+  {
+    "key": "MID_SCF_リーフの像_HELP",
+    "value": "Fire Emblem: Thracia 776 é o seu favorito?\nEntão, coloque essa estátua de 8 bits\nem sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_ロイの像",
+    "value": "Estátua de Roy"
+  },
+  {
+    "key": "MID_SCF_ロイの像_HELP",
+    "value": "Fire Emblem: The Binding Blade é o seu\nfavorito? Então, coloque essa estátua\nde 8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_リンの像",
+    "value": "Estátua de Lyn"
+  },
+  {
+    "key": "MID_SCF_リンの像_HELP",
+    "value": "Fire Emblem: The Blazing Blade é o seu\nfavorito? Então, coloque essa estátua\nde 8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_エリウッドの像",
+    "value": "Estátua de Eliwood"
+  },
+  {
+    "key": "MID_SCF_エリウッドの像_HELP",
+    "value": "Fire Emblem: The Blazing Blade é o seu\nfavorito? Então, coloque essa estátua\nde 8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_ヘクトルの像",
+    "value": "Estátua de Hector"
+  },
+  {
+    "key": "MID_SCF_ヘクトルの像_HELP",
+    "value": "Fire Emblem: The Blazing Blade é o seu\nfavorito? Então, coloque essa estátua\nde 8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_エイリークの像",
+    "value": "Estátua de Eirika"
+  },
+  {
+    "key": "MID_SCF_エイリークの像_HELP",
+    "value": "Fire Emblem: The Sacred Stones é o seu\nfavorito? Então, coloque essa estátua\nde 8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_エフラムの像",
+    "value": "Estátua de Ephraim"
+  },
+  {
+    "key": "MID_SCF_エフラムの像_HELP",
+    "value": "Fire Emblem: The Sacred Stones é o seu\nfavorito? Então, coloque essa estátua\nde 8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_アイクの像",
+    "value": "Estátua de Ike"
+  },
+  {
+    "key": "MID_SCF_アイクの像_HELP",
+    "value": "Qual é o seu favorito? Fire Emblem: Path of\nRadiance ou Fire Emblem: Radiant Dawn?\nEntão, coloque essa estátua de 8 bits em sua\ntorre etérea!"
+  },
+  {
+    "key": "MID_SCF_ミカヤの像",
+    "value": "Estátua de Micaiah"
+  },
+  {
+    "key": "MID_SCF_ミカヤの像_HELP",
+    "value": "Fire Emblem: Radiant Dawn é o seu favorito?\nEntão, coloque essa estátua de 8 bits em sua\ntorre etérea!"
+  },
+  {
+    "key": "MID_SCF_サザの像",
+    "value": "Estátua de Sothe"
+  },
+  {
+    "key": "MID_SCF_サザの像_HELP",
+    "value": "Fire Emblem: Radiant Dawn é o seu favorito?\nEntão, coloque essa estátua de 8 bits em sua\ntorre etérea!"
+  },
+  {
+    "key": "MID_SCF_クロムの像",
+    "value": "Estátua de Chrom"
+  },
+  {
+    "key": "MID_SCF_クロムの像_HELP",
+    "value": "Fire Emblem Awakening é o seu favorito?\nEntão, coloque essa estátua de 8 bits em sua\ntorre etérea!"
+  },
+  {
+    "key": "MID_SCF_ルキナの像",
+    "value": "Estátua de Lucina"
+  },
+  {
+    "key": "MID_SCF_ルキナの像_HELP",
+    "value": "Fire Emblem Awakening é o seu favorito?\nEntão, coloque essa estátua de 8 bits em\nsua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_ルフレ男の像",
+    "value": "Estátua de Robin M"
+  },
+  {
+    "key": "MID_SCF_ルフレ男の像_HELP",
+    "value": "Fire Emblem Awakening é o seu favorito?\nEntão, coloque essa estátua de 8 bits em\nsua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_ルフレ女の像",
+    "value": "Estátua de Robin F"
+  },
+  {
+    "key": "MID_SCF_ルフレ女の像_HELP",
+    "value": "Fire Emblem Awakening é o seu favorito?\nEntão, coloque essa estátua de 8 bits em\nsua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_カムイ男の像",
+    "value": "Estátua de Corrin M"
+  },
+  {
+    "key": "MID_SCF_カムイ男の像_HELP",
+    "value": "Fire Emblem Fates é o seu favorito?\nEntão, coloque essa estátua de 8 bits\nem sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_カムイ女の像",
+    "value": "Estátua de Corrin F"
+  },
+  {
+    "key": "MID_SCF_カムイ女の像_HELP",
+    "value": "Fire Emblem Fates é o seu favorito?\nEntão, coloque essa estátua de 8 bits\nem sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_ベレトの像",
+    "value": "Estátua de Byleth M"
+  },
+  {
+    "key": "MID_SCF_ベレトの像_HELP",
+    "value": "Fire Emblem: Three Houses é o seu favorito?\nEntão, coloque essa estátua de 8 bits em sua\ntorre etérea!"
+  },
+  {
+    "key": "MID_SCF_ベレスの像",
+    "value": "Estátua de Byleth F"
+  },
+  {
+    "key": "MID_SCF_ベレスの像_HELP",
+    "value": "Fire Emblem: Three Houses é o seu favorito?\nEntão, coloque essa estátua de 8 bits em sua\ntorre etérea!"
+  },
+  {
+    "key": "MID_SCF_エーデルの像",
+    "value": "Estátua de Edelgard"
+  },
+  {
+    "key": "MID_SCF_エーデルの像_HELP",
+    "value": "Fire Emblem: Three Houses é o seu favorito?\nEntão, coloque essa estátua de 8 bits em sua\ntorre etérea!"
+  },
+  {
+    "key": "MID_SCF_ディミトリの像",
+    "value": "Estátua de Dimitri"
+  },
+  {
+    "key": "MID_SCF_ディミトリの像_HELP",
+    "value": "Fire Emblem: Three Houses é o seu favorito?\nEntão, coloque essa estátua de 8 bits em sua\ntorre etérea!"
+  },
+  {
+    "key": "MID_SCF_クロードの像",
+    "value": "Estátua de Claude"
+  },
+  {
+    "key": "MID_SCF_クロードの像_HELP",
+    "value": "Fire Emblem: Three Houses é o seu favorito?\nEntão, coloque essa estátua de 8 bits em sua\ntorre etérea!"
+  },
+  {
+    "key": "MID_SCF_リュール男の像",
+    "value": "Estátua de Alear H"
+  },
+  {
+    "key": "MID_SCF_リュール男の像_HELP",
+    "value": "Fire Emblem Engage é o seu favorito?\nEntão, coloque essa estátua de 8 bits\nem sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_リュール女の像",
+    "value": "Estátua de Alear M"
+  },
+  {
+    "key": "MID_SCF_リュール女の像_HELP",
+    "value": "Fire Emblem Engage é o seu favorito?\nEntão, coloque essa estátua de 8 bits\nem sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_樹の像",
+    "value": "Estátua de Itsuki"
+  },
+  {
+    "key": "MID_SCF_樹の像_HELP",
+    "value": "Tokyo Mirage Sessions ♯FE Encore é o seu\nfavorito? Então, coloque essa estátua de\n8 bits em sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_アルフォンスの像",
+    "value": "Estátua de Alfonse"
+  },
+  {
+    "key": "MID_SCF_アルフォンスの像_HELP",
+    "value": "Fire Emblem Heroes é o seu favorito?\nEntão, coloque essa estátua de 8 bits\nem sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_シャロンの像",
+    "value": "Estátua de Sharena"
+  },
+  {
+    "key": "MID_SCF_シャロンの像_HELP",
+    "value": "Fire Emblem Heroes é o seu favorito?\nEntão, coloque essa estátua de 8 bits\nem sua torre etérea!"
+  },
+  {
+    "key": "MID_SCF_アンナの像",
+    "value": "Estátua de Anna"
+  },
+  {
+    "key": "MID_SCF_アンナの像_HELP",
+    "value": "Fire Emblem Heroes é o seu favorito?\nEntão, coloque essa estátua de 8 bits\nem sua torre etérea!"
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202504",
+    "value": "Pedras etéreas PH"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202504",
+    "value": "Usadas nas Investidas etéreas para construir\nestruturas disponíveis por tempo limitado.\nApós esse período, as pedras serão perdidas."
+  },
+  {
+    "key": "MID_VOTE_TERM_202505",
+    "value": "Futuro confiado"
+  },
+  {
+    "key": "MID_CHAIN_ARENA_HELP_DIALOG_10_v0905",
+    "value": "-Retirada tática-\nTrês vezes por sequência de\nvitórias, você pode voltar à tela\nanterior sem perder a pontuação,\nnem sua sequência de vitórias.\nMas, se você reiniciar a sua\nsequência, as retiradas táticas\nficarão disponíveis novamente."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_02_v0905",
+    "value": "-Heróis recrutáveis-\nVocê só pode recrutar\nheróis lançados entre\na ver. 1.0 e a ver. 6.11.\n\nVocê não pode recrutar heróis\nque você enviar para a batalha,\nnem Alfonse, Sharena, Anna ou\nAsh com quem você iniciar."
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06_v0905",
+    "value": "Como moldar sua réplica:\n・ Na câmara 13 e nas câmaras\nsuperiores, duas habilidades\nacima de um limite definido de PH\nserão exibidas por espaço.\n・ Na câmara 25, três habilidades\nque estejam acima de um limite\nparticularmente alto de PH\nserão exibidas."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202505",
+    "value": "Cópia sombria"
+  },
+  {
+    "key": "MID_RESERVE_BARRACKS_TOP_HELP_DIALOG_03_v0905",
+    "value": "-Mais informações-\nHeróis incluídos nas reservas\nperderão selos, acessórios,\nparcerias, apoio ao invocador e\nengajamentos relacionados."
+  },
+  {
+    "key": "MID_HOME_YOU_ARE_HERO_MISSION_NOTIFICATION",
+    "value": "Receba uma recompensa todos\nos dias durante \"Hora de brilhar\"."
+  },
+  {
+    "key": "MID_HOME_YOU_ARE_HERO_NAVIGATION_JUMP",
+    "value": "Hora de brilhar"
+  },
+  {
+    "key": "MID_CONFIG_HOME_NOTIFICATION_YOU_ARE_HERO",
+    "value": "Hora de brilhar\nInício (notificação)"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_TITLE",
+    "value": "Hora de brilhar"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_DAYS",
+    "value": "$aTermina em $a0 dia(s)."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_HOURS",
+    "value": "$aTermina em $a0 h(s)."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_REMAINING_MINUTES",
+    "value": "$aTermina em $a0 min(s)."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_CLOSED",
+    "value": "O evento foi encerrado."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_STAMINA",
+    "value": "Energia do herói"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_WARNING_NO_STAMINA",
+    "value": "Sem energia do herói suficiente."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_WARNING_TERM_EXPIRED",
+    "value": "O evento foi encerrado."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_DAILY_BONUS_REWARD",
+    "value": "Recompensas diárias!"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_DAILY_BONUS_INFO",
+    "value": "Complete um mapa e ganhe uma\nrecompensa por dia por até 5 dias."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_FIRST_REWARD",
+    "value": "Recompensa (1ª vitória):"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_STAGE_SELECT",
+    "value": "Selec. etapa"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_GAIN_ENHANCE",
+    "value": "Obter efeito"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_SYSTEM_MENU",
+    "value": "Reiniciar"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BUTTON_REWARD",
+    "value": "Ver recompensas"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BONUS_TITLE",
+    "value": "Herói bônus"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_BONUS_VERSION",
+    "value": "$aVersão: $a0"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_CONFIRM",
+    "value": "Iniciar o evento?"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_WARNING",
+    "value": "Você só pode alterar sua equipe\ndurante o evento se reiniciar,\nselecionando o botão Reiniciar."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_DECIDE",
+    "value": "Iniciar"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_FAILED",
+    "value": "Não é possível iniciar o evento."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_SET_TROOP_DIALOG_FAILED_WARNING_TROOP_RESTRICTION",
+    "value": "Todos os espaços em sua\nequipe devem ser preenchidos\npor um herói.\n\nHeróis repetidos não são\npermitidos.\n\nVocê pode incluir apenas um\naliado com Canto ou Dança\nna sua equipe.\n\nVocê pode incluir apenas um\naliado com Salvador."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_ENTRANCE_GAIN_BONUS_ENHANCE_DIALOG_CONFIRM",
+    "value": "Heróis de bônus de versão\nreceberam efeitos positivos."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST",
+    "value": "Reiniciar"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_CONFIRM",
+    "value": "Começar do início?"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_WARNING",
+    "value": "Todo o progresso será perdido,\nexceto recompensas. A energia\nconsumida será restaurada."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_SYSTEM_MENU_START_OVER_FROM_FIRST_DIALOG_DECIDE",
+    "value": "Reiniciar"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_STAGE",
+    "value": "$aEstrato $a0"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_HELP",
+    "value": "$aSelecione um efeito. (restante: $a0)"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_NONE",
+    "value": "Não obter"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_CONFIRM",
+    "value": "Obter este efeito?"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_DECIDE",
+    "value": "Obter"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_NONE_CONFIRM",
+    "value": "Fechar sem obtê-lo?"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_GAIN_ENHANCE_DIALOG_NONE_DECIDE",
+    "value": "Fechar"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_00",
+    "value": "Seus heróis favoritos lutam com\nefeitos positivos!"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_01",
+    "value": "Hora de brilhar:\nenvie seus heróis favoritos.\n\nHeróis acumulam efeitos\npositivos para se fortalecerem."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_02",
+    "value": "Envio:\n・ 1 energia do herói é consumida\nquando heróis são enviados.\n・ A energia do herói é restaurada\ncompletamente ao perder no\nestrato com o chefe final. (A\nenergia não é restaurada se a\nde seu herói já estiver completa)."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_03",
+    "value": "Detalhes do evento:\nNo início de cada rodada,\ntodos os heróis recebem todos os\nefeitos obtidos por completar\nmapas e receber bônus."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_04",
+    "value": "Formando sua equipe:\n・ Heróis repetidos não são\npermitidos.\n・ Você pode incluir apenas um\naliado com Canto ou Dança.\n・ Você pode incluir apenas um\naliado com Salvador."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_05",
+    "value": "Heróis de bônus de versão:\nHeróis de versões do jogo\nque caem no bônus de versão\npodem receber três efeitos\npositivos no início do evento.\n\n(Os efeitos são aleatórios e\ndecididos automaticamente)."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_06",
+    "value": "Chances de bônus:\nApós completar mapas, você pode\nconceder efeitos a heróis, dentre\nas opções disponíveis."
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_07",
+    "value": "Fortaleça com bônus:\nAo enviar em cada mapa, PV,\nAtq., Vel., Def. e Res. dos heróis\naumentam em 2 vezes o número\nde efeitos obtidos até tal ponto.\n(Heróis de bônus de versão:\nmáx.: 26; outros heróis: máx.: 20)"
+  },
+  {
+    "key": "MID_YOU_ARE_HERO_HELP_DIALOG_08",
+    "value": "Mais informações:\n・ Efeitos de temporada de heróis\nmíticos/lendários são desativados.\n・ Habilidades harmonizadas ou\nduplas não podem ser usadas.\n・ Não é possível obter EXP/PH.\n・ Você pode obter mérito\nde herói."
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202505",
+    "value": "Arquivo do norte"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_Title",
+    "value": "As goteiras no teto"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_Common",
+    "value": "Por causa das goteiras no teto,\nhá um balde bem grande no depósito."
+  },
+  {
+    "key": "MID_SUM22_RainLeak_3",
+    "value": "As gotas parecem pingar em todos.\nComo? Há alguém as guiando?"
+  },
+  {
+    "key": "MID_SUM22_RainLeak_4",
+    "value": "De onde saiu essa rã?! Bem, vendo\nela de perto, até que é bonita..."
+  },
+  {
+    "key": "MID_SUM22_RainLeak_5",
+    "value": "Goteiras? Isso é quase uma cachoeira!\nConter a chuva virou uma brincadeira."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202505R",
+    "value": "A volta de Espíritos ardentes"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202505",
+    "value": "Noivas a sós"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_12",
+    "value": "Nau marítimo"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_12",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202505_01",
+    "value": "Servindo à sombra"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9_2",
+    "value": "S. inicial (Liv. IX 2ª p.)"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202506",
+    "value": "Treva desperta"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202506",
+    "value": "Arquivo do leste"
+  },
+  {
+    "key": "MID_AUT19_Turnip_Title",
+    "value": "Nabo colossal"
+  },
+  {
+    "key": "MID_AUT19_Turnip_Common",
+    "value": "Um nabo enorme cresce na horta!\nColhê-lo requer força e determinação."
+  },
+  {
+    "key": "MID_AUT19_Turnip_3",
+    "value": "Não dá para arrancar! É tão grande...\nTodo mundo está frustrado."
+  },
+  {
+    "key": "MID_AUT19_Turnip_4",
+    "value": "Vai ser preciso trabalhar em grupo...\nContudo, arrancam apenas uma folha!"
+  },
+  {
+    "key": "MID_AUT19_Turnip_5",
+    "value": "Quando estavam prestes a desistir,\nFeh desce do céu e arranca o nabo."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202506",
+    "value": "A Irmã ideal"
+  },
+  {
+    "key": "MID_VOTE_TERM_202507",
+    "value": "Minha irmã é incrível!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202507R",
+    "value": "A volta de \"Um raio de esperança\""
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202507",
+    "value": "Filhas de Askr 1"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_1",
+    "value": "Seq. inicial (Livro VI)"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_2",
+    "value": "S. inicial (Livro VI 2ª p.)"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_SPECIAL_STORY_202507_3",
+    "value": "Epílogo (Livro VI)"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202507",
+    "value": "Arquivo do sul"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_Title",
+    "value": "Branco total"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_Common",
+    "value": "Uma nevasca feroz, um branco total!\nAonde foi a sua companhia?"
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_3",
+    "value": "A nevasca chega ao fim, mas não\na solidão. O mundo é vasto e cruel..."
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_4",
+    "value": "A nevasca chega ao fim... E ali, há\náguas termais! Uma bênção natural."
+  },
+  {
+    "key": "MID_WIN20_WhiteOut_5",
+    "value": "Os pinguins se unem para vencer o\nfrio! Aconchegados, eles se aquecem."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202507",
+    "value": "Sonho de libertar"
+  },
+  {
+    "key": "MID_SCF_向日葵畑とフェー",
+    "value": "Girassóis da Feh"
+  },
+  {
+    "key": "MID_SCF_向日葵畑とフェー_HELP",
+    "value": "Uma estátua da Feh, muito feliz em suas férias\nem meio a um campo de girassóis."
+  },
+  {
+    "key": "MID_ITEM_SKYCASTLE_202508",
+    "value": "Pedras etéreas PH"
+  },
+  {
+    "key": "MID_ITEM_HELP_SKYCASTLE_202508",
+    "value": "Usadas nas Investidas etéreas para construir\nestruturas disponíveis por tempo limitado.\nApós esse período, as pedras serão perdidas."
+  },
+  {
+    "key": "MID_VOTE_TERM_202508",
+    "value": "Proteção contra o sol"
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_06_v0908",
+    "value": "Como moldar sua réplica:\n・ Nas câmaras de 13 a 20,\nduas habilidades acima de\num limite definido de PH\nserão exibidas por espaço.\n・ Nas câmaras de 21 a 24, duas\nhabilidades que estejam acima\nde um limite particularmente\nalto de PH serão exibidas."
+  },
+  {
+    "key": "MID_IDOL_TOWER_HELP_DIALOG_07_v0908",
+    "value": "・ Na câmara 25, três habilidades\nque estejam acima de um limite\nparticularmente alto de PH e\nque apareçam na versão 8 ou\nposterior, serão exibidas."
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202508",
+    "value": "Filhas de Askr 2"
+  },
+  {
+    "key": "MID_SKYCASTLEHOLIDAY_EXCHANGE_CATEGORY_TITLE_MISC",
+    "value": "Decorações"
+  },
+  {
+    "key": "MID_SKYCASTLEHOLIDAY_EXCHANGE_CATEGORY_HELP_MISC",
+    "value": "Estruturas decorativas."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202508",
+    "value": "Determinação"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_13",
+    "value": "Palácio desértico"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_13",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202508_01",
+    "value": "Seja corajoso, herói!"
+  },
+  {
+    "key": "MID_OCCUPATION_RECOLLECTION_TITLE_202509",
+    "value": "Ross e companhia 1"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202509R",
+    "value": "A volta de Futuro latente"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202509",
+    "value": "Filhas de Askr 3"
+  },
+  {
+    "key": "MID_UNIT_INFO_BLESSING_CONNECT",
+    "value": "$aHerói de enlace\n\n・ Nível de apoio aliado e apoio do invocador\nsobem sempre que o herói entra em batalha,\npode superar o limite de nível S e chegar ao S+.\n・ Ao recebem benefícios de apoio, o herói de\nenlace e seu parceiro de apoio também ganham\n$a0/$a1 +$a2 durante o combate.\n・ Quando um herói que não seja o herói\nde enlace ganha um buquê, ele recebe\nos benefícios de $a3 descritos acima."
+  },
+  {
+    "key": "MID_ITEM_BOUQUET",
+    "value": "$aBuquê de $a0"
+  },
+  {
+    "key": "MID_ITEM_HELP_BOUQUET",
+    "value": "$a・ Nível de apoio aliado e apoio do invocador\nsobem sempre que o herói entra em batalha,\npode superar o limite de nível S e chegar ao S+.\n・ Ao recebem benefícios de apoio, o herói de\nenlace e seu parceiro de apoio também ganham\n$a0/$a1 +$a2 durante o combate."
+  },
+  {
+    "key": "MID_ITEM_HELP_TAMER_SOUL_FOR_INFO",
+    "value": "・ O herói pode equipar um amparo.\n・ O herói recebe PV/Atq./Vel./Def./Res. +1."
+  },
+  {
+    "key": "MID_UNIT_EDIT_GENERAL_FILTER_HERO_KIND_9",
+    "value": "Enlace"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SELL_USED_BOUQUET_WARNING",
+    "value": "Você está prestes a usar \"mandar\npara casa\" em um herói com\num buquê.\n\nTem certeza de que quer mandar\neste herói para casa?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_SKILL_TALENT_USED_BOUQUET_WARNING",
+    "value": "Você está prestes a usar\n\"herdar habilidade\" em\num herói com um buquê.\n\nTem certeza de que quer herdar a\nhabilidade deste herói?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_LIMIT_BREAK_USED_BOUQUET_WARNING",
+    "value": "Você está prestes a combinar\num herói com um buquê.\n\nTem certeza de que quer combinar\neste herói?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_STOCK_GENERATE_USED_BOUQUET_WARNING",
+    "value": "Você está prestes a compilar\num manual de combate de\num herói com um buquê.\n\nTem certeza de que quer compilar um\nmanual de combate com este herói?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_RECOLLECTION_5",
+    "value": "Ver nível S+"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_EMPTY",
+    "value": "Nenhum buquê disponível."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET",
+    "value": "Dar buquê"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP1",
+    "value": "Escolha um buquê."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP2",
+    "value": "Escolha o herói que receberá um buquê."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_SELECT_LEFT",
+    "value": "Desaparece"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_SELECT_RIGHT",
+    "value": "Dar"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_CONFIRM",
+    "value": "$aDar o $a0?"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_WARNING",
+    "value": "O efeito do buquê ativo será\nremovido se ele for trocado\npor um novo."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_DIALOG_BUTTON_DECIDE",
+    "value": "Dar"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_RANK_5",
+    "value": "S+"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_EFFECT_PAIR_5",
+    "value": "Se o parceiro de apoio faz parte\nda equipe do jogador, recebe\nAtq./Vel./Def./Res. +2 durante\no combate."
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_EFFECT_PLAYER_5",
+    "value": "PV +7, Atq./Vel./Def./Res. +2"
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_00",
+    "value": "-Dar buquês-\nQuando você dá um buquê para\num herói, tal herói ganha os\nefeitos do herói de enlace."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_01",
+    "value": "-Efeito 1-\nO nível de apoio aliado e apoio\ndo invocador aumentam sempre\nque o herói é enviado para a\nbatalha, podendo evoluir do nível\nmáximo S ao nível S+."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_02",
+    "value": "・ O apoio do invocador ganha\nPV +2 no nível S+.\n・ O apoio aliado anula a restrição\nde distância do benefício de apoio\nnível S que concede Atq./Vel.\n/Def./Res. +2 ao lutar lado a lado."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_03",
+    "value": "-Efeito 2-\nQuando um herói de enlace e\nseu parceiro de apoio recebem\nbenefícios de apoio, eles também\nrecebem melhora de atributos\ndurante o combate (de acordo\ncom cada buquê)."
+  },
+  {
+    "key": "MID_UNIT_EDIT_BOUQUET_HELP_DIALOG_04",
+    "value": "-Mais informações-\n・ Buquês podem ser dados\na heróis que não são heróis\nde enlace.\n\n・ Caso um herói receba melhora\nde atributos a partir do buquê de\nseu parceiro de apoio e do\nparceiro de apoio do outro herói,\napenas a melhora mais alta para\ncada atributo se aplica."
+  },
+  {
+    "key": "MID_CONNECT_BONDS_IDOLIZE_HELP_DIALOG_05_v0909b",
+    "value": "-O que as réplicas não herdam-\n・ Combinações\n・ Pontos fortes ascendentes\n・ Trajes resplandecentes\n・ Essências de amparo\n・ Buquês\n・ Dádivas\n・ Selos sagrados\n・ Acessórios"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202509",
+    "value": "Arquivo do oeste"
+  },
+  {
+    "key": "MID_SPR21_Feast_Title",
+    "value": "Festa das rosquinhas"
+  },
+  {
+    "key": "MID_SPR21_Feast_Common",
+    "value": "Três dias sem uma refeição decente...\nQuem vai pegar o que restou?"
+  },
+  {
+    "key": "MID_SPR21_Feast_3",
+    "value": "Até o rato veio abocanhar um\npedaço? Ah... Que reação rápida!"
+  },
+  {
+    "key": "MID_SPR21_Feast_4",
+    "value": "Você não vai comer tudo, vai?\nEi, o que é bom se divide!"
+  },
+  {
+    "key": "MID_SPR21_Feast_5",
+    "value": "O quê?! Uma torre de rosquinhas?!\nIsso vai bastar para matar a fome."
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202509",
+    "value": "A fazer sorrir"
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_PROCESS_RANK_S_PLUS",
+    "value": "O vínculo entre aliados é imensurável!\nAtributos melhorados a qualquer distância."
+  },
+  {
+    "key": "MID_UNIT_EDIT_RELIANCE_PROCESS_RANK_S_PLUS_WITH_USER",
+    "value": "O vínculo que compartilham é imensurável!\nAtributos do aliado melhoraram ainda mais."
+  },
+  {
+    "key": "MID_VOTE_TERM_202510",
+    "value": "Em guarda!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202510",
+    "value": "Filhas de Askr 4"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202510",
+    "value": "Arquivo do norte"
+  },
+  {
+    "key": "MID_SUM23_Ship_Title",
+    "value": "Enjoo em alto mar"
+  },
+  {
+    "key": "MID_SUM23_Ship_Common",
+    "value": "Enjoados por causa das ondas bravas,\num olha para o outro..."
+  },
+  {
+    "key": "MID_SUM23_Ship_3",
+    "value": "Uma maçã deveria trazer cura. Mas\nsua atenção é virada para o mar."
+  },
+  {
+    "key": "MID_SUM23_Ship_4",
+    "value": "Em um piscar de olhos, a maçã some!\nEla foi roubada por um pássaro!"
+  },
+  {
+    "key": "MID_SUM23_Ship_5",
+    "value": "Barris não são páreos para uma\nboa amizade. A doença vai, e o\napreço vem!"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202510",
+    "value": "Vai, time!"
+  },
+  {
+    "key": "MID_VOTE_TERM_202510_01",
+    "value": "Feras ou travessuras!"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN",
+    "value": "Exibição das\nVeias divinas"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_RICH",
+    "value": "Completa"
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_SIMPLE_WITHOUT_ICE",
+    "value": "Simples, exceto G."
+  },
+  {
+    "key": "MID_CONFIG_SHOW_MAP_VEIN_SIMPLE",
+    "value": "Simples"
+  },
+  {
+    "key": "MID_JOURNEY_EVENT_TERM_202511",
+    "value": "Arquivo do leste"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_Title",
+    "value": "Ao caírem as folhas"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_Common",
+    "value": "O gracioso cair das folhas inspira...\nO leve dançar da fada do bosque..."
+  },
+  {
+    "key": "MID_AUT20_Defoliation_3",
+    "value": "Mas olhos atentos provocam timidez.\nSeria possível esquecer o que viram?"
+  },
+  {
+    "key": "MID_AUT20_Defoliation_4",
+    "value": "Parceiros poderiam dançar juntos?\nÉ claro! E quão alegre é a sua dança."
+  },
+  {
+    "key": "MID_AUT20_Defoliation_5",
+    "value": "Apenas dois? Que tal a floresta toda?\nQue belo momento compartilharam!"
+  },
+  {
+    "key": "MID_SEQUENTIAL_MAP_TERM_202511",
+    "value": "Filhas de Askr 5"
+  },
+  {
+    "key": "MID_EXTRA_MOVIELIST_OPENING9_3",
+    "value": "Final do Livro IX"
+  },
+  {
+    "key": "MID_PORTRAIT_TITLE_202511R",
+    "value": "A volta de Além do espelho"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_14",
+    "value": "Banho de Hoshido"
+  },
+  {
+    "key": "MID_SHOP_ELITE_CASTLE_SP_HELP_14",
+    "value": "$aInimigos concedem PH x 5 durante $a0\ne PH x 2 depois! (Só o valor mais alto se aplica.\nNão cumulativo.)"
+  },
+  {
+    "key": "MID_VOTE_TERM_202511",
+    "value": "Músculos não mentem"
   }
 ]
