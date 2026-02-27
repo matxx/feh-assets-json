@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_神階チキ覚醒",
+    "roman": "TIKI_A_GOD01",
+    "face_name": "ch04_12_Tiki_F_God01",
+    "face_name2": "ch04_12_Tiki_F_God01",
+    "legendary": {
+      "duo_skill_id": null,
+      "bonus_effect": {
+        "hp": 5,
+        "atk": 0,
+        "spd": 0,
+        "def": 5,
+        "res": 0
+      },
+      "kind": 1,
+      "element": 5,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": true,
+      "ae_reinforcement": true
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1351,
+    "version_num": 1002,
+    "sort_value": 900100,
+    "origins": 1024,
+    "weapon_type": 19,
+    "tome_class": 0,
+    "move_type": 1,
+    "series": 10,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 38,
+    "refresher": false,
+    "base_stats": {
+      "hp": 25,
+      "atk": 10,
+      "spd": 2,
+      "def": 11,
+      "res": 9
+    },
+    "growth_rates": {
+      "hp": 60,
+      "atk": 85,
+      "spd": 30,
+      "def": 80,
+      "res": 90
+    },
+    "skills": [
+      [
+        "SID_火のブレス",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_火炎のブレス",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_生命の静水1",
+        null,
+        "SID_遠距離警戒1",
+        null,
+        null
+      ],
+      [
+        "SID_火炎のブレス",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_灼熱のブレス",
+        null,
+        "SID_氷点",
+        "SID_生命の静水2",
+        null,
+        "SID_遠距離警戒2",
+        null,
+        null
+      ],
+      [
+        "SID_灼熱のブレス",
+        null,
+        "SID_氷点",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_氷華",
+        "SID_生命の静水3",
+        null,
+        "SID_遠距離警戒3",
+        null,
+        null
+      ],
+      [
+        "SID_覚醒のブレス",
+        null,
+        "SID_氷点",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_重装の双氷",
+        "SID_火地水の命脈",
+        "SID_真新たなる神竜王",
+        "SID_縄張り・護り手・遠",
+        null,
+        null
+      ]
+    ]
+  }
+]
