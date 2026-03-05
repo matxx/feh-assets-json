@@ -1,0 +1,550 @@
+[
+  {
+    "currency": "2026",
+    "currency2": "2026",
+    "avail": {
+      "start": null,
+      "finish": null,
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "targets": [
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 25,
+            "id_tag": "PID_水着外伝パオラ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 400
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_若年ガトー",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[0]",
+        "payload_size": 88,
+        "cost": 800
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 25,
+            "id_tag": "PID_総選挙エイクス",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[1]",
+        "payload_size": 88,
+        "cost": 1200
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 22,
+            "id_tag": "PID_比翼バルドル",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[2]",
+        "payload_size": 88,
+        "cost": 1600
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_響心アルム",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[3]",
+        "payload_size": 88,
+        "cost": 2000
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 25,
+            "id_tag": "PID_フェリアホリン",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 400
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_エーディン",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[5]",
+        "payload_size": 88,
+        "cost": 800
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_花婿セリス",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[6]",
+        "payload_size": 88,
+        "cost": 1200
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 22,
+            "id_tag": "PID_比翼フレイヤ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[7]",
+        "payload_size": 88,
+        "cost": 1600
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_響心リーフ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[8]",
+        "payload_size": 88,
+        "cost": 2000
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_エルフィン",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 400
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 16,
+            "id_tag": "PID_ムルヴァ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[10]",
+        "payload_size": 88,
+        "cost": 800
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 16,
+            "id_tag": "PID_水着ニノ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[11]",
+        "payload_size": 88,
+        "cost": 1200
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_双界フィル",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[12]",
+        "payload_size": 88,
+        "cost": 1600
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 25,
+            "id_tag": "PID_魔器ラーチェル",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[13]",
+        "payload_size": 88,
+        "cost": 2000
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 25,
+            "id_tag": "PID_ハロスクリミル",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 400
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 22,
+            "id_tag": "PID_ソーンバルケ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[15]",
+        "payload_size": 88,
+        "cost": 800
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_イリアワユ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[16]",
+        "payload_size": 88,
+        "cost": 1200
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 28,
+            "id_tag": "PID_双界総選挙アイク",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[17]",
+        "payload_size": 104,
+        "cost": 1600
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 22,
+            "id_tag": "PID_魔器セネリオ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[18]",
+        "payload_size": 88,
+        "cost": 2000
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_イグナーツ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 400
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_ギムレー女",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[20]",
+        "payload_size": 88,
+        "cost": 800
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 22,
+            "id_tag": "PID_水着ユーリス",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[21]",
+        "payload_size": 88,
+        "cost": 1200
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_双界ヒルダ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[22]",
+        "payload_size": 88,
+        "cost": 1600
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 22,
+            "id_tag": "PID_響心サーリャ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[23]",
+        "payload_size": 88,
+        "cost": 2000
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 25,
+            "id_tag": "PID_お茶会セリーヌ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 400
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_幼少カミラ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[25]",
+        "payload_size": 88,
+        "cost": 800
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 31,
+            "id_tag": "PID_愛の祭オルテンシア",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[26]",
+        "payload_size": 104,
+        "cost": 1200
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 22,
+            "id_tag": "PID_比翼ヴェイル",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[27]",
+        "payload_size": 88,
+        "cost": 1600
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 22,
+            "id_tag": "PID_響心リョウマ",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": "$[0].targets[28]",
+        "payload_size": 88,
+        "cost": 2000
+      }
+    ],
+    "target_count": 30,
+    "is_permanent": true,
+    "part": 7
+  },
+  {
+    "currency": "202603",
+    "currency2": "202603",
+    "avail": {
+      "start": null,
+      "finish": "2026-04-28T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "targets": [
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 19,
+            "id_tag": "PID_春祭フラン",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 300
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 16,
+            "id_tag": "PID_ギリアム",
+            "rarity": 5
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 300
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 25,
+            "id_tag": "PID_フェリアオグマ",
+            "rarity": 4
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 100
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 13,
+            "id_tag": "PID_デュー",
+            "rarity": 4
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 100
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 13,
+            "id_tag": "PID_フィー",
+            "rarity": 4
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 100
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 16,
+            "id_tag": "PID_ロンクー",
+            "rarity": 4
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 88,
+        "cost": 100
+      },
+      {
+        "reward": [
+          {
+            "kind": 32,
+            "_type": "combat_manual",
+            "len": 10,
+            "id_tag": "PID_ファ",
+            "rarity": 4
+          }
+        ],
+        "prerequisite": null,
+        "payload_size": 72,
+        "cost": 100
+      }
+    ],
+    "target_count": 7,
+    "is_permanent": false,
+    "part": 3
+  }
+]
