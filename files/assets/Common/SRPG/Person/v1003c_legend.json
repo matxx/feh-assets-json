@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_紋章ルキナ",
+    "roman": "LUCINA_EMBLEM01",
+    "face_name": "ch04_01_Lucina_F_Emblem01",
+    "face_name2": "ch04_01_Lucina_F_Emblem01",
+    "legendary": {
+      "duo_skill_id": "SID_紋章ルキナ",
+      "bonus_effect": {
+        "hp": 0,
+        "atk": 0,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 7,
+      "element": 0,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1361,
+    "version_num": 1003,
+    "sort_value": 6900100,
+    "origins": 17408,
+    "weapon_type": 3,
+    "tome_class": 0,
+    "move_type": 0,
+    "series": 10,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 237,
+    "refresher": false,
+    "base_stats": {
+      "hp": 17,
+      "atk": 10,
+      "spd": 9,
+      "def": 7,
+      "res": 7
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 80,
+      "spd": 90,
+      "def": 60,
+      "res": 50
+    },
+    "skills": [
+      [
+        "SID_鉄の弓",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_鋼の弓",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_攻撃速さの万全1",
+        "SID_攻撃速さの連携1",
+        "SID_デュアルサポート1",
+        null,
+        null
+      ],
+      [
+        "SID_鋼の弓",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_銀の弓",
+        "SID_入れ替え",
+        "SID_星影",
+        "SID_攻撃速さの万全2",
+        "SID_攻撃速さの連携2",
+        "SID_デュアルサポート2",
+        null,
+        null
+      ],
+      [
+        "SID_銀の弓",
+        "SID_入れ替え",
+        "SID_星影",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_流星",
+        "SID_攻撃速さの万全3",
+        "SID_攻撃速さの連携3",
+        "SID_デュアルサポート3",
+        null,
+        null
+      ],
+      [
+        "SID_聖王女の弓",
+        "SID_入れ替え",
+        "SID_星影",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_オールフォーワン",
+        "SID_攻撃速さの完全",
+        "SID_攻撃速さの共感",
+        "SID_デュアルサポート4",
+        null,
+        null
+      ]
+    ]
+  }
+]
