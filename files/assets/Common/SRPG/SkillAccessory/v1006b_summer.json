@@ -1,0 +1,56 @@
+[
+  {
+    "id_tag": "SID_攻撃守備の干渉1",
+    "next_seal": "SID_攻撃守備の干渉2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 2,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_攻撃守備の干渉2",
+    "next_seal": "SID_攻撃守備の干渉3",
+    "prev_seal": "SID_攻撃守備の干渉1",
+    "ss_coin": 50,
+    "ss_badge_type": 2,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_攻撃守備の干渉3",
+    "next_seal": null,
+    "prev_seal": "SID_攻撃守備の干渉2",
+    "ss_coin": 100,
+    "ss_badge_type": 2,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  },
+  {
+    "id_tag": "SID_影助・体当たり1",
+    "next_seal": "SID_影助・体当たり2",
+    "prev_seal": null,
+    "ss_coin": 40,
+    "ss_badge_type": 1,
+    "ss_badge": 100,
+    "ss_great_badge": 20
+  },
+  {
+    "id_tag": "SID_影助・体当たり2",
+    "next_seal": "SID_影助・体当たり3",
+    "prev_seal": "SID_影助・体当たり1",
+    "ss_coin": 50,
+    "ss_badge_type": 1,
+    "ss_badge": 200,
+    "ss_great_badge": 60
+  },
+  {
+    "id_tag": "SID_影助・体当たり3",
+    "next_seal": null,
+    "prev_seal": "SID_影助・体当たり2",
+    "ss_coin": 100,
+    "ss_badge_type": 1,
+    "ss_badge": 1000,
+    "ss_great_badge": 400
+  }
+]
