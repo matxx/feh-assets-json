@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_紋章リーフ",
+    "roman": "LEAF_EMBLEM01",
+    "face_name": "ch07_02_Leaf_M_Emblem01",
+    "face_name2": "ch07_02_Leaf_M_Emblem01",
+    "legendary": {
+      "duo_skill_id": "SID_紋章リーフ",
+      "bonus_effect": {
+        "hp": 0,
+        "atk": 0,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 7,
+      "element": 0,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1400,
+    "version_num": 1007,
+    "sort_value": 100100,
+    "origins": 16400,
+    "weapon_type": 2,
+    "tome_class": 0,
+    "move_type": 0,
+    "series": 4,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 6,
+    "refresher": false,
+    "base_stats": {
+      "hp": 17,
+      "atk": 10,
+      "spd": 9,
+      "def": 10,
+      "res": 7
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 80,
+      "spd": 90,
+      "def": 65,
+      "res": 50
+    },
+    "skills": [
+      [
+        "SID_鉄の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_鋼の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_急所ずらし1",
+        "SID_回避・拍節1",
+        "SID_迅雷風烈・奇数1",
+        null,
+        null
+      ],
+      [
+        "SID_鋼の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_銀の斧",
+        null,
+        "SID_星影",
+        "SID_急所ずらし2",
+        "SID_回避・拍節2",
+        "SID_迅雷風烈・奇数2",
+        null,
+        null
+      ],
+      [
+        "SID_銀の斧",
+        null,
+        "SID_星影",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_流星",
+        "SID_急所ずらし3",
+        "SID_回避・拍節3",
+        "SID_迅雷風烈・奇数3",
+        null,
+        null
+      ],
+      [
+        "SID_賢王の斧",
+        null,
+        "SID_星影",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_テトラトリック",
+        "SID_急所ずらし4",
+        "SID_合気・強化無効",
+        "SID_霹靂閃電・鬼没",
+        null,
+        null
+      ]
+    ]
+  }
+]
