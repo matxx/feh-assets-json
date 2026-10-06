@@ -1,0 +1,770 @@
+[
+  {
+    "key": "MID_CHAIN_ARENA_HELP_DIALOG_10_v1010",
+    "value": "Taktischer Rückzug:\nViermal pro Siegesserie kannst\ndu zum vorherigen Bildschirm zu-\nrückkehren, ohne deine Punkte\noder deine Siegesserie aufzuge-\nben. Setzt du die Siegesserie zu-\nrück, steht der taktische Rückzug\nwieder zur Verfügung."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_119",
+    "value": "$aDie Einheit erhält Angr./Ges./Ver./Res. +5 und\nsie fügt im Kampf +10 Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung). Initi-\niert die Einheit den Kampf, wird ihr nach dem\nKampf【Kadenz】gegen Gegner im Umkreis von\nX Feldern der Einheit gewährt (ausgenommen\nnach【Kadenz】; X = Angriffsreichweite der\nEinheit +1;【Kadenz】kann durch diesen Effekt\nfür die gesamte Karte nur einmal pro Zug aktiviert\nwerden).\n(Für 1 Zug.)\n\n【Kadenz】\nNach dem Kampf, der durch die Einheit initiiert\nwurde (nachdem Fähigkeiten nach dem Kampf\nausgelöst wurden; bevor Fähigkeiten nach der\nAktion und 2. Schritt ausgelöst wurden; negative\nEffekte, die bis nach der Aktion der Einheit an-\ndauern, werden aufgehoben), kann die Einheit\nden Gegner einmal erneut angreifen (innerhalb\neiner bestimmten Distanz; unabhängig von\nder Reichweite der Einheit).\n\nWird mindestens eine der folgenden Bedingun-\ngen erfüllt, erleidet die Einheit einen Gegenan-\ngriff: Der Gegner kann unabhängig vom Abstand\nzur Einheit kontern, Rw. der Einheit = Rw. des\nGegners oder die Rw. des Gegners = Distanz\nzwischen Einheit und Gegner. Die Reichweite\ndes Effekts dieser Fähigkeit wird durch die Reich-\nweite der Waffe der Einheit bestimmt. Das Feld\nder Einheit vor der Bewegung sowie die verblei-\nbende Bewegung der Einheit, auf die sich die\nFähigkeit bezieht, bleiben wie vor Kadenz.\nDie Einheit kann sich weder bewegen noch einen\nStil anwenden oder Objekte angreifen; ihre Spe-\nzialangriffe mit Flächenwirkung können nicht aus-\ngelöst werden und Effekte, die sich auf die Bewe-\ngung nach dem Kampf auswirken, erfolgen nicht.\nVerwendet die Einheit Kadenz gegen einen\nGegner, der sich in Reichweite eines weiteren\n\"Kadenz\"-Effekts befindet, wird Kadenz als\nausgelöst gewertet (einschließlich des weiteren\nEffekts). Bei mehreren ähnlichen Effekten wird\nnur der höchste angewandt. Wird nicht ausgelöst,\nwenn die Effekte von Weissagungsfalle oder\nFallen in Ätherraubzügen auf die Einheit wirken.\nKadenz kann in Beschwörerduellen vom Team\ndes Spielers nur einmal pro Zug verwendet\nwerden. Kann nicht bei \"Lokis Bauern\" ausgelöst\nwerden."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_119_NOSKW",
+    "value": "$aDie Einheit erhält Angr./Ges./Ver./Res. +5 und\nsie fügt im Kampf +10 Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung). Initi-\niert die Einheit den Kampf, wird ihr nach dem\nKampf【Kadenz】gegen Gegner im Umkreis von\nX Feldern der Einheit gewährt (ausgenommen\nnach【Kadenz】; X = Angriffsreichweite der\nEinheit +1;【Kadenz】kann durch diesen Effekt\nfür die gesamte Karte nur einmal pro Zug aktiviert\nwerden).\n(Für 1 Zug.)"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_119",
+    "value": "Gewährt Kadenz gegen nahe Gegner (1-mal\n  pro Zug für die gesamte Karte)"
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_TITLE",
+    "value": "Große Heldenkämpfe"
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_A1",
+    "value": "Gromell besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610HERO01_A1",
+    "value": "Gewinne den Großen Heldenkampf gegen\nGromell: Donneraxtgeneral mit Alfonse: Prinz\nvon Askr im Team."
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_A2",
+    "value": "Gromell besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610HERO01_A2",
+    "value": "Gewinne den Großen Heldenkampf gegen\nGromell: Donneraxtgeneral auf Extrem oder\nhöher mit Gromell: Donneraxtgeneral im Team."
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_A3",
+    "value": "Gromell besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610HERO01_A3",
+    "value": "Besiege Gromell: Donneraxtgeneral, der Level\n40 oder höher ist, mit Alfonse: Prinz von Askr."
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_A4",
+    "value": "Gromell besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610HERO01_A4",
+    "value": "Besiege Gromell: Donneraxtgeneral, der\nLevel  40 oder höher ist, mit Gromell:\nDonneraxtgeneral."
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_A5",
+    "value": "Gromell besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610HERO01_A5",
+    "value": "Gewinne den Großen Heldenkampf gegen\nGromell: Donneraxtgeneral auf Extrem oder\nhöher nur mit berittenen Einheiten."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA01_DAILY_TITLE",
+    "value": "Sturmprüfung"
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA01_DAILY_A1",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA01_DAILY_A1",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA01_DAILY_A2",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA01_DAILY_A2",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA01_DAILY_A3",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA01_DAILY_A3",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA01_DAILY_A4",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA01_DAILY_A4",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA02_DAILY_TITLE",
+    "value": "Sturmprüfung"
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA02_DAILY_A1",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA02_DAILY_A1",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA02_DAILY_A2",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA02_DAILY_A2",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA02_DAILY_A3",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA02_DAILY_A3",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA02_DAILY_A4",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA02_DAILY_A4",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_TITLE",
+    "value": "Feh-Pass"
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A1",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A1",
+    "value": "Besiege Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A2",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A2",
+    "value": "Besiege Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A3",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A3",
+    "value": "Besiege Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A4",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A4",
+    "value": "Gewinne ein Arenaduell eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A5",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A5",
+    "value": "Gewinne Arenaduelle eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A6",
+    "value": "Gepanzerten besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A6",
+    "value": "Besiege eine gepanzerte Einheit."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A7",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A7",
+    "value": "Besiege eine Flugeinheit."
+  },
+  {
+    "key": "MID_MISSION_W_S202610STORY_P01_TITLE",
+    "value": "Süßes... Saures...?"
+  },
+  {
+    "key": "MID_MISSION_W_S202610STORY_P01_A1",
+    "value": "Nebenq. 129 Tl. 1 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202610STORY_P01_A1",
+    "value": "Bewältige Nebenquest 129: Teil 1 auf Extrem\nmit einem Lanzenkämpfer im Team. (Über\n\"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202610STORY_P01_A2",
+    "value": "Nebenq. 129 Tl. 2 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202610STORY_P01_A2",
+    "value": "Bewältige Nebenquest 129: Teil 2 auf Extrem\nmit einem Axtkämpfer im Team. (Über\n\"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202610STORY_P01_A3",
+    "value": "Nebenq. 129 Tl. 3 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202610STORY_P01_A3",
+    "value": "Bewältige Nebenquest 129: Teil 3 auf Extrem\nmit einem Schwertkämpfer im Team. (Über\n\"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MUSIC_NAME_BGM_MNS_FEL_01",
+    "value": "Die Welt der Bestien"
+  },
+  {
+    "key": "MID_MUSIC_NAME_BGM_MNS_FE18_02",
+    "value": "Menschenmengen in\nDagsion"
+  },
+  {
+    "key": "MPID_比翼クルト",
+    "value": "Kurt"
+  },
+  {
+    "key": "MPID_SEARCH_比翼クルト",
+    "value": "Kurt"
+  },
+  {
+    "key": "MPID_ローゼ",
+    "value": "Rose"
+  },
+  {
+    "key": "MPID_SEARCH_ローゼ",
+    "value": "Rose"
+  },
+  {
+    "key": "MPID_魔器ハロシア",
+    "value": "Shea"
+  },
+  {
+    "key": "MPID_SEARCH_魔器ハロシア",
+    "value": "Shea"
+  },
+  {
+    "key": "MPID_ハロゴルドマリー",
+    "value": "Goldmary"
+  },
+  {
+    "key": "MPID_SEARCH_ハロゴルドマリー",
+    "value": "Goldmary"
+  },
+  {
+    "key": "MPID_ハロヤナフ",
+    "value": "Janaff"
+  },
+  {
+    "key": "MPID_SEARCH_ハロヤナフ",
+    "value": "Janaff"
+  },
+  {
+    "key": "MEID_グルヴェイグ2",
+    "value": "Gullveig"
+  },
+  {
+    "key": "MPID_HONOR_比翼クルト",
+    "value": "Lichtsucher"
+  },
+  {
+    "key": "MPID_HONOR_魔器ハロシア",
+    "value": "Ernte-Wegweiserin"
+  },
+  {
+    "key": "MPID_HONOR_ハロゴルドマリー",
+    "value": "Reizender Dämon"
+  },
+  {
+    "key": "MPID_HONOR_ハロヤナフ",
+    "value": "Mit scharfen Augen"
+  },
+  {
+    "key": "MEID_HONOR_グルヴェイグ2",
+    "value": "Erstarkte Seherin"
+  },
+  {
+    "key": "MPID_H_比翼クルト",
+    "value": "Kurt, Prinz von Ast, und Rose, Prinzessin von\nHoltz. Hand in Hand zeigen sie ihre Dankbarkeit\nfür die Gaben der Natur.\nErscheinen in Fire Emblem Shadows."
+  },
+  {
+    "key": "MPID_H_魔器ハロシア",
+    "value": "Herzensgute Getreue der Lichtgöttin Naga.\nSetzt sich mit ganzem Herzen dafür ein, dass\nAskrs Erntefest ein voller Erfolg wird.\nErscheint in Fire Emblem Shadows."
+  },
+  {
+    "key": "MPID_H_ハロゴルドマリー",
+    "value": "Eine Ritterin von Elusia und Prinzessin\nHortensias Getreue. Sie liebt es, sich in\nihrem neuen Kostüm bewundern zu lassen.\nErscheint in Fire Emblem Engage."
+  },
+  {
+    "key": "MPID_H_ハロヤナフ",
+    "value": "Rechte Hand von König Tibarn von Phoenicis.\nMit seinen scharfen Augen behält er die\nFeierlichkeiten fest im Blick.\nErscheint in Fire Emblem: Radiant Dawn."
+  },
+  {
+    "key": "MEID_H_グルヴェイグ2",
+    "value": "Die Goldene Seherin, die mithilfe des Aurr\nwieder einen physischen Körper erlangt hat.\nHilft Seiðr bei der Suche nach ihrer Tochter."
+  },
+  {
+    "key": "MPID_VOICE_比翼クルト",
+    "value": "Brittany Lauda + Elsie Lovelock"
+  },
+  {
+    "key": "MPID_VOICE_魔器ハロシア",
+    "value": "Kana Shimanuki"
+  },
+  {
+    "key": "MPID_VOICE_ハロゴルドマリー",
+    "value": "Maureen Price"
+  },
+  {
+    "key": "MPID_VOICE_ハロヤナフ",
+    "value": "Kevin Andrew Rivera"
+  },
+  {
+    "key": "MEID_VOICE_グルヴェイグ2",
+    "value": "Alice Himora"
+  },
+  {
+    "key": "MPID_VOICE_伝承ロイEX01",
+    "value": "Ray Chase"
+  },
+  {
+    "key": "MPID_ILLUST_比翼クルト",
+    "value": "HACCAN"
+  },
+  {
+    "key": "MPID_ILLUST_魔器ハロシア",
+    "value": "Asao Urata (うらたあさお)"
+  },
+  {
+    "key": "MPID_ILLUST_ハロゴルドマリー",
+    "value": "ecu (えく)"
+  },
+  {
+    "key": "MPID_ILLUST_ハロヤナフ",
+    "value": "Kita Senri (北千里)"
+  },
+  {
+    "key": "MEID_ILLUST_グルヴェイグ2",
+    "value": "Yoshiku (四々九)"
+  },
+  {
+    "key": "MPID_ILLUST_伝承ロイEX01",
+    "value": "Kasahara"
+  },
+  {
+    "key": "MPID_LEGEND_比翼クルト",
+    "value": "(Heldenduo-Fäh. 1 x pro Karte durch Tippen\nauf Heldenduo-Symbol verwendbar. Nicht von\nüber \"Kombi\" entsandten Einh. verwendbar.)\n(Wenn die Einheit durch einen Status oder eine\nFähigkeit über einen Stil verfügt, kann sie keine\nFähigkeiten wie Heldenduo-Fähigkeiten oder\nHarmoniefähigkeiten verwenden, solange sie\neine Aktion ausführen kann; diese Fähigkeiten\nkönnen verwendet werden, nachdem die Einheit\nagiert hat.)\n\nStandardeffekt 1: Duell\nHat die Einheit 5 ★ sowie Level 40 und sind\nihre Werte insgesamt geringer als 225, gelten\nihre Werte in Modi wie Arena als 225.\n(Es erscheinen Gegner mit höherer Punktzahl.\nDurch Verbindungen und Fähigkeiten erhaltene\nWerte zählen nicht für die Gesamtberechnung.)"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_01_比翼クルト",
+    "value": "Setzen Enneafeuer EX aus sicherer\nEntfernung ein, um drei Gegner zu be-\nsiegen. Verbrennen das Schlachtfeld\nmit Flammen der Entschlossenheit!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_01_魔器ハロシア",
+    "value": "Kann Gegner in 2 Feldern Entfernung\nangreifen und unabhängig vom Abstand\nzum Gegner kontern. Blockiert den geg-\nnerischen Vormarsch mit Eis!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_01_ハロゴルドマリー",
+    "value": "Verwirrt Gegner mit ihrer Anmut und\nverhindert, dass sie Spezialangriffe aus-\nlösen. Stürmt vorwärts und greift bis zu\n3-mal an, inklusive ihres Spezialangriffs!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_01_ハロヤナフ",
+    "value": "Behält das Schlachtfeld im Blick, um\nVerbündete vor Fehde-Effekten zu\nschützen. Erhöht seine Ges. und\ngreift bis zu 3-mal in Folge an!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_09_紋章アイク",
+    "value": "Trotzt den ersten Angriffen des Geg-\nners und lässt dann mit Großer Aithir\ndas Schlachtfeld erbeben. Mit seinem\nStil kann er ferne Gegner angreifen!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_10_伝承リュール女",
+    "value": "Kann bis zu 5-mal angreifen und weiß\nihren Spezialangriff gut zu nutzen. Be-\nsiegt Gegner und begibt sich danach\nsofort in Sicherheit!"
+  },
+  {
+    "key": "MSID_第111迷宮の覇者1",
+    "value": "Überfall-Ass DG 1"
+  },
+  {
+    "key": "MSID_SEARCH_第111迷宮の覇者1",
+    "value": "Uberfall-Ass DG 1"
+  },
+  {
+    "key": "MSID_第111迷宮の覇者2",
+    "value": "Überfall-Ass DG 2"
+  },
+  {
+    "key": "MSID_SEARCH_第111迷宮の覇者2",
+    "value": "Uberfall-Ass DG 2"
+  },
+  {
+    "key": "MSID_第111迷宮の覇者3",
+    "value": "Überfall-Ass DG 3"
+  },
+  {
+    "key": "MSID_SEARCH_第111迷宮の覇者3",
+    "value": "Uberfall-Ass DG 3"
+  },
+  {
+    "key": "MSID_イザークの黒剣",
+    "value": "Isaach-Schwert"
+  },
+  {
+    "key": "MSID_SEARCH_イザークの黒剣",
+    "value": "Isaach-Schwert"
+  },
+  {
+    "key": "MSID_自称怪盗の暗器",
+    "value": "Meisterdolch"
+  },
+  {
+    "key": "MSID_SEARCH_自称怪盗の暗器",
+    "value": "Meisterdolch"
+  },
+  {
+    "key": "MSID_覇克・天空・紋",
+    "value": "Großer Aithir E"
+  },
+  {
+    "key": "MSID_SEARCH_覇克・天空・紋",
+    "value": "Großer Aithir E"
+  },
+  {
+    "key": "MSID_神竜破・承",
+    "value": "Drachenschlag II"
+  },
+  {
+    "key": "MSID_SEARCH_神竜破・承",
+    "value": "Drachenschlag II"
+  },
+  {
+    "key": "MSID_獣人王子王女の佳肴",
+    "value": "Royale Leckereien"
+  },
+  {
+    "key": "MSID_SEARCH_獣人王子王女の佳肴",
+    "value": "Royale Leckereien"
+  },
+  {
+    "key": "MSID_魔器・収穫祭の灯火",
+    "value": "Arkane Laterne"
+  },
+  {
+    "key": "MSID_SEARCH_魔器・収穫祭の灯火",
+    "value": "Arkane Laterne"
+  },
+  {
+    "key": "MSID_収穫祭の飴の大鎌",
+    "value": "Süße Sense"
+  },
+  {
+    "key": "MSID_SEARCH_収穫祭の飴の大鎌",
+    "value": "Suße Sense"
+  },
+  {
+    "key": "MSID_見守る千里眼の嘴爪",
+    "value": "Scharfsichtskrallen"
+  },
+  {
+    "key": "MSID_SEARCH_見守る千里眼の嘴爪",
+    "value": "Scharfsichtskrallen"
+  },
+  {
+    "key": "MSID_再来の魔女の聖具",
+    "value": "Erneuerte Seherin"
+  },
+  {
+    "key": "MSID_SEARCH_再来の魔女の聖具",
+    "value": "Erneuerte Seherin"
+  },
+  {
+    "key": "MSID_竜の氷茨",
+    "value": "Gefrorener Dorn"
+  },
+  {
+    "key": "MSID_SEARCH_竜の氷茨",
+    "value": "Gefrorener Dorn"
+  },
+  {
+    "key": "MSID_ナーガ様のために",
+    "value": "Ewige Naga"
+  },
+  {
+    "key": "MSID_SEARCH_ナーガ様のために",
+    "value": "Ewige Naga"
+  },
+  {
+    "key": "MSID_攻速無欠・攻め立て",
+    "value": "Steter Angriff"
+  },
+  {
+    "key": "MSID_SEARCH_攻速無欠・攻め立て",
+    "value": "Steter Angriff"
+  },
+  {
+    "key": "MSID_助走・緑への分断",
+    "value": "Impuls Grün"
+  },
+  {
+    "key": "MSID_SEARCH_助走・緑への分断",
+    "value": "Impuls Grun"
+  },
+  {
+    "key": "MSID_いつか必ず祖国を",
+    "value": "Heimatschwur"
+  },
+  {
+    "key": "MSID_SEARCH_いつか必ず祖国を",
+    "value": "Heimatschwur"
+  },
+  {
+    "key": "MSID_蒼炎の勇者の剣R",
+    "value": "Emblem-Ragnell"
+  },
+  {
+    "key": "MSID_SEARCH_蒼炎の勇者の剣R",
+    "value": "Emblem-Ragnell"
+  },
+  {
+    "key": "MSID_H_第111迷宮の覇者1",
+    "value": "Verleiht KP +4 und Angr./Ges. +2."
+  },
+  {
+    "key": "MSID_H_第111迷宮の覇者2",
+    "value": "Verleiht KP +5 und Angr./Ges. +3."
+  },
+  {
+    "key": "MSID_H_第111迷宮の覇者3",
+    "value": "Verleiht KP +6 und Angr./Ges. +4."
+  },
+  {
+    "key": "MSID_H_イザークの黒剣",
+    "value": "$aDie Einheit greift 2-mal an (auch wenn der\nGegner zuerst angreift).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +5, der\nSchaden durch gegnerische Angriffe wird um\n15 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung) und der Schaden durch gegne-\nrische Spezialangriffe wird im Kampf erneut um\n15 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung).\n\nInitiiert der Gegner den Kampf, wird bei der\nBestimmung des Waffen-Dreieck-Vorteils folgen-\nder Effekt ausgelöst: Wird der Gegner als blau\ngewertet, wird die Einheit als grün gewertet (ist\ndie Anzahl der Felder vom Feld der Einheit bis\nzum Feld des Gegners ≤ 3, kann dieser Effekt in\nbis zu zwei Kämpfen pro Zug ausgelöst werden;\nansonsten kann er beliebig oft ausgelöst werden;\nnicht mit anderen ähnlichen Effekten kombinier-\nbar; wird dieser Effekt ausgelöst, werden andere\nähnliche Effekte, die der Einheit gewährt wurden,\nebenfalls als ausgelöst gewertet, und umgekehrt;\nhat keinen Einfluss auf Effekte, die basierend auf\nFarben ausgelöst werden, wie etwa \"im Kampf\ngegen einen grünen Gegner\").\n\nInitiiert der Gegner den Kampf, werden bei der\nEinheit und dem Gegner Effekte neutalisiert,\nwodurch Werte von Einheit und Gegner durch\nWaffen-Dreieck-Vorteile erhöht und durch\nWaffen-Dreieck-Nachteile verringert werden\n(Dreiecksadept).\n\nDie Einheit kann den folgenden【Stil】verwenden:\n――――― Stil: Waffen-Dreieck - Grün ―――――\nBei der Bestimmung der Waffen-Dreieck-Zugehö-\nrigkeit wird die Farbe der Einheit als grün gewer-\ntet (hat keinen Einfluss auf Effekte, die basierend\nauf Farben ausgelöst werden, wie etwa \"im\nKampf gegen einen grünen Gegner\"). Dieser Stil\nkann nur 1-mal pro Zug angewendet werden.\n―――――――――――――――――――――――――\n\n【Stil】\nWechsle den Stil, indem du unten auf dem Bild-\nschirm auf das Stil-Symbol tippst.\n\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\nAktion ausführt. Es ist nicht möglich, einen Stil\nzu verwenden, wenn die Einheit über \"Kombi\"\nentsandt wird oder wenn die Einheit über meh-\nrere Fähigkeiten verfügt, die einen Stil haben."
+  },
+  {
+    "key": "MSID_H_イザークの黒剣_NOSKW",
+    "value": "$aDie Einheit greift 2-mal an (auch wenn der\nGegner zuerst angreift).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +5, der\nSchaden durch gegnerische Angriffe wird um\n15 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung) und der Schaden durch gegne-\nrische Spezialangriffe wird im Kampf erneut um\n15 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung).\n\nInitiiert der Gegner den Kampf, wird bei der\nBestimmung des Waffen-Dreieck-Vorteils folgen-\nder Effekt ausgelöst: Wird der Gegner als blau\ngewertet, wird die Einheit als grün gewertet (ist\ndie Anzahl der Felder vom Feld der Einheit bis\nzum Feld des Gegners ≤ 3, kann dieser Effekt in\nbis zu zwei Kämpfen pro Zug ausgelöst werden;\nansonsten kann er beliebig oft ausgelöst werden;\nnicht mit anderen ähnlichen Effekten kombinier-\nbar; wird dieser Effekt ausgelöst, werden andere\nähnliche Effekte, die der Einheit gewährt wurden,\nebenfalls als ausgelöst gewertet, und umgekehrt;\nhat keinen Einfluss auf Effekte, die basierend auf\nFarben ausgelöst werden, wie etwa \"im Kampf\ngegen einen grünen Gegner\").\n\nInitiiert der Gegner den Kampf, werden bei der\nEinheit und dem Gegner Effekte neutalisiert,\nwodurch Werte von Einheit und Gegner durch\nWaffen-Dreieck-Vorteile erhöht und durch\nWaffen-Dreieck-Nachteile verringert werden\n(Dreiecksadept).\n\nDie Einheit kann den folgenden【Stil】verwenden:\n――――― Stil: Waffen-Dreieck - Grün ―――――\nBei der Bestimmung der Waffen-Dreieck-Zugehö-\nrigkeit wird die Farbe der Einheit als grün gewer-\ntet (hat keinen Einfluss auf Effekte, die basierend\nauf Farben ausgelöst werden, wie etwa \"im\nKampf gegen einen grünen Gegner\"). Dieser Stil\nkann nur 1-mal pro Zug angewendet werden.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_自称怪盗の暗器",
+    "value": "$aGegner mit der geringsten Entfernung sowie Geg-\nner im Umkreis von 2 Feldern dieser Gegner erlei-\nden zu Beginn des Zuges und nach der Aktion der\nEinheit (wird 2. Schritt ausgelöst, nach 2. Schritt),\nbis nach ihren nächsten Aktionen【Schutzlos】,\n【Sabotage】und Ges./Ver. -7.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +5, der\nSchaden durch gegnerische Angriffe wird um\n15 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung) und Effekte, die dem Gegner\nFolgeangriffe garantieren oder Folgeangriffe der\nEinheit verhindern, werden im Kampf aufgehoben.\n\nEffekt:【Dolch 7】\n\n【Schutzlos】\nGegnerische Angriffe fügen +10 Schaden zu.\n\n【Sabotage】\nDie Einheit erleidet im Kampf Angr./Ges./Ver./\nRes. -X (X = höchste Werteverringerung auf\nden jeweiligen Wert der Einheit oder von Ver-\nbündeten im Umkreis von 2 Feldern der Einheit).\nJeder Werteabzug wird einzeln berechnet.\n\n【Dolch 7】\nHat die Einheit angegriffen, erleiden Ziel\nund Gegner im Umkreis von 2 Feldern\ndes Ziels Ver./Res. -7 bis nach ihren\nnächsten Aktionen."
+  },
+  {
+    "key": "MSID_H_自称怪盗の暗器_NOSKW",
+    "value": "$aGegner mit der geringsten Entfernung sowie Geg-\nner im Umkreis von 2 Feldern dieser Gegner erlei-\nden zu Beginn des Zuges und nach der Aktion der\nEinheit (wird 2. Schritt ausgelöst, nach 2. Schritt),\nbis nach ihren nächsten Aktionen【Schutzlos】,\n【Sabotage】und Ges./Ver. -7.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +5, der\nSchaden durch gegnerische Angriffe wird um\n15 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung) und Effekte, die dem Gegner\nFolgeangriffe garantieren oder Folgeangriffe der\nEinheit verhindern, werden im Kampf aufgehoben.\n\nEffekt:【Dolch 7】"
+  },
+  {
+    "key": "MSID_H_蒼炎の勇者の剣R",
+    "value": "Verbündete innerhalb von 3 Reihen oder 3 Spal-\nten um die Einheit erhalten im Kampf Angr./Ges./\nVer./Res. +5.\n\nDie Erholungszeit der Einheit und von Verbünde-\nten innerhalb von 3 Reihen oder 3 Spalten um die\nEinheit wird vor dem ersten Angriff der Einheit\noder des Verbündeten im Kampf um 1 beschleu-\nnigt. Wird zudem der Spezialangriff ausgelöst,\nwerden Effekte von Nicht-Spezialfähigkeiten des\nGegners aufgehoben, bei denen Folgendes gilt:\n\"Schaden wird um X % verringert\" (ausgenom-\nmen Spezialangriffe mit Flächenwirkung).\n\nDie Einheit fügt +25 Schaden zu (ausgenommen\nSpezialangriffe mit Flächenwirkung), der Schaden\ndurch gegnerische Angriffe wird um 15 verringert\n(einschließlich Spezialangriffe mit Flächenwir-\nkung; außer Spezialangriffe mit Flächenwirkung\nvon Røkkr) und der Schaden durch gegnerische\nSpezialangriffe wird im Kampf erneut um 15\nverringert (einschließlich Spezialangriffe mit\nFlächenwirkung; außer Spezialangriffe mit\nFlächenwirkung von Røkkr)."
+  },
+  {
+    "key": "MSID_H_神竜の体術R",
+    "value": "$aDie Einheit kann unabhängig vom Abstand zum\nGegner kontern.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug【Göttl. Inspiration】\nund \"gegnerische Boni werden im Kampf auf-\ngehoben\".\n\nDie Einheit fügt im Kampf +25 Schaden zu (aus-\ngenommen Spezialangriffe mit Flächenwirkung).\n\n【Göttl. Inspiration】\nDie Einheit erhält Angr./Ges./Ver./Res. +X x3\n(X = Anzahl der Verbündeten im Umkreis\nvon 3 Feldern der Einheit, auf die Göttliche\nInspiration wirkt; Einheit ausgenommen; max. 2),\ndie Erholungszeit der Einheit wird vor dem ers-\nten Angriff des Gegners um X beschleunigt und\nfügt die Einheit dem Gegner im Kampf Schaden\nzu, werden bei ihr im Kampf X x4 KP wieder-\nhergestellt."
+  },
+  {
+    "key": "MSID_H_神竜の体術R_NOSKW",
+    "value": "$aDie Einheit kann unabhängig vom Abstand zum\nGegner kontern.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug【Göttl. Inspiration】\nund \"gegnerische Boni werden im Kampf auf-\ngehoben\".\n\nDie Einheit fügt im Kampf +25 Schaden zu (aus-\ngenommen Spezialangriffe mit Flächenwirkung)."
+  },
+  {
+    "key": "MSID_H_夏陰の霊杖R",
+    "value": "$aVerwendet die Einheit eine Sammeln- oder\nBeistehfähigkeit, erhält das Ziel für 1 Zug\n【Ermutigung】und die Einheit erhält eine\nweitere Aktion (1-mal pro Zug).\n\nVerbündete auf der Karte, auf die【Ermutigung】\nwirkt, fügen im Kampf +7 Schaden zu (ausge-\nnommen Spezialangriffe mit Flächenwirkung).\nWurde Schutz nicht ausgelöst, greifen diese\nVerbündeten im Kampf 2-mal an.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10 und\nsie fügt im Kampf +25 Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung). Ist\nzudem Ges. der Einheit > Ges. des Gegners oder\nhat sie keine benachbarten Verbündeten, auf die\nder【Ermutigung】-Effekt wirkt, greift sie im\nKampf 2-mal an.\n\n【Ermutigung】\nGewährt einen Status, der bei der Einheit\nbestimmte Fähigkeiteneffekte auslösen kann."
+  },
+  {
+    "key": "MSID_H_夏陰の霊杖R_NOSKW",
+    "value": "$aVerwendet die Einheit eine Sammeln- oder\nBeistehfähigkeit, erhält das Ziel für 1 Zug\n【Ermutigung】und die Einheit erhält eine\nweitere Aktion (1-mal pro Zug).\n\nVerbündete auf der Karte, auf die【Ermutigung】\nwirkt, fügen im Kampf +7 Schaden zu (ausge-\nnommen Spezialangriffe mit Flächenwirkung).\nWurde Schutz nicht ausgelöst, greifen diese\nVerbündeten im Kampf 2-mal an.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10 und\nsie fügt im Kampf +25 Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung). Ist\nzudem Ges. der Einheit > Ges. des Gegners oder\nhat sie keine benachbarten Verbündeten, auf die\nder【Ermutigung】-Effekt wirkt, greift sie im\nKampf 2-mal an."
+  },
+  {
+    "key": "MSID_H_芽生えし心の竜石R",
+    "value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug【Drachenfluch】,\n【Inspiration】und Ver./Res. +6.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +5, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung) und ihre Erholungs-\nzeit wird vor dem ersten Angriff des Gegners\nim Kampf um 2 beschleunigt.\n\n【Drachenfluch】\nDer Gegner erleidet im Kampf Angr./Ges./Ver./\nRes. -5 und jeder dieser Werte wird im Kampf\nzusätzlich für 1 Zug um X verringert (X = 5 - ak-\ntuell gültige Werteverringerungen auf jeden die-\nser Statuswerte; mind. 0; jeder Werteabzug wird\neinzeln berechnet).\n\n【Inspiration】\nFür 1 Zug ist der Effekt von【Tiefe Wunden】auf\ndie Einheit im Kampf um 50 % geringer und bei\nihr werden, sobald ihr Kampf beginnt, 40 % ihrer\nmax. KP wiederhergestellt (wird nach Effekten\nausgelöst, die, sobald der Kampf beginnt, Scha-\nden zufügen; bei mehreren ähnlichen Effekten\nwird nur der höchste angewandt).\n\n【Tiefe Wunden】\nDie KP der Einheit können bis nach ihrer\nnächsten Aktion nicht geheilt werden."
+  },
+  {
+    "key": "MSID_H_芽生えし心の竜石R_NOSKW",
+    "value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug【Drachenfluch】,\n【Inspiration】und Ver./Res. +6.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +5, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung) und ihre Erholungs-\nzeit wird vor dem ersten Angriff des Gegners\nim Kampf um 2 beschleunigt."
+  },
+  {
+    "key": "MSID_H_武人の鉄剣R",
+    "value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n3 Feldern der Einheit für 1 Zug【Wall】,\n【Zusammenhalt】und Angr./Ges. +6.\n\nWurden der Einheit oder Verbündeten im Umkreis\nvon 3 Feldern der Einheit Boni auf Angr./Ges./\nVer./Res. gewährt, nachdem die Fähigkeiten zu\nBeginn des Zuges ausgelöst wurden oder beim\nVerteidigen in Ätherraubzügen, nachdem die\nFähigkeiten zu Beginn des 1. Zuges der Gegner-\nphase ausgelöst wurden, erhalten die Einheit und\ndiese Verbündeten für 1 Zug zusätzlich einen\nBonus von +3 auf die jeweiligen Werte (jeder\nWertebonus wird einzeln berechnet; max. 10).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, der\nSchaden durch gegnerische Angriffe wird um 15\nverringert (ausgenommen Spezialangriffe mit\nFlächenwirkung) und der Schaden durch geg-\nnerische Spezialangriffe wird im Kampf erneut\num 15 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung).\n\n【Wall】\nGegner mit Rw. = 1 können nicht durch Felder\nziehen, die an das Feld der Einheit angrenzen\n(kein Effekt bei Gegnern mit Passieren-Fähig-\nkeiten). Gegner mit Rw. = 2 können nicht durch\nFelder ziehen, die sich im Umkreis von 2 Fel-\ndern der Einheit befinden (kein Effekt bei Geg-\nnern mit Passieren-Fähigkeiten).\n\n【Zusammenhalt】\nDie Einheit erhält im Kampf Angr./Ges./Ver./\nRes. +X (X = Anzahl an Verbündeten auf der\nKarte, auf die \"Zusammenhalt\" wirkt, inkl. Ein-\nheit, x2; max. 8).\n\nVerwendet die Einheit eine Sammeln- oder Bei-\nstehfähigkeit bzw. wirkt eine solche auf sie, er-\nhält das verbündete Ziel oder der verbündete\nAnwender der Beistehfähigkeit für 1 Zug\n\"Zusammenhalt\".\n\nInitiiert die Einheit den Kampf, erhalten Verbün-\ndete im Umkreis von 3 Feldern der Einheit nach\ndem Kampf für 1 Zug \"Zusammenhalt\".\n\nInitiiert ein Verbündeter im Umkreis von 3 Feldern\nder Einheit den Kampf, erhält dieser Verbündete\nnach dessen Kampf für 1 Zug \"Zusammenhalt\"."
+  },
+  {
+    "key": "MSID_H_武人の鉄剣R_NOSKW",
+    "value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n3 Feldern der Einheit für 1 Zug【Wall】,\n【Zusammenhalt】und Angr./Ges. +6.\n\nWurden der Einheit oder Verbündeten im Umkreis\nvon 3 Feldern der Einheit Boni auf Angr./Ges./\nVer./Res. gewährt, nachdem die Fähigkeiten zu\nBeginn des Zuges ausgelöst wurden oder beim\nVerteidigen in Ätherraubzügen, nachdem die\nFähigkeiten zu Beginn des 1. Zuges der Gegner-\nphase ausgelöst wurden, erhalten die Einheit und\ndiese Verbündeten für 1 Zug zusätzlich einen\nBonus von +3 auf die jeweiligen Werte (jeder\nWertebonus wird einzeln berechnet; max. 10).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, der\nSchaden durch gegnerische Angriffe wird um 15\nverringert (ausgenommen Spezialangriffe mit\nFlächenwirkung) und der Schaden durch geg-\nnerische Spezialangriffe wird im Kampf erneut\num 15 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung)."
+  },
+  {
+    "key": "MSID_H_イザークの黒剣R",
+    "value": "Die Einheit und Verbündete innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit erhalten Angr./\nGes./Ver./Res. +X (Einheit: X = 10; Verbündete:\nX = 5), ihre Erholungszeit wird pro Angriff um 1\nbeschleunigt (bei mehreren ähnlichen Effekten\nwird nur der höchste angewandt) und die Redu-\nzierung des Schadens bei Gegnern mit der Nicht-\nSpezialfähigkeit \"der erlittene Schaden wird\num X % verringert\" ist im Kampf um 50 %\ngeringer (ausgenommen Spezialangriffe mit\nFlächenwirkung).\n\nDie Einheit fügt im Kampf +25 Schaden zu (aus-\ngenommen Spezialangriffe mit Flächenwirkung)."
+  },
+  {
+    "key": "MSID_H_自称怪盗の暗器R",
+    "value": "Die Einheit erhält Angr./Ges./Ver./Res. +10 sowie\nzusätzlich Angr./Ges./Ver./Res. +X, der Gegner\nerleidet Angr./Ges./Ver./Res. -X (X = aktuell gül-\ntige Werteboni auf jeden der Statuswerte des\nGegners; jeder Wertebonus und jeder Werteab-\nzug wird einzeln berechnet) und die Einheit fügt\nim Kampf +25 Schaden zu (ausgenommen Spe-\nzialangriffe mit Flächenwirkung)."
+  },
+  {
+    "key": "MSID_H_覇克・天空・紋",
+    "value": "$aWird der Spezialangriff ausgelöst, wird der Scha-\nden um X % des Angr.-Werts der Einheit erhöht\n(X = Anzahl an Angriffen des Gegners in diesem\nKampf x10, +50).\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit【Strahlender Held】,\n【Angr.-Befreiung】und【Ver.-Befreiung】\nfür 1 Zug.\n\nInitiiert die Einheit den Kampf, kann der Gegner\nvor dem ersten Angriff der Einheit kontern. Kann\nder Gegner einen Folgeangriff ausführen, kann er\ndiesen im Kampf vor dem nächsten Angriff der\nEinheit ausführen.\n\nDer Schaden durch gegnerische Angriffe wird\num 40 % verringert. Wird die Einheit allerdings\nwiederholt angegriffen, wird der erlittene Scha-\nden im Kampf ab dem zweiten gegnerischen\nAngriff um 70 % verringert (ausgenommen\nSpezialangriffe mit Flächenwirkung).\n\nNachdem dieser Spezialangriff in einem Kampf\nzum ersten Mal ausgelöst wurde, wird die\nErholungszeit der Einheit um Y beschleunigt\n(Y = Anzahl an Angriffen des Gegners in diesem\nKampf, +1). Wird zudem dieser Spezialangriff im\nKampf ausgelöst, erleiden Gegner innerhalb von\n3 Reihen oder 3 Spalten um die Einheit 5 Scha-\nden, die Erholungszeit dieser Gegner wird um 1\nzurückgesetzt (maximale Erholungszeit des Geg-\nners kann nicht überschritten werden) und bei\nder Einheit werden nach dem Kampf Z KP wie-\nderhergestellt (Z = Anzahl an Gegnern innerhalb\nvon 3 Reihen oder 3 Spalten um die Einheit x5,\n+10; max. 50 % der max. KP der Einheit).\n\n【Strahlender Held】\nDie Einheit kann unabhängig vom Abstand zum\nGegner kontern.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +5 und\nder Schaden durch den ersten Angriff des Geg-\nners wird im Kampf um 10 verringert (norma-\nlerweise bezieht sich \"erster Angriff\" auf den ers-\nten Schlag; bei Effekten, die \"Einheit greift 2-mal\nan\" gewähren, sind der erste und zweite Schlag\ngemeint). Wird zudem der Spezialangriff ausge-\nlöst, fügt die Einheit +X Schaden zu (X = maxi-\nmale Erholungszeit der Einheit x4; ausgenommen\nSpezialangriffe mit Flächenwirkung).\n\n【Angr.-Befreiung】\nGewährt im Kampf Bonus auf Angr. in Höhe der\nAnzahl an Auftrieb-Effekten, die auf die Einheit\nwirken, ausgenommen Werteboni, +4 (max. 8).\n\n【Ver.-Befreiung】\nGewährt im Kampf Bonus auf Ver. in Höhe der\nAnzahl an Auftrieb-Effekten, die auf die Einheit\nwirken, ausgenommen Werteboni, +4 (max. 8)."
+  },
+  {
+    "key": "MSID_H_覇克・天空・紋_NOSKW",
+    "value": "$aWird der Spezialangriff ausgelöst, wird der Scha-\nden um X % des Angr.-Werts der Einheit erhöht\n(X = Anzahl an Angriffen des Gegners in diesem\nKampf x10, +50).\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit【Strahlender Held】,\n【Angr.-Befreiung】und【Ver.-Befreiung】\nfür 1 Zug.\n\nInitiiert die Einheit den Kampf, kann der Gegner\nvor dem ersten Angriff der Einheit kontern. Kann\nder Gegner einen Folgeangriff ausführen, kann er\ndiesen im Kampf vor dem nächsten Angriff der\nEinheit ausführen.\n\nDer Schaden durch gegnerische Angriffe wird\num 40 % verringert. Wird die Einheit allerdings\nwiederholt angegriffen, wird der erlittene Scha-\nden im Kampf ab dem zweiten gegnerischen\nAngriff um 70 % verringert (ausgenommen\nSpezialangriffe mit Flächenwirkung).\n\nNachdem dieser Spezialangriff in einem Kampf\nzum ersten Mal ausgelöst wurde, wird die\nErholungszeit der Einheit um Y beschleunigt\n(Y = Anzahl an Angriffen des Gegners in diesem\nKampf, +1). Wird zudem dieser Spezialangriff im\nKampf ausgelöst, erleiden Gegner innerhalb von\n3 Reihen oder 3 Spalten um die Einheit 5 Scha-\nden, die Erholungszeit dieser Gegner wird um 1\nzurückgesetzt (maximale Erholungszeit des Geg-\nners kann nicht überschritten werden) und bei\nder Einheit werden nach dem Kampf Z KP wie-\nderhergestellt (Z = Anzahl an Gegnern innerhalb\nvon 3 Reihen oder 3 Spalten um die Einheit x5,\n+10; max. 50 % der max. KP der Einheit)."
+  },
+  {
+    "key": "MSID_H_神竜破・承",
+    "value": "$aWird der Spezialangriff ausgelöst, wird der Scha-\nden um 60 % des Ges.-Werts der Einheit erhöht.\n\nDie Einheit und der Unterstützungspartner erhal-\nten zu Beginn des Zuges \"Einheit kann sich 1 zu-\nsätzliches Feld bewegen\" (nur in diesem Zug,\nnicht kombinierbar).\n\nBefindet sich zu Beginn der Spielerphase oder\nbeim Verteidigen in Ätherraubzügen zu Beginn\ndes 1. Zuges der Gegnerphase kein Unterstüt-\nzungspartner auf der Karte, erhalten Verbündete\nmit dem höchsten Angr.-Wert zu Beginn des\nKampfes【Verbunden】und \"Einheit kann sich\n1 zusätzliches Feld bewegen\" (nur in diesem Zug,\nnicht kombinierbar; \"zu Beginn des Kampfes\"\ngrenzt jegliche Angr.-Boni aus, die nach dem\nEntsenden des Verbündeten gewährt werden,\nwie etwa Legendäre Effekte, Mythische Effekte,\nBonushelden, Großes Talent etc.).\n\nFür die Einheit, den Unterstützungspartner und\nsämtliche Verbündete, auf die ein【Verbunden】-\nEffekt wirkt, gilt, wenn der Spezialangriff ausge-\nlöst wird: Effekte von Nicht-Spezialfähigkeiten\ndes Gegners, bei denen Folgendes gilt, werden\nim Kampf aufgehoben: \"Schaden wird um X %\nverringert\" (ausgenommen Spezialangriffe mit\nFlächenwirkung).\n\nFür den Unterstützungspartner und Verbündete,\nauf die ein【Verbunden】-Effekt wirkt, gilt: Der\nSchaden durch gegnerische Angriffe wird im\nKampf um 40 % verringert (ausgenommen Spe-\nzialangriffe mit Flächenwirkung; wird wie die\nSchadensreduzierung eines Spezialangriffs be-\nhandelt; dieser Effekt wird nur 1-mal pro Zug\nausgelöst, wenn der Gegner den Kampf initiiert\nund die Anzahl der Felder vom Feld des Verbün-\ndeten bis zum Feld des Gegners ≤ 3 ist; dieser\nEffekt wird beliebig oft ausgelöst, wenn der\nVerbündete den Kampf initiiert oder der Gegner\nden Kampf initiiert und die Anzahl der Felder\nvom Feld des Verbündeten bis zum Feld des\nGegners ≥ 4 ist).\n\nDer Schaden durch gegnerische Angriffe wird\num 40 % verringert (ausgenommen Spezialan-\ngriffe mit Flächenwirkung) und Effekte, die dem\nGegner \"Erholungszeit wird um X beschleunigt\"\nverleihen oder die der Einheit \"Erholungszeit wird\num X zurückgesetzt\" zufügen werden im Kampf\naufgehoben. Könnte die Einheit zudem durch die\nVerringerung des für die Ausführung eines Folge-\nangriffs nötigen Ges.-Wertunterschieds um 10\neinen Folgeangriff ausführen (garantierte oder\nverhinderte Folgeangriffe ausgenommen), wird\nim Kampf【Kräftiger Folgeangriff 100 %】\nausgelöst.\n\n【Verbunden】\nGewährt einen Status, der bei der Einheit für\n1 Zug bestimmte Fähigkeiteneffekte auslösen\nkann.\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_神竜破・承_NOSKW",
+    "value": "$aWird der Spezialangriff ausgelöst, wird der Scha-\nden um 60 % des Ges.-Werts der Einheit erhöht.\n\nDie Einheit und der Unterstützungspartner erhal-\nten zu Beginn des Zuges \"Einheit kann sich 1 zu-\nsätzliches Feld bewegen\" (nur in diesem Zug,\nnicht kombinierbar).\n\nBefindet sich zu Beginn der Spielerphase oder\nbeim Verteidigen in Ätherraubzügen zu Beginn\ndes 1. Zuges der Gegnerphase kein Unterstüt-\nzungspartner auf der Karte, erhalten Verbündete\nmit dem höchsten Angr.-Wert zu Beginn des\nKampfes【Verbunden】und \"Einheit kann sich\n1 zusätzliches Feld bewegen\" (nur in diesem Zug,\nnicht kombinierbar; \"zu Beginn des Kampfes\"\ngrenzt jegliche Angr.-Boni aus, die nach dem\nEntsenden des Verbündeten gewährt werden,\nwie etwa Legendäre Effekte, Mythische Effekte,\nBonushelden, Großes Talent etc.).\n\nFür die Einheit, den Unterstützungspartner und\nsämtliche Verbündete, auf die ein【Verbunden】-\nEffekt wirkt, gilt, wenn der Spezialangriff ausge-\nlöst wird: Effekte von Nicht-Spezialfähigkeiten\ndes Gegners, bei denen Folgendes gilt, werden\nim Kampf aufgehoben: \"Schaden wird um X %\nverringert\" (ausgenommen Spezialangriffe mit\nFlächenwirkung).\n\nFür den Unterstützungspartner und Verbündete,\nauf die ein【Verbunden】-Effekt wirkt, gilt: Der\nSchaden durch gegnerische Angriffe wird im\nKampf um 40 % verringert (ausgenommen Spe-\nzialangriffe mit Flächenwirkung; wird wie die\nSchadensreduzierung eines Spezialangriffs be-\nhandelt; dieser Effekt wird nur 1-mal pro Zug\nausgelöst, wenn der Gegner den Kampf initiiert\nund die Anzahl der Felder vom Feld des Verbün-\ndeten bis zum Feld des Gegners ≤ 3 ist; dieser\nEffekt wird beliebig oft ausgelöst, wenn der\nVerbündete den Kampf initiiert oder der Gegner\nden Kampf initiiert und die Anzahl der Felder\nvom Feld des Verbündeten bis zum Feld des\nGegners ≥ 4 ist).\n\nDer Schaden durch gegnerische Angriffe wird\num 40 % verringert (ausgenommen Spezialan-\ngriffe mit Flächenwirkung) und Effekte, die dem\nGegner \"Erholungszeit wird um X beschleunigt\"\nverleihen oder die der Einheit \"Erholungszeit wird\num X zurückgesetzt\" zufügen werden im Kampf\naufgehoben. Könnte die Einheit zudem durch die\nVerringerung des für die Ausführung eines Folge-\nangriffs nötigen Ges.-Wertunterschieds um 10\neinen Folgeangriff ausführen (garantierte oder\nverhinderte Folgeangriffe ausgenommen), wird\nim Kampf【Kräftiger Folgeangriff 100 %】\nausgelöst."
+  },
+  {
+    "key": "MSID_H_獣人王子王女の佳肴",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nGegner mit der geringsten Entfernung sowie Geg-\nner im Umkreis von 2 Feldern dieser Gegner erlei-\nden zu Beginn des Zuges und nach der Aktion der\nEinheit (wird 2. Schritt ausgelöst, nach 2. Schritt),\n【Ges.-Ketten】,【Res.-Ketten】und【Zwietracht】\nbis nach ihren nächsten Aktionen.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf um\n15 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung).\n\nInitiiert die Einheit den Kampf, werden nach dem\nKampf folgende Effekte ausgelöst (ausgenommen\nnach【Kadenz】): Gegner innerhalb von 3 Rei-\nhen und 3 Spalten um das Ziel erleiden\n【Ges.-Ketten】,【Res.-Ketten】und【Zwietracht】\nbis nach ihren nächsten Aktionen; auf Felder\ninnerhalb von 3 Reihen und 3 Spalten um das\nZiel wirkt Göttliche Ader (Feuer) für 1 Zug;\ngegen Gegner innerhalb von 3 Reihen und\n3 Spalten um das Ziel wird【Kadenz】gewährt\n(1-mal pro Zug).\n\nDie Einheit kann den folgenden Stil verwenden:\n――――――― Stil: Enneafeuer EX ―――――――\nDie Einheit kann unabhängig von ihrer Reichweite\nGegner, die sich im Umkreis von 6 Feldern der\nEinheit und innerhalb von 3 Reihen oder 3 Spal-\nten um die Einheit befinden, angreifen.\n\nWird mindestens eine der folgenden Bedingungen\nerfüllt, erleidet die Einheit einen Gegenangriff:\nDer Gegner ist gepanzert mit Rw. = 2, er kann\nunabhängig vom Abstand zur Einheit kontern\noder die Rw. des Gegners = Distanz zwischen\nEinheit und Gegner.\n\nDie Einheit kann sich weder bewegen noch Ob-\njekte angreifen, Effekte, die sich auf die Bewe-\ngung nach dem Kampf auswirken, erfolgen nicht,\ndie Spezialangriffe mit Flächenwirkung der Ein-\nheit können nicht ausgelöst werden und die von\n2. Schritt gewährte verbleibende Bewegung wird\nals 0 gewertet. Die Reichweite des Effekts dieser\nFähigkeit wird als 2 gewertet. Dieser Stil kann\nnur 1-mal pro Zug angewendet werden.\n―――――――――――――――――――――――――\n\n【Ges.-Ketten】\nDie Einheit erleidet im Kampf Ges. -X (X = An-\nzahl an Strafe-Effekten, die auf die Einheit\nwirken, +4, ausgenommen Werteverringe-\nrungen; max. 8).\n\n【Res.-Ketten】\nDie Einheit erleidet im Kampf Res. -X (X = Anzahl\nan Strafe-Effekten, die auf die Einheit wirken, +4,\nausgenommen Werteverringerungen; max. 8).\n\n【Zwietracht】\nDie Einheit erleidet im Kampf Angr./Ges./Ver./\nRes. -X (X = 2 + Anzahl an Verbündeten im\nUmkreis von 2 Feldern der Einheit; max. 5).\n\n【Kadenz】\nNach dem Kampf, der durch die Einheit initiiert\nwurde (nachdem Fähigkeiten nach dem Kampf\nausgelöst wurden; bevor Fähigkeiten nach der\nAktion und 2. Schritt ausgelöst wurden; negative\nEffekte, die bis nach der Aktion der Einheit an-\ndauern, werden aufgehoben), kann die Einheit\nden Gegner einmal erneut angreifen (innerhalb\neiner bestimmten Distanz; unabhängig von\nder Reichweite der Einheit).\n\nWird mindestens eine der folgenden Bedingun-\ngen erfüllt, erleidet die Einheit einen Gegenan-\ngriff: Der Gegner kann unabhängig vom Abstand\nzur Einheit kontern, Rw. der Einheit = Rw. des\nGegners oder die Rw. des Gegners = Distanz\nzwischen Einheit und Gegner. Die Reichweite\ndes Effekts dieser Fähigkeit wird durch die Reich-\nweite der Waffe der Einheit bestimmt. Das Feld\nder Einheit vor der Bewegung sowie die verblei-\nbende Bewegung der Einheit, auf die sich die\nFähigkeit bezieht, bleiben wie vor Kadenz.\nDie Einheit kann sich weder bewegen noch einen\nStil anwenden oder Objekte angreifen; ihre Spe-\nzialangriffe mit Flächenwirkung können nicht aus-\ngelöst werden und Effekte, die sich auf die Bewe-\ngung nach dem Kampf auswirken, erfolgen nicht.\nVerwendet die Einheit Kadenz gegen einen\nGegner, der sich in Reichweite eines weiteren\n\"Kadenz\"-Effekts befindet, wird Kadenz als\nausgelöst gewertet (einschließlich des weiteren\nEffekts). Bei mehreren ähnlichen Effekten wird\nnur der höchste angewandt. Wird nicht ausgelöst,\nwenn die Effekte von Weissagungsfalle oder\nFallen in Ätherraubzügen auf die Einheit wirken.\nKadenz kann in Beschwörerduellen vom Team\ndes Spielers nur einmal pro Zug verwendet\nwerden. Kann nicht bei \"Lokis Bauern\" ausgelöst\nwerden."
+  },
+  {
+    "key": "MSID_H_獣人王子王女の佳肴_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nGegner mit der geringsten Entfernung sowie Geg-\nner im Umkreis von 2 Feldern dieser Gegner erlei-\nden zu Beginn des Zuges und nach der Aktion der\nEinheit (wird 2. Schritt ausgelöst, nach 2. Schritt),\n【Ges.-Ketten】,【Res.-Ketten】und【Zwietracht】\nbis nach ihren nächsten Aktionen.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf um\n15 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung).\n\nInitiiert die Einheit den Kampf, werden nach dem\nKampf folgende Effekte ausgelöst (ausgenommen\nnach【Kadenz】): Gegner innerhalb von 3 Rei-\nhen und 3 Spalten um das Ziel erleiden\n【Ges.-Ketten】,【Res.-Ketten】und【Zwietracht】\nbis nach ihren nächsten Aktionen; auf Felder\ninnerhalb von 3 Reihen und 3 Spalten um das\nZiel wirkt Göttliche Ader (Feuer) für 1 Zug;\ngegen Gegner innerhalb von 3 Reihen und\n3 Spalten um das Ziel wird【Kadenz】gewährt\n(1-mal pro Zug).\n\nDie Einheit kann den folgenden Stil verwenden:\n――――――― Stil: Enneafeuer EX ―――――――\nDie Einheit kann unabhängig von ihrer Reichweite\nGegner, die sich im Umkreis von 6 Feldern der\nEinheit und innerhalb von 3 Reihen oder 3 Spal-\nten um die Einheit befinden, angreifen.\n\nWird mindestens eine der folgenden Bedingungen\nerfüllt, erleidet die Einheit einen Gegenangriff:\nDer Gegner ist gepanzert mit Rw. = 2, er kann\nunabhängig vom Abstand zur Einheit kontern\noder die Rw. des Gegners = Distanz zwischen\nEinheit und Gegner.\n\nDie Einheit kann sich weder bewegen noch Ob-\njekte angreifen, Effekte, die sich auf die Bewe-\ngung nach dem Kampf auswirken, erfolgen nicht,\ndie Spezialangriffe mit Flächenwirkung der Ein-\nheit können nicht ausgelöst werden und die von\n2. Schritt gewährte verbleibende Bewegung wird\nals 0 gewertet. Die Reichweite des Effekts dieser\nFähigkeit wird als 2 gewertet. Dieser Stil kann\nnur 1-mal pro Zug angewendet werden.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_魔器・収穫祭の灯火",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nDie Einheit kann unabhängig vom Abstand zum\nGegner kontern. Ist die Reichweite des Geg-\nners = 2, wird der Schaden durch Ver. oder Res.\ndes Gegners berechnet (geringerer Wert gilt).\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug Ges./Res. +6,\n【Empathie】und \"die Erholungszeit wird pro\nAngriff im Kampf um 1 beschleunigt (bei meh-\nreren ähnlichen Effekten wird nur der höchste\nangewandt)\".\n\nDie Einheit erhält Angr./Ges./Ver./Res. +16, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 15 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung),\nder Schaden durch gegnerische Spezialangriffe\nwird im Kampf erneut um 15 verringert (ausge-\nnommen Spezialangriffe mit Flächenwirkung)\nund nach dem Kampf werden bei der Einheit\n10 KP wiederhergestellt.\n\nDie Einheit kann den folgenden【Stil (Arkan)】\nverwenden:\n――――――― Stil: Arkane Laterne ―――――――\nDie Einheit kann Gegner in 2 Feldern Entfernung\nangreifen (aber keine benachbarten Gegner).\n\nDie Einheit fügt im Kampf +10 Schaden zu (aus-\ngenommen Spezialangriffe mit Flächenwirkung).\n\nKann nicht durch Felder im Umkreis von 2 Fel-\ndern eines Gegners ziehen, der den Wall-Effekt\nausgelöst hat (gilt nicht, wenn die Einheit eine\nPassieren-Fähigkeit besitzt). Wird mindestens\neine der folgenden Bedingungen erfüllt, erleidet\ndie Einheit einen Gegenangriff: Der Gegner ist\ngepanzert mit Rw. = 1, er kann unabhängig vom\nAbstand zur Einheit kontern oder die Rw. des\nGegners = Distanz zwischen Einheit und Gegner.\n\nEffekte, die sich auf die Bewegung nach dem\nKampf auswirken, erfolgen nicht. Die Reichweite\ndes Effekts dieser Fähigkeit wird als 1 gewertet.\nDieser Stil kann nur 1-mal pro Zug angewendet\nwerden.\n―――――――――――――――――――――――――\n\n【Empathie】\nDie Einheit erhält im Kampf Angr./Ges./Ver./\nRes + X (X = Anzahl an verschiedenen Arten\nvon Auftrieb-Effekten, ausgenommen Werte-\nboni, und Strafe-Effekten, ausgenommen Wer-\nteverringerungen, die auf das Team des Spielers\nund das gegnerische Team wirken; max. 7).\n\n【Stil (Arkan)】\nWechsle den Stil, indem du unten auf dem Bild-\nschirm auf das Stil-Symbol tippst.\n\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\nAktion ausführt. Wenn die Einheit über \"Kombi\"\nentsandt wird oder über Fähigkeiten verfügt\n(ausgenommen Statuseffekte), durch die sie\nandere Stile verwenden kann, wird der Stil\ndieser Arkanen Waffe deaktiviert (die Stile der\nanderen Fähigkeiten können ausgelöst werden)."
+  },
+  {
+    "key": "MSID_H_魔器・収穫祭の灯火_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nDie Einheit kann unabhängig vom Abstand zum\nGegner kontern. Ist die Reichweite des Geg-\nners = 2, wird der Schaden durch Ver. oder Res.\ndes Gegners berechnet (geringerer Wert gilt).\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug Ges./Res. +6,\n【Empathie】und \"die Erholungszeit wird pro\nAngriff im Kampf um 1 beschleunigt (bei meh-\nreren ähnlichen Effekten wird nur der höchste\nangewandt)\".\n\nDie Einheit erhält Angr./Ges./Ver./Res. +16, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 15 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung),\nder Schaden durch gegnerische Spezialangriffe\nwird im Kampf erneut um 15 verringert (ausge-\nnommen Spezialangriffe mit Flächenwirkung)\nund nach dem Kampf werden bei der Einheit\n10 KP wiederhergestellt.\n\nDie Einheit kann den folgenden【Stil (Arkan)】\nverwenden:\n――――――― Stil: Arkane Laterne ―――――――\nDie Einheit kann Gegner in 2 Feldern Entfernung\nangreifen (aber keine benachbarten Gegner).\n\nDie Einheit fügt im Kampf +10 Schaden zu (aus-\ngenommen Spezialangriffe mit Flächenwirkung).\n\nKann nicht durch Felder im Umkreis von 2 Fel-\ndern eines Gegners ziehen, der den Wall-Effekt\nausgelöst hat (gilt nicht, wenn die Einheit eine\nPassieren-Fähigkeit besitzt). Wird mindestens\neine der folgenden Bedingungen erfüllt, erleidet\ndie Einheit einen Gegenangriff: Der Gegner ist\ngepanzert mit Rw. = 1, er kann unabhängig vom\nAbstand zur Einheit kontern oder die Rw. des\nGegners = Distanz zwischen Einheit und Gegner.\n\nEffekte, die sich auf die Bewegung nach dem\nKampf auswirken, erfolgen nicht. Die Reichweite\ndes Effekts dieser Fähigkeit wird als 1 gewertet.\nDieser Stil kann nur 1-mal pro Zug angewendet\nwerden.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_収穫祭の飴の大鎌",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\nBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nGegner innerhalb von 3 Reihen oder 3 Spalten um\ndie Einheit erleiden Angr./Ges./Ver./Res. -X x5\nund gegnerische Boni werden im Kampf aufge-\nhoben. Kann zudem der gegnerische Angriff den\ngegnerischen Spezialangriff auslösen, wird die\nErholungszeit des Gegners vor seinem ersten\nAngriff im Kampf um X zurückgesetzt (maximale\nErholungszeit des Gegners kann nicht überschrit-\nten werden; ist zu Beginn des Kampfes Ver. des\nGegners ≥ Res. des Gegners, gilt: X = 2; ansons-\nten gilt: X = 1).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 15 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund der Schaden durch gegnerische Spezialan-\ngriffe wird im Kampf erneut um 15 verringert\n(ausgenommen Spezialangriffe mit Flächenwir-\nkung). Könnte die Einheit durch die Verringerung\ndes für die Ausführung eines Folgeangriffs nöti-\ngen Ges.-Wertunterschieds um 10 einen Folge-\nangriff ausführen (garantierte oder verhinderte\nFolgeangriffe ausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst.\n\n【2. Schritt (Entf. +1; Max. ４)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit X Felder weit bewegen (X = Anzahl\nan Feldern zwischen Anfangs- und Endposition\nder Einheit vor ihrer Aktion +1; max. ４).\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_収穫祭の飴の大鎌_NOSKW",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\nBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nGegner innerhalb von 3 Reihen oder 3 Spalten um\ndie Einheit erleiden Angr./Ges./Ver./Res. -X x5\nund gegnerische Boni werden im Kampf aufge-\nhoben. Kann zudem der gegnerische Angriff den\ngegnerischen Spezialangriff auslösen, wird die\nErholungszeit des Gegners vor seinem ersten\nAngriff im Kampf um X zurückgesetzt (maximale\nErholungszeit des Gegners kann nicht überschrit-\nten werden; ist zu Beginn des Kampfes Ver. des\nGegners ≥ Res. des Gegners, gilt: X = 2; ansons-\nten gilt: X = 1).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 15 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund der Schaden durch gegnerische Spezialan-\ngriffe wird im Kampf erneut um 15 verringert\n(ausgenommen Spezialangriffe mit Flächenwir-\nkung). Könnte die Einheit durch die Verringerung\ndes für die Ausführung eines Folgeangriffs nöti-\ngen Ges.-Wertunterschieds um 10 einen Folge-\nangriff ausführen (garantierte oder verhinderte\nFolgeangriffe ausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst."
+  },
+  {
+    "key": "MSID_H_見守る千里眼の嘴爪",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\nBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nDie Einheit und Verbündete innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit können nicht\n【Fehde】erleiden (ausgenommen über\n\"Kombi\" entsandte Helfer).\n\nDie Einheit und Verbündete innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit erhalten Angr./\nGes./Ver./Res. +X (Einheit: X = 15; Verbündete:\nX = 5) und die Reduzierung des Schadens bei\nGegnern mit der Nicht-Spezialfähigkeit \"der\nerlittene Schaden wird um X % verringert\" ist im\nKampf um 50 % geringer (ausgenommen Spezial-\nangriffe mit Flächenwirkung). Ist zudem Ges. der\nEinheit oder des Verbündeten > Ges. des Geg-\nners, werden Effekte, die dem Gegner Folgean-\ngriffe garantieren oder Folgeangriffe der Einheit\noder des Verbündeten verhindern, im Kampf\naufgehoben.\n\nDie Einheit fügt +25 Schaden zu (ausgenommen\nSpezialangriffe mit Flächenwirkung), der Schaden\ndurch gegnerische Angriffe wird um 15 verringert\n(ausgenommen Spezialangriffe mit Flächenwir-\nkung) und der Schaden durch gegnerische Spe-\nzialangriffe wird im Kampf erneut um 15 verrin-\ngert (ausgenommen Spezialangriffe mit Flächen-\nwirkung). Könnte die Einheit durch die Verringe-\nrung des für die Ausführung eines Folgeangriffs\nnötigen Ges.-Wertunterschieds um 10 einen Fol-\ngeangriff ausführen (garantierte oder verhinderte\nFolgeangriffe ausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst.\n\nHat die Einheit zu Beginn des Zuges keine\nbenachbarten Verbündeten oder nur solche,\ndie Bestien oder Drachen sind, verwandelt sie\nsich. (Andernfalls verwandelt sie sich zurück.)\nVerwandelt sich die Einheit, erhält sie Angr. +2\nund sie kann sich 1 zusätzliches Feld bewegen\n(nur in diesem Zug, nicht kombinierbar).\n\n【2. Schritt (Entf. +1; Max. ４)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit X Felder weit bewegen (X = Anzahl\nan Feldern zwischen Anfangs- und Endposition\nder Einheit vor ihrer Aktion +1; max. ４).\n\n【Fehde】\nAlle Fähigkeiten von Verbündeten (Einheit aus-\ngenommen) werden im Kampf aufgehoben.\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_見守る千里眼の嘴爪_NOSKW",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\nBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nDie Einheit und Verbündete innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit können nicht\n【Fehde】erleiden (ausgenommen über\n\"Kombi\" entsandte Helfer).\n\nDie Einheit und Verbündete innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit erhalten Angr./\nGes./Ver./Res. +X (Einheit: X = 15; Verbündete:\nX = 5) und die Reduzierung des Schadens bei\nGegnern mit der Nicht-Spezialfähigkeit \"der\nerlittene Schaden wird um X % verringert\" ist im\nKampf um 50 % geringer (ausgenommen Spezial-\nangriffe mit Flächenwirkung). Ist zudem Ges. der\nEinheit oder des Verbündeten > Ges. des Geg-\nners, werden Effekte, die dem Gegner Folgean-\ngriffe garantieren oder Folgeangriffe der Einheit\noder des Verbündeten verhindern, im Kampf\naufgehoben.\n\nDie Einheit fügt +25 Schaden zu (ausgenommen\nSpezialangriffe mit Flächenwirkung), der Schaden\ndurch gegnerische Angriffe wird um 15 verringert\n(ausgenommen Spezialangriffe mit Flächenwir-\nkung) und der Schaden durch gegnerische Spe-\nzialangriffe wird im Kampf erneut um 15 verrin-\ngert (ausgenommen Spezialangriffe mit Flächen-\nwirkung). Könnte die Einheit durch die Verringe-\nrung des für die Ausführung eines Folgeangriffs\nnötigen Ges.-Wertunterschieds um 10 einen Fol-\ngeangriff ausführen (garantierte oder verhinderte\nFolgeangriffe ausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst.\n\nHat die Einheit zu Beginn des Zuges keine\nbenachbarten Verbündeten oder nur solche,\ndie Bestien oder Drachen sind, verwandelt sie\nsich. (Andernfalls verwandelt sie sich zurück.)\nVerwandelt sich die Einheit, erhält sie Angr. +2\nund sie kann sich 1 zusätzliches Feld bewegen\n(nur in diesem Zug, nicht kombinierbar)."
+  },
+  {
+    "key": "MSID_H_再来の魔女の聖具",
+    "value": "$aGewährt 2. Schritt (Entf.; Max. 3, min. 1).\nBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit【Zeitausdehnung】,\n【Vorsorge-Puls】und【Folge-Negation】\nfür 1 Zug.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf\num 15 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung). Könnte die Einheit durch\ndie Verringerung des für die Ausführung eines\nFolgeangriffs nötigen Ges.-Wertunterschieds\num 10 einen Folgeangriff ausführen (garantierte\noder verhinderte Folgeangriffe ausgenommen)\nwird im Kampf【Kräftiger Folgeangriff 100 %】\nausgelöst.\n\n【Zeitausdehnung】\nDie Einheit erhält Angr./Ges./Ver./Res. +5 und\nsie fügt im Kampf +10 Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung). Initi-\niert die Einheit den Kampf, wird ihr nach dem\nKampf【Kadenz】gegen Gegner im Umkreis von\nX Feldern der Einheit gewährt (ausgenommen\nnach【Kadenz】; X = Angriffsreichweite der\nEinheit +1;【Kadenz】kann durch diesen Effekt\nfür die gesamte Karte nur einmal pro Zug aktiviert\nwerden).\n\n【Vorsorge-Puls】\nDie Erholungszeit der Einheit wird vor ihrem\nersten Angriff im Kampf um 1 beschleunigt.\n\n【Folge-Negation】\nIst Ges. der Einheit höher als Ges. des Gegners,\nwerden Effekte, die dem Gegner Folgeangriffe\ngarantieren oder Folgeangriffe der Einheit ver-\nhindern, im Kampf aufgehoben.\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)\n\n【Kadenz】\nNach dem Kampf, der durch die Einheit initiiert\nwurde (nachdem Fähigkeiten nach dem Kampf\nausgelöst wurden; bevor Fähigkeiten nach der\nAktion und 2. Schritt ausgelöst wurden; negative\nEffekte, die bis nach der Aktion der Einheit an-\ndauern, werden aufgehoben), kann die Einheit\nden Gegner einmal erneut angreifen (innerhalb\neiner bestimmten Distanz; unabhängig von\nder Reichweite der Einheit).\n\nWird mindestens eine der folgenden Bedingun-\ngen erfüllt, erleidet die Einheit einen Gegenan-\ngriff: Der Gegner kann unabhängig vom Abstand\nzur Einheit kontern, Rw. der Einheit = Rw. des\nGegners oder die Rw. des Gegners = Distanz\nzwischen Einheit und Gegner. Die Reichweite\ndes Effekts dieser Fähigkeit wird durch die Reich-\nweite der Waffe der Einheit bestimmt. Das Feld\nder Einheit vor der Bewegung sowie die verblei-\nbende Bewegung der Einheit, auf die sich die\nFähigkeit bezieht, bleiben wie vor Kadenz.\nDie Einheit kann sich weder bewegen noch einen\nStil anwenden oder Objekte angreifen; ihre Spe-\nzialangriffe mit Flächenwirkung können nicht aus-\ngelöst werden und Effekte, die sich auf die Bewe-\ngung nach dem Kampf auswirken, erfolgen nicht.\nVerwendet die Einheit Kadenz gegen einen\nGegner, der sich in Reichweite eines weiteren\n\"Kadenz\"-Effekts befindet, wird Kadenz als\nausgelöst gewertet (einschließlich des weiteren\nEffekts). Bei mehreren ähnlichen Effekten wird\nnur der höchste angewandt. Wird nicht ausgelöst,\nwenn die Effekte von Weissagungsfalle oder\nFallen in Ätherraubzügen auf die Einheit wirken.\nKadenz kann in Beschwörerduellen vom Team\ndes Spielers nur einmal pro Zug verwendet\nwerden. Kann nicht bei \"Lokis Bauern\" ausgelöst\nwerden."
+  },
+  {
+    "key": "MSID_H_再来の魔女の聖具_NOSKW",
+    "value": "$aGewährt 2. Schritt (Entf.; Max. 3, min. 1).\nBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit【Zeitausdehnung】,\n【Vorsorge-Puls】und【Folge-Negation】\nfür 1 Zug.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf\num 15 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung). Könnte die Einheit durch\ndie Verringerung des für die Ausführung eines\nFolgeangriffs nötigen Ges.-Wertunterschieds\num 10 einen Folgeangriff ausführen (garantierte\noder verhinderte Folgeangriffe ausgenommen)\nwird im Kampf【Kräftiger Folgeangriff 100 %】\nausgelöst."
+  },
+  {
+    "key": "MSID_H_竜の氷茨",
+    "value": "Wird der Spezialangriff ausgelöst, wird der\nSchaden um den Res.-Wert der Einheit erhöht.\n\nDer Schaden durch gegnerische Angriffe wird um\n40 % verringert (2-mal pro Kampf; ausgenommen\nSpezialangriffe mit Flächenwirkung) und der\nnächste Angriff der Einheit fügt im Kampf zusätz-\nlichen Schaden in Höhe von 40 % des durch den\nersten Angriff des Gegners zugefügten Schadens\nvor sämtlichen Verringerungen zu (wird nach dem\nKampf zurückgesetzt; bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt)."
+  },
+  {
+    "key": "MSID_H_ナーガ様のために",
+    "value": "$aHebt \"Effektiv gegen Flugeinheiten\"-Boni auf.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug【Drachenfluch】\nund \"die Werteverringerungen der Einheit werden\nim Kampf aufgehoben\".\n\nSind zu Beginn der Gegnerphase (außer in Lokis\nBauern) gegenwärtig keine Felder durch die Ein-\nheit oder durch Verbündete mit Eis-Effekten von\n\"Göttliche Ader\" (wie etwa Eis oder Eiszapfen)\nbelegt worden, wirkt auf Felder, die 2 Felder von\nden nächsten Gegnern mit der geringsten Res.\nentfernt sind,【Göttliche Ader (Eis)】\nfür 1 Zug (ausgenommen Felder, auf denen sich\nein Gegner befindet, zerstörbares Gelände bis auf\nGöttliche Ader und Teleport-Felder im Revier-\nkampf).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, sie\nfügt +7 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 7 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund ihre Erholungszeit wird vor dem ersten An-\ngriff des Gegners im Kampf um 2 beschleunigt.\nKönnte die Einheit durch die Verringerung des\nfür die Ausführung eines Folgeangriffs nötigen\nGes.-Wertunterschieds um 10 einen Folgeangriff\nausführen (garantierte oder verhinderte\nFolgeangriffe ausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst.\n\n【Drachenfluch】\nDer Gegner erleidet im Kampf Angr./Ges./Ver./\nRes. -5 und jeder dieser Werte wird im Kampf\nzusätzlich für 1 Zug um X verringert (X = 5 - ak-\ntuell gültige Werteverringerungen auf jeden die-\nser Statuswerte; mind. 0; jeder Werteabzug wird\neinzeln berechnet).\n\n【Göttliche Ader (Eis)】\nAuf diesem Feld gilt folgender Status: Für Gegner\nzählt das Feld als unpassierbares Gelände, wäh-\nrend der Status aktiv ist. Der Status ist zerstörbar\n(mit 1 KP). Verbündete können auf das Feld\nziehen und es besetzen. Besetzt ein Verbündeter\nein Feld, auf das Göttliche Ader (Eis) wirkt, wird\nbei Angriffen auf dieses Feld vorrangig nicht die\nGöttliche Ader (Eis) zerstört, sondern der Ver-\nbündete wird getroffen. (\"Göttliche Ader\"-\nEffekte können nicht kombiniert werden; event-\nuelle bereits wirkende \"Göttliche Ader\"-Effekte\nwerden ersetzt; gleichzeitig eingesetzte\n\"Göttliche Ader\"-Effekte heben sich gegenseitig\nauf. Zählt nicht als Verteidigungsgebiet. Kann\nnicht bei \"Lokis Bauern\" ausgelöst werden.)\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_ナーガ様のために_NOSKW",
+    "value": "$aHebt \"Effektiv gegen Flugeinheiten\"-Boni auf.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug【Drachenfluch】\nund \"die Werteverringerungen der Einheit werden\nim Kampf aufgehoben\".\n\nSind zu Beginn der Gegnerphase (außer in Lokis\nBauern) gegenwärtig keine Felder durch die Ein-\nheit oder durch Verbündete mit Eis-Effekten von\n\"Göttliche Ader\" (wie etwa Eis oder Eiszapfen)\nbelegt worden, wirkt auf Felder, die 2 Felder von\nden nächsten Gegnern mit der geringsten Res.\nentfernt sind,【Göttliche Ader (Eis)】\nfür 1 Zug (ausgenommen Felder, auf denen sich\nein Gegner befindet, zerstörbares Gelände bis auf\nGöttliche Ader und Teleport-Felder im Revier-\nkampf).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, sie\nfügt +7 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 7 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund ihre Erholungszeit wird vor dem ersten An-\ngriff des Gegners im Kampf um 2 beschleunigt.\nKönnte die Einheit durch die Verringerung des\nfür die Ausführung eines Folgeangriffs nötigen\nGes.-Wertunterschieds um 10 einen Folgeangriff\nausführen (garantierte oder verhinderte\nFolgeangriffe ausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst."
+  },
+  {
+    "key": "MSID_H_攻速無欠・攻め立て",
+    "value": "Sind die KP der Einheit zu Beginn des Kampfes\n≥ 25 % oder befindet sie sich im Umkreis von\n3 Feldern eines Verbündeten, erhält sie Angr./\nGes. +9, sie fügt +7 Schaden zu (ausgenommen\nSpezialangriffe mit Flächenwirkung) und der\nSchaden durch den ersten Angriff des Gegners\nwird im Kampf um 7 verringert (normalerweise\nbezieht sich \"erster Angriff\" auf den ersten Schlag;\nbei Effekten, die \"Einheit greift 2-mal an\" gewäh-\nren, sind der erste und zweite Schlag gemeint).\nIst zudem Ges. der Einheit > Ges. des Gegners,\nwerden Effekte, die dem Gegner Folgeangriffe\ngarantieren oder Folgeangriffe der Einheit\nverhindern, im Kampf aufgehoben.\n\nSind die KP der Einheit zu Beginn des Kampfes\n≥ 25 % und befindet sie sich im Umkreis von\n3 Feldern eines Verbündeten, erhält sie im Kampf\nzusätzlich Angr./Ges. +3.\n\nSind die KP der Einheit zu Beginn des Kampfes\n≥ 25 % und initiiert sie den Kampf oder befindet\nsie sich im Umkreis von 3 Feldern eines Verbün-\ndeten und initiiert sie den Kampf, kann sie vor\ndem nächsten Angriff des Gegners einen\nFolgeangriff ausführen."
+  },
+  {
+    "key": "MSID_H_助走・緑への分断",
+    "value": "Der Gegner erleidet Ges./Ver./Res. -4, die Einheit\nfügt +X Schaden zu (X = Anzahl der Felder\nzwischen Anfangs- und Endposition des Kampf-\ninitiators x5; max. 20; einschließlich Spezialan-\ngriffe mit Flächenwirkung; außer Spezialangriffe\nmit Flächenwirkung von Røkkr) und der Schaden\ndurch gegnerische Angriffe wird im Kampf\num 10 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung).\n\nInitiiert die Einheit nach einer Bewegung auf ein\nanderes Feld den Kampf, werden abhängig vom\nSpezialangriff der Einheit die folgenden Effekte\nausgelöst: Ist die Einheit mit einem Spezialangriff\nmit Flächenwirkung ausgerüstet, wird ihre\nErholungszeit um X beschleunigt, bevor der\nSpezialangriff vor dem Kampf ausgelöst wird\n(außer Spezialangriffe mit Flächenwirkung von\nRøkkr); ist die Einheit mit einem Spezialangriff\nausgerüstet, der ausgelöst wird, wenn sie angreift\n(ausgenommen Spezialangriffe mit Flächenwir-\nkung), wird ihre Erholungszeit vor ihrem ersten\nAngriff im Kampf um X beschleunigt (ist Anzahl\nder Felder zwischen Anfangs- und End-\nposition ≥ 3, gilt: X = 2; ansonsten gilt: X = 1).\n\nInitiiert die Einheit den Kampf gegen einen grünen\nGegner, werden die Fähigkeiten aller Gegner\n(aktueller Gegner ausgenommen) im Kampf\naufgehoben.\n\nInitiiert die Einheit den Kampf, werden die\nFähigkeiten aller grünen Gegner (aktueller\nGegner ausgenommen) im Kampf aufgehoben."
+  },
+  {
+    "key": "MSID_H_いつか必ず祖国を",
+    "value": "$aWenn eine Fähigkeit den Res.-Wert der Einheit\nmit dem eines Gegners oder Verbündeten\nvergleicht, wird er als der tatsächliche Wert +5\ngezählt.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit【Angr.-Befreiung】,\n【Ges.-Befreiung】und \"gegnerische Boni werden\nim Kampf aufgehoben\" für 1 Zug.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +5, sie fügt\n+7 Schaden zu (ausgenommen Spezialangriffe\nmit Flächenwirkung), Effekte, die der Einheit\n\"Erholungszeit wird um X zurückgesetzt\" zufügen\nwerden aufgehoben und die Erholungszeit der\nEinheit wird vor ihrem ersten Folgeangriff im\nKampf um 2 beschleunigt. Könnte die Einheit\ndurch die Verringerung des für die Ausführung\neines Folgeangriffs nötigen Ges.-Wertunter-\nschieds um 10 einen Folgeangriff ausführen\n(garantierte oder verhinderte Folgeangriffe\nausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst.\n\n【Angr.-Befreiung】\nGewährt im Kampf Bonus auf Angr. in Höhe der\nAnzahl an Auftrieb-Effekten, die auf die Einheit\nwirken, ausgenommen Werteboni, +4 (max. 8).\n\n【Ges.-Befreiung】\nGewährt im Kampf Bonus auf Ges. in Höhe der\nAnzahl an Auftrieb-Effekten, die auf die Einheit\nwirken, ausgenommen Werteboni, +4 (max. 8).\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_いつか必ず祖国を_NOSKW",
+    "value": "$aWenn eine Fähigkeit den Res.-Wert der Einheit\nmit dem eines Gegners oder Verbündeten\nvergleicht, wird er als der tatsächliche Wert +5\ngezählt.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit【Angr.-Befreiung】,\n【Ges.-Befreiung】und \"gegnerische Boni werden\nim Kampf aufgehoben\" für 1 Zug.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +5, sie fügt\n+7 Schaden zu (ausgenommen Spezialangriffe\nmit Flächenwirkung), Effekte, die der Einheit\n\"Erholungszeit wird um X zurückgesetzt\" zufügen\nwerden aufgehoben und die Erholungszeit der\nEinheit wird vor ihrem ersten Folgeangriff im\nKampf um 2 beschleunigt. Könnte die Einheit\ndurch die Verringerung des für die Ausführung\neines Folgeangriffs nötigen Ges.-Wertunter-\nschieds um 10 einen Folgeangriff ausführen\n(garantierte oder verhinderte Folgeangriffe\nausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst."
+  },
+  {
+    "key": "MSID_H_比翼クルト",
+    "value": "Die Einheit erhält eine weitere Aktion. Wurde\n2. Schritt bereits ausgelöst, wird es erneut\ngewährt. Verfügt die Einheit über ihre charakter-\nspezifische Waffenfähigkeit und wurde der Stil\nder Waffenfähigkeit bereits verwendet, kann er\nerneut verwendet werden. (Kann nur angewendet\nwerden, wenn die Einheit während des aktuellen\nZuges bereits angegriffen hat.)"
+  },
+  {
+    "key": "MSID_H_蒼炎の勇者の剣改",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nVerleiht Ges +15.\n\nDie Einheit kann unabhängig vom Abstand zum\nGegner kontern.\n\nDie Einheit erhält Angr. +16, der Gegner erleidet\nAngr. -16, die Werteverringerungen der Einheit\nwerden aufgehoben, Effekte, die Gegenangriffe\nder Einheit verhindern, werden aufgehoben und\nEffekte, die der Einheit \"Erholungszeit wird um X\nzurückgesetzt\" zufügen, werden im Kampf\naufgehoben.\n\nDie Einheit kann den folgenden【Stil】verwenden:\n――――――― Stil: Emblem-Ragnell ―――――――\nDie Einheit kann Gegner in 2 Feldern Entfernung\nangreifen (aber keine benachbarten Gegner).\n\nDie Einheit fügt im Kampf +10 Schaden zu (aus-\ngenommen Spezialangriffe mit Flächenwirkung).\n\nKann nicht durch Felder im Umkreis von 2 Fel-\ndern eines Gegners ziehen, der den Wall-Effekt\nausgelöst hat (gilt nicht, wenn die Einheit eine\nPassieren-Fähigkeit besitzt). Wird mindestens\neine der folgenden Bedingungen erfüllt, erleidet\ndie Einheit einen Gegenangriff: Der Gegner ist\ngepanzert mit Rw. = 1, er kann unabhängig vom\nAbstand zur Einheit kontern oder die Rw. des\nGegners = Distanz zwischen Einheit und Gegner.\n\nEffekte, die sich auf die Bewegung nach dem\nKampf auswirken, erfolgen nicht. Die Reichweite\ndes Effekts dieser Fähigkeit wird als 1 gewertet.\nDieser Stil kann nur 1-mal pro Zug angewendet\nwerden.\n―――――――――――――――――――――――――\n\n【Stil】\nWechsle den Stil, indem du unten auf dem Bild-\nschirm auf das Stil-Symbol tippst.\n\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\nAktion ausführt. Es ist nicht möglich, einen Stil\nzu verwenden, wenn die Einheit über \"Kombi\"\nentsandt wird oder wenn die Einheit über meh-\nrere Fähigkeiten verfügt, die einen Stil haben."
+  },
+  {
+    "key": "MSID_H_蒼炎の勇者の剣改_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nVerleiht Ges +15.\n\nDie Einheit kann unabhängig vom Abstand zum\nGegner kontern.\n\nDie Einheit erhält Angr. +16, der Gegner erleidet\nAngr. -16, die Werteverringerungen der Einheit\nwerden aufgehoben, Effekte, die Gegenangriffe\nder Einheit verhindern, werden aufgehoben und\nEffekte, die der Einheit \"Erholungszeit wird um X\nzurückgesetzt\" zufügen, werden im Kampf\naufgehoben.\n\nDie Einheit kann den folgenden【Stil】verwenden:\n――――――― Stil: Emblem-Ragnell ―――――――\nDie Einheit kann Gegner in 2 Feldern Entfernung\nangreifen (aber keine benachbarten Gegner).\n\nDie Einheit fügt im Kampf +10 Schaden zu (aus-\ngenommen Spezialangriffe mit Flächenwirkung).\n\nKann nicht durch Felder im Umkreis von 2 Fel-\ndern eines Gegners ziehen, der den Wall-Effekt\nausgelöst hat (gilt nicht, wenn die Einheit eine\nPassieren-Fähigkeit besitzt). Wird mindestens\neine der folgenden Bedingungen erfüllt, erleidet\ndie Einheit einen Gegenangriff: Der Gegner ist\ngepanzert mit Rw. = 1, er kann unabhängig vom\nAbstand zur Einheit kontern oder die Rw. des\nGegners = Distanz zwischen Einheit und Gegner.\n\nEffekte, die sich auf die Bewegung nach dem\nKampf auswirken, erfolgen nicht. Die Reichweite\ndes Effekts dieser Fähigkeit wird als 1 gewertet.\nDieser Stil kann nur 1-mal pro Zug angewendet\nwerden.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_神竜の体術改",
+    "value": "Beschleunigt Spezialangriffe (Erholungszeit -1).\nDie Einheit greift 2-mal an (auch wenn der\nGegner zuerst angreift).\n\nIst die Reichweite des Gegners = 2, wird der\nSchaden durch Ver. oder Res. des Gegners\nberechnet (geringerer Wert gilt).\n\nDer Schaden durch Spezialangriffe mit Flächen-\nwirkung wird um 80 % verringert (außer Spezial-\nangriffe mit Flächenwirkung von Røkkr).\n\nDie Einheit erhält im Kampf Agr./Ges./Ver./Res. +15,\nder Schaden durch gegnerische Angriffe wird um\n40 % verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung), der Schaden durch gegne-\nrische Angriffe wird um 15 verringert (einschließ-\nlich Spezialangriffe mit Flächenwirkung; außer\nSpezialangriffe mit Flächenwirkung von Røkkr),\nder Schaden durch gegnerische Spezialangriffe\nwird erneut um 15 verringert (einschließlich\nSpezialangriffe mit Flächenwirkung; außer\nSpezialangriffe mit Flächenwirkung von Røkkr)\nund der Ges.-Wertunterschied, der nötig ist,\ndamit der Gegner einen Folgeangriff ausführen\nkann, wird im Kampf um 10 erhöht."
+  },
+  {
+    "key": "MSID_H_夏陰の霊杖改",
+    "value": "$aGewährt【2. Schritt (２)】.\n\nBeschleunigt Spezialangriffe (Erholungszeit -1;\ndie maximale Erholungszeit kann nicht geringer\nals 1 sein).\n\nSchaden von Stabangriffen wird wie bei anderen\nWaffen berechnet.\n\nDie Einheit und Verbündete innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit erhalten Angr./\nGes./Ver./Res. +6 und ihre Erholungszeit wird\npro Angriff im Kampf um 1 beschleunigt (bei\nmehreren ähnlichen Effekten wird nur der höchste\nangewandt). Ist zudem Ges. der Einheit oder des\nVerbündeten > Ges. des Gegners, werden Effekte,\ndie dem Gegner Folgeangriffe garantieren oder\nFolgeangriffe der Einheit oder des Verbündeten\nverhindern, im Kampf aufgehoben.\n\nDer Schaden durch gegnerische Angriffe wird\nim Kampf um 15 verringert (ausgenommen\nSpezialangriffe mit Flächenwirkung).\n\n【2. Schritt (２)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit ２ Feld(er) bewegen.\n(1-mal pro Zug. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_夏陰の霊杖改_NOSKW",
+    "value": "$aGewährt【2. Schritt (２)】.\n\nBeschleunigt Spezialangriffe (Erholungszeit -1;\ndie maximale Erholungszeit kann nicht geringer\nals 1 sein).\n\nSchaden von Stabangriffen wird wie bei anderen\nWaffen berechnet.\n\nDie Einheit und Verbündete innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit erhalten Angr./\nGes./Ver./Res. +6 und ihre Erholungszeit wird\npro Angriff im Kampf um 1 beschleunigt (bei\nmehreren ähnlichen Effekten wird nur der höchste\nangewandt). Ist zudem Ges. der Einheit oder des\nVerbündeten > Ges. des Gegners, werden Effekte,\ndie dem Gegner Folgeangriffe garantieren oder\nFolgeangriffe der Einheit oder des Verbündeten\nverhindern, im Kampf aufgehoben.\n\nDer Schaden durch gegnerische Angriffe wird\nim Kampf um 15 verringert (ausgenommen\nSpezialangriffe mit Flächenwirkung)."
+  },
+  {
+    "key": "MSID_H_芽生えし心の竜石改",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1)\n\nEffektiv gegen gepanzerte Gegner. Hebt \"Effektiv\ngegen gepanzert\"-Boni auf. Ist die Reichweite\ndes Gegners = 2, wird der Schaden durch Ver.\noder Res. des Gegners berechnet (geringerer\nWert gilt).\n\nDie Einheit kann keine【Strafe】-Effekte\nerleiden (ausgenommen über \"Kombi\" entsandte\nHelfer).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, der\nSchaden durch gegnerische Angriffe wird um 15\nverringert (ausgenommen Spezialangriffe mit\nFlächenwirkung), der Schaden durch gegnerische\nSpezialangriffe wird erneut um 15 verringert\n(ausgenommen Spezialangriffe mit Flächen-\nwirkung) und der Gegner kann im Kampf keinen\nFolgeangriff ausführen.\n\n【Strafe】\nAlle Effekte, die auf den Gegner \"bis nach\nseiner nächsten Aktion\" wirken. Beinhaltet\nnegative Effekte durch Fähigkeiten wie Panik\noder Gefährden und negative Statuseffekte\n(kein Gegenangriff, eingeschränkte Bewegung\noder die Effekte von Fähigkeiten wie\nDreiecksadept oder Wacht)."
+  },
+  {
+    "key": "MSID_H_芽生えし心の竜石改_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1)\n\nEffektiv gegen gepanzerte Gegner. Hebt \"Effektiv\ngegen gepanzert\"-Boni auf. Ist die Reichweite\ndes Gegners = 2, wird der Schaden durch Ver.\noder Res. des Gegners berechnet (geringerer\nWert gilt).\n\nDie Einheit kann keine【Strafe】-Effekte\nerleiden (ausgenommen über \"Kombi\" entsandte\nHelfer).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, der\nSchaden durch gegnerische Angriffe wird um 15\nverringert (ausgenommen Spezialangriffe mit\nFlächenwirkung), der Schaden durch gegnerische\nSpezialangriffe wird erneut um 15 verringert\n(ausgenommen Spezialangriffe mit Flächen-\nwirkung) und der Gegner kann im Kampf keinen\nFolgeangriff ausführen."
+  },
+  {
+    "key": "MSID_H_武人の鉄剣改",
+    "value": "Verleiht Angr. +3.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +5 sowie\nAngr./Ges./Ver./Res. +X (X = höchster Bonus auf\nden jeweiligen Wert der Einheit oder von Ver-\nbündeten im Umkreis von 3 Feldern; jeder\nWertebonus wird einzeln berechnet), sie fügt\n+25 Schaden zu (ausgenommen Spezialangriffe\nmit Flächenwirkung), die Erholungszeit des\nGegners wird pro Angriff im Kampf um 1 zurück-\ngesetzt (bei mehreren ähnlichen Effekten wird\nnur der höchste angewandt) und nach dem Kampf\nwerden bei der Einheit 10 KP wiederhergestellt."
+  },
+  {
+    "key": "MID_CHAPTER_TITLE_CX128",
+    "value": "Nebenquest 129"
+  },
+  {
+    "key": "MID_CHAPTER_CX128",
+    "value": "Süßes... Saures...?"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1281",
+    "value": "Nebenq. 129: 1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1282",
+    "value": "Nebenq. 129: 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1283",
+    "value": "Nebenq. 129: 3"
+  },
+  {
+    "key": "MID_STAGE_X1281",
+    "value": "Zwei Optionen"
+  },
+  {
+    "key": "MID_STAGE_X1282",
+    "value": "Vom Stamm der Drachen?"
+  },
+  {
+    "key": "MID_STAGE_X1283",
+    "value": "Alle freuen sich"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB_0111",
+    "value": "111. Überfall"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PB330",
+    "value": "Fähigkeiten 330"
+  },
+  {
+    "key": "MID_STAGE_PB330",
+    "value": "Lichterfülltes Erntefest"
+  }
+]
