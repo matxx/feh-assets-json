@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_紋章ヘクトル",
+    "roman": "HECTOR_EMBLEM01",
+    "face_name": "ch03_05_Hector_M_Emblem01",
+    "face_name2": "ch03_05_Hector_M_Emblem01",
+    "legendary": {
+      "duo_skill_id": "SID_紋章ヘクトル",
+      "bonus_effect": {
+        "hp": 0,
+        "atk": 0,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 7,
+      "element": 0,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1428,
+    "version_num": 1010,
+    "sort_value": 100300,
+    "origins": 16448,
+    "weapon_type": 2,
+    "tome_class": 0,
+    "move_type": 1,
+    "series": 6,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 133,
+    "refresher": false,
+    "base_stats": {
+      "hp": 26,
+      "atk": 10,
+      "spd": 2,
+      "def": 10,
+      "res": 10
+    },
+    "growth_rates": {
+      "hp": 65,
+      "atk": 90,
+      "spd": 30,
+      "def": 90,
+      "res": 80
+    },
+    "skills": [
+      [
+        "SID_鉄の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_鋼の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_角の睨み1",
+        "SID_迎撃隊形1",
+        "SID_鎧の護り手・遠間1",
+        null,
+        null
+      ],
+      [
+        "SID_鋼の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_銀の斧",
+        null,
+        "SID_蛍火",
+        "SID_角の睨み2",
+        "SID_迎撃隊形2",
+        "SID_鎧の護り手・遠間2",
+        null,
+        null
+      ],
+      [
+        "SID_銀の斧",
+        null,
+        "SID_蛍火",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_華炎",
+        "SID_角の睨み3",
+        "SID_迎撃隊形3",
+        "SID_鎧の護り手・遠間3",
+        null,
+        null
+      ],
+      [
+        "SID_熱き猛将の斧",
+        null,
+        "SID_蛍火",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_止水雷轟の構え",
+        "SID_角の睨み4",
+        "SID_反攻隊形・見切反撃",
+        "SID_鎧の護り手・遠・茨",
+        null,
+        null
+      ]
+    ]
+  }
+]
