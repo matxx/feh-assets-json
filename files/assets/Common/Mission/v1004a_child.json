@@ -178,7 +178,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8082,
+    "id_num": 8083,
     "feh_pass_only": false
   },
   {
@@ -360,7 +360,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8083,
+    "id_num": 8084,
     "feh_pass_only": false
   },
   {
@@ -542,7 +542,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8084,
+    "id_num": 8085,
     "feh_pass_only": false
   },
   {
@@ -724,7 +724,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8085,
+    "id_num": 8086,
     "feh_pass_only": false
   },
   {
@@ -906,7 +906,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8086,
+    "id_num": 8087,
     "feh_pass_only": false
   },
   {
@@ -1088,7 +1088,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8087,
+    "id_num": 8088,
     "feh_pass_only": false
   },
   {
@@ -1270,7 +1270,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8088,
+    "id_num": 8089,
     "feh_pass_only": false
   },
   {
@@ -1452,7 +1452,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8089,
+    "id_num": 8090,
     "feh_pass_only": false
   },
   {
@@ -1634,7 +1634,189 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8090,
+    "id_num": 8091,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "DAILY_TUE_v10_4_034",
+    "title": "DAILY_v10_4_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "DAILY_TUE_v10_4_034_A1",
+            "common_id": "DAILY_v10_4_A1",
+            "times": 1,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 100
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_TUE_v10_4_034_A2",
+            "common_id": "DAILY_v10_4_A2",
+            "times": 2,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": false,
+                "shard_color": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_TUE_v10_4_034_A3",
+            "common_id": "DAILY_v10_4_A3",
+            "times": 3,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": true,
+                "shard_color": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_TUE_v10_4_034_A4",
+            "common_id": "DAILY_v10_4_A4",
+            "times": 4,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 4
+      }
+    ],
+    "avail": {
+      "start": "2026-12-01T07:00:00Z",
+      "finish": "2026-12-02T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 1,
+    "sort_id": 5,
+    "id_num": 8092,
     "feh_pass_only": false
   },
   {
@@ -1816,7 +1998,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8122,
+    "id_num": 8124,
     "feh_pass_only": false
   },
   {
@@ -1998,7 +2180,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8123,
+    "id_num": 8125,
     "feh_pass_only": false
   },
   {
@@ -2180,7 +2362,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8124,
+    "id_num": 8126,
     "feh_pass_only": false
   },
   {
@@ -2362,7 +2544,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8125,
+    "id_num": 8127,
     "feh_pass_only": false
   },
   {
@@ -2544,7 +2726,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8126,
+    "id_num": 8128,
     "feh_pass_only": false
   },
   {
@@ -2726,7 +2908,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8127,
+    "id_num": 8129,
     "feh_pass_only": false
   },
   {
@@ -2908,7 +3090,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8128,
+    "id_num": 8130,
     "feh_pass_only": false
   },
   {
@@ -3090,7 +3272,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8129,
+    "id_num": 8131,
     "feh_pass_only": false
   },
   {
@@ -3272,7 +3454,189 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8130,
+    "id_num": 8132,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "DAILY_WED_v10_4_034",
+    "title": "DAILY_v10_4_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "DAILY_WED_v10_4_034_A1",
+            "common_id": "DAILY_v10_4_A1",
+            "times": 1,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 100
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_WED_v10_4_034_A2",
+            "common_id": "DAILY_v10_4_A2",
+            "times": 2,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": false,
+                "shard_color": 2
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_WED_v10_4_034_A3",
+            "common_id": "DAILY_v10_4_A3",
+            "times": 3,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": true,
+                "shard_color": 2
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_WED_v10_4_034_A4",
+            "common_id": "DAILY_v10_4_A4",
+            "times": 4,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 4
+      }
+    ],
+    "avail": {
+      "start": "2026-12-02T07:00:00Z",
+      "finish": "2026-12-03T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 1,
+    "sort_id": 5,
+    "id_num": 8133,
     "feh_pass_only": false
   },
   {
@@ -3454,7 +3818,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8157,
+    "id_num": 8160,
     "feh_pass_only": false
   },
   {
@@ -3636,7 +4000,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8158,
+    "id_num": 8161,
     "feh_pass_only": false
   },
   {
@@ -3818,7 +4182,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8159,
+    "id_num": 8162,
     "feh_pass_only": false
   },
   {
@@ -4000,7 +4364,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8160,
+    "id_num": 8163,
     "feh_pass_only": false
   },
   {
@@ -4182,7 +4546,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8161,
+    "id_num": 8164,
     "feh_pass_only": false
   },
   {
@@ -4364,7 +4728,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8162,
+    "id_num": 8165,
     "feh_pass_only": false
   },
   {
@@ -4546,7 +4910,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8163,
+    "id_num": 8166,
     "feh_pass_only": false
   },
   {
@@ -4728,7 +5092,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8164,
+    "id_num": 8167,
     "feh_pass_only": false
   },
   {
@@ -4910,7 +5274,189 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8165,
+    "id_num": 8168,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "DAILY_THU_v10_4_034",
+    "title": "DAILY_v10_4_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "DAILY_THU_v10_4_034_A1",
+            "common_id": "DAILY_v10_4_A1",
+            "times": 1,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 100
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_THU_v10_4_034_A2",
+            "common_id": "DAILY_v10_4_A2",
+            "times": 2,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": false,
+                "shard_color": 3
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_THU_v10_4_034_A3",
+            "common_id": "DAILY_v10_4_A3",
+            "times": 3,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": true,
+                "shard_color": 3
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_THU_v10_4_034_A4",
+            "common_id": "DAILY_v10_4_A4",
+            "times": 4,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 4
+      }
+    ],
+    "avail": {
+      "start": "2026-12-03T07:00:00Z",
+      "finish": "2026-12-04T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 1,
+    "sort_id": 5,
+    "id_num": 8169,
     "feh_pass_only": false
   },
   {
@@ -5092,7 +5638,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8191,
+    "id_num": 8195,
     "feh_pass_only": false
   },
   {
@@ -5274,7 +5820,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8192,
+    "id_num": 8196,
     "feh_pass_only": false
   },
   {
@@ -5456,7 +6002,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8193,
+    "id_num": 8197,
     "feh_pass_only": false
   },
   {
@@ -5638,7 +6184,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8194,
+    "id_num": 8198,
     "feh_pass_only": false
   },
   {
@@ -5820,7 +6366,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8195,
+    "id_num": 8199,
     "feh_pass_only": false
   },
   {
@@ -6002,7 +6548,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8196,
+    "id_num": 8200,
     "feh_pass_only": false
   },
   {
@@ -6184,7 +6730,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8197,
+    "id_num": 8201,
     "feh_pass_only": false
   },
   {
@@ -6366,7 +6912,371 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8198,
+    "id_num": 8202,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "DAILY_FRI_v10_4_033",
+    "title": "DAILY_v10_4_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "DAILY_FRI_v10_4_033_A1",
+            "common_id": "DAILY_v10_4_A1",
+            "times": 1,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 100
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_FRI_v10_4_033_A2",
+            "common_id": "DAILY_v10_4_A2",
+            "times": 2,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": false,
+                "shard_color": 4
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_FRI_v10_4_033_A3",
+            "common_id": "DAILY_v10_4_A3",
+            "times": 3,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": true,
+                "shard_color": 4
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_FRI_v10_4_033_A4",
+            "common_id": "DAILY_v10_4_A4",
+            "times": 4,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 4
+      }
+    ],
+    "avail": {
+      "start": "2026-11-27T07:00:00Z",
+      "finish": "2026-11-28T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 1,
+    "sort_id": 5,
+    "id_num": 8203,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "DAILY_FRI_v10_4_034",
+    "title": "DAILY_v10_4_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "DAILY_FRI_v10_4_034_A1",
+            "common_id": "DAILY_v10_4_A1",
+            "times": 1,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 100
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_FRI_v10_4_034_A2",
+            "common_id": "DAILY_v10_4_A2",
+            "times": 2,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": false,
+                "shard_color": 4
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_FRI_v10_4_034_A3",
+            "common_id": "DAILY_v10_4_A3",
+            "times": 3,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": true,
+                "shard_color": 4
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_FRI_v10_4_034_A4",
+            "common_id": "DAILY_v10_4_A4",
+            "times": 4,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 4
+      }
+    ],
+    "avail": {
+      "start": "2026-12-04T07:00:00Z",
+      "finish": "2026-12-05T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 1,
+    "sort_id": 5,
+    "id_num": 8204,
     "feh_pass_only": false
   },
   {
@@ -6544,7 +7454,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8225,
+    "id_num": 8231,
     "feh_pass_only": false
   },
   {
@@ -6722,7 +7632,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8226,
+    "id_num": 8232,
     "feh_pass_only": false
   },
   {
@@ -6900,7 +7810,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8227,
+    "id_num": 8233,
     "feh_pass_only": false
   },
   {
@@ -7078,7 +7988,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8228,
+    "id_num": 8234,
     "feh_pass_only": false
   },
   {
@@ -7256,7 +8166,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8229,
+    "id_num": 8235,
     "feh_pass_only": false
   },
   {
@@ -7434,7 +8344,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8230,
+    "id_num": 8236,
     "feh_pass_only": false
   },
   {
@@ -7612,7 +8522,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8231,
+    "id_num": 8237,
     "feh_pass_only": false
   },
   {
@@ -7790,7 +8700,363 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8232,
+    "id_num": 8238,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "DAILY_SAT_v10_4_033",
+    "title": "DAILY_v10_4_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "DAILY_SAT_v10_4_033_A1",
+            "common_id": "DAILY_v10_4_A1",
+            "times": 1,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 0,
+                "_type": "orb",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SAT_v10_4_033_A2",
+            "common_id": "DAILY_v10_4_A2",
+            "times": 2,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 100
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SAT_v10_4_033_A3",
+            "common_id": "DAILY_v10_4_A3",
+            "times": 3,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 4,
+                "_type": "dueling_crest",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SAT_v10_4_033_A4",
+            "common_id": "DAILY_v10_4_A4",
+            "times": 4,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 4
+      }
+    ],
+    "avail": {
+      "start": "2026-11-28T07:00:00Z",
+      "finish": "2026-11-29T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 1,
+    "sort_id": 5,
+    "id_num": 8239,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "DAILY_SAT_v10_4_034",
+    "title": "DAILY_v10_4_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "DAILY_SAT_v10_4_034_A1",
+            "common_id": "DAILY_v10_4_A1",
+            "times": 1,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 0,
+                "_type": "orb",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SAT_v10_4_034_A2",
+            "common_id": "DAILY_v10_4_A2",
+            "times": 2,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 100
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SAT_v10_4_034_A3",
+            "common_id": "DAILY_v10_4_A3",
+            "times": 3,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 4,
+                "_type": "dueling_crest",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SAT_v10_4_034_A4",
+            "common_id": "DAILY_v10_4_A4",
+            "times": 4,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 4
+      }
+    ],
+    "avail": {
+      "start": "2026-12-05T07:00:00Z",
+      "finish": "2026-12-06T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 1,
+    "sort_id": 5,
+    "id_num": 8240,
     "feh_pass_only": false
   },
   {
@@ -7968,7 +9234,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8258,
+    "id_num": 8266,
     "feh_pass_only": false
   },
   {
@@ -8146,7 +9412,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8259,
+    "id_num": 8267,
     "feh_pass_only": false
   },
   {
@@ -8324,7 +9590,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8260,
+    "id_num": 8268,
     "feh_pass_only": false
   },
   {
@@ -8502,7 +9768,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8261,
+    "id_num": 8269,
     "feh_pass_only": false
   },
   {
@@ -8680,7 +9946,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8262,
+    "id_num": 8270,
     "feh_pass_only": false
   },
   {
@@ -8858,7 +10124,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8263,
+    "id_num": 8271,
     "feh_pass_only": false
   },
   {
@@ -9036,7 +10302,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8264,
+    "id_num": 8272,
     "feh_pass_only": false
   },
   {
@@ -9214,7 +10480,363 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8265,
+    "id_num": 8273,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "DAILY_SUN_v10_4_033",
+    "title": "DAILY_v10_4_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "DAILY_SUN_v10_4_033_A1",
+            "common_id": "DAILY_v10_4_A1",
+            "times": 1,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 0,
+                "_type": "orb",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SUN_v10_4_033_A2",
+            "common_id": "DAILY_v10_4_A2",
+            "times": 2,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 100
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SUN_v10_4_033_A3",
+            "common_id": "DAILY_v10_4_A3",
+            "times": 3,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SUN_v10_4_033_A4",
+            "common_id": "DAILY_v10_4_A4",
+            "times": 4,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 4
+      }
+    ],
+    "avail": {
+      "start": "2026-11-29T07:00:00Z",
+      "finish": "2026-11-30T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 1,
+    "sort_id": 5,
+    "id_num": 8274,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "DAILY_SUN_v10_4_034",
+    "title": "DAILY_v10_4_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "DAILY_SUN_v10_4_034_A1",
+            "common_id": "DAILY_v10_4_A1",
+            "times": 1,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 0,
+                "_type": "orb",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SUN_v10_4_034_A2",
+            "common_id": "DAILY_v10_4_A2",
+            "times": 2,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 100
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SUN_v10_4_034_A3",
+            "common_id": "DAILY_v10_4_A3",
+            "times": 3,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_SUN_v10_4_034_A4",
+            "common_id": "DAILY_v10_4_A4",
+            "times": 4,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 4
+      }
+    ],
+    "avail": {
+      "start": "2026-12-06T07:00:00Z",
+      "finish": "2026-12-07T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 1,
+    "sort_id": 5,
+    "id_num": 8275,
     "feh_pass_only": false
   },
   {
@@ -9396,7 +11018,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8297,
+    "id_num": 8307,
     "feh_pass_only": false
   },
   {
@@ -9578,7 +11200,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8298,
+    "id_num": 8308,
     "feh_pass_only": false
   },
   {
@@ -9760,7 +11382,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8299,
+    "id_num": 8309,
     "feh_pass_only": false
   },
   {
@@ -9942,7 +11564,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8300,
+    "id_num": 8310,
     "feh_pass_only": false
   },
   {
@@ -10124,7 +11746,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8301,
+    "id_num": 8311,
     "feh_pass_only": false
   },
   {
@@ -10306,7 +11928,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8302,
+    "id_num": 8312,
     "feh_pass_only": false
   },
   {
@@ -10488,7 +12110,7 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8303,
+    "id_num": 8313,
     "feh_pass_only": false
   },
   {
@@ -10670,7 +12292,371 @@
     },
     "difficulties": 1,
     "sort_id": 5,
-    "id_num": 8304,
+    "id_num": 8314,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "DAILY_MON_v10_4_033",
+    "title": "DAILY_v10_4_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "DAILY_MON_v10_4_033_A1",
+            "common_id": "DAILY_v10_4_A1",
+            "times": 1,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 100
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_MON_v10_4_033_A2",
+            "common_id": "DAILY_v10_4_A2",
+            "times": 2,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": false,
+                "shard_color": 0
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_MON_v10_4_033_A3",
+            "common_id": "DAILY_v10_4_A3",
+            "times": 3,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": true,
+                "shard_color": 0
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_MON_v10_4_033_A4",
+            "common_id": "DAILY_v10_4_A4",
+            "times": 4,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 4
+      }
+    ],
+    "avail": {
+      "start": "2026-11-30T07:00:00Z",
+      "finish": "2026-12-01T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 1,
+    "sort_id": 5,
+    "id_num": 8315,
+    "feh_pass_only": false
+  },
+  {
+    "id_tag": "DAILY_MON_v10_4_034",
+    "title": "DAILY_v10_4_TITLE",
+    "lists": [
+      {
+        "difficulty": null,
+        "quests": [
+          {
+            "quest_id": "DAILY_MON_v10_4_034_A1",
+            "common_id": "DAILY_v10_4_A1",
+            "times": 1,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 2,
+                "_type": "hero_feather",
+                "count": 100
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_MON_v10_4_034_A2",
+            "common_id": "DAILY_v10_4_A2",
+            "times": 2,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": false,
+                "shard_color": 0
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_MON_v10_4_034_A3",
+            "common_id": "DAILY_v10_4_A3",
+            "times": 3,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 6,
+                "_type": "exp_resource",
+                "count": 1000,
+                "great": true,
+                "shard_color": 0
+              }
+            ],
+            "payload_size": 72
+          },
+          {
+            "quest_id": "DAILY_MON_v10_4_034_A4",
+            "common_id": "DAILY_v10_4_A4",
+            "times": 4,
+            "trigger": 1,
+            "map_group": null,
+            "game_mode": 0,
+            "difficulty": -1,
+            "max_allies": -1,
+            "survive": -1,
+            "game_mode2": 0,
+            "map_id": null,
+            "unit_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "foe_reqs": {
+              "hero_id": null,
+              "color": -1,
+              "wep_type": -1,
+              "mov_type": -1,
+              "lv": -1,
+              "blessing": 0,
+              "blessed": 0
+            },
+            "reward": [
+              {
+                "kind": 3,
+                "_type": "stamina_potion",
+                "count": 1
+              }
+            ],
+            "payload_size": 72
+          }
+        ],
+        "quest_count": 4
+      }
+    ],
+    "avail": {
+      "start": "2026-12-07T07:00:00Z",
+      "finish": "2026-12-08T07:00:00Z",
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "difficulties": 1,
+    "sort_id": 5,
+    "id_num": 8316,
     "feh_pass_only": false
   }
 ]
