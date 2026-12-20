@@ -1,0 +1,890 @@
+[
+  {
+    "key": "MDAID_旅先の遊牧民の頭飾り",
+    "value": "Cinta de nómada"
+  },
+  {
+    "key": "MDAID_H_旅先の遊牧民の頭飾り",
+    "value": "Prueba de que dos héroes derrotaron\na un jefe durante un viaje juntos.\nEs un recordatorio de su aventura."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_118",
+    "value": "$aLa unidad obtiene Ata, Vel, Def y Res + X × 2,\ninflige X × 3 puntos de daño adicionales (sin\ncontar las habilidades especiales con área\nde efecto) y se reduce en X × 3 el daño de los\nataques enemigos en combate, donde X equivale\nal número de aliados en el mapa con el efecto\nLeyes de Sacae activo (incluyendo a la unidad;\nmáx.: 3; sin contar las habilidades especiales\ncon área de efecto).\n\nSi la unidad inicia el ataque, el rival y los\nenemigos situados en un radio de 2 casillas\nde este sufren, en su próxima acción, el\nefecto【Altruismo +】tras el enfrentamiento.\n(Hasta el final del turno.)\n\n【Altruismo +】\nInflige Ata, Vel, Def y Res - 5 a la unidad\nen combate y se anulan los efectos\nde las habilidades no especiales de la unidad\nque reducen el daño porcentualmente (sin contar\nlas habilidades especiales con área de efecto).\n\nSolo una vez por turno para todo el mapa,\nsi el rival inicia el ataque y la unidad cae\nen el enfrentamiento, dicho rival obtiene\nuna acción adicional tras el combate (este\nefecto tiene prioridad sobre otros efectos\nsimilares que no sean Altruismo; si este estado\ny Altruismo están activos al mismo tiempo,\nse considerará que ambos efectos se han\nactivado; se considerará que el resto de efectos\nque no sean Altruismo no se han activado)."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_118_NOSKW",
+    "value": "$aLa unidad obtiene Ata, Vel, Def y Res + X × 2,\ninflige X × 3 puntos de daño adicionales (sin\ncontar las habilidades especiales con área\nde efecto) y se reduce en X × 3 el daño de los\nataques enemigos en combate, donde X equivale\nal número de aliados en el mapa con el efecto\nLeyes de Sacae activo (incluyendo a la unidad;\nmáx.: 3; sin contar las habilidades especiales\ncon área de efecto).\n\nSi la unidad inicia el ataque, el rival y los\nenemigos situados en un radio de 2 casillas\nde este sufren, en su próxima acción, el\nefecto【Altruismo +】tras el enfrentamiento.\n(Hasta el final del turno.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_118_SKWINFO",
+    "value": "【Altruismo +】\nMSKW_戦果移譲・広域_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_戦果移譲・広域_Data_v1009b_saka",
+    "value": "Inflige Ata, Vel, Def y Res - 5 a la unidad\nen combate y se anulan los efectos\nde las habilidades no especiales de la unidad\nque reducen el daño porcentualmente (sin contar\nlas habilidades especiales con área de efecto).\n\nSolo una vez por turno para todo el mapa,\nsi el rival inicia el ataque y la unidad cae\nen el enfrentamiento, dicho rival obtiene\nuna acción adicional tras el combate (este\nefecto tiene prioridad sobre otros efectos\nsimilares que no sean Altruismo; si este estado\ny Altruismo están activos al mismo tiempo,\nse considerará que ambos efectos se han\nactivado; se considerará que el resto de efectos\nque no sean Altruismo no se han activado)."
+  },
+  {
+    "key": "MID_ENHANCE_HELP_118",
+    "value": "Cuantos más aliados haya con este efecto\nactivo, más se fortalece la unidad; tras\nel combate, inflige el efecto Altruismo."
+  },
+  {
+    "key": "MID_MISSION_S202609BOARDGAME01_TITLE",
+    "value": "Peones de Loki"
+  },
+  {
+    "key": "MID_MISSION_S202609BOARDGAME01_A1",
+    "value": "PdL: Completar partida"
+  },
+  {
+    "key": "MID_MISSION_H_S202609BOARDGAME01_A1",
+    "value": "Completa una partida de Peones de Loki."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_TITLE",
+    "value": "Grandes batallas"
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A1",
+    "value": "Derrota a Haitaka"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A1",
+    "value": "Gana la gran batalla contra Haitaka, General\npersistente, con Anna, Comandante,\nen tu batallón."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A2",
+    "value": "Haitaka contra Haitaka"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A2",
+    "value": "Gana la gran batalla contra Haitaka, General\npersistente, en modo extremo o superior con\nHaitaka, General persistente, en tu batallón."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A3",
+    "value": "Derrotar a Haitaka: Anna"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A3",
+    "value": "Con Anna, Comandante, derrota a Haitaka,\nGeneral persistente, en su versión de nivel 40\no superior."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A4",
+    "value": "Derrotar a Haitaka: 40+"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A4",
+    "value": "Con Haitaka, General persistente, derrota\na Haitaka, General persistente, en su versión\nde nivel 40 o superior."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A5",
+    "value": "Derrotar a Haitaka: infant."
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A5",
+    "value": "Gana la gran batalla contra Haitaka, General\npersistente, en modo extremo o superior\ncon un batallón de unidades de infantería."
+  },
+  {
+    "key": "MID_MISSION_S202609JOURNEY01_TITLE",
+    "value": "Viaje heroico"
+  },
+  {
+    "key": "MID_MISSION_S202609JOURNEY01_A1",
+    "value": "Superar Viaje heroico"
+  },
+  {
+    "key": "MID_MISSION_H_S202609JOURNEY01_A1",
+    "value": "Supera Viaje heroico."
+  },
+  {
+    "key": "MID_MISSION_S202609JOURNEY01_A2",
+    "value": "Superar Viaje heroico"
+  },
+  {
+    "key": "MID_MISSION_H_S202609JOURNEY01_A2",
+    "value": "Supera Viaje heroico."
+  },
+  {
+    "key": "MID_MISSION_S202609MJOLNIR01_TITLE",
+    "value": "Embate de Mjölnir"
+  },
+  {
+    "key": "MID_MISSION_S202609MJOLNIR01_A1",
+    "value": "Vencer con tu invocador"
+  },
+  {
+    "key": "MID_MISSION_H_S202609MJOLNIR01_A1",
+    "value": "Vence a enemigos con tu invocador\nen el embate de Mjölnir."
+  },
+  {
+    "key": "MID_MISSION_S202609MJOLNIR01_A2",
+    "value": "Vencer con tu invocador"
+  },
+  {
+    "key": "MID_MISSION_H_S202609MJOLNIR01_A2",
+    "value": "Vence a enemigos con tu invocador\nen el embate de Mjölnir."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_TITLE",
+    "value": "La Tormenta"
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A1",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A1",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A2",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A2",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A3",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A3",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A4",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A4",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_TITLE",
+    "value": "La Tormenta"
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A1",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A1",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A2",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A2",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A3",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A3",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A4",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A4",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_TITLE",
+    "value": "Pase de Feh"
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A1",
+    "value": "Vencer enemigos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A1",
+    "value": "Vence a un enemigo."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A2",
+    "value": "Vencer enemigos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A2",
+    "value": "Vence a un enemigo."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A3",
+    "value": "Vencer enemigos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A3",
+    "value": "Vence a un enemigo."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A4",
+    "value": "Gladiador"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A4",
+    "value": "Vence a rivales de cualquier\nnivel de dificultad en el coliseo."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A5",
+    "value": "Gladiador"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A5",
+    "value": "Vence a rivales de cualquier\nnivel de dificultad en el coliseo."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A6",
+    "value": "Objetivo: acorazados"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A6",
+    "value": "Vence a enemigos acorazados."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A7",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A7",
+    "value": "Vence a enemigos aéreos."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_TITLE",
+    "value": "Asalto a aéreos"
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A1",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A1",
+    "value": "Vence a enemigos aéreos."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A2",
+    "value": "Objetivo: nivel 20+ aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A2",
+    "value": "Vence a enemigos aéreos\nde nivel 20 o superior."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A3",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A3",
+    "value": "Vence a enemigos aéreos de nivel 20\no superior con unidades con espada."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A4",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A4",
+    "value": "Vence a enemigos aéreos de nivel 20\no superior con unidades con lanza."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A5",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A5",
+    "value": "Vence a enemigos aéreos de nivel 20\no superior con unidades con hacha."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A6",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A6",
+    "value": "Vence a enemigos aéreos de nivel 20\no superior con unidades con arco gris."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A7",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A7",
+    "value": "Vence a enemigos aéreos de nivel 20\no superior con unidades de infantería."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A8",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A8",
+    "value": "Vence a enemigos aéreos de nivel 20\no superior con unidades acorazadas."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A9",
+    "value": "Objetivo: nivel 30+ aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A9",
+    "value": "Vence a enemigos aéreos\nde nivel 30 o superior."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A10",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A10",
+    "value": "Vence a enemigos aéreos de nivel 30\no superior con unidades con grimorio rojo."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A11",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A11",
+    "value": "Vence a enemigos aéreos de nivel 30\no superior con unidades con grimorio azul."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A12",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A12",
+    "value": "Vence a enemigos aéreos de nivel 30\no superior con unidades con grimorio verde."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A13",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A13",
+    "value": "Vence a enemigos aéreos de nivel 30\no superior con unidades con daga gris."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A14",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A14",
+    "value": "Vence a enemigos aéreos de nivel 30\no superior con unidades de caballería."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A15",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A15",
+    "value": "Vence a enemigos aéreos de nivel 30\no superior con unidades aéreas."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A16",
+    "value": "Objetivo: nivel 40+ aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A16",
+    "value": "Vence a enemigos aéreos\nde nivel 40 o superior."
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_TITLE",
+    "value": "Lazos de viento"
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_A1",
+    "value": "Desvío 128 - 1 / Extremo"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202609STORY_P01_A1",
+    "value": "Supera la 1.ª parte del desvío 128 en modo\nextremo con 4 unidades, incluyendo un\nespadachín, en tu batallón y sin sufrir bajas.\n(Las unidades de apoyo no cuentan.)"
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_A2",
+    "value": "Desvío 128 - 2 / Extremo"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202609STORY_P01_A2",
+    "value": "Supera la 2.ª parte del desvío 128 en modo\nextremo con 4 unidades, incluyendo un\nlancero, en tu batallón y sin sufrir bajas.\n(Las unidades de apoyo no cuentan.)"
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_A3",
+    "value": "Desvío 128 - 3 / Extremo"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202609STORY_P01_A3",
+    "value": "Supera la 3.ª parte del desvío 128 en modo\nextremo con 4 unidades, incluyendo una\ncon hacha, en tu batallón y sin sufrir bajas.\n(Las unidades de apoyo no cuentan.)"
+  },
+  {
+    "key": "MPID_双界リン2",
+    "value": "Lyn"
+  },
+  {
+    "key": "MPID_SEARCH_双界リン2",
+    "value": "Lyn"
+  },
+  {
+    "key": "MPID_サカレベッカ",
+    "value": "Rebecca"
+  },
+  {
+    "key": "MPID_SEARCH_サカレベッカ",
+    "value": "Rebecca"
+  },
+  {
+    "key": "MPID_サカシャミア",
+    "value": "Shamir"
+  },
+  {
+    "key": "MPID_SEARCH_サカシャミア",
+    "value": "Shamir"
+  },
+  {
+    "key": "MPID_つながりサカタクミ",
+    "value": "Takumi"
+  },
+  {
+    "key": "MPID_SEARCH_つながりサカタクミ",
+    "value": "Takumi"
+  },
+  {
+    "key": "MEID_セイズ2",
+    "value": "Seiðr"
+  },
+  {
+    "key": "MPID_HONOR_双界リン2",
+    "value": "Cielo y Tierra"
+  },
+  {
+    "key": "MPID_HONOR_サカレベッカ",
+    "value": "Bajo la luz del sol"
+  },
+  {
+    "key": "MPID_HONOR_サカシャミア",
+    "value": "Vía de la tiradora"
+  },
+  {
+    "key": "MPID_HONOR_つながりサカタクミ",
+    "value": "Príncipe arquero"
+  },
+  {
+    "key": "MEID_HONOR_セイズ2",
+    "value": "Esperanza renacida"
+  },
+  {
+    "key": "MPID_H_双界リン2",
+    "value": "Tras crecer rodeadas de las exuberantes tierras\ny los vientos de las llanuras, sienten orgullo\nde haber nacido en Sacae, por mucho que los\ntiempos cambien. Aparecen en Fire Emblem:\nThe Blazing Blade / The Binding Blade."
+  },
+  {
+    "key": "MPID_H_サカレベッカ",
+    "value": "Ataviada con las ropas típicas de los habitantes\nde Sacae, que llevan un estilo de vida nómada,\nse mueve con vigor y siente el aliento de las\nllanuras en su interior. Aparece en Fire Emblem:\nThe Blazing Blade."
+  },
+  {
+    "key": "MPID_H_サカシャミア",
+    "value": "Vestida con ropas típicas de una habitante\nde las llanuras de Sacae, aprecia lo funcionales\nque resultan y cómo se adaptan a cada uno\nde sus movimientos. Aparece en Fire Emblem:\nThree Houses."
+  },
+  {
+    "key": "MPID_H_つながりサカタクミ",
+    "value": "Príncipe de Hoshido que se considera\nel portador del arco sagrado yumi Fujin.\nAtaviado con ropas típicas de Sacae, alcanza\nnuevos límites. Aparece en Fire Emblem Fates."
+  },
+  {
+    "key": "MEID_H_セイズ2",
+    "value": "Diosa de Vanaheimr que ha obtenido de nuevo\nel poder del Ár. Busca a su hija, que ha\ndesaparecido en el futuro."
+  },
+  {
+    "key": "MPID_VOICE_双界リン2",
+    "value": "Wendee Lee + Megan Taylor Harvey"
+  },
+  {
+    "key": "MPID_VOICE_サカレベッカ",
+    "value": "Hunter Mackenzie Austin"
+  },
+  {
+    "key": "MPID_VOICE_サカシャミア",
+    "value": "Allegra Clark"
+  },
+  {
+    "key": "MPID_VOICE_つながりサカタクミ",
+    "value": "Michael Sinterniklaas"
+  },
+  {
+    "key": "MEID_VOICE_セイズ2",
+    "value": "Valeria Rodriguez"
+  },
+  {
+    "key": "MPID_VOICE_伝承エリウッドEX01",
+    "value": "Yuri Lowenthal"
+  },
+  {
+    "key": "MPID_ILLUST_双界リン2",
+    "value": "Essual (エシュアル)"
+  },
+  {
+    "key": "MPID_ILLUST_サカレベッカ",
+    "value": "ＫｅＧ"
+  },
+  {
+    "key": "MPID_ILLUST_サカシャミア",
+    "value": "Yamada Kotaro (山田孝太郎)"
+  },
+  {
+    "key": "MPID_ILLUST_つながりサカタクミ",
+    "value": "Tobi"
+  },
+  {
+    "key": "MEID_ILLUST_セイズ2",
+    "value": "sasa (佐々)"
+  },
+  {
+    "key": "MPID_ILLUST_伝承エリウッドEX01",
+    "value": "azu‐taro (azuタロウ)"
+  },
+  {
+    "key": "MPID_LEGEND_双界リン2",
+    "value": "(Las habilidades armonizadas se pueden usar\ntocando el botón correspondiente. Esta habilidad\npuede usarse una sola vez por mapa. Las parejas\nde unidades desplegadas con Agrupar no pueden\nutilizar habilidades armonizadas.)\n(Si una unidad cuenta con un estado o una\nhabilidad que le permita usar un estilo, no podrá\nusar habilidades dobles o armonizadas mientras\ntodavía pueda realizar una acción, y sí podrá\nusarlas después de que la unidad haya actuado.)\n\nEfecto fragoroso: The Blazing Blade /\nThe Binding Blade\nOtorga puntos adicionales en Batallas fragorosas.\n(Más información disponible en la sección\nde ayuda de Batallas fragorosas.)"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_双界リン2",
+    "value": "Lideran la acometida antes de enviar\nal frente a sus aliados. Unidas a ellos,\n¡pueden derrotar a los enemigos\nde un plumazo!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_つながりサカタクミ",
+    "value": "Se teletransporta 4 casillas hasta\nlas filas enemigas. Evita el primer\nataque del rival y contrataca con\nviolencia para darles caza a todos."
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_サカシャミア",
+    "value": "Expone los puntos débiles del objetivo\ny fortalece sus propias filas con Gran\ntalento. Anula las habilidades del\nresto de enemigos en combate."
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_サカレベッカ",
+    "value": "Abruma a bestias y a unidades aéreas\ny de caballería. Cuando ataca, su rival\nno puede activar el efecto Protección."
+  },
+  {
+    "key": "MSID_希望の女神の聖具",
+    "value": "Sacra esperanza"
+  },
+  {
+    "key": "MSID_SEARCH_希望の女神の聖具",
+    "value": "Sacra esperanza"
+  },
+  {
+    "key": "MSID_サカの娘二人の弓",
+    "value": "Arco del llano"
+  },
+  {
+    "key": "MSID_SEARCH_サカの娘二人の弓",
+    "value": "Arco del llano"
+  },
+  {
+    "key": "MSID_草原の飾り弓",
+    "value": "Arco engalanado"
+  },
+  {
+    "key": "MSID_SEARCH_草原の飾り弓",
+    "value": "Arco engalanado"
+  },
+  {
+    "key": "MSID_草原の狩人の弓",
+    "value": "Cazadora sacaena"
+  },
+  {
+    "key": "MSID_SEARCH_草原の狩人の弓",
+    "value": "Cazadora sacaena"
+  },
+  {
+    "key": "MSID_草原の風呼びの弓",
+    "value": "Arco céfiro"
+  },
+  {
+    "key": "MSID_SEARCH_草原の風呼びの弓",
+    "value": "Arco cefiro"
+  },
+  {
+    "key": "MSID_ハンターボレー",
+    "value": "Cazador"
+  },
+  {
+    "key": "MSID_SEARCH_ハンターボレー",
+    "value": "Cazador"
+  },
+  {
+    "key": "MSID_正真サカの掟",
+    "value": "Edictos de Sacae"
+  },
+  {
+    "key": "MSID_SEARCH_正真サカの掟",
+    "value": "Edictos de Sacae"
+  },
+  {
+    "key": "MSID_凶鳥の一撃",
+    "value": "Golpe certero"
+  },
+  {
+    "key": "MSID_SEARCH_凶鳥の一撃",
+    "value": "Golpe certero"
+  },
+  {
+    "key": "MSID_攻防一体の陣",
+    "value": "Ademán audaz"
+  },
+  {
+    "key": "MSID_SEARCH_攻防一体の陣",
+    "value": "Ademan audaz"
+  },
+  {
+    "key": "MSID_牽制射撃・強化無効",
+    "value": "Cobijo supresor"
+  },
+  {
+    "key": "MSID_SEARCH_牽制射撃・強化無効",
+    "value": "Cobijo supresor"
+  },
+  {
+    "key": "MSID_始鼓動・見切り",
+    "value": "Aceleración nula"
+  },
+  {
+    "key": "MSID_SEARCH_始鼓動・見切り",
+    "value": "Aceleracion nula"
+  },
+  {
+    "key": "MSID_H_希望の女神の聖具",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio de\n2 casillas de esta obtienen, durante 1 turno,\nAta y Res + 6 y los efectos【Portal del tiempo】\ny【Empatía】.\n\nSi un aliado inicia el ataque y tiene el efecto\n【Portal del tiempo】activo, obtiene 1 acción\nadicional tras el combate (si una habilidad\nde dicho aliado activa un efecto que le otorga\notra acción, como es el caso de Impacto final,\nse considera que este efecto no ha sido\nactivado; si una habilidad de otra unidad\nactiva un efecto que le otorga a dicho aliado\notra acción a la misma vez que este efecto,\nse considera que ha sido activado;\n1 vez por turno).\n\nLa unidad obtiene Ata, Vel, Def y Res + 15,\ninflige 25 puntos de daño adicionales (incluso\nal ocasionar daño con una habilidad especial\ncon área de efecto) y se reduce en 15 puntos\nel daño de los ataques enemigos durante\nel enfrentamiento (sin contar las habilidades\nespeciales con área de efecto).\n\nSi la unidad inicia el ataque, se activa uno de\nlos siguientes efectos en función de la habilidad\nespecial equipada por la unidad: si tiene equipada\nuna habilidad especial con área de efecto, - X\na la cuenta atrás de la unidad antes de que se\nactive la habilidad especial antes del combate;\nsi tiene equipada una habilidad especial que\nse activa al atacar (sin contar las habilidades\nespeciales con área de efecto), - X a su cuenta\natrás antes de su primer ataque durante el\nenfrentamiento, donde X equivale al número\nde casillas existentes entre la posición inicial\ny la final de la unidad y al número de turnos\n(lo que tenga el valor más alto; máx.: 3).\n\n【Portal del tiempo】\nLos aliados situados en un radio de 4 casillas\nde la unidad podrán moverse a una de sus\ncasillas adyacentes (solo ese turno).\n\n【Empatía】\nEl Ata, Vel, Def y Res de la unidad aumentan\nen una cuantía equivalente al número de tipos\nde efectos de bonificación y penalización\nactivos en el batallón del jugador y del rival en\ncombate (máx.: 7; sin contar las bonificaciones\ny las penalizaciones a los atributos)."
+  },
+  {
+    "key": "MSID_H_希望の女神の聖具_NOSKW",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio de\n2 casillas de esta obtienen, durante 1 turno,\nAta y Res + 6 y los efectos【Portal del tiempo】\ny【Empatía】.\n\nSi un aliado inicia el ataque y tiene el efecto\n【Portal del tiempo】activo, obtiene 1 acción\nadicional tras el combate (si una habilidad\nde dicho aliado activa un efecto que le otorga\notra acción, como es el caso de Impacto final,\nse considera que este efecto no ha sido\nactivado; si una habilidad de otra unidad\nactiva un efecto que le otorga a dicho aliado\notra acción a la misma vez que este efecto,\nse considera que ha sido activado;\n1 vez por turno).\n\nLa unidad obtiene Ata, Vel, Def y Res + 15,\ninflige 25 puntos de daño adicionales (incluso\nal ocasionar daño con una habilidad especial\ncon área de efecto) y se reduce en 15 puntos\nel daño de los ataques enemigos durante\nel enfrentamiento (sin contar las habilidades\nespeciales con área de efecto).\n\nSi la unidad inicia el ataque, se activa uno de\nlos siguientes efectos en función de la habilidad\nespecial equipada por la unidad: si tiene equipada\nuna habilidad especial con área de efecto, - X\na la cuenta atrás de la unidad antes de que se\nactive la habilidad especial antes del combate;\nsi tiene equipada una habilidad especial que\nse activa al atacar (sin contar las habilidades\nespeciales con área de efecto), - X a su cuenta\natrás antes de su primer ataque durante el\nenfrentamiento, donde X equivale al número\nde casillas existentes entre la posición inicial\ny la final de la unidad y al número de turnos\n(lo que tenga el valor más alto; máx.: 3)."
+  },
+  {
+    "key": "MSID_H_希望の女神の聖具_SKWINFO",
+    "value": "【Portal del tiempo】\nMSKW_時の門_Data_v1009b_saka\n【Empatía】\nMSKW_多感_補足短_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_時の門_Data_v1009b_saka",
+    "value": "Los aliados situados en un radio de 4 casillas\nde la unidad podrán moverse a una de sus\ncasillas adyacentes (solo ese turno)."
+  },
+  {
+    "key": "MSKW_多感_補足短_Data_v1009b_saka",
+    "value": "El Ata, Vel, Def y Res de la unidad aumentan\nen una cuantía equivalente al número de tipos\nde efectos de bonificación y penalización\nactivos en el batallón del jugador y del rival en\ncombate (máx.: 7; sin contar las bonificaciones\ny las penalizaciones a los atributos)."
+  },
+  {
+    "key": "MSID_H_サカの娘二人の弓",
+    "value": "$aPermite usar【Movilidad (２)】.\nFacilita la ejecución de habilidades especiales: - 1\na la cuenta atrás. Eficaz contra unidades aéreas.\n\nLa unidad y los aliados situados en una cruz\nde 3 columnas y 3 filas respecto a esta obtienen\nAta, Vel, Def y Res + X (donde X equivale a 15\npara la unidad y a 5 para los aliados), infligen\nY puntos de daño adicionales (sin contar las\nhabilidades especiales con área de efecto;\ndonde Y equivale a 25 para la unidad y a 10\npara los aliados) y obtienen - 2 a la cuenta atrás\nantes de su primer ataque doble en combate.\n\nSe reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se anulan los efectos que\ninfligen + X a la cuenta atrás de la unidad durante\nel enfrentamiento. Además, la unidad recupera\n7 PV tras el combate.\n\nLa unidad puede usar el【Estilo】siguiente:\n―――――― Estilo Tormenta Fobos ――――――\nLa unidad puede atacar a enemigos situados\nen un radio de 6 casillas a su alrededor\ny en una cruz de 3 columnas y 3 filas respecto\na ella independientemente de su alcance.\n\nLa unidad sufre un contrataque si se cumple\nuna de las condiciones siguientes: si el rival es\nuna unidad acorazada con un alcance de 2; si\nel rival puede contratacar independientemente\ndel alcance de la unidad; o si el alcance del rival\nes igual a la distancia entre la unidad\ny dicho enemigo.\n\nLa unidad no se puede mover o atacar\nestructuras, se anulan los efectos que alteran\nel movimiento tras el enfrentamiento, la unidad\nno puede activar habilidades especiales con área\nde efecto y el movimiento restante otorgado\npor Movilidad se considera 0. El alcance\ndel efecto de esta habilidad se considera 2.\nEste estilo solo se puede usar 1 vez por turno.\n―――――――――――――――――――――――――\n\n【Movilidad (２)】\nLa unidad puede desplazarse ２ casilla(s)\ndespués de atacar, usar una habilidad de apoyo\no destruir una estructura.\n\n(Solo una vez por turno. Solo se aplica el valor\nmás alto. No acumulable.)\n\n【Estilo】\nCambia de estilo tocando el botón \"Estilo\"\nen la parte inferior de la pantalla.\n\nEl estilo de una unidad solo se activa cuando\nesta actúa. El uso de Estilo se desactiva cuando\nla unidad se despliega con Agrupar o cuando\nesté equipada con varias habilidades que\ntengan un estilo."
+  },
+  {
+    "key": "MSID_H_サカの娘二人の弓_NOSKW",
+    "value": "$aPermite usar【Movilidad (２)】.\nFacilita la ejecución de habilidades especiales: - 1\na la cuenta atrás. Eficaz contra unidades aéreas.\n\nLa unidad y los aliados situados en una cruz\nde 3 columnas y 3 filas respecto a esta obtienen\nAta, Vel, Def y Res + X (donde X equivale a 15\npara la unidad y a 5 para los aliados), infligen\nY puntos de daño adicionales (sin contar las\nhabilidades especiales con área de efecto;\ndonde Y equivale a 25 para la unidad y a 10\npara los aliados) y obtienen - 2 a la cuenta atrás\nantes de su primer ataque doble en combate.\n\nSe reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se anulan los efectos que\ninfligen + X a la cuenta atrás de la unidad durante\nel enfrentamiento. Además, la unidad recupera\n7 PV tras el combate.\n\nLa unidad puede usar el【Estilo】siguiente:\n―――――― Estilo Tormenta Fobos ――――――\nLa unidad puede atacar a enemigos situados\nen un radio de 6 casillas a su alrededor\ny en una cruz de 3 columnas y 3 filas respecto\na ella independientemente de su alcance.\n\nLa unidad sufre un contrataque si se cumple\nuna de las condiciones siguientes: si el rival es\nuna unidad acorazada con un alcance de 2; si\nel rival puede contratacar independientemente\ndel alcance de la unidad; o si el alcance del rival\nes igual a la distancia entre la unidad\ny dicho enemigo.\n\nLa unidad no se puede mover o atacar\nestructuras, se anulan los efectos que alteran\nel movimiento tras el enfrentamiento, la unidad\nno puede activar habilidades especiales con área\nde efecto y el movimiento restante otorgado\npor Movilidad se considera 0. El alcance\ndel efecto de esta habilidad se considera 2.\nEste estilo solo se puede usar 1 vez por turno.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_サカの娘二人の弓_SKWINFO",
+    "value": "【Movilidad (２)】\nMSKW_再移動_補足短_２_Data_v1009b_saka\n【Estilo】\nMSKW_スタイル_短_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_再移動_補足短_２_Data_v1009b_saka",
+    "value": "La unidad puede desplazarse ２ casilla(s)\ndespués de atacar, usar una habilidad de apoyo\no destruir una estructura.\n\n(Solo una vez por turno. Solo se aplica el valor\nmás alto. No acumulable.)"
+  },
+  {
+    "key": "MSKW_スタイル_短_Data_v1009b_saka",
+    "value": "Cambia de estilo tocando el botón \"Estilo\"\nen la parte inferior de la pantalla.\n\nEl estilo de una unidad solo se activa cuando\nesta actúa. El uso de Estilo se desactiva cuando\nla unidad se despliega con Agrupar o cuando\nesté equipada con varias habilidades que\ntengan un estilo."
+  },
+  {
+    "key": "MSID_H_草原の飾り弓",
+    "value": "$aPermite usar【Movilidad (Dist.; Máx.: ３; Mín.: １)】.\nFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás. Eficaz contra bestias\ny unidades aéreas y de caballería.\n\nSi el rival es una bestia o una unidad aérea o de\ncaballería, no se activa su efecto Protección.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio de\n2 casillas de esta obtienen, durante 1 turno,\nAta y Vel + 6 y los efectos【Instigación ferviente】\ny \"si el rival cuenta con habilidades que\nno sean especiales y que reduzcan el daño\nporcentualmente, el efecto de dichas habilidades\ndisminuye a la mitad en combate (sin contar\nlas habilidades especiales con área de efecto)\".\n\nLa unidad obtiene Ata, Vel, Def y Res + 15,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny se reduce en 15 puntos el daño de los ataques\nenemigos durante el enfrentamiento (sin contar\nlas habilidades especiales con área de efecto).\nAdemás, si el rival es una bestia o una unidad\naérea o de caballería, o si la unidad puede\nrealizar un ataque doble al reducirse\nen 10 puntos la diferencia de Vel necesaria\npara ejecutarlo (sin contar los ataques dobles\nque se han garantizado o impedido), se\nactiva【Ataque incesante 100 %】en combate.\n\n【Movilidad (Dist.; Máx.: ３; Mín.: １)】\nDespués de atacar, usar una habilidad de apoyo\no destruir una estructura, la unidad puede\nmoverse un número de casillas igual a las que\nhubiera entre su posición inicial y final antes\nde haber actuado (máx.: ３; mín.: １; si la unidad\nha usado una habilidad de desplazamiento que\nla ha teletransportado, podrá desplazarse\n１ casilla(s)).\n\n【Instigación ferviente】\nEl Ata, Vel, Def y Res de la unidad aumentan\nen combate en una cuantía equivalente\nal número de casillas existentes entre\nla posición inicial y la final de quien haya\niniciado el ataque × 2 (máx.: 8).\n\n【Ataque incesante 100 %】\nInmediatamente después de ejecutar un ataque\ndoble, la unidad realiza otro ataque adicional\ne inflige un 100 % de su daño normal\n(si la unidad no puede ejecutar un ataque doble,\neste efecto se activa en el momento en el que\nel segundo ataque hubiera tenido lugar; este\nefecto se considera un ataque doble, así que\nlos efectos que reducen el daño en combate\nse siguen aplicando, pero se ignoran los que\nimpiden los ataques dobles o que se ataque\ndos veces; solo se aplica el valor más alto;\nno acumulable)."
+  },
+  {
+    "key": "MSID_H_草原の飾り弓_NOSKW",
+    "value": "$aPermite usar【Movilidad (Dist.; Máx.: ３; Mín.: １)】.\nFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás. Eficaz contra bestias\ny unidades aéreas y de caballería.\n\nSi el rival es una bestia o una unidad aérea o de\ncaballería, no se activa su efecto Protección.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio de\n2 casillas de esta obtienen, durante 1 turno,\nAta y Vel + 6 y los efectos【Instigación ferviente】\ny \"si el rival cuenta con habilidades que\nno sean especiales y que reduzcan el daño\nporcentualmente, el efecto de dichas habilidades\ndisminuye a la mitad en combate (sin contar\nlas habilidades especiales con área de efecto)\".\n\nLa unidad obtiene Ata, Vel, Def y Res + 15,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny se reduce en 15 puntos el daño de los ataques\nenemigos durante el enfrentamiento (sin contar\nlas habilidades especiales con área de efecto).\nAdemás, si el rival es una bestia o una unidad\naérea o de caballería, o si la unidad puede\nrealizar un ataque doble al reducirse\nen 10 puntos la diferencia de Vel necesaria\npara ejecutarlo (sin contar los ataques dobles\nque se han garantizado o impedido), se\nactiva【Ataque incesante 100 %】en combate."
+  },
+  {
+    "key": "MSID_H_草原の飾り弓_SKWINFO",
+    "value": "【Movilidad (Dist.; Máx.: ３; Mín.: １)】\nMSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1009b_saka\n【Instigación ferviente】\nMSKW_真奮激_Data_v1009b_saka\n【Ataque incesante 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1009b_saka",
+    "value": "Después de atacar, usar una habilidad de apoyo\no destruir una estructura, la unidad puede\nmoverse un número de casillas igual a las que\nhubiera entre su posición inicial y final antes\nde haber actuado (máx.: ３; mín.: １; si la unidad\nha usado una habilidad de desplazamiento que\nla ha teletransportado, podrá desplazarse\n１ casilla(s))."
+  },
+  {
+    "key": "MSKW_真奮激_Data_v1009b_saka",
+    "value": "El Ata, Vel, Def y Res de la unidad aumentan\nen combate en una cuantía equivalente\nal número de casillas existentes entre\nla posición inicial y la final de quien haya\niniciado el ataque × 2 (máx.: 8)."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka",
+    "value": "Inmediatamente después de ejecutar un ataque\ndoble, la unidad realiza otro ataque adicional\ne inflige un 100 % de su daño normal\n(si la unidad no puede ejecutar un ataque doble,\neste efecto se activa en el momento en el que\nel segundo ataque hubiera tenido lugar; este\nefecto se considera un ataque doble, así que\nlos efectos que reducen el daño en combate\nse siguen aplicando, pero se ignoran los que\nimpiden los ataques dobles o que se ataque\ndos veces; solo se aplica el valor más alto;\nno acumulable)."
+  },
+  {
+    "key": "MSID_H_草原の狩人の弓",
+    "value": "$aFacilita la ejecución de habilidades especiales: - 1\na la cuenta atrás. Eficaz contra unidades aéreas.\n\nAl inicio del turno, y hasta que concluya su\npróxima acción, los enemigos más cercanos\na la unidad y los situados en un radio de\n2 casillas de estos sufren Vel y Def - 7, así\ncomo los efectos【Exposición】y【Sabotaje】,\ntras actuar la unidad (si usa Movilidad, después\nde haberla usado ya).\n\nSi la unidad o un aliado en el mapa inician\nel ataque y derrotan a un rival con el efecto\n【Exposición】activo en combate, la unidad y\nlos aliados en el mapa obtienen una bonificación\nde【Gran talento】: + 4 a su Ata y Vel tras\nel enfrentamiento.\n\nLa unidad obtiene Ata, Vel, Def y Res + 15,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto),\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se anulan las habilidades\nde todos los enemigos en combate, excepto\nlas de aquel al que se enfrenta la unidad.\n\n(Esta habilidad otorga una bonificación máxima\nde【Gran talento】: + 24 a la unidad y + 12 a los\naliados.)\n\n【Exposición】\nLos ataques del enemigo infligen 10 puntos\nde daño adicional.\n\n【Sabotaje】\nInflige una penalización en combate al Ata, Vel\nDef y Res de la unidad igual a la penalización más\nalta de cada atributo entre los aliados situados\nen un radio de dos casillas de la propia unidad.\nCada penalización se calcula por separado.\n\n【Gran talento】\nAñade el valor de Gran talento (+ X) a los\natributos especificados (hasta el final de la\nbatalla; el valor máximo de X está determinado\npor el valor de cada uno de los atributos,\ncon un límite de 99, calculando cada atributo\npor separado, y no puede superar el valor\nmáximo definido en cada habilidad; las mejoras\nde los atributos no cuentan como efectos\nde bonificación)."
+  },
+  {
+    "key": "MSID_H_草原の狩人の弓_NOSKW",
+    "value": "$aFacilita la ejecución de habilidades especiales: - 1\na la cuenta atrás. Eficaz contra unidades aéreas.\n\nAl inicio del turno, y hasta que concluya su\npróxima acción, los enemigos más cercanos\na la unidad y los situados en un radio de\n2 casillas de estos sufren Vel y Def - 7, así\ncomo los efectos【Exposición】y【Sabotaje】,\ntras actuar la unidad (si usa Movilidad, después\nde haberla usado ya).\n\nSi la unidad o un aliado en el mapa inician\nel ataque y derrotan a un rival con el efecto\n【Exposición】activo en combate, la unidad y\nlos aliados en el mapa obtienen una bonificación\nde【Gran talento】: + 4 a su Ata y Vel tras\nel enfrentamiento.\n\nLa unidad obtiene Ata, Vel, Def y Res + 15,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto),\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se anulan las habilidades\nde todos los enemigos en combate, excepto\nlas de aquel al que se enfrenta la unidad.\n\n(Esta habilidad otorga una bonificación máxima\nde【Gran talento】: + 24 a la unidad y + 12 a los\naliados.)"
+  },
+  {
+    "key": "MSID_H_草原の狩人の弓_SKWINFO",
+    "value": "【Exposición】\nMSKW_弱点露呈_Data_v1009b_saka\n【Sabotaje】\nMSKW_混乱_短_Data_v1009b_saka\n【Gran talento】\nMSKW_大器_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1009b_saka",
+    "value": "Los ataques del enemigo infligen 10 puntos\nde daño adicional."
+  },
+  {
+    "key": "MSKW_混乱_短_Data_v1009b_saka",
+    "value": "Inflige una penalización en combate al Ata, Vel\nDef y Res de la unidad igual a la penalización más\nalta de cada atributo entre los aliados situados\nen un radio de dos casillas de la propia unidad.\nCada penalización se calcula por separado."
+  },
+  {
+    "key": "MSKW_大器_Data_v1009b_saka",
+    "value": "Añade el valor de Gran talento (+ X) a los\natributos especificados (hasta el final de la\nbatalla; el valor máximo de X está determinado\npor el valor de cada uno de los atributos,\ncon un límite de 99, calculando cada atributo\npor separado, y no puede superar el valor\nmáximo definido en cada habilidad; las mejoras\nde los atributos no cuentan como efectos\nde bonificación)."
+  },
+  {
+    "key": "MSID_H_草原の風呼びの弓",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás. Eficaz contra unidades\naéreas. Permite contratacar independientemente\nde lo lejos que esté el enemigo.\n\nLa unidad puede atravesar casillas ocupadas\npor rivales.\n\nLa unidad podrá moverse a una casilla que\nesté en un radio de 4 casillas a su alrededor\n(se considera como una acción de teletransporte).\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio de\n2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Empatía】,【Reflejar】y \"aumenta\nen 10 puntos la diferencia de Vel necesaria para\nque el rival ejecute un ataque doble en combate\".\n\nLa unidad obtiene Ata, Vel, Def y Res + 15,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny se reduce en 15 puntos el daño de los ataques\nenemigos durante el enfrentamiento (sin contar\nlas habilidades especiales con área de efecto).\nAdemás, si la unidad puede ejecutar un ataque\ndoble al reducirse en 10 puntos la diferencia\nde Vel necesaria para ejecutarlo (sin contar\nlos ataques dobles que se han garantizado o\nimpedido), se activa【Ataque incesante 100 %】\nen combate.\n\n【Empatía】\nEl Ata, Vel, Def y Res de la unidad aumentan\nen una cuantía equivalente al número de tipos\nde efectos de bonificación y penalización\nactivos en el batallón del jugador y del rival en\ncombate (máx.: 7; sin contar las bonificaciones\ny las penalizaciones a los atributos).\n\n【Reflejar】\nSe reduce en 7 puntos el daño que inflige\nel primer ataque del enemigo en combate\n(\"primer ataque\" suele referirse solo\nal primer golpe; en cambio, con efectos que\notorgan \"la unidad ataca dos veces\", se refiere\nal primero y al segundo) y el siguiente ataque\nde la unidad inflige una cantidad de daño\nadicional equivalente a la penalización que\nsufre el primer ataque del rival (de cualquier\norigen, habilidades incluidas; el efecto\nse reinicia al final del combate). (Hasta\nel final del turno.)\n\n【Ataque incesante 100 %】\nInmediatamente después de ejecutar un ataque\ndoble, la unidad realiza otro ataque adicional\ne inflige un 100 % de su daño normal\n(si la unidad no puede ejecutar un ataque doble,\neste efecto se activa en el momento en el que\nel segundo ataque hubiera tenido lugar; este\nefecto se considera un ataque doble, así que\nlos efectos que reducen el daño en combate\nse siguen aplicando, pero se ignoran los que\nimpiden los ataques dobles o que se ataque\ndos veces; solo se aplica el valor más alto;\nno acumulable)."
+  },
+  {
+    "key": "MSID_H_草原の風呼びの弓_NOSKW",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás. Eficaz contra unidades\naéreas. Permite contratacar independientemente\nde lo lejos que esté el enemigo.\n\nLa unidad puede atravesar casillas ocupadas\npor rivales.\n\nLa unidad podrá moverse a una casilla que\nesté en un radio de 4 casillas a su alrededor\n(se considera como una acción de teletransporte).\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio de\n2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Empatía】,【Reflejar】y \"aumenta\nen 10 puntos la diferencia de Vel necesaria para\nque el rival ejecute un ataque doble en combate\".\n\nLa unidad obtiene Ata, Vel, Def y Res + 15,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny se reduce en 15 puntos el daño de los ataques\nenemigos durante el enfrentamiento (sin contar\nlas habilidades especiales con área de efecto).\nAdemás, si la unidad puede ejecutar un ataque\ndoble al reducirse en 10 puntos la diferencia\nde Vel necesaria para ejecutarlo (sin contar\nlos ataques dobles que se han garantizado o\nimpedido), se activa【Ataque incesante 100 %】\nen combate."
+  },
+  {
+    "key": "MSID_H_草原の風呼びの弓_SKWINFO",
+    "value": "【Empatía】\nMSKW_多感_補足短_Data_v1009b_saka\n【Reflejar】\nMSKW_反射_Data_v1009b_saka\n【Ataque incesante 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_反射_Data_v1009b_saka",
+    "value": "Se reduce en 7 puntos el daño que inflige\nel primer ataque del enemigo en combate\n(\"primer ataque\" suele referirse solo\nal primer golpe; en cambio, con efectos que\notorgan \"la unidad ataca dos veces\", se refiere\nal primero y al segundo) y el siguiente ataque\nde la unidad inflige una cantidad de daño\nadicional equivalente a la penalización que\nsufre el primer ataque del rival (de cualquier\norigen, habilidades incluidas; el efecto\nse reinicia al final del combate). (Hasta\nel final del turno.)"
+  },
+  {
+    "key": "MSID_H_ハンターボレー",
+    "value": "Cuando se ejecuta la habilidad especial, la unidad\naumenta el daño en una cuantía equivalente\nal 70 % de su Ata.\n\nSe reduce en un 40 % el daño que inflige\nel primer ataque del enemigo en combate\n(\"primer ataque\" suele referirse solo al primer\ngolpe; en cambio, con efectos que otorgan\n\"la unidad ataca 2 veces\", se refiere al primero\ny al segundo).\n\nSi es el primer enfrentamiento iniciado por la\nunidad en ese turno, y si el número de casillas\nexistentes entre la de la unidad y la del rival\nes ≤ 2, la unidad ataca 2 veces en combate; pero,\nsi la unidad puede ejecutar un ataque doble,\nel daño de sus ataques se calcula al 80 %\n(cálculo acumulable con otros efectos que\ncalculan el daño al X %, como Ataque incesante)."
+  },
+  {
+    "key": "MSID_H_正真サカの掟",
+    "value": "$aAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio de\n2 casillas de esta obtienen, durante 1 turno, los\nefectos【Leyes de Sacae】y【Ataque doble nulo】.\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\ninflige 7 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto),\nse reduce en 7 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se anulan las habilidades\nde todos los enemigos en combate, excepto las\nde aquel al que se enfrenta la unidad. Además,\nsi la unidad puede ejecutar un ataque doble\nal reducirse en 10 puntos la diferencia de Vel\nnecesaria para ejecutarlo (sin contar los ataques\ndobles que se han garantizado o impedido), se\nactiva【Ataque incesante 100 %】durante\nel enfrentamiento.\n\nSi la unidad tiene PV > 1 y se encuentra\nen un radio de 3 casillas de un aliado con el\nefecto【Leyes de Sacae】activo, esta sobrevive a\nun ataque mortal en combate con 1 PV restante\n(1 vez por enfrentamiento; no acumulable\ncon efectos de habilidades no especiales que\npermitan a la unidad sobrevivir con 1 PV\na un ataque mortal).\n\n【Leyes de Sacae】\nLa unidad obtiene Ata, Vel, Def y Res + X × 2,\ninflige X × 3 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny se reduce en X × 3 el daño de los ataques\nenemigos en combate, donde X equivale\nal número de aliados en el mapa con el efecto\nLeyes de Sacae activo (incluyendo a la unidad;\nmáx.: 3; sin contar las habilidades especiales\ncon área de efecto).\n\nSi la unidad inicia el ataque, el rival y los\nenemigos situados en un radio de 2 casillas\nde este sufren, en su próxima acción, el\nefecto【Altruismo +】tras el enfrentamiento.\n\n【Ataque doble nulo】\nSi la Vel de la unidad supera la del rival,\nse anulan los efectos que garantizan un ataque\ndoble de los enemigos y los que impiden\nque sea la unidad quien ejecute uno en combate.\n\n【Ataque incesante 100 %】\nInmediatamente después de ejecutar un ataque\ndoble, la unidad realiza otro ataque adicional\ne inflige un 100 % de su daño normal\n(si la unidad no puede ejecutar un ataque doble,\neste efecto se activa en el momento en el que\nel segundo ataque hubiera tenido lugar; este\nefecto se considera un ataque doble, así que\nlos efectos que reducen el daño en combate\nse siguen aplicando, pero se ignoran los que\nimpiden los ataques dobles o que se ataque\ndos veces; solo se aplica el valor más alto;\nno acumulable).\n\n【Altruismo +】\nInflige Ata, Vel, Def y Res - 5 a la unidad\nen combate y se anulan los efectos\nde las habilidades no especiales de la unidad\nque reducen el daño porcentualmente (sin contar\nlas habilidades especiales con área de efecto).\n\nSolo una vez por turno para todo el mapa,\nsi el rival inicia el ataque y la unidad cae\nen el enfrentamiento, dicho rival obtiene\nuna acción adicional tras el combate (este\nefecto tiene prioridad sobre otros efectos\nsimilares que no sean Altruismo; si este estado\ny Altruismo están activos al mismo tiempo,\nse considerará que ambos efectos se han\nactivado; se considerará que el resto de efectos\nque no sean Altruismo no se han activado)."
+  },
+  {
+    "key": "MSID_H_正真サカの掟_NOSKW",
+    "value": "$aAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio de\n2 casillas de esta obtienen, durante 1 turno, los\nefectos【Leyes de Sacae】y【Ataque doble nulo】.\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\ninflige 7 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto),\nse reduce en 7 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se anulan las habilidades\nde todos los enemigos en combate, excepto las\nde aquel al que se enfrenta la unidad. Además,\nsi la unidad puede ejecutar un ataque doble\nal reducirse en 10 puntos la diferencia de Vel\nnecesaria para ejecutarlo (sin contar los ataques\ndobles que se han garantizado o impedido), se\nactiva【Ataque incesante 100 %】durante\nel enfrentamiento.\n\nSi la unidad tiene PV > 1 y se encuentra\nen un radio de 3 casillas de un aliado con el\nefecto【Leyes de Sacae】activo, esta sobrevive a\nun ataque mortal en combate con 1 PV restante\n(1 vez por enfrentamiento; no acumulable\ncon efectos de habilidades no especiales que\npermitan a la unidad sobrevivir con 1 PV\na un ataque mortal)."
+  },
+  {
+    "key": "MSID_H_正真サカの掟_SKWINFO",
+    "value": "【Leyes de Sacae】\nMSKW_サカの掟_Data_v1009b_saka\n【Ataque doble nulo】\nMSKW_見切り・追撃効果_短_Data_v1009b_saka\n【Ataque incesante 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_サカの掟_Data_v1009b_saka_SKWINFO",
+    "value": "【Altruismo +】\nMSKW_戦果移譲・広域_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_サカの掟_Data_v1009b_saka",
+    "value": "La unidad obtiene Ata, Vel, Def y Res + X × 2,\ninflige X × 3 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny se reduce en X × 3 el daño de los ataques\nenemigos en combate, donde X equivale\nal número de aliados en el mapa con el efecto\nLeyes de Sacae activo (incluyendo a la unidad;\nmáx.: 3; sin contar las habilidades especiales\ncon área de efecto).\n\nSi la unidad inicia el ataque, el rival y los\nenemigos situados en un radio de 2 casillas\nde este sufren, en su próxima acción, el\nefecto【Altruismo +】tras el enfrentamiento."
+  },
+  {
+    "key": "MSKW_見切り・追撃効果_短_Data_v1009b_saka",
+    "value": "Si la Vel de la unidad supera la del rival,\nse anulan los efectos que garantizan un ataque\ndoble de los enemigos y los que impiden\nque sea la unidad quien ejecute uno en combate."
+  },
+  {
+    "key": "MSID_H_凶鳥の一撃",
+    "value": "$aPermite usar【Movilidad (２)】.\n\nAl inicio del turno, y hasta que concluya su\npróxima acción, los enemigos más cercanos a la\nunidad y los situados en un radio de 2 casillas\nde estos sufren Ata, Vel y Def - 7 tras actuar\nla unidad (si usa Movilidad, después de haberla\nusado ya).\n\nSi la unidad inicia el ataque, o si tiene\nalguna【Bonificación】activa, obtiene Ata, Vel\ny Def + 10, inflige X puntos de daño adicionales\n(sin contar las habilidades especiales con área\nde efecto; donde X equivale al 60 % del valor\nde la mayor penalización total de entre las que\nposeen el rival y los enemigos situados en\nun radio de 2 casillas de este) y se reduce\nen 7 puntos el daño que inflige el primer ataque\ndel enemigo en combate (\"primer ataque\" suele\nreferirse solo al primer golpe; en cambio, con\nefectos que otorgan \"la unidad ataca 2 veces\",\nse refiere al primero y al segundo).\n\n【Movilidad (２)】\nLa unidad puede desplazarse ２ casilla(s)\ndespués de atacar, usar una habilidad de apoyo\no destruir una estructura.\n\n(Solo una vez por turno. Solo se aplica el valor\nmás alto. No acumulable.)\n\n【Bonificación】\nComprende todos los efectos que se activan\n\"hasta el final del turno\" o \"solo ese turno\".\nIncluye las bonificaciones de habilidades\ncomo Potenciar o Impulso y los efectos\npositivos, como movimiento extra\no los efectos de habilidades como Predominio."
+  },
+  {
+    "key": "MSID_H_凶鳥の一撃_NOSKW",
+    "value": "$aPermite usar【Movilidad (２)】.\n\nAl inicio del turno, y hasta que concluya su\npróxima acción, los enemigos más cercanos a la\nunidad y los situados en un radio de 2 casillas\nde estos sufren Ata, Vel y Def - 7 tras actuar\nla unidad (si usa Movilidad, después de haberla\nusado ya).\n\nSi la unidad inicia el ataque, o si tiene\nalguna【Bonificación】activa, obtiene Ata, Vel\ny Def + 10, inflige X puntos de daño adicionales\n(sin contar las habilidades especiales con área\nde efecto; donde X equivale al 60 % del valor\nde la mayor penalización total de entre las que\nposeen el rival y los enemigos situados en\nun radio de 2 casillas de este) y se reduce\nen 7 puntos el daño que inflige el primer ataque\ndel enemigo en combate (\"primer ataque\" suele\nreferirse solo al primer golpe; en cambio, con\nefectos que otorgan \"la unidad ataca 2 veces\",\nse refiere al primero y al segundo)."
+  },
+  {
+    "key": "MSID_H_凶鳥の一撃_SKWINFO",
+    "value": "【Movilidad (２)】\nMSKW_再移動_補足短_２_Data_v1009b_saka\n【Bonificación】\nMSKW_有利な状態_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_有利な状態_Data_v1009b_saka",
+    "value": "Comprende todos los efectos que se activan\n\"hasta el final del turno\" o \"solo ese turno\".\nIncluye las bonificaciones de habilidades\ncomo Potenciar o Impulso y los efectos\npositivos, como movimiento extra\no los efectos de habilidades como Predominio."
+  },
+  {
+    "key": "MSID_H_攻防一体の陣",
+    "value": "Los enemigos situados en una cruz de 3 columnas\ny 3 filas respecto a la unidad sufren Ata, Vel, Def\ny Res - 5, se anulan sus bonificaciones y aumenta\nen 10 puntos la diferencia de Vel necesaria para\nque ejecuten un ataque doble en combate.\n\nSi la unidad se encuentra en un radio de 3 casillas\nde un aliado, o si hay uno o más aliados con los\nque la unidad haya alcanzado el nivel de apoyo\nS + en el mapa, el rival sufre Ata, Vel y Def - 5,\nla unidad inflige un 20 % de su Vel como daño\nadicional (sin contar las habilidades especiales\ncon área de efecto), se reduce el daño de los\nataques enemigos en un 20 % de la Vel de la\nunidad (sin contar las habilidades especiales\ncon área de efecto) y la unidad obtiene - 2\na la cuenta atrás antes del primer ataque\ndel rival durante el enfrentamiento. Además,\nsi la habilidad especial de la unidad está activa\n(o bien si se activa antes de este combate\no durante el mismo), se reduce a un máximo\nde 1 punto el daño de los ataques enemigos\ndurante el enfrentamiento (1 vez por combate;\nsin contar las habilidades especiales\ncon área de efecto)."
+  },
+  {
+    "key": "MSID_H_牽制射撃・強化無効",
+    "value": "Inflige Ata, Vel y Def - 5 a los enemigos situados\nen una cruz de 3 columnas y 3 filas respecto\na la unidad en combate.\n\nEl rival sufre Ata, Vel y Def - 4, se anulan sus\nbonificaciones, la unidad inflige 15 puntos\nde daño adicionales (sin contar las habilidades\nespeciales con área de efecto) y se reduce\nen 15 puntos el daño de los ataques enemigos\ndurante el enfrentamiento (sin contar las\nhabilidades especiales con área de efecto)."
+  },
+  {
+    "key": "MSID_H_始鼓動・見切り",
+    "value": "Al inicio del turno, específicamente al inicio\ndel turno del rival (excepto en Duelos de\ninvocadores), y tras el combate, si la cuenta\natrás de la unidad está al máximo, esta obtiene\n- 1 a su cuenta atrás.\n\nLa unidad obtiene una bonificación a su Ata,\nVel, Def y Res equivalente al valor máximo\nde su cuenta atrás + 2, inflige 5 puntos de daño\nadicionales (sin contar las habilidades especiales\ncon área de efecto) y se reduce en 5 puntos\nel daño que inflige el primer ataque del enemigo\ndurante el enfrentamiento (\"primer ataque\" suele\nreferirse solo al primer golpe; en cambio, con\nefectos que otorgan \"la unidad ataca 2 veces\",\nse refiere al primero y al segundo). Además,\nsi la Vel de la unidad supera la Vel del rival,\nse anulan los efectos que garantizan un ataque\ndoble de los enemigos y los que impiden que\nsea la unidad quien ejecute uno en combate."
+  },
+  {
+    "key": "MSID_H_双界リン2",
+    "value": "$aOtorga el efecto【Fragor: Hojas】a la unidad,\nlos aliados del mismo título que la unidad y los\naliados con el efecto Leyes de Sacae activo.\n\nEl objetivo obtiene una acción adicional y, si ya\nse ha usado Movilidad, se podrá volver a usar\n(si hay aliados en el mapa del mismo título que\nla unidad o con el efecto Leyes de Sacae activo,\nel objetivo será quien tenga más PV de entre\ndichos aliados que ya hayan actuado; si varios\naliados reúnen las condiciones, no se activará\nel efecto).\n\n【Fragor: Hojas】\nOtorga Ata y Vel + 4 en combate\ndurante el resto del turno."
+  },
+  {
+    "key": "MSID_H_双界リン2_NOSKW",
+    "value": "$aOtorga el efecto【Fragor: Hojas】a la unidad,\nlos aliados del mismo título que la unidad y los\naliados con el efecto Leyes de Sacae activo.\n\nEl objetivo obtiene una acción adicional y, si ya\nse ha usado Movilidad, se podrá volver a usar\n(si hay aliados en el mapa del mismo título que\nla unidad o con el efecto Leyes de Sacae activo,\nel objetivo será quien tenga más PV de entre\ndichos aliados que ya hayan actuado; si varios\naliados reúnen las condiciones, no se activará\nel efecto)."
+  },
+  {
+    "key": "MSID_H_双界リン2_SKWINFO",
+    "value": "【Fragor: Hojas】\nMSKW_双界効果・刃_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_双界効果・刃_Data_v1009b_saka",
+    "value": "Otorga Ata y Vel + 4 en combate\ndurante el resto del turno."
+  },
+  {
+    "key": "MID_CHAPTER_TITLE_CX127",
+    "value": "Desvío 128"
+  },
+  {
+    "key": "MID_CHAPTER_CX127",
+    "value": "Lazos de viento"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1271",
+    "value": "Desvío 128 - 1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1272",
+    "value": "Desvío 128 - 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1273",
+    "value": "Desvío 128 - 3"
+  },
+  {
+    "key": "MID_STAGE_X1271",
+    "value": "Honor sacaeno"
+  },
+  {
+    "key": "MID_STAGE_X1272",
+    "value": "Orgullo de arquero"
+  },
+  {
+    "key": "MID_STAGE_X1273",
+    "value": "Incluso en la distancia..."
+  },
+  {
+    "key": "MID_CHAPTER_ST_CX064",
+    "value": "Desv. 127 y 128"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X0126",
+    "value": "Desvío 127"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X0127",
+    "value": "Desvío 128"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X1127",
+    "value": "Desv. 127 y 128"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PB328",
+    "value": "Habilidades 328"
+  },
+  {
+    "key": "MID_STAGE_PB328",
+    "value": "Arqueros de las llanuras"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PC157",
+    "value": "Maestría 157"
+  },
+  {
+    "key": "MID_STAGE_PC157",
+    "value": "Mujeres formidables"
+  }
+]

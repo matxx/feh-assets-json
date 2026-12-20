@@ -1,0 +1,890 @@
+[
+  {
+    "key": "MDAID_旅先の遊牧民の頭飾り",
+    "value": "Nomadenstirnband"
+  },
+  {
+    "key": "MDAID_H_旅先の遊牧民の頭飾り",
+    "value": "Beweis, dass zwei Helden auf ihren\ngemeinsamen Reisen einen Boss\nbezwangen. Dient als Souvenir."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_118",
+    "value": "$aDie Einheit erhält Angr./Ges./Ver./Res. +X x2, sie\nfügt +X x3 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf um\nX x3 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung; X = Anzahl an Verbündeten\nauf der Karte, auf die der \"Gesetz von Sacae\"-\nEffekt wirkt, inkl. Einheit; max. 3).\n\nInitiiert die Einheit den Kampf, erleiden das Ziel\nund Gegner im Umkreis von 2 Feldern des\nZiels bis nach ihren nächsten Aktionen\n【Geteilte Ausbeute+】nach dem Kampf.\n(Für 1 Zug.)\n\n【Geteilte Ausbeute+】\nDie Einheit erleidet im Kampf Angr./Ges./Ver./\nRes. -5 und durch Nicht-Spezialfähigkeiten der\nEinheit ausgelöste \"Schaden wird um X % ver-\nringert\"-Effekte werden aufgehoben (ausgenom-\nmen Spezialangriffe mit Flächenwirkung).\n\nFolgendes gilt für die gesamte Karte einmal pro\nZug: Initiiert der Gegner den Kampf und wird die\nEinheit im Kampf besiegt, erhält dieser Gegner\nnach dem Kampf eine weitere Aktion (dieser Ef-\nfekt hat Vorrang vor anderen ähnlichen Effekten\nbis auf Geteilte Ausbeute; sind dieser Status und\nGeteilte Ausbeute zur gleichen Zeit aktiv, gelten\nsie beide als ausgelöst; ähnliche Effekte bis auf\nGeteilte Ausbeute gelten als nicht ausgelöst)."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_118_NOSKW",
+    "value": "$aDie Einheit erhält Angr./Ges./Ver./Res. +X x2, sie\nfügt +X x3 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf um\nX x3 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung; X = Anzahl an Verbündeten\nauf der Karte, auf die der \"Gesetz von Sacae\"-\nEffekt wirkt, inkl. Einheit; max. 3).\n\nInitiiert die Einheit den Kampf, erleiden das Ziel\nund Gegner im Umkreis von 2 Feldern des\nZiels bis nach ihren nächsten Aktionen\n【Geteilte Ausbeute+】nach dem Kampf.\n(Für 1 Zug.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_118_SKWINFO",
+    "value": "【Geteilte Ausbeute+】\nMSKW_戦果移譲・広域_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_戦果移譲・広域_Data_v1009b_saka",
+    "value": "Die Einheit erleidet im Kampf Angr./Ges./Ver./\nRes. -5 und durch Nicht-Spezialfähigkeiten der\nEinheit ausgelöste \"Schaden wird um X % ver-\nringert\"-Effekte werden aufgehoben (ausgenom-\nmen Spezialangriffe mit Flächenwirkung).\n\nFolgendes gilt für die gesamte Karte einmal pro\nZug: Initiiert der Gegner den Kampf und wird die\nEinheit im Kampf besiegt, erhält dieser Gegner\nnach dem Kampf eine weitere Aktion (dieser Ef-\nfekt hat Vorrang vor anderen ähnlichen Effekten\nbis auf Geteilte Ausbeute; sind dieser Status und\nGeteilte Ausbeute zur gleichen Zeit aktiv, gelten\nsie beide als ausgelöst; ähnliche Effekte bis auf\nGeteilte Ausbeute gelten als nicht ausgelöst)."
+  },
+  {
+    "key": "MID_ENHANCE_HELP_118",
+    "value": "Umso stärker, je mehr Verbündete denselben\n  Effekt haben; Gegner erleiden nach dem\n  Kampf Geteilte Ausbeute"
+  },
+  {
+    "key": "MID_MISSION_S202609BOARDGAME01_TITLE",
+    "value": "Lokis Bauern"
+  },
+  {
+    "key": "MID_MISSION_S202609BOARDGAME01_A1",
+    "value": "LB: Partie abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609BOARDGAME01_A1",
+    "value": "Schließe in Lokis Bauern alle Züge einer\nPartie ab."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_TITLE",
+    "value": "Große Heldenkämpfe"
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A1",
+    "value": "Haitaka besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A1",
+    "value": "Gewinne den Großen Heldenkampf gegen\nHaitaka: Unbeirrter General mit\nKommandantin Anna im Team."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A2",
+    "value": "Haitaka besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A2",
+    "value": "Gewinne den Großen Heldenkampf gegen\nHaitaka: Unbeirrter General auf Extrem oder\nhöher mit Haitaka: Unbeirrter General im Team."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A3",
+    "value": "Haitaka besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A3",
+    "value": "Besiege Haitaka: Unbeirrter General, der\nLevel 40 oder höher ist, mit Kommandantin\nAnna."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A4",
+    "value": "Haitaka besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A4",
+    "value": "Besiege Haitaka: Unbeirrter General, der\nLevel 40 oder höher ist, mit Haitaka:\nUnbeirrter General."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A5",
+    "value": "Haitaka besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A5",
+    "value": "Gewinne den Großen Heldenkampf gegen\nHaitaka: Unbeirrter General auf Extrem oder\nhöher nur mit Infanterieeinheiten."
+  },
+  {
+    "key": "MID_MISSION_S202609JOURNEY01_TITLE",
+    "value": "Heldenreise"
+  },
+  {
+    "key": "MID_MISSION_S202609JOURNEY01_A1",
+    "value": "Heldenreise bewältigen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609JOURNEY01_A1",
+    "value": "Bewältige die Heldenreise."
+  },
+  {
+    "key": "MID_MISSION_S202609JOURNEY01_A2",
+    "value": "Heldenreise bewältigen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609JOURNEY01_A2",
+    "value": "Bewältige die Heldenreise."
+  },
+  {
+    "key": "MID_MISSION_S202609MJOLNIR01_TITLE",
+    "value": "Mjölnirs Schlag"
+  },
+  {
+    "key": "MID_MISSION_S202609MJOLNIR01_A1",
+    "value": "Avatar greift an"
+  },
+  {
+    "key": "MID_MISSION_H_S202609MJOLNIR01_A1",
+    "value": "Lass deinen Avatar in Mjölnirs Schlag\neinen Gegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202609MJOLNIR01_A2",
+    "value": "Avatar greift an"
+  },
+  {
+    "key": "MID_MISSION_H_S202609MJOLNIR01_A2",
+    "value": "Lass deinen Avatar in Mjölnirs Schlag\nGegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_TITLE",
+    "value": "Sturmprüfung"
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A1",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A1",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A2",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A2",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A3",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A3",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A4",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A4",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_TITLE",
+    "value": "Sturmprüfung"
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A1",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A1",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A2",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A2",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A3",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A3",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A4",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A4",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_TITLE",
+    "value": "Feh-Pass"
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A1",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A1",
+    "value": "Besiege Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A2",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A2",
+    "value": "Besiege Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A3",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A3",
+    "value": "Besiege Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A4",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A4",
+    "value": "Gewinne ein Arenaduell eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A5",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A5",
+    "value": "Gewinne Arenaduelle eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A6",
+    "value": "Gepanzerten besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A6",
+    "value": "Besiege eine gepanzerte Einheit."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A7",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A7",
+    "value": "Besiege eine Flugeinheit."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_TITLE",
+    "value": "Flugschlag"
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A1",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A1",
+    "value": "Besiege Flugeinheiten."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A2",
+    "value": "Flieger Lv. 20+ besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A2",
+    "value": "Besiege Flugeinheiten, die Level 20 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A3",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A3",
+    "value": "Lass Verbündete mit Schwert Flugeinheiten\nbesiegen, die Level 20 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A4",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A4",
+    "value": "Lass Verbündete mit Lanze Flugeinheiten\nbesiegen, die Level 20 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A5",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A5",
+    "value": "Lass Verbündete mit Axt Flugeinheiten\nbesiegen, die Level 20 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A6",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A6",
+    "value": "Lass Verbündete mit farblosem Bogen\nFlugeinheiten besiegen, die Level 20 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A7",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A7",
+    "value": "Lass Infanterieeinheiten gegnerische\nFlugeinheiten besiegen, die Level 20 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A8",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A8",
+    "value": "Lass gepanzerte Einheiten gegnerische\nFlugeinheiten besiegen, die Level 20 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A9",
+    "value": "Flieger Lv. 30+ besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A9",
+    "value": "Besiege Flugeinheiten, die Level 30 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A10",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A10",
+    "value": "Lass Verbündete mit rotem Buch gegnerische\nFlugeinheiten besiegen, die Level 30 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A11",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A11",
+    "value": "Lass Verbündete mit blauem Buch gegnerische\nFlugeinheiten besiegen, die Level 30 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A12",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A12",
+    "value": "Lass Verbündete mit grünem Buch gegnerische\nFlugeinheiten besiegen, die Level 30 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A13",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A13",
+    "value": "Lass Verbündete mit farblosem Dolch\nFlugeinheiten besiegen, die Level 30\noder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A14",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A14",
+    "value": "Lass verbündete berittene Einheiten\nFlugeinheiten besiegen, die Level 30 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A15",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A15",
+    "value": "Lass verbündete Flugeinheiten gegnerische\nFlugeinheiten besiegen, die Level 30 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A16",
+    "value": "Flieger Lv. 40+ besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A16",
+    "value": "Besiege Flugeinheiten, die Level 40 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_TITLE",
+    "value": "Windwärts"
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_A1",
+    "value": "Nebenq. 128 Tl. 1 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202609STORY_P01_A1",
+    "value": "Bewältige Nebenquest 128: Teil 1 auf Extrem\nmit einem Schwertkämpfer im Team. (Über\n\"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_A2",
+    "value": "Nebenq. 128 Tl. 2 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202609STORY_P01_A2",
+    "value": "Bewältige Nebenquest 128: Teil 2 auf Extrem\nmit einem Lanzenkämpfer im Team. (Über\n\"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_A3",
+    "value": "Nebenq. 128 Tl. 3 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202609STORY_P01_A3",
+    "value": "Bewältige Nebenquest 128: Teil 3 auf Extrem\nmit einem Axtkämpfer im Team. (Über\n\"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MPID_双界リン2",
+    "value": "Lyn"
+  },
+  {
+    "key": "MPID_SEARCH_双界リン2",
+    "value": "Lyn"
+  },
+  {
+    "key": "MPID_サカレベッカ",
+    "value": "Rebecca"
+  },
+  {
+    "key": "MPID_SEARCH_サカレベッカ",
+    "value": "Rebecca"
+  },
+  {
+    "key": "MPID_サカシャミア",
+    "value": "Shamir"
+  },
+  {
+    "key": "MPID_SEARCH_サカシャミア",
+    "value": "Shamir"
+  },
+  {
+    "key": "MPID_つながりサカタクミ",
+    "value": "Takumi"
+  },
+  {
+    "key": "MPID_SEARCH_つながりサカタクミ",
+    "value": "Takumi"
+  },
+  {
+    "key": "MEID_セイズ2",
+    "value": "Seiðr"
+  },
+  {
+    "key": "MPID_HONOR_双界リン2",
+    "value": "Himmel und Erde"
+  },
+  {
+    "key": "MPID_HONOR_サカレベッカ",
+    "value": "Im Sonnenschein"
+  },
+  {
+    "key": "MPID_HONOR_サカシャミア",
+    "value": "Weg der Schützin"
+  },
+  {
+    "key": "MPID_HONOR_つながりサカタクミ",
+    "value": "Fujin-Yumi-Prinz"
+  },
+  {
+    "key": "MEID_HONOR_セイズ2",
+    "value": "Neue Hoffnung"
+  },
+  {
+    "key": "MPID_H_双界リン2",
+    "value": "Aufgewachsen inmitten der üppigen, windreichen\nEbenen, bleiben sie auch im Wechsel der Zeiten\nstolze Töchter des Volks von Sacae.\nErscheinen in Fire Emblem: The Blazing Blade /\nThe Binding Blade."
+  },
+  {
+    "key": "MPID_H_サカレベッカ",
+    "value": "In die traditionelle Tracht des nomadischen Volks\nvon Sacae gekleidet, bewegt sie sich voller Elan\nund spürt den Atem der Ebenen in ihrem Inneren.\nErscheint in Fire Emblem: The Blazing Blade."
+  },
+  {
+    "key": "MPID_H_サカシャミア",
+    "value": "Sie trägt das Gewand der Einwohner der Ebenen\nvon Sacae und lobt es für seine Funktionalität\nund die Beweglichkeit, die es ermöglicht.\nErscheint in Fire Emblem: Three Houses."
+  },
+  {
+    "key": "MPID_H_つながりサカタクミ",
+    "value": "Ein Prinz von Hoshido, der sich als rechtmäßiger\nTräger des heiligen Bogens Fujin Yumi ansieht.\nTrägt die Tracht des Volks von Sacae und er-\nweitert seinen Horizont. Erscheint in FE Fates."
+  },
+  {
+    "key": "MEID_H_セイズ2",
+    "value": "Göttin von Vanaheimr, die erneut die Macht\ndes Ár erlangt hat. Sucht nach ihrer Tochter,\ndie in der Zukunft verschollen ist."
+  },
+  {
+    "key": "MPID_VOICE_双界リン2",
+    "value": "Wendee Lee + Megan Taylor Harvey"
+  },
+  {
+    "key": "MPID_VOICE_サカレベッカ",
+    "value": "Hunter Mackenzie Austin"
+  },
+  {
+    "key": "MPID_VOICE_サカシャミア",
+    "value": "Allegra Clark"
+  },
+  {
+    "key": "MPID_VOICE_つながりサカタクミ",
+    "value": "Michael Sinterniklaas"
+  },
+  {
+    "key": "MEID_VOICE_セイズ2",
+    "value": "Valeria Rodriguez"
+  },
+  {
+    "key": "MPID_VOICE_伝承エリウッドEX01",
+    "value": "Yuri Lowenthal"
+  },
+  {
+    "key": "MPID_ILLUST_双界リン2",
+    "value": "Essual (エシュアル)"
+  },
+  {
+    "key": "MPID_ILLUST_サカレベッカ",
+    "value": "ＫｅＧ"
+  },
+  {
+    "key": "MPID_ILLUST_サカシャミア",
+    "value": "Yamada Kotaro (山田孝太郎)"
+  },
+  {
+    "key": "MPID_ILLUST_つながりサカタクミ",
+    "value": "Tobi"
+  },
+  {
+    "key": "MEID_ILLUST_セイズ2",
+    "value": "sasa (佐々)"
+  },
+  {
+    "key": "MPID_ILLUST_伝承エリウッドEX01",
+    "value": "azu‐taro (azuタロウ)"
+  },
+  {
+    "key": "MPID_LEGEND_双界リン2",
+    "value": "(Harmoniefäh. durch Tippen auf Harmonie-\nSymbol verwendbar. Diese Fähigkeit ist nur 1 x\npro Karte verwendbar. Nicht von Einh. verwend-\nbar, die über \"Kombi\" entsandt wurden.)\n(Wenn die Einheit durch einen\nStatus oder eine Fähigkeit über einen Stil ver-\nfügt, kann sie keine Fähigkeiten wie Heldenduo-\nFähigkeiten oder Harmoniefähigkeiten verwen-\nden, solange sie eine Aktion ausführen kann\n(diese Fähigkeiten können verwendet werden,\nnachdem die Einheit agiert hat).)\n\nHarmonieeffekt: The Blazing Blade /\nThe Binding Blade\nErhöht Punkte in Resonanzkämpfen. (Weitere\nEinzelheiten findest du in den Hilfenachrichten\nbei den Resonanzkämpfen.)"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_双界リン2",
+    "value": "Sie kämpfen an vorderster Front und\nschicken ihre Verbündeten dann in\nden Kampf. Zusammen besiegen sie\nihre Gegner mit einem Schlag!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_つながりサカタクミ",
+    "value": "Teleportiert sich 4 Felder weit mitten\nins Kampfgetümmel. Schwächt den\nersten gegnerischen Angriff und\nreagiert mit einem starken Konter!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_サカシャミア",
+    "value": "Legt die Schwächen ihres Ziels offen.\nStärkt ihr Team mit Großes Talent.\nNeutralisiert im Kampf gegnerische\nFähigkeiten!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_サカレベッカ",
+    "value": "Überwältigt Bestien, berittene Einhei-\nten und Flugeinheiten. Der Gegner\nkann keine Schutzeffekte auslösen,\nwenn sie angreift!"
+  },
+  {
+    "key": "MSID_希望の女神の聖具",
+    "value": "Heilige Hoffnung"
+  },
+  {
+    "key": "MSID_SEARCH_希望の女神の聖具",
+    "value": "Heilige Hoffnung"
+  },
+  {
+    "key": "MSID_サカの娘二人の弓",
+    "value": "Bogen von Sacae"
+  },
+  {
+    "key": "MSID_SEARCH_サカの娘二人の弓",
+    "value": "Bogen von Sacae"
+  },
+  {
+    "key": "MSID_草原の飾り弓",
+    "value": "Verzierter Bogen"
+  },
+  {
+    "key": "MSID_SEARCH_草原の飾り弓",
+    "value": "Verzierter Bogen"
+  },
+  {
+    "key": "MSID_草原の狩人の弓",
+    "value": "Sacae-Jagdbogen"
+  },
+  {
+    "key": "MSID_SEARCH_草原の狩人の弓",
+    "value": "Sacae-Jagdbogen"
+  },
+  {
+    "key": "MSID_草原の風呼びの弓",
+    "value": "Zephirbogen"
+  },
+  {
+    "key": "MSID_SEARCH_草原の風呼びの弓",
+    "value": "Zephirbogen"
+  },
+  {
+    "key": "MSID_ハンターボレー",
+    "value": "Pfeilsturm"
+  },
+  {
+    "key": "MSID_SEARCH_ハンターボレー",
+    "value": "Pfeilsturm"
+  },
+  {
+    "key": "MSID_正真サカの掟",
+    "value": "Dekret von Sacae"
+  },
+  {
+    "key": "MSID_SEARCH_正真サカの掟",
+    "value": "Dekret von Sacae"
+  },
+  {
+    "key": "MSID_凶鳥の一撃",
+    "value": "Gezielter Hieb"
+  },
+  {
+    "key": "MSID_SEARCH_凶鳥の一撃",
+    "value": "Gezielter Hieb"
+  },
+  {
+    "key": "MSID_攻防一体の陣",
+    "value": "Draufgänger"
+  },
+  {
+    "key": "MSID_SEARCH_攻防一体の陣",
+    "value": "Draufganger"
+  },
+  {
+    "key": "MSID_牽制射撃・強化無効",
+    "value": "Anti-Ausbremsen"
+  },
+  {
+    "key": "MSID_SEARCH_牽制射撃・強化無効",
+    "value": "Anti-Ausbremsen"
+  },
+  {
+    "key": "MSID_始鼓動・見切り",
+    "value": "Erhöhte Negation"
+  },
+  {
+    "key": "MSID_SEARCH_始鼓動・見切り",
+    "value": "Erhohte Negation"
+  },
+  {
+    "key": "MSID_H_希望の女神の聖具",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug【Zeittor】,\n【Empathie】und Angr./Res. +6.\n\nHat ein Verbündeter den Kampf initiiert und wirkt\n【Zeittor】auf ihn, erhält dieser Verbündete nach\ndem Kampf eine weitere Aktion (wurde zur glei-\nchen Zeit ein weiterer Effekt durch eine Fähigkeit\ndieses Verbündeten aktiviert, der ihm eine weite-\nre Aktion gewährt, wie etwa Wirbelwind, wird\ndieser Effekt als nicht ausgelöst gewertet; wurde\nzur gleichen Zeit ein weiterer Effekt anderweitig\naktiviert, der diesem Verbündeten eine weitere\nAktion gewährt, wird dieser Effekt als ausgelöst\ngewertet; 1-mal pro Zug).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (einschließlich Spezialan-\ngriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf\num 15 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung).\n\nInitiiert die Einheit den Kampf, werden abhängig\nvom Spezialangriff der Einheit die folgenden\nEffekte ausgelöst: Ist die Einheit mit einem Spe-\nzialangriff mit Flächenwirkung ausgerüstet, wird\nihre Erholungszeit um X beschleunigt, bevor der\nSpezialangriff vor dem Kampf ausgelöst wird; ist\ndie Einheit mit einem Spezialangriff ausgerüstet,\nder ausgelöst wird, wenn sie angreift (ausgenom-\nmen Spezialangriffe mit Flächenwirkung), wird\nihre Erholungszeit vor ihrem ersten Angriff im\nKampf um X beschleunigt (X = Anzahl der Felder\nzwischen Anfangs- und Endposition der Einheit\noder Anzahl an Zügen; höherer Wert gilt; max. 3).\n\n【Zeittor】\nVerbündete im Umkreis von 4 Feldern der Ein-\nheit können sich auf ein benachbartes Feld der\nEinheit bewegen (nur in diesem Zug).\n\n【Empathie】\nDie Einheit erhält im Kampf Angr./Ges./Ver./\nRes + X (X = Anzahl an verschiedenen Arten\nvon Auftrieb-Effekten, ausgenommen Werte-\nboni, und Strafe-Effekten, ausgenommen Wer-\nteverringerungen, die auf das Team des Spielers\nund das gegnerische Team wirken; max. 7)."
+  },
+  {
+    "key": "MSID_H_希望の女神の聖具_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug【Zeittor】,\n【Empathie】und Angr./Res. +6.\n\nHat ein Verbündeter den Kampf initiiert und wirkt\n【Zeittor】auf ihn, erhält dieser Verbündete nach\ndem Kampf eine weitere Aktion (wurde zur glei-\nchen Zeit ein weiterer Effekt durch eine Fähigkeit\ndieses Verbündeten aktiviert, der ihm eine weite-\nre Aktion gewährt, wie etwa Wirbelwind, wird\ndieser Effekt als nicht ausgelöst gewertet; wurde\nzur gleichen Zeit ein weiterer Effekt anderweitig\naktiviert, der diesem Verbündeten eine weitere\nAktion gewährt, wird dieser Effekt als ausgelöst\ngewertet; 1-mal pro Zug).\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (einschließlich Spezialan-\ngriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf\num 15 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung).\n\nInitiiert die Einheit den Kampf, werden abhängig\nvom Spezialangriff der Einheit die folgenden\nEffekte ausgelöst: Ist die Einheit mit einem Spe-\nzialangriff mit Flächenwirkung ausgerüstet, wird\nihre Erholungszeit um X beschleunigt, bevor der\nSpezialangriff vor dem Kampf ausgelöst wird; ist\ndie Einheit mit einem Spezialangriff ausgerüstet,\nder ausgelöst wird, wenn sie angreift (ausgenom-\nmen Spezialangriffe mit Flächenwirkung), wird\nihre Erholungszeit vor ihrem ersten Angriff im\nKampf um X beschleunigt (X = Anzahl der Felder\nzwischen Anfangs- und Endposition der Einheit\noder Anzahl an Zügen; höherer Wert gilt; max. 3)."
+  },
+  {
+    "key": "MSID_H_希望の女神の聖具_SKWINFO",
+    "value": "【Zeittor】\nMSKW_時の門_Data_v1009b_saka\n【Empathie】\nMSKW_多感_補足短_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_時の門_Data_v1009b_saka",
+    "value": "Verbündete im Umkreis von 4 Feldern der Ein-\nheit können sich auf ein benachbartes Feld der\nEinheit bewegen (nur in diesem Zug)."
+  },
+  {
+    "key": "MSKW_多感_補足短_Data_v1009b_saka",
+    "value": "Die Einheit erhält im Kampf Angr./Ges./Ver./\nRes + X (X = Anzahl an verschiedenen Arten\nvon Auftrieb-Effekten, ausgenommen Werte-\nboni, und Strafe-Effekten, ausgenommen Wer-\nteverringerungen, die auf das Team des Spielers\nund das gegnerische Team wirken; max. 7)."
+  },
+  {
+    "key": "MSID_H_サカの娘二人の弓",
+    "value": "$aGewährt【2. Schritt (２)】.\nBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Flugeinheiten.\n\nDie Einheit und Verbündete innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit erhalten Angr./\nGes./Ver./Res. +X (Einheit: X = 15; Verbündete:\nX = 5), sie fügen +Y Schaden zu (ausgenommen\nSpezialangriffe mit Flächenwirkung; Einheit:\nY = 25, Verbündete: Y = 10) und ihre Erholungs-\nzeit wird vor ihrem ersten Folgeangriff im Kampf\num 2 beschleunigt.\n\nDer Schaden durch gegnerische Angriffe wird um\n15 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung), Effekte, die der Einheit \"Erho-\nlungszeit wird um X zurückgesetzt\" zufügen, wer-\nden im Kampf aufgehoben und nach dem Kampf\nwerden bei der Einheit 7 KP wiederhergestellt.\n\nDie Einheit kann den folgenden【Stil】verwenden:\n―――――――― Stil: Astrasturm ――――――――\nDie Einheit kann unabhängig von ihrer Reichweite\nGegner, die sich im Umkreis von 6 Feldern der\nEinheit und innerhalb von 3 Reihen oder 3 Spalten\num die Einheit befinden, angreifen.\n\nWird mindestens eine der folgenden Bedingungen\nerfüllt, erleidet die Einheit einen Gegenangriff:\nDer Gegner ist gepanzert mit Rw. = 2, er kann\nunabhängig vom Abstand zur Einheit kontern\noder die Rw. des Gegners = Distanz zwischen\nEinheit und Gegner.\n\nDie Einheit kann sich weder bewegen noch Ob-\njekte angreifen, Effekte, die sich auf die Bewe-\ngung nach dem Kampf auswirken, erfolgen nicht,\ndie Spezialangriffe mit Flächenwirkung der Ein-\nheit können nicht ausgelöst werden und die von\n2. Schritt gewährte verbleibende Bewegung wird\nals 0 gewertet. Die Reichweite des Effekts dieser\nFähigkeit wird als 2 gewertet. Dieser Stil kann\nnur 1-mal pro Zug angewendet werden.\n―――――――――――――――――――――――――\n\n【2. Schritt (２)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit ２ Feld(er) bewegen.\n(1-mal pro Zug. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)\n\n【Stil】\nWechsle den Stil, indem du unten auf dem Bild-\nschirm auf das Stil-Symbol tippst.\n\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\nAktion ausführt. Es ist nicht möglich, einen Stil\nzu verwenden, wenn die Einheit über \"Kombi\"\nentsandt wird oder wenn die Einheit über meh-\nrere Fähigkeiten verfügt, die einen Stil haben."
+  },
+  {
+    "key": "MSID_H_サカの娘二人の弓_NOSKW",
+    "value": "$aGewährt【2. Schritt (２)】.\nBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Flugeinheiten.\n\nDie Einheit und Verbündete innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit erhalten Angr./\nGes./Ver./Res. +X (Einheit: X = 15; Verbündete:\nX = 5), sie fügen +Y Schaden zu (ausgenommen\nSpezialangriffe mit Flächenwirkung; Einheit:\nY = 25, Verbündete: Y = 10) und ihre Erholungs-\nzeit wird vor ihrem ersten Folgeangriff im Kampf\num 2 beschleunigt.\n\nDer Schaden durch gegnerische Angriffe wird um\n15 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung), Effekte, die der Einheit \"Erho-\nlungszeit wird um X zurückgesetzt\" zufügen, wer-\nden im Kampf aufgehoben und nach dem Kampf\nwerden bei der Einheit 7 KP wiederhergestellt.\n\nDie Einheit kann den folgenden【Stil】verwenden:\n―――――――― Stil: Astrasturm ――――――――\nDie Einheit kann unabhängig von ihrer Reichweite\nGegner, die sich im Umkreis von 6 Feldern der\nEinheit und innerhalb von 3 Reihen oder 3 Spalten\num die Einheit befinden, angreifen.\n\nWird mindestens eine der folgenden Bedingungen\nerfüllt, erleidet die Einheit einen Gegenangriff:\nDer Gegner ist gepanzert mit Rw. = 2, er kann\nunabhängig vom Abstand zur Einheit kontern\noder die Rw. des Gegners = Distanz zwischen\nEinheit und Gegner.\n\nDie Einheit kann sich weder bewegen noch Ob-\njekte angreifen, Effekte, die sich auf die Bewe-\ngung nach dem Kampf auswirken, erfolgen nicht,\ndie Spezialangriffe mit Flächenwirkung der Ein-\nheit können nicht ausgelöst werden und die von\n2. Schritt gewährte verbleibende Bewegung wird\nals 0 gewertet. Die Reichweite des Effekts dieser\nFähigkeit wird als 2 gewertet. Dieser Stil kann\nnur 1-mal pro Zug angewendet werden.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_サカの娘二人の弓_SKWINFO",
+    "value": "【2. Schritt (２)】\nMSKW_再移動_補足短_２_Data_v1009b_saka\n【Stil】\nMSKW_スタイル_短_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_再移動_補足短_２_Data_v1009b_saka",
+    "value": "Nach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit ２ Feld(er) bewegen.\n(1-mal pro Zug. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSKW_スタイル_短_Data_v1009b_saka",
+    "value": "Wechsle den Stil, indem du unten auf dem Bild-\nschirm auf das Stil-Symbol tippst.\n\nDer Stil einer Einheit ist nur aktiv, wenn sie eine\nAktion ausführt. Es ist nicht möglich, einen Stil\nzu verwenden, wenn die Einheit über \"Kombi\"\nentsandt wird oder wenn die Einheit über meh-\nrere Fähigkeiten verfügt, die einen Stil haben."
+  },
+  {
+    "key": "MSID_H_草原の飾り弓",
+    "value": "$aGewährt【2. Schritt (Entf.; Max. ３, min. １)】.\nBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Bestien, berittene Einheiten und\nFlugeinheiten.\n\nIst der Gegner im Kampf eine Bestie, berittene\nEinheit oder Flugeinheit, werden gegnerische\nSchutz-Effekte nicht ausgelöst.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug Angr./Ges. +6,\n【Wahrlich beflügelt】und \"die Reduzierung des\nSchadens bei Gegnern mit der Nicht-Spezialfähig-\nkeit 'der erlittene Schaden wird um X % verrin-\ngert' ist im Kampf um 50 % geringer (ausgenom-\nmen Spezialangriffe mit Flächenwirkung)\".\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf um\n15 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung). Ist der Gegner zudem eine Bes-\ntie, berittene Einheit oder Flugeinheit oder könnte\ndie Einheit durch die Verringerung des für die\nAusführung eines Folgeangriffs nötigen Ges.-\nWertunterschieds um 10 einen Folgeangriff\nausführen (garantierte oder verhinderte Folge-\nangriffe ausgenommen) wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst.\n\n【2. Schritt (Entf.; Max. ３, min. １)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit X Felder weit bewegen (X = Anzahl\nan Feldern zwischen Anfangs- und Endposition\nder Einheit vor ihrer Aktion; max. ３,\nmin. １; hat sich die Einheit mit\neiner Bewegungsfähigkeit teleportiert, kann\nsie sich １ Feld(er) weit bewegen).\n\n【Wahrlich beflügelt】\nVerleiht im Kampf Angr./Ges./Ver./Res. +X\n(X = Anzahl der Felder zwischen Anfangs- und\nEndposition des Kampfinitiators x2; max. 8).\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_草原の飾り弓_NOSKW",
+    "value": "$aGewährt【2. Schritt (Entf.; Max. ３, min. １)】.\nBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Bestien, berittene Einheiten und\nFlugeinheiten.\n\nIst der Gegner im Kampf eine Bestie, berittene\nEinheit oder Flugeinheit, werden gegnerische\nSchutz-Effekte nicht ausgelöst.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug Angr./Ges. +6,\n【Wahrlich beflügelt】und \"die Reduzierung des\nSchadens bei Gegnern mit der Nicht-Spezialfähig-\nkeit 'der erlittene Schaden wird um X % verrin-\ngert' ist im Kampf um 50 % geringer (ausgenom-\nmen Spezialangriffe mit Flächenwirkung)\".\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf um\n15 verringert (ausgenommen Spezialangriffe mit\nFlächenwirkung). Ist der Gegner zudem eine Bes-\ntie, berittene Einheit oder Flugeinheit oder könnte\ndie Einheit durch die Verringerung des für die\nAusführung eines Folgeangriffs nötigen Ges.-\nWertunterschieds um 10 einen Folgeangriff\nausführen (garantierte oder verhinderte Folge-\nangriffe ausgenommen) wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst."
+  },
+  {
+    "key": "MSID_H_草原の飾り弓_SKWINFO",
+    "value": "【2. Schritt (Entf.; Max. ３, min. １)】\nMSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1009b_saka\n【Wahrlich beflügelt】\nMSKW_真奮激_Data_v1009b_saka\n【Kräftiger Folgeangriff 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1009b_saka",
+    "value": "Nach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit X Felder weit bewegen (X = Anzahl\nan Feldern zwischen Anfangs- und Endposition\nder Einheit vor ihrer Aktion; max. ３,\nmin. １; hat sich die Einheit mit\neiner Bewegungsfähigkeit teleportiert, kann\nsie sich １ Feld(er) weit bewegen)."
+  },
+  {
+    "key": "MSKW_真奮激_Data_v1009b_saka",
+    "value": "Verleiht im Kampf Angr./Ges./Ver./Res. +X\n(X = Anzahl der Felder zwischen Anfangs- und\nEndposition des Kampfinitiators x2; max. 8)."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka",
+    "value": "Löst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_草原の狩人の弓",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Flugeinheiten.\n\nGegner mit der geringsten Entfernung sowie Geg-\nner im Umkreis von 2 Feldern dieser Gegner er-\nleiden zu Beginn des Zuges und nach der Aktion\nder Einheit (wird 2. Schritt ausgelöst, nach\n2. Schritt) bis nach ihren nächsten Aktionen\n【Schutzlos】,【Sabotage】und Ges./Ver. -7.\n\nInitiiert die Einheit oder ein Verbündeter auf der\nKarte den Kampf und besiegt einen Gegner, auf\nden im Kampf der【Schutzlos】-Effekt wirkt, er-\nhalten die Einheit und Verbündete auf der Karte\nnach dem Kampf Angr./Ges.【Großes Talent】+4.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 15 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund die Fähigkeiten aller Gegner (aktueller\nGegner ausgenommen) werden im Kampf\naufgehoben.\n\n(Diese Fähigkeit gewährt der Einheit\nmax.【Großes Talent】+24 und Verbündeten\nmax.【Großes Talent】+12.)\n\n【Schutzlos】\nGegnerische Angriffe fügen +10 Schaden zu.\n\n【Sabotage】\nDie Einheit erleidet im Kampf Angr./Ges./Ver./\nRes. -X (X = höchste Werteverringerung auf\nden jeweiligen Wert der Einheit oder von Ver-\nbündeten im Umkreis von 2 Feldern der Einheit).\nJeder Werteabzug wird einzeln berechnet.\n\n【Großes Talent】\nWendet den Effekt von Großes Talent (+X) auf\nbestimmte Statuswerte an (bis zum Ende des\nKampfes; der max. Wert von X wird durch die\nStatuswert-Obergrenze von 99 bestimmt; jeder\nStatuswert wird einzeln berechnet und kann\nden Höchstwert der jeweiligen Fähigkeit nicht\nüberschreiten; Werteerhöhungen werden nicht\nals Bonuseffekte behandelt)."
+  },
+  {
+    "key": "MSID_H_草原の狩人の弓_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Flugeinheiten.\n\nGegner mit der geringsten Entfernung sowie Geg-\nner im Umkreis von 2 Feldern dieser Gegner er-\nleiden zu Beginn des Zuges und nach der Aktion\nder Einheit (wird 2. Schritt ausgelöst, nach\n2. Schritt) bis nach ihren nächsten Aktionen\n【Schutzlos】,【Sabotage】und Ges./Ver. -7.\n\nInitiiert die Einheit oder ein Verbündeter auf der\nKarte den Kampf und besiegt einen Gegner, auf\nden im Kampf der【Schutzlos】-Effekt wirkt, er-\nhalten die Einheit und Verbündete auf der Karte\nnach dem Kampf Angr./Ges.【Großes Talent】+4.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 15 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund die Fähigkeiten aller Gegner (aktueller\nGegner ausgenommen) werden im Kampf\naufgehoben.\n\n(Diese Fähigkeit gewährt der Einheit\nmax.【Großes Talent】+24 und Verbündeten\nmax.【Großes Talent】+12.)"
+  },
+  {
+    "key": "MSID_H_草原の狩人の弓_SKWINFO",
+    "value": "【Schutzlos】\nMSKW_弱点露呈_Data_v1009b_saka\n【Sabotage】\nMSKW_混乱_短_Data_v1009b_saka\n【Großes Talent】\nMSKW_大器_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1009b_saka",
+    "value": "Gegnerische Angriffe fügen +10 Schaden zu."
+  },
+  {
+    "key": "MSKW_混乱_短_Data_v1009b_saka",
+    "value": "Die Einheit erleidet im Kampf Angr./Ges./Ver./\nRes. -X (X = höchste Werteverringerung auf\nden jeweiligen Wert der Einheit oder von Ver-\nbündeten im Umkreis von 2 Feldern der Einheit).\nJeder Werteabzug wird einzeln berechnet."
+  },
+  {
+    "key": "MSKW_大器_Data_v1009b_saka",
+    "value": "Wendet den Effekt von Großes Talent (+X) auf\nbestimmte Statuswerte an (bis zum Ende des\nKampfes; der max. Wert von X wird durch die\nStatuswert-Obergrenze von 99 bestimmt; jeder\nStatuswert wird einzeln berechnet und kann\nden Höchstwert der jeweiligen Fähigkeit nicht\nüberschreiten; Werteerhöhungen werden nicht\nals Bonuseffekte behandelt)."
+  },
+  {
+    "key": "MSID_H_草原の風呼びの弓",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Flugeinheiten.\nDie Einheit kann unabhängig vom Abstand zum\nGegner kontern.\n\nDie Einheit kann durch gegnerische Felder ziehen.\n\nDie Einheit kann sich auf ein Feld im Umkreis\nvon 4 Feldern der Einheit bewegen (wird als\nTeleportieren gewertet).\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug【Empathie】,\n【Reflex】und \"der Ges.-Wertunterschied, der\nnötig ist, damit der Gegner einen Folgeangriff\nausführen kann, wird im Kampf um 10 erhöht\".\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf\num 15 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung). Könnte die Einheit zudem\ndurch die Verringerung des für die Ausführung ei-\nnes Folgeangriffs nötigen Ges.-Wertunterschieds\num 10 einen Folgeangriff ausführen (garantierte\noder verhinderte Folgeangriffe ausgenommen),\nwird im Kampf【Kräftiger Folgeangriff 100 %】\nausgelöst.\n\n【Empathie】\nDie Einheit erhält im Kampf Angr./Ges./Ver./\nRes + X (X = Anzahl an verschiedenen Arten\nvon Auftrieb-Effekten, ausgenommen Werte-\nboni, und Strafe-Effekten, ausgenommen Wer-\nteverringerungen, die auf das Team des Spielers\nund das gegnerische Team wirken; max. 7).\n\n【Reflex】\nDer Schaden durch den ersten Angriff des Geg-\nners wird im Kampf um 7 verringert (normaler-\nweise bezieht sich \"erster Angriff\" auf den ersten\nSchlag; bei Effekten, die \"Einheit greift 2-mal an\"\ngewähren, sind der erste und zweite Schlag ge-\nmeint) und der nächste Angriff der Einheit fügt\nzusätzlichen Schaden in Höhe des Gesamtwerts\ndes beim ersten Angriff des Gegners reduzierten\nSchadens zu (auch durch andere Fähigkeiten;\nwird am Ende des Kampfes zurückgesetzt).\n(Für 1 Zug.)\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_草原の風呼びの弓_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Flugeinheiten.\nDie Einheit kann unabhängig vom Abstand zum\nGegner kontern.\n\nDie Einheit kann durch gegnerische Felder ziehen.\n\nDie Einheit kann sich auf ein Feld im Umkreis\nvon 4 Feldern der Einheit bewegen (wird als\nTeleportieren gewertet).\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug【Empathie】,\n【Reflex】und \"der Ges.-Wertunterschied, der\nnötig ist, damit der Gegner einen Folgeangriff\nausführen kann, wird im Kampf um 10 erhöht\".\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf\num 15 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung). Könnte die Einheit zudem\ndurch die Verringerung des für die Ausführung ei-\nnes Folgeangriffs nötigen Ges.-Wertunterschieds\num 10 einen Folgeangriff ausführen (garantierte\noder verhinderte Folgeangriffe ausgenommen),\nwird im Kampf【Kräftiger Folgeangriff 100 %】\nausgelöst."
+  },
+  {
+    "key": "MSID_H_草原の風呼びの弓_SKWINFO",
+    "value": "【Empathie】\nMSKW_多感_補足短_Data_v1009b_saka\n【Reflex】\nMSKW_反射_Data_v1009b_saka\n【Kräftiger Folgeangriff 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_反射_Data_v1009b_saka",
+    "value": "Der Schaden durch den ersten Angriff des Geg-\nners wird im Kampf um 7 verringert (normaler-\nweise bezieht sich \"erster Angriff\" auf den ersten\nSchlag; bei Effekten, die \"Einheit greift 2-mal an\"\ngewähren, sind der erste und zweite Schlag ge-\nmeint) und der nächste Angriff der Einheit fügt\nzusätzlichen Schaden in Höhe des Gesamtwerts\ndes beim ersten Angriff des Gegners reduzierten\nSchadens zu (auch durch andere Fähigkeiten;\nwird am Ende des Kampfes zurückgesetzt).\n(Für 1 Zug.)"
+  },
+  {
+    "key": "MSID_H_ハンターボレー",
+    "value": "Wird der Spezialangriff ausgelöst, wird der Scha-\nden um 70 % des Angr.-Werts der Einheit erhöht.\n\nDer Schaden durch den ersten Angriff des Geg-\nners wird im Kampf um 40 % verringert (nor-\nmalerweise bezieht sich \"erster Angriff\" auf den\nersten Schlag; bei Effekten, die \"Einheit greift\n2-mal an\" gewähren, sind der erste und zweite\nSchlag gemeint).\n\nHandelt es sich bei diesem Zug um den ersten\nKampf, der durch die Einheit initiiert wurde, und\nist die Entfernung zwischen dem Feld der Einheit\nund dem des Gegners ≤ 2, greift die Einheit im\nKampf 2-mal an; kann die Einheit jedoch einen\nFolgeangriff ausführen, wird der Schaden durch\ndie Angriffe der Einheit mit 80 % berechnet (die\nBerechnung kann mit anderen Effekten kombi-\nniert werden, die Schaden mit X % berechnen,\nwie z.B. Kräftiger Folgeangriff)."
+  },
+  {
+    "key": "MSID_H_正真サカの掟",
+    "value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit【Gesetz von Sacae】\nund【Folge-Negation】für 1 Zug.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, sie\nfügt +7 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 7 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund die Fähigkeiten aller Gegner (aktueller Geg-\nner ausgenommen) werden im Kampf aufgeho-\nben. Könnte die Einheit zudem durch die Verrin-\ngerung des für die Ausführung eines Folgeangriffs\nnötigen Ges.-Wertunterschieds um 10 einen Fol-\ngeangriff ausführen (garantierte oder verhinderte\nFolgeangriffe ausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst.\n\nBefindet sich die Einheit im Umkreis von\n3 Feldern eines Verbündeten, auf den der\n【Gesetz von Sacae】-Effekt wirkt, und sind die\nKP der Einheit > 1, überlebt sie einen ansonsten\ntödlichen Angriff mit 1 KP (einmal pro Kampf;\nnicht mit Effekten kombinierbar, die nicht als\nEffekte eines Spezialangriffs zählen und der\nEinheit ermöglichen, einen ansonsten tödlichen\nAngriff mit 1 KP zu überleben).\n\n【Gesetz von Sacae】\nDie Einheit erhält Angr./Ges./Ver./Res. +X x2, sie\nfügt +X x3 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf um\nX x3 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung; X = Anzahl an Verbündeten\nauf der Karte, auf die der \"Gesetz von Sacae\"-\nEffekt wirkt, inkl. Einheit; max. 3).\n\nInitiiert die Einheit den Kampf, erleiden das Ziel\nund Gegner im Umkreis von 2 Feldern des\nZiels bis nach ihren nächsten Aktionen\n【Geteilte Ausbeute+】nach dem Kampf.\n\n【Folge-Negation】\nIst Ges. der Einheit höher als Ges. des Gegners,\nwerden Effekte, die dem Gegner Folgeangriffe\ngarantieren oder Folgeangriffe der Einheit ver-\nhindern, im Kampf aufgehoben.\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)\n\n【Geteilte Ausbeute+】\nDie Einheit erleidet im Kampf Angr./Ges./Ver./\nRes. -5 und durch Nicht-Spezialfähigkeiten der\nEinheit ausgelöste \"Schaden wird um X % ver-\nringert\"-Effekte werden aufgehoben (ausgenom-\nmen Spezialangriffe mit Flächenwirkung).\n\nFolgendes gilt für die gesamte Karte einmal pro\nZug: Initiiert der Gegner den Kampf und wird die\nEinheit im Kampf besiegt, erhält dieser Gegner\nnach dem Kampf eine weitere Aktion (dieser Ef-\nfekt hat Vorrang vor anderen ähnlichen Effekten\nbis auf Geteilte Ausbeute; sind dieser Status und\nGeteilte Ausbeute zur gleichen Zeit aktiv, gelten\nsie beide als ausgelöst; ähnliche Effekte bis auf\nGeteilte Ausbeute gelten als nicht ausgelöst)."
+  },
+  {
+    "key": "MSID_H_正真サカの掟_NOSKW",
+    "value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit【Gesetz von Sacae】\nund【Folge-Negation】für 1 Zug.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +10, sie\nfügt +7 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 7 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund die Fähigkeiten aller Gegner (aktueller Geg-\nner ausgenommen) werden im Kampf aufgeho-\nben. Könnte die Einheit zudem durch die Verrin-\ngerung des für die Ausführung eines Folgeangriffs\nnötigen Ges.-Wertunterschieds um 10 einen Fol-\ngeangriff ausführen (garantierte oder verhinderte\nFolgeangriffe ausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst.\n\nBefindet sich die Einheit im Umkreis von\n3 Feldern eines Verbündeten, auf den der\n【Gesetz von Sacae】-Effekt wirkt, und sind die\nKP der Einheit > 1, überlebt sie einen ansonsten\ntödlichen Angriff mit 1 KP (einmal pro Kampf;\nnicht mit Effekten kombinierbar, die nicht als\nEffekte eines Spezialangriffs zählen und der\nEinheit ermöglichen, einen ansonsten tödlichen\nAngriff mit 1 KP zu überleben)."
+  },
+  {
+    "key": "MSID_H_正真サカの掟_SKWINFO",
+    "value": "【Gesetz von Sacae】\nMSKW_サカの掟_Data_v1009b_saka\n【Folge-Negation】\nMSKW_見切り・追撃効果_短_Data_v1009b_saka\n【Kräftiger Folgeangriff 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_サカの掟_Data_v1009b_saka_SKWINFO",
+    "value": "【Geteilte Ausbeute+】\nMSKW_戦果移譲・広域_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_サカの掟_Data_v1009b_saka",
+    "value": "Die Einheit erhält Angr./Ges./Ver./Res. +X x2, sie\nfügt +X x3 Schaden zu (ausgenommen Spezial-\nangriffe mit Flächenwirkung) und der Schaden\ndurch gegnerische Angriffe wird im Kampf um\nX x3 verringert (ausgenommen Spezialangriffe\nmit Flächenwirkung; X = Anzahl an Verbündeten\nauf der Karte, auf die der \"Gesetz von Sacae\"-\nEffekt wirkt, inkl. Einheit; max. 3).\n\nInitiiert die Einheit den Kampf, erleiden das Ziel\nund Gegner im Umkreis von 2 Feldern des\nZiels bis nach ihren nächsten Aktionen\n【Geteilte Ausbeute+】nach dem Kampf."
+  },
+  {
+    "key": "MSKW_見切り・追撃効果_短_Data_v1009b_saka",
+    "value": "Ist Ges. der Einheit höher als Ges. des Gegners,\nwerden Effekte, die dem Gegner Folgeangriffe\ngarantieren oder Folgeangriffe der Einheit ver-\nhindern, im Kampf aufgehoben."
+  },
+  {
+    "key": "MSID_H_凶鳥の一撃",
+    "value": "$aGewährt【2. Schritt (２)】.\n\nGegner mit der geringsten Entfernung sowie\nGegner im Umkreis von 2 Feldern dieser Gegner\nerleiden zu Beginn des Zuges und nach der\nAktion der Einheit (wird 2. Schritt ausgelöst,\nnach 2. Schritt) bis nach ihren nächsten Aktionen\nAngr./Ges./Ver. -7.\n\nInitiiert die Einheit den Kampf oder wirkt\n【Auftrieb】auf sie, erhält sie Angr./Ges./\nVer. +10, sie fügt +X Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung; X =\n60 % der höchsten Summe an Werteverringe-\nrungen des Ziels und von Gegnern im Umkreis\nvon 2 Feldern des Ziels) und der Schaden durch\nden ersten Angriff des Gegners wird im Kampf\num 7 verringert (normalerweise bezieht sich \"ers-\nter Angriff\" auf den ersten Schlag; bei Effekten,\ndie \"Einheit greift 2-mal an\" gewähren, sind der\nerste und zweite Schlag gemeint).\n\n【2. Schritt (２)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit ２ Feld(er) bewegen.\n(1-mal pro Zug. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)\n\n【Auftrieb】\nAlle Effekte, die \"für 1 Zug\" oder \"nur in diesem\nZug\" gelten. Beinhaltet Boni durch Fähigkeiten\nwie Sammeln/Verbessern und positive\nStatuseffekte (zusätzliche Bewegung oder\nEffekte wie \"Dominanz\")."
+  },
+  {
+    "key": "MSID_H_凶鳥の一撃_NOSKW",
+    "value": "$aGewährt【2. Schritt (２)】.\n\nGegner mit der geringsten Entfernung sowie\nGegner im Umkreis von 2 Feldern dieser Gegner\nerleiden zu Beginn des Zuges und nach der\nAktion der Einheit (wird 2. Schritt ausgelöst,\nnach 2. Schritt) bis nach ihren nächsten Aktionen\nAngr./Ges./Ver. -7.\n\nInitiiert die Einheit den Kampf oder wirkt\n【Auftrieb】auf sie, erhält sie Angr./Ges./\nVer. +10, sie fügt +X Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung; X =\n60 % der höchsten Summe an Werteverringe-\nrungen des Ziels und von Gegnern im Umkreis\nvon 2 Feldern des Ziels) und der Schaden durch\nden ersten Angriff des Gegners wird im Kampf\num 7 verringert (normalerweise bezieht sich \"ers-\nter Angriff\" auf den ersten Schlag; bei Effekten,\ndie \"Einheit greift 2-mal an\" gewähren, sind der\nerste und zweite Schlag gemeint)."
+  },
+  {
+    "key": "MSID_H_凶鳥の一撃_SKWINFO",
+    "value": "【2. Schritt (２)】\nMSKW_再移動_補足短_２_Data_v1009b_saka\n【Auftrieb】\nMSKW_有利な状態_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_有利な状態_Data_v1009b_saka",
+    "value": "Alle Effekte, die \"für 1 Zug\" oder \"nur in diesem\nZug\" gelten. Beinhaltet Boni durch Fähigkeiten\nwie Sammeln/Verbessern und positive\nStatuseffekte (zusätzliche Bewegung oder\nEffekte wie \"Dominanz\")."
+  },
+  {
+    "key": "MSID_H_攻防一体の陣",
+    "value": "Gegner innerhalb von 3 Reihen oder 3 Spalten\num die Einheit erleiden Angr./Ges./Ver./Res. -5,\nihre Boni werden aufgehoben und der Ges.-\nWertunterschied, der nötig ist, damit der Gegner\neinen Folgeangriff ausführen kann, wird im\nKampf um 10 erhöht.\n\nBefindet sich die Einheit im Umkreis von 3 Fel-\ndern eines Verbündeten oder befindet sich ein\nUnterstützungspartner mit Hilferang S+ auf der\nKarte, erleidet der Gegner Angr./Ges./Ver. -5,\ndie Einheit fügt zusätzlichen Schaden in Höhe\nvon 20 % ihres Ges.-Werts zu (ausgenommen\nSpezialangriffe mit Flächenwirkung), der Scha-\nden durch gegnerische Angriffe wird um 20 %\ndes Ges.-Werts der Einheit verringert (ausge-\nnommen Spezialangriffe mit Flächenwirkung)\nund die Erholungszeit der Einheit wird vor dem\nersten Angriff des Gegners im Kampf um 2 be-\nschleunigt. Ist zudem der Spezialangriff der Ein-\nheit entweder bereit oder wurde vor dem oder in\ndiesem Kampf ausgelöst, wird der Schaden durch\ngegnerische Angriffe im Kampf auf max. 1 redu-\nziert (einmal pro Kampf; ausgenommen Spezial-\nangriffe mit Flächenwirkung)."
+  },
+  {
+    "key": "MSID_H_牽制射撃・強化無効",
+    "value": "Gegner innerhalb von 3 Reihen oder 3 Spalten um\ndie Einheit erleiden im Kampf Angr./Ges./Ver. -5.\n\nDer Gegner erleidet Angr./Ges./Ver. -4, seine Boni\nwerden aufgehoben, die Einheit fügt +15 Scha-\nden zu (ausgenommen Spezialangriffe mit Flä-\nchenwirkung) und der Schaden durch gegnerische\nAngriffe wird im Kampf um 15 verringert (ausge-\nnommen Spezialangriffe mit Flächenwirkung)."
+  },
+  {
+    "key": "MSID_H_始鼓動・見切り",
+    "value": "Ist zu Beginn der Gegnerphase (außer in\nBeschwörerduellen), zu Beginn des Zuges\noder nach dem Kampf die Erholungszeit der\nEinheit auf ihrem Höchstwert, wird diese\num 1 beschleunigt.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +X (X =\nmaximale Erholungszeit der Einheit +2), sie fügt\n+5 Schaden zu (ausgenommen Spezialangriffe\nmit Flächenwirkung) und der Schaden durch den\nersten Angriff des Gegners wird im Kampf um 5\nverringert (normalerweise bezieht sich \"erster\nAngriff\" auf den ersten Schlag; bei Effekten, die\n\"Einheit greift 2-mal an\" gewähren, sind der erste\nund zweite Schlag gemeint). Ist zudem Ges. der\nEinheit > Ges. des Gegners, werden Effekte, die\ndem Gegner Folgeangriffe garantieren oder\nFolgeangriffe der Einheit verhindern, im Kampf\naufgehoben."
+  },
+  {
+    "key": "MSID_H_双界リン2",
+    "value": "$aDie Einheit, Verbündete aus denselben Spielen\nwie die Einheit und Verbündete, auf die der\n\"Gesetz von Sacae\"-Effekt wirkt, erhalten\n【Resonanz: Klingen】.\n\nErmöglicht einem bestimmten Ziel eine weitere\nAktion und wurde 2. Schritt bereits ausgelöst,\nwird es erneut gewährt (befinden sich Verbün-\ndete aus denselben Spielen wie die Einheit, die\nbereits eine Aktion ausgeführt haben, oder Ver-\nbündete, auf die der \"Gesetz von Sacae\"-Effekt\nwirkt, auf der Karte, bezieht sich der Effekt auf\nden Verbündeten mit den höchsten KP unter den\nVerbündeten, die bereits eine Aktion ausgeführt\nhaben; Effekt wird nicht ausgelöst, wenn mehrere\nZiele die Bedingungen erfüllen).\n\n【Resonanz: Klingen】\nVerleiht Angr./Ges. +4 im Kampf für 1 Zug."
+  },
+  {
+    "key": "MSID_H_双界リン2_NOSKW",
+    "value": "$aDie Einheit, Verbündete aus denselben Spielen\nwie die Einheit und Verbündete, auf die der\n\"Gesetz von Sacae\"-Effekt wirkt, erhalten\n【Resonanz: Klingen】.\n\nErmöglicht einem bestimmten Ziel eine weitere\nAktion und wurde 2. Schritt bereits ausgelöst,\nwird es erneut gewährt (befinden sich Verbün-\ndete aus denselben Spielen wie die Einheit, die\nbereits eine Aktion ausgeführt haben, oder Ver-\nbündete, auf die der \"Gesetz von Sacae\"-Effekt\nwirkt, auf der Karte, bezieht sich der Effekt auf\nden Verbündeten mit den höchsten KP unter den\nVerbündeten, die bereits eine Aktion ausgeführt\nhaben; Effekt wird nicht ausgelöst, wenn mehrere\nZiele die Bedingungen erfüllen)."
+  },
+  {
+    "key": "MSID_H_双界リン2_SKWINFO",
+    "value": "【Resonanz: Klingen】\nMSKW_双界効果・刃_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_双界効果・刃_Data_v1009b_saka",
+    "value": "Verleiht Angr./Ges. +4 im Kampf für 1 Zug."
+  },
+  {
+    "key": "MID_CHAPTER_TITLE_CX127",
+    "value": "Nebenquest 128"
+  },
+  {
+    "key": "MID_CHAPTER_CX127",
+    "value": "Windwärts"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1271",
+    "value": "Nebenq. 128: 1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1272",
+    "value": "Nebenq. 128: 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1273",
+    "value": "Nebenq. 128: 3"
+  },
+  {
+    "key": "MID_STAGE_X1271",
+    "value": "Die Ehre Sacaes"
+  },
+  {
+    "key": "MID_STAGE_X1272",
+    "value": "Des Bogenschützen Stolz"
+  },
+  {
+    "key": "MID_STAGE_X1273",
+    "value": "Selbst getrennt..."
+  },
+  {
+    "key": "MID_CHAPTER_ST_CX064",
+    "value": "Nebenq. 127+128"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X0126",
+    "value": "Nebenquest 127"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X0127",
+    "value": "Nebenquest 128"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X1127",
+    "value": "Nq. 127+128"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PB328",
+    "value": "Fähigkeiten 328"
+  },
+  {
+    "key": "MID_STAGE_PB328",
+    "value": "Bogenschützen der Ebenen"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PC157",
+    "value": "Großmeister 157"
+  },
+  {
+    "key": "MID_STAGE_PC157",
+    "value": "Eindrucksvolle Frauen"
+  }
+]

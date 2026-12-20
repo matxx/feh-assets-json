@@ -1,0 +1,153 @@
+[
+  {
+    "id_tag": "PID_紋章ロイ",
+    "roman": "ROY_EMBLEM01",
+    "face_name": "ch02_00_Roy_M_Emblem01",
+    "face_name2": "ch02_00_Roy_M_Emblem01",
+    "legendary": {
+      "duo_skill_id": "SID_紋章ロイ",
+      "bonus_effect": {
+        "hp": 0,
+        "atk": 0,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 7,
+      "element": 0,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 10,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200,
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1382,
+    "version_num": 1005,
+    "sort_value": 100100,
+    "origins": 16416,
+    "weapon_type": 0,
+    "tome_class": 0,
+    "move_type": 0,
+    "series": 5,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 220,
+    "refresher": false,
+    "base_stats": {
+      "hp": 17,
+      "atk": 11,
+      "spd": 9,
+      "def": 9,
+      "res": 7
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 80,
+      "spd": 90,
+      "def": 65,
+      "res": 50
+    },
+    "skills": [
+      [
+        "SID_鉄の剣",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_鋼の剣",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_超越1",
+        "SID_防陣1",
+        "SID_攻撃速さの信義1",
+        null,
+        null
+      ],
+      [
+        "SID_鋼の剣",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_銀の剣",
+        null,
+        "SID_蛍火",
+        "SID_超越2",
+        "SID_防陣2",
+        "SID_攻撃速さの信義2",
+        null,
+        null
+      ],
+      [
+        "SID_銀の剣",
+        null,
+        "SID_蛍火",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_華炎",
+        "SID_超越3",
+        "SID_防陣3",
+        "SID_攻撃速さの信義3",
+        null,
+        null
+      ],
+      [
+        "SID_若き獅子の剣",
+        null,
+        "SID_蛍火",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_獅子紅蓮焔舞",
+        "SID_超越4",
+        "SID_防陣4",
+        "SID_攻撃速さの信念",
+        null,
+        null
+      ]
+    ]
+  }
+]

@@ -1,0 +1,890 @@
+[
+  {
+    "key": "MDAID_旅先の遊牧民の頭飾り",
+    "value": "Fascia del nomade"
+  },
+  {
+    "key": "MDAID_H_旅先の遊牧民の頭飾り",
+    "value": "La prova che due eroi hanno sconfitto\nun boss durante i loro viaggi insieme.\nÈ un ricordo delle avventure vissute."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_118",
+    "value": "$aConferisce Att/Vel/Dif/Res +X moltiplicato\nper 2 all'unità, l'unità infligge +X moltiplicato\nper 3 di danno (escluse le abilità speciali con\narea d'effetto) e riduce di X moltiplicato per 3\nil danno da attacchi del nemico (escluse\nle abilità speciali con area d'effetto) durante\nlo scontro (il valore di X è pari al numero di\nalleati sulla mappa con l'effetto Legge di Sacae\nattivo, unità inclusa; massimo 3).\n\nSe l'unità attacca per prima,\ninfligge【Gloria condivisa+】al bersaglio e ai\nnemici entro 2 spazi dal bersaglio dopo\nlo scontro durante le loro prossime azioni.\n(Per 1 turno.)\n\n【Gloria condivisa+】\nInfligge Att/Vel/Dif/Res -5 all'unità durante\nlo scontro e annulla gli effetti \"riduce del X%\ni danni\" delle abilità non speciali dell'unità\n(escluse quelle con area d'effetto).\n\nUna sola volta per turno in tutta la mappa, se\nil nemico attacca per primo e l'unità viene\nsconfitta durante lo scontro, conferisce\nun'ulteriore azione a quel nemico dopo\nlo scontro (questo effetto ha la priorità su\naltri effetti simili a eccezione di Gloria condivisa;\nse questo stato e Gloria condivisa sono attivi\nallo stesso tempo, si considerano entrambi\ncome attivati; altri effetti simili a eccezione di\nGloria condivisa vengono considerati come non\nattivati.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_118_NOSKW",
+    "value": "$aConferisce Att/Vel/Dif/Res +X moltiplicato\nper 2 all'unità, l'unità infligge +X moltiplicato\nper 3 di danno (escluse le abilità speciali con\narea d'effetto) e riduce di X moltiplicato per 3\nil danno da attacchi del nemico (escluse\nle abilità speciali con area d'effetto) durante\nlo scontro (il valore di X è pari al numero di\nalleati sulla mappa con l'effetto Legge di Sacae\nattivo, unità inclusa; massimo 3).\n\nSe l'unità attacca per prima,\ninfligge【Gloria condivisa+】al bersaglio e ai\nnemici entro 2 spazi dal bersaglio dopo\nlo scontro durante le loro prossime azioni.\n(Per 1 turno.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_118_SKWINFO",
+    "value": "【Gloria condivisa+】\nMSKW_戦果移譲・広域_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_戦果移譲・広域_Data_v1009b_saka",
+    "value": "Infligge Att/Vel/Dif/Res -5 all'unità durante\nlo scontro e annulla gli effetti \"riduce del X%\ni danni\" delle abilità non speciali dell'unità\n(escluse quelle con area d'effetto).\n\nUna sola volta per turno in tutta la mappa, se\nil nemico attacca per primo e l'unità viene\nsconfitta durante lo scontro, conferisce\nun'ulteriore azione a quel nemico dopo\nlo scontro (questo effetto ha la priorità su\naltri effetti simili a eccezione di Gloria condivisa;\nse questo stato e Gloria condivisa sono attivi\nallo stesso tempo, si considerano entrambi\ncome attivati; altri effetti simili a eccezione di\nGloria condivisa vengono considerati come non\nattivati.)"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_118",
+    "value": "Guadagna potere in base al numero di alleati\n  con questo stato; infligge Gloria condivisa\n  dopo lo scontro"
+  },
+  {
+    "key": "MID_MISSION_S202609BOARDGAME01_TITLE",
+    "value": "Pedine di Loki"
+  },
+  {
+    "key": "MID_MISSION_S202609BOARDGAME01_A1",
+    "value": "PdL: completa una partita"
+  },
+  {
+    "key": "MID_MISSION_H_S202609BOARDGAME01_A1",
+    "value": "Gioca tutti i turni per completare una partita\ndi Pedine di Loki."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_TITLE",
+    "value": "Grandi battaglie"
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A1",
+    "value": "Batti Haitaka"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A1",
+    "value": "Vinci la Grande battaglia contro Haitaka,\nil generale tenace, con Anna,\nla comandante, in squadra."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A2",
+    "value": "Batti Haitaka"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A2",
+    "value": "Vinci la Grande battaglia contro Haitaka,\nil generale tenace, alla difficoltà folle o\nsuperiore con Haitaka, il generale tenace,\nin squadra."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A3",
+    "value": "Batti Haitaka"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A3",
+    "value": "Batti Haitaka, il generale tenace, di livello\n40 o superiore con Anna, la comandante."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A4",
+    "value": "Batti Haitaka"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A4",
+    "value": "Batti Haitaka, il generale tenace, di livello\n40 o superiore con Haitaka, il generale tenace."
+  },
+  {
+    "key": "MID_MISSION_S202609HERO01_A5",
+    "value": "Batti Haitaka"
+  },
+  {
+    "key": "MID_MISSION_H_S202609HERO01_A5",
+    "value": "Vinci la Grande battaglia contro Haitaka,\nil generale tenace, alla difficoltà folle o\nsuperiore con una squadra di sole unità di\nfanteria."
+  },
+  {
+    "key": "MID_MISSION_S202609JOURNEY01_TITLE",
+    "value": "Viaggio eroico"
+  },
+  {
+    "key": "MID_MISSION_S202609JOURNEY01_A1",
+    "value": "Completa Viaggio eroico"
+  },
+  {
+    "key": "MID_MISSION_H_S202609JOURNEY01_A1",
+    "value": "Completa il Viaggio eroico."
+  },
+  {
+    "key": "MID_MISSION_S202609JOURNEY01_A2",
+    "value": "Completa Viaggio eroico"
+  },
+  {
+    "key": "MID_MISSION_H_S202609JOURNEY01_A2",
+    "value": "Completa il Viaggio eroico."
+  },
+  {
+    "key": "MID_MISSION_S202609MJOLNIR01_TITLE",
+    "value": "Rombo di Mjölnir"
+  },
+  {
+    "key": "MID_MISSION_S202609MJOLNIR01_A1",
+    "value": "Vinci con avatar"
+  },
+  {
+    "key": "MID_MISSION_H_S202609MJOLNIR01_A1",
+    "value": "Sconfiggi un nemico con l'avatar in\nRombo di Mjölnir."
+  },
+  {
+    "key": "MID_MISSION_S202609MJOLNIR01_A2",
+    "value": "Vinci con avatar"
+  },
+  {
+    "key": "MID_MISSION_H_S202609MJOLNIR01_A2",
+    "value": "Sconfiggi un nemico con l'avatar in\nRombo di Mjölnir."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_TITLE",
+    "value": "Prove Tempesta"
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A1",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A1",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A2",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A2",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A3",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A3",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA01_DAILY_A4",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA01_DAILY_A4",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_TITLE",
+    "value": "Prove Tempesta"
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A1",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A1",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A2",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A2",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A3",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A3",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202609SENKA02_DAILY_A4",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SENKA02_DAILY_A4",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_TITLE",
+    "value": "Tessera Feh"
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A1",
+    "value": "Vinci"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A1",
+    "value": "Sconfiggi un nemico."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A2",
+    "value": "Vinci"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A2",
+    "value": "Sconfiggi un nemico."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A3",
+    "value": "Vinci"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A3",
+    "value": "Sconfiggi un nemico."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A4",
+    "value": "Arena: vinci duelli"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A4",
+    "value": "Vinci duelli nell'arena a qualsiasi\nlivello di difficoltà."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A5",
+    "value": "Arena: vinci duelli"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A5",
+    "value": "Vinci duelli nell'arena a qualsiasi\nlivello di difficoltà."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A6",
+    "value": "Batti unità corazzate"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A6",
+    "value": "Sconfiggi un nemico corazzato."
+  },
+  {
+    "key": "MID_MISSION_S202609SUBSC02_A7",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609SUBSC02_A7",
+    "value": "Sconfiggi un nemico volante."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_TITLE",
+    "value": "Volanti assalite"
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A1",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A1",
+    "value": "Sconfiggi un nemico volante."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A2",
+    "value": "Batti unità volanti Liv 20+"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A2",
+    "value": "Sconfiggi un nemico volante di livello 20\no superiore."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A3",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A3",
+    "value": "Sconfiggi un nemico volante di livello 20\no superiore con un'unità armata di spada."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A4",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A4",
+    "value": "Sconfiggi un nemico volante di livello 20\no superiore con un'unità armata di lancia."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A5",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A5",
+    "value": "Sconfiggi un nemico volante di livello 20\no superiore con un'unità armata di ascia."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A6",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A6",
+    "value": "Sconfiggi un nemico volante di livello 20 o\nsuperiore con un'unità armata di arco neutro."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A7",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A7",
+    "value": "Sconfiggi un nemico volante di livello 20\no superiore con un'unità di fanteria."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A8",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A8",
+    "value": "Sconfiggi un nemico volante di livello 20\no superiore con un'unità corazzata."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A9",
+    "value": "Batti unità volanti Liv 30+"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A9",
+    "value": "Sconfiggi un nemico volante di livello 30\no superiore."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A10",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A10",
+    "value": "Sconfiggi un nemico volante di livello 30\no superiore con un'unità armata di tomo rosso."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A11",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A11",
+    "value": "Sconfiggi un nemico volante di livello 30\no superiore con un'unità armata di tomo blu."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A12",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A12",
+    "value": "Sconfiggi un nemico volante di livello 30\no superiore con un'unità armata di tomo verde."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A13",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A13",
+    "value": "Sconfiggi un nemico volante di livello 30 o\nsuperiore con un'unità armata di pugnale\nneutro."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A14",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A14",
+    "value": "Sconfiggi un nemico volante di livello 30\no superiore con un'unità a cavallo."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A15",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A15",
+    "value": "Sconfiggi un nemico volante di livello 30\no superiore con un'unità volante."
+  },
+  {
+    "key": "MID_MISSION_S202609VSMOVE01_A16",
+    "value": "Batti unità volanti Liv 40+"
+  },
+  {
+    "key": "MID_MISSION_H_S202609VSMOVE01_A16",
+    "value": "Sconfiggi un nemico volante di livello 40\no superiore."
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_TITLE",
+    "value": "Legame del vento"
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_A1",
+    "value": "Completa app. 128-1 folle"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202609STORY_P01_A1",
+    "value": "Completa l'app. 128, parte 1 alla difficoltà folle\ncon un'unità armata di spada in squadra\n(le unità partner schierate usando Duo\nnon contano). Tutti e 4 gli alleati devono\nsopravvivere."
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_A2",
+    "value": "Completa app. 128-2 folle"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202609STORY_P01_A2",
+    "value": "Completa l'app. 128, parte 2 alla difficoltà folle\ncon un'unità armata di lancia in squadra\n(le unità partner schierate usando Duo\nnon contano). Tutti e 4 gli alleati devono\nsopravvivere."
+  },
+  {
+    "key": "MID_MISSION_W_S202609STORY_P01_A3",
+    "value": "Completa app. 128-3 folle"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202609STORY_P01_A3",
+    "value": "Completa l'app. 128, parte 3 alla difficoltà folle\ncon un'unità armata di ascia in squadra\n(le unità partner schierate usando Duo\nnon contano). Tutti e 4 gli alleati devono\nsopravvivere."
+  },
+  {
+    "key": "MPID_双界リン2",
+    "value": "Lyn"
+  },
+  {
+    "key": "MPID_SEARCH_双界リン2",
+    "value": "Lyn"
+  },
+  {
+    "key": "MPID_サカレベッカ",
+    "value": "Rebecca"
+  },
+  {
+    "key": "MPID_SEARCH_サカレベッカ",
+    "value": "Rebecca"
+  },
+  {
+    "key": "MPID_サカシャミア",
+    "value": "Shamir"
+  },
+  {
+    "key": "MPID_SEARCH_サカシャミア",
+    "value": "Shamir"
+  },
+  {
+    "key": "MPID_つながりサカタクミ",
+    "value": "Takumi"
+  },
+  {
+    "key": "MPID_SEARCH_つながりサカタクミ",
+    "value": "Takumi"
+  },
+  {
+    "key": "MEID_セイズ2",
+    "value": "Seiðr"
+  },
+  {
+    "key": "MPID_HONOR_双界リン2",
+    "value": "Il duo cielo e terra"
+  },
+  {
+    "key": "MPID_HONOR_サカレベッカ",
+    "value": "Baciata dal sole"
+  },
+  {
+    "key": "MPID_HONOR_サカシャミア",
+    "value": "Via dell'arciera"
+  },
+  {
+    "key": "MPID_HONOR_つながりサカタクミ",
+    "value": "Princ. arco divino"
+  },
+  {
+    "key": "MEID_HONOR_セイズ2",
+    "value": "Speranza rinata"
+  },
+  {
+    "key": "MPID_H_双界リン2",
+    "value": "Cresciute tra fertili terre e venti delle pianure,\nrestano fiere delle proprie origini sacaene anche\nin epoche diverse. Compaiono in Fire Emblem:\nThe Blazing Blade/The Binding Blade."
+  },
+  {
+    "key": "MPID_H_サカレベッカ",
+    "value": "Con indosso gli abiti tipici dei nomadi di Sacae,\navanza energicamente, sentendo dentro di sé\nla brezza delle pianure. Compare in\nFire Emblem: The Blazing Blade."
+  },
+  {
+    "key": "MPID_H_サカシャミア",
+    "value": "Vestita come gli abitanti delle pianure di Sacae,\nne elogia la praticità degli abiti che si adattano\nai suoi movimenti. Compare in\nFire Emblem: Three Houses."
+  },
+  {
+    "key": "MPID_H_つながりサカタクミ",
+    "value": "Un principe hoshidese che si considera l'erede\ndell'arco divino, Fujin Yumi. Con indosso delle\nvesti di Sacae, scopre nuovi orizzonti davanti a\nsé. Compare in Fire Emblem Fates."
+  },
+  {
+    "key": "MEID_H_セイズ2",
+    "value": "Dea di Vanaheimr che ha ritrovato il potere\ndell'Ár. Cerca sua figlia, scomparsa nel futuro."
+  },
+  {
+    "key": "MPID_VOICE_双界リン2",
+    "value": "Wendee Lee + Megan Taylor Harvey"
+  },
+  {
+    "key": "MPID_VOICE_サカレベッカ",
+    "value": "Hunter Mackenzie Austin"
+  },
+  {
+    "key": "MPID_VOICE_サカシャミア",
+    "value": "Allegra Clark"
+  },
+  {
+    "key": "MPID_VOICE_つながりサカタクミ",
+    "value": "Michael Sinterniklaas"
+  },
+  {
+    "key": "MEID_VOICE_セイズ2",
+    "value": "Valeria Rodriguez"
+  },
+  {
+    "key": "MPID_VOICE_伝承エリウッドEX01",
+    "value": "Yuri Lowenthal"
+  },
+  {
+    "key": "MPID_ILLUST_双界リン2",
+    "value": "Essual (エシュアル)"
+  },
+  {
+    "key": "MPID_ILLUST_サカレベッカ",
+    "value": "ＫｅＧ"
+  },
+  {
+    "key": "MPID_ILLUST_サカシャミア",
+    "value": "Yamada Kotaro (山田孝太郎)"
+  },
+  {
+    "key": "MPID_ILLUST_つながりサカタクミ",
+    "value": "Tobi"
+  },
+  {
+    "key": "MEID_ILLUST_セイズ2",
+    "value": "sasa (佐々)"
+  },
+  {
+    "key": "MPID_ILLUST_伝承エリウッドEX01",
+    "value": "azu‐taro (azuタロウ)"
+  },
+  {
+    "key": "MPID_LEGEND_双界リン2",
+    "value": "(Le abilità armoniche possono essere usate\ntoccando il relativo pulsante. Possono essere\nusate solo una volta per mappa. Non possono\nessere usate da unità schierate usando\nl'abilità Duo.)\n(Quando l'unità è dotata di un effetto o\nun'abilità che hanno uno Stile, le abilità Coppia\ne armoniche non possono essere usate mentre\nl'unità può agire, ma possono essere usate dopo\nl'azione dell'unità).\n\nEffetto risonante: The Blazing Blade/\nThe Binding Blade\nAumenta i punteggi in Scontri risonanti.\n(Trovi maggiori dettagli nei messaggi\ninformativi all'interno di Scontri risonanti.)"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_双界リン2",
+    "value": "Guidano l'assalto prima di mandare\ngli alleati in prima linea. Unendosi a\nloro, distruggono i nemici in un colpo\nsolo!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_つながりサカタクミ",
+    "value": "Devia il primo attacco nemico, poi\ncontrattacca senza risparmiare\nnessuno! Si avvicina di 4 spazi ai\nnemici."
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_サカシャミア",
+    "value": "Espone le debolezze dei bersagli e\nrafforza il tuo esercito con Grande\ntalento. Annulla le altre abilità\nnemiche durante lo scontro."
+  },
+  {
+    "key": "MID_TIPS_Summon_v1009b_saka_01_サカレベッカ",
+    "value": "Sbaraglia bestie e unità a cavallo e\nvolanti. Quando attacca, gli effetti\nAiuto dei nemici non si attivano!"
+  },
+  {
+    "key": "MSID_希望の女神の聖具",
+    "value": "Speranza sacra"
+  },
+  {
+    "key": "MSID_SEARCH_希望の女神の聖具",
+    "value": "Speranza sacra"
+  },
+  {
+    "key": "MSID_サカの娘二人の弓",
+    "value": "Arco di Sacae"
+  },
+  {
+    "key": "MSID_SEARCH_サカの娘二人の弓",
+    "value": "Arco di Sacae"
+  },
+  {
+    "key": "MSID_草原の飾り弓",
+    "value": "Arco decorato"
+  },
+  {
+    "key": "MSID_SEARCH_草原の飾り弓",
+    "value": "Arco decorato"
+  },
+  {
+    "key": "MSID_草原の狩人の弓",
+    "value": "Predatore Sacae"
+  },
+  {
+    "key": "MSID_SEARCH_草原の狩人の弓",
+    "value": "Predatore Sacae"
+  },
+  {
+    "key": "MSID_草原の風呼びの弓",
+    "value": "Arco della brezza"
+  },
+  {
+    "key": "MSID_SEARCH_草原の風呼びの弓",
+    "value": "Arco della brezza"
+  },
+  {
+    "key": "MSID_ハンターボレー",
+    "value": "Cacciatore"
+  },
+  {
+    "key": "MSID_SEARCH_ハンターボレー",
+    "value": "Cacciatore"
+  },
+  {
+    "key": "MSID_正真サカの掟",
+    "value": "Editto di Sacae"
+  },
+  {
+    "key": "MSID_SEARCH_正真サカの掟",
+    "value": "Editto di Sacae"
+  },
+  {
+    "key": "MSID_凶鳥の一撃",
+    "value": "Colpo sicuro"
+  },
+  {
+    "key": "MSID_SEARCH_凶鳥の一撃",
+    "value": "Colpo sicuro"
+  },
+  {
+    "key": "MSID_攻防一体の陣",
+    "value": "Audacia"
+  },
+  {
+    "key": "MSID_SEARCH_攻防一体の陣",
+    "value": "Audacia"
+  },
+  {
+    "key": "MSID_牽制射撃・強化無効",
+    "value": "Anti-repressione"
+  },
+  {
+    "key": "MSID_SEARCH_牽制射撃・強化無効",
+    "value": "Anti-repressione"
+  },
+  {
+    "key": "MSID_始鼓動・見切り",
+    "value": "Nega batt. iniziale"
+  },
+  {
+    "key": "MSID_SEARCH_始鼓動・見切り",
+    "value": "Nega batt. iniziale"
+  },
+  {
+    "key": "MSID_H_希望の女神の聖具",
+    "value": "$aAnticipa l'attivazione dell'abilità speciale\n(contatore -1).\n\nConferisce Att/Res +6, 【Varco del tempo】\ne【Sensibilità】all'unità e agli alleati entro 2 spazi\ndall'unità per 1 turno all'inizio della fase del\ngiocatore o di quella nemica.\n\nSe l'alleato ha attaccato per primo\ne【Varco del tempo】è attivo su quell'alleato,\nconferisce un'ulteriore azione a quell'alleato\ndopo lo scontro (se un'abilità appartenente a\nquell'alleato attiva un effetto che conferisce\nun'altra azione, come Assalto impetuoso, l'effetto\nviene considerato come non attivato; se un'abilità\nnon appartenente a quell'alleato attiva un effetto\nche conferisce un'altra azione a quell'alleato allo\nstesso tempo di questo effetto, l'effetto viene\nconsiderato come attivato; una sola volta per\nturno).\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (incluse le abilità speciali\ncon area d'effetto) e riduce di 15 il danno da\nattacchi del nemico durante lo scontro (escluse\nle abilità speciali con area d'effetto).\n\nSe l'unità attacca per prima, si verificano\ni seguenti effetti in base all'abilità speciale\ndell'unità: se l'unità è dotata di un'abilità speciale\ncon area d'effetto, conferisce contatore -X\nall'unità prima dello scontro prima che l'abilità\nspeciale si attivi; se l'unità è dotata di un'abilità\nspeciale che si attiva quando l'unità attacca\n(escluse le abilità speciali con area d'effetto),\nconferisce contatore -X all'unità prima del suo\nprimo attacco durante lo scontro (il valore di X\nè pari al maggior numero di spazi tra la posizione\ndi partenza e quella di arrivo dell'unità e il numero\ndel turno; massimo 3).\n\n【Varco del tempo】\nGli alleati entro 4 spazi dall'unità possono\nspostarsi in uno spazio adiacente all'unità\n(solo per 1 turno).\n\n【Sensibilità】\nAtt/Vel/Dif/Res dell'unità aumentano di\nun valore pari al numero di tipi di Bonus,\nesclusi i bonus ai parametri, e di Penalità,\nescluse le penalità ai parametri, attivi sulla\nsquadra del giocatore e del nemico durante\nlo scontro (massimo 7)."
+  },
+  {
+    "key": "MSID_H_希望の女神の聖具_NOSKW",
+    "value": "$aAnticipa l'attivazione dell'abilità speciale\n(contatore -1).\n\nConferisce Att/Res +6, 【Varco del tempo】\ne【Sensibilità】all'unità e agli alleati entro 2 spazi\ndall'unità per 1 turno all'inizio della fase del\ngiocatore o di quella nemica.\n\nSe l'alleato ha attaccato per primo\ne【Varco del tempo】è attivo su quell'alleato,\nconferisce un'ulteriore azione a quell'alleato\ndopo lo scontro (se un'abilità appartenente a\nquell'alleato attiva un effetto che conferisce\nun'altra azione, come Assalto impetuoso, l'effetto\nviene considerato come non attivato; se un'abilità\nnon appartenente a quell'alleato attiva un effetto\nche conferisce un'altra azione a quell'alleato allo\nstesso tempo di questo effetto, l'effetto viene\nconsiderato come attivato; una sola volta per\nturno).\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (incluse le abilità speciali\ncon area d'effetto) e riduce di 15 il danno da\nattacchi del nemico durante lo scontro (escluse\nle abilità speciali con area d'effetto).\n\nSe l'unità attacca per prima, si verificano\ni seguenti effetti in base all'abilità speciale\ndell'unità: se l'unità è dotata di un'abilità speciale\ncon area d'effetto, conferisce contatore -X\nall'unità prima dello scontro prima che l'abilità\nspeciale si attivi; se l'unità è dotata di un'abilità\nspeciale che si attiva quando l'unità attacca\n(escluse le abilità speciali con area d'effetto),\nconferisce contatore -X all'unità prima del suo\nprimo attacco durante lo scontro (il valore di X\nè pari al maggior numero di spazi tra la posizione\ndi partenza e quella di arrivo dell'unità e il numero\ndel turno; massimo 3)."
+  },
+  {
+    "key": "MSID_H_希望の女神の聖具_SKWINFO",
+    "value": "【Varco del tempo】\nMSKW_時の門_Data_v1009b_saka\n【Sensibilità】\nMSKW_多感_補足短_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_時の門_Data_v1009b_saka",
+    "value": "Gli alleati entro 4 spazi dall'unità possono\nspostarsi in uno spazio adiacente all'unità\n(solo per 1 turno)."
+  },
+  {
+    "key": "MSKW_多感_補足短_Data_v1009b_saka",
+    "value": "Att/Vel/Dif/Res dell'unità aumentano di\nun valore pari al numero di tipi di Bonus,\nesclusi i bonus ai parametri, e di Penalità,\nescluse le penalità ai parametri, attivi sulla\nsquadra del giocatore e del nemico durante\nlo scontro (massimo 7)."
+  },
+  {
+    "key": "MSID_H_サカの娘二人の弓",
+    "value": "$aPermette l'uso di【Mobilità (２)】. Anticipa\nl'attivazione dell'abilità speciale (contatore -1).\nEfficace contro le unità volanti.\n\nConferisce Att/Vel/Dif/Res +X all'unità e agli\nalleati in un'area di 3 righe o 3 colonne con al\ncentro l'unità (per l'unità, il valore di X è pari\na 15; per gli alleati, è pari a 5), l'unità e quegli\nalleati infliggono +Y di danno (escluse le abilità\nspeciali con area d'effetto; per l'unità, il valore\ndi Y è pari a 25; per gli alleati, è pari a 10) e\nconferisce contatore -2 prima del primo attacco\ndoppio dell'unità o di quegli alleati durante\nlo scontro.\n\nRiduce di 15 il danno da attacchi del nemico\n(escluse le abilità speciali con area d'effetto) e\nannulla gli effetti che infliggono \"contatore +X\"\nall'unità durante lo scontro, e ripristina 7 PS\nall'unità dopo lo scontro.\n\nL'unità può usare il seguente【Stile】:\n――――― Stile Tempesta astrale ―――――\nL'unità può attaccare da qualunque distanza\ni nemici entro 6 spazi dall'unità in un'area di\n3 righe o 3 colonne con al centro l'unità.\n\nSe una delle seguenti condizioni si verifica, l'unità\nsubisce un contrattacco: il nemico è corazzato e\nha 2 di Rgg, il nemico può contrattaccare da\nqualsiasi distanza o il nemico ha Rgg pari alla\ndistanza tra l'unità e il nemico.\n\nL'unità non può spostarsi o attaccare strutture,\ngli effetti sul movimento dopo lo scontro non si\nverificano, le abilità speciali con area d'effetto\ndell'unità non si attivano e il movimento restante\nconferito da Mobilità viene considerato pari a 0.\nIl Rgg degli effetti delle abilità viene considerato\npari a 2. Questo Stile può essere usato una sola\nvolta per turno.\n―――――――――――――――――――――――――\n\n【Mobilità (２)】\nDopo un attacco, un'abilità di aiuto o\nla distruzione di una struttura, l'unità può\nspostarsi di ２ spazio/i.\n\n(Una volta per turno e non cumulabile.\nSi applica solo il valore più alto.)\n\n【Stile】\nCambia Stile usando il pulsante Stile in basso\nsullo schermo.\n\nLo Stile di un'unità si attiva solo quando questa\nagisce. L'uso di Stile viene disattivato quando\nl'unità viene schierata usando l'abilità Duo o\nquando è dotata di molteplici abilità con\nuno Stile."
+  },
+  {
+    "key": "MSID_H_サカの娘二人の弓_NOSKW",
+    "value": "$aPermette l'uso di【Mobilità (２)】. Anticipa\nl'attivazione dell'abilità speciale (contatore -1).\nEfficace contro le unità volanti.\n\nConferisce Att/Vel/Dif/Res +X all'unità e agli\nalleati in un'area di 3 righe o 3 colonne con al\ncentro l'unità (per l'unità, il valore di X è pari\na 15; per gli alleati, è pari a 5), l'unità e quegli\nalleati infliggono +Y di danno (escluse le abilità\nspeciali con area d'effetto; per l'unità, il valore\ndi Y è pari a 25; per gli alleati, è pari a 10) e\nconferisce contatore -2 prima del primo attacco\ndoppio dell'unità o di quegli alleati durante\nlo scontro.\n\nRiduce di 15 il danno da attacchi del nemico\n(escluse le abilità speciali con area d'effetto) e\nannulla gli effetti che infliggono \"contatore +X\"\nall'unità durante lo scontro, e ripristina 7 PS\nall'unità dopo lo scontro.\n\nL'unità può usare il seguente【Stile】:\n――――― Stile Tempesta astrale ―――――\nL'unità può attaccare da qualunque distanza\ni nemici entro 6 spazi dall'unità in un'area di\n3 righe o 3 colonne con al centro l'unità.\n\nSe una delle seguenti condizioni si verifica, l'unità\nsubisce un contrattacco: il nemico è corazzato e\nha 2 di Rgg, il nemico può contrattaccare da\nqualsiasi distanza o il nemico ha Rgg pari alla\ndistanza tra l'unità e il nemico.\n\nL'unità non può spostarsi o attaccare strutture,\ngli effetti sul movimento dopo lo scontro non si\nverificano, le abilità speciali con area d'effetto\ndell'unità non si attivano e il movimento restante\nconferito da Mobilità viene considerato pari a 0.\nIl Rgg degli effetti delle abilità viene considerato\npari a 2. Questo Stile può essere usato una sola\nvolta per turno.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_サカの娘二人の弓_SKWINFO",
+    "value": "【Mobilità (２)】\nMSKW_再移動_補足短_２_Data_v1009b_saka\n【Stile】\nMSKW_スタイル_短_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_再移動_補足短_２_Data_v1009b_saka",
+    "value": "Dopo un attacco, un'abilità di aiuto o\nla distruzione di una struttura, l'unità può\nspostarsi di ２ spazio/i.\n\n(Una volta per turno e non cumulabile.\nSi applica solo il valore più alto.)"
+  },
+  {
+    "key": "MSKW_スタイル_短_Data_v1009b_saka",
+    "value": "Cambia Stile usando il pulsante Stile in basso\nsullo schermo.\n\nLo Stile di un'unità si attiva solo quando questa\nagisce. L'uso di Stile viene disattivato quando\nl'unità viene schierata usando l'abilità Duo o\nquando è dotata di molteplici abilità con\nuno Stile."
+  },
+  {
+    "key": "MSID_H_草原の飾り弓",
+    "value": "$aPermette l'uso di【Mobilità (dist.; max ３, min １)】.\nAnticipa l'attivazione dell'abilità speciale\n(contatore -1). Efficace contro le bestie, le unità a\ncavallo e le unità volanti.\n\nSe il nemico che si affronta è una bestia, un'unità\na cavallo o volante, gli effetti Aiuto di quel\nnemico non si attivano.\n\nConferisce Att/Vel +6,【Vera ispirazione】e\n\"riduce del 50% la percentuale delle abilità non\nspeciali del nemico con 'riduce di X% i danni'\ndurante lo scontro (escluse le abilità speciali con\narea d'effetto)\" all'unità e agli alleati entro 2 spazi\ndall'unità per 1 turno all'inizio della fase del\ngiocatore o di quella nemica.\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto) e riduce di 15 il danno da\nattacchi del nemico durante lo scontro (escluse\nle abilità speciali con area d'effetto). Inoltre, se\nil nemico è una bestia, un'unità a cavallo o\nvolante, o se l'unità può eseguire un attacco\ndoppio riducendo di 10 la differenza di Vel\nnecessaria all'unità per eseguirlo (esclusi quelli\ngarantiti o annullati),\nattiva【Doppio potente 100%】durante lo scontro.\n\n【Mobilità (dist.; max ３, min １)】\nDopo un attacco, abilità di aiuto o distruzione\ndi una struttura, l'unità può spostarsi di\nun numero di spazi pari al numero di spazi\ntra la posizione di partenza e quella di arrivo\ndell'unità prima di eseguire l'azione (massimo\n３; minimo １; se l'unità ha\nusato un'abilità di movimento che l'ha fatta\ntrasferire, può spostarsi di １ spazio/i.)\n\n【Vera ispirazione】\nAtt/Vel/Dif/Res aumentano durante lo scontro\ndi un valore pari al numero di spazi tra\nla posizione di partenza e quella di arrivo\ndi chi ha attaccato per primo moltiplicato\nper 2 (massimo 8).\n\n【Doppio potente 100%】\nAttiva un attacco doppio aggiuntivo subito\ndopo l'attacco doppio dell'unità e infligge\ndanni aggiuntivi pari al 100% del danno inflitto\ndall'attacco dell'unità (se l'unità non può\neseguire un attacco doppio, questo effetto\nsi attiva quando l'attacco doppio avrebbe\navuto luogo; questo effetto viene considerato\nun attacco doppio, quindi si applicano gli effetti\ncome \"riduce di X% i danni\", ma non gli effetti\nche impediscono gli attacchi doppi o gli effetti\n\"esegue due attacchi\"; non cumulabile;\nsi applica solo il valore più alto)."
+  },
+  {
+    "key": "MSID_H_草原の飾り弓_NOSKW",
+    "value": "$aPermette l'uso di【Mobilità (dist.; max ３, min １)】.\nAnticipa l'attivazione dell'abilità speciale\n(contatore -1). Efficace contro le bestie, le unità a\ncavallo e le unità volanti.\n\nSe il nemico che si affronta è una bestia, un'unità\na cavallo o volante, gli effetti Aiuto di quel\nnemico non si attivano.\n\nConferisce Att/Vel +6,【Vera ispirazione】e\n\"riduce del 50% la percentuale delle abilità non\nspeciali del nemico con 'riduce di X% i danni'\ndurante lo scontro (escluse le abilità speciali con\narea d'effetto)\" all'unità e agli alleati entro 2 spazi\ndall'unità per 1 turno all'inizio della fase del\ngiocatore o di quella nemica.\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto) e riduce di 15 il danno da\nattacchi del nemico durante lo scontro (escluse\nle abilità speciali con area d'effetto). Inoltre, se\nil nemico è una bestia, un'unità a cavallo o\nvolante, o se l'unità può eseguire un attacco\ndoppio riducendo di 10 la differenza di Vel\nnecessaria all'unità per eseguirlo (esclusi quelli\ngarantiti o annullati),\nattiva【Doppio potente 100%】durante lo scontro."
+  },
+  {
+    "key": "MSID_H_草原の飾り弓_SKWINFO",
+    "value": "【Mobilità (dist.; max ３, min １)】\nMSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1009b_saka\n【Vera ispirazione】\nMSKW_真奮激_Data_v1009b_saka\n【Doppio potente 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離、最低、最大）_補足短_１_３_Data_v1009b_saka",
+    "value": "Dopo un attacco, abilità di aiuto o distruzione\ndi una struttura, l'unità può spostarsi di\nun numero di spazi pari al numero di spazi\ntra la posizione di partenza e quella di arrivo\ndell'unità prima di eseguire l'azione (massimo\n３; minimo １; se l'unità ha\nusato un'abilità di movimento che l'ha fatta\ntrasferire, può spostarsi di １ spazio/i.)"
+  },
+  {
+    "key": "MSKW_真奮激_Data_v1009b_saka",
+    "value": "Att/Vel/Dif/Res aumentano durante lo scontro\ndi un valore pari al numero di spazi tra\nla posizione di partenza e quella di arrivo\ndi chi ha attaccato per primo moltiplicato\nper 2 (massimo 8)."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka",
+    "value": "Attiva un attacco doppio aggiuntivo subito\ndopo l'attacco doppio dell'unità e infligge\ndanni aggiuntivi pari al 100% del danno inflitto\ndall'attacco dell'unità (se l'unità non può\neseguire un attacco doppio, questo effetto\nsi attiva quando l'attacco doppio avrebbe\navuto luogo; questo effetto viene considerato\nun attacco doppio, quindi si applicano gli effetti\ncome \"riduce di X% i danni\", ma non gli effetti\nche impediscono gli attacchi doppi o gli effetti\n\"esegue due attacchi\"; non cumulabile;\nsi applica solo il valore più alto)."
+  },
+  {
+    "key": "MSID_H_草原の狩人の弓",
+    "value": "$aAnticipa l'attivazione dell'abilità speciale\n(contatore -1). Efficace contro le unità volanti.\n\nInfligge Vel/Dif -7,【Fragilità】e【Sabotaggio】ai\nnemici più vicini e ai nemici entro 2 spazi da quei\nnemici durante le loro prossime azioni all'inizio\ndel turno e dopo l'azione dell'unità (se Mobilità\nsi attiva, dopo Mobilità).\n\nSe l'unità o l'alleato sulla mappa attaccano per\nprimi e sconfiggono un nemico con\nl'effetto【Fragilità】attivo durante lo scontro,\nconferisce il valore di Att/Vel\ndi【Grande talento】+4 all'unità e agli alleati\nsulla mappa dopo lo scontro.\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto), riduce di 15 il danno da\nattacchi del nemico (escluse le abilità speciali con\narea d'effetto) e disattiva le abilità di tutti\ni nemici (escluso il nemico che si affronta) durante\nlo scontro.\n\n(Quest'abilità conferisce un massimo\ndi【Grande talento】+24 per l'unità\ne【Grande talento】+12 per gli alleati.)\n\n【Fragilità】\nGli attacchi del nemico infliggono +10 danni.\n\n【Sabotaggio】\nAtt/Vel/Dif/Res dell'unità diminuiscono durante\nlo scontro di un valore pari alla più alta tra\nle penalità attive su ognuno di quei parametri\ndell'unità e degli alleati entro 2 spazi dall'unità.\nOgni parametro è calcolato singolarmente.\n\n【Grande talento】\nAggiunge il valore di Grande talento (+X) ai\nparametri specificati (fino alla fine dello scontro;\nil valore massimo di X è determinato dal\nparametro che raggiunge il limite di 99, ogni\nparametro è calcolato separatamente e non\npuò superare il limite massimo di ogni abilità;\ngli aumenti ai parametri non si considerano\ncome bonus)."
+  },
+  {
+    "key": "MSID_H_草原の狩人の弓_NOSKW",
+    "value": "$aAnticipa l'attivazione dell'abilità speciale\n(contatore -1). Efficace contro le unità volanti.\n\nInfligge Vel/Dif -7,【Fragilità】e【Sabotaggio】ai\nnemici più vicini e ai nemici entro 2 spazi da quei\nnemici durante le loro prossime azioni all'inizio\ndel turno e dopo l'azione dell'unità (se Mobilità\nsi attiva, dopo Mobilità).\n\nSe l'unità o l'alleato sulla mappa attaccano per\nprimi e sconfiggono un nemico con\nl'effetto【Fragilità】attivo durante lo scontro,\nconferisce il valore di Att/Vel\ndi【Grande talento】+4 all'unità e agli alleati\nsulla mappa dopo lo scontro.\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto), riduce di 15 il danno da\nattacchi del nemico (escluse le abilità speciali con\narea d'effetto) e disattiva le abilità di tutti\ni nemici (escluso il nemico che si affronta) durante\nlo scontro.\n\n(Quest'abilità conferisce un massimo\ndi【Grande talento】+24 per l'unità\ne【Grande talento】+12 per gli alleati.)"
+  },
+  {
+    "key": "MSID_H_草原の狩人の弓_SKWINFO",
+    "value": "【Fragilità】\nMSKW_弱点露呈_Data_v1009b_saka\n【Sabotaggio】\nMSKW_混乱_短_Data_v1009b_saka\n【Grande talento】\nMSKW_大器_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1009b_saka",
+    "value": "Gli attacchi del nemico infliggono +10 danni."
+  },
+  {
+    "key": "MSKW_混乱_短_Data_v1009b_saka",
+    "value": "Att/Vel/Dif/Res dell'unità diminuiscono durante\nlo scontro di un valore pari alla più alta tra\nle penalità attive su ognuno di quei parametri\ndell'unità e degli alleati entro 2 spazi dall'unità.\nOgni parametro è calcolato singolarmente."
+  },
+  {
+    "key": "MSKW_大器_Data_v1009b_saka",
+    "value": "Aggiunge il valore di Grande talento (+X) ai\nparametri specificati (fino alla fine dello scontro;\nil valore massimo di X è determinato dal\nparametro che raggiunge il limite di 99, ogni\nparametro è calcolato separatamente e non\npuò superare il limite massimo di ogni abilità;\ngli aumenti ai parametri non si considerano\ncome bonus)."
+  },
+  {
+    "key": "MSID_H_草原の風呼びの弓",
+    "value": "$aAnticipa l'attivazione dell'abilità speciale\n(contatore -1). Efficace contro le unità volanti.\nL'unità può contrattaccare da qualunque distanza.\n\nL'unità può spostarsi attraverso gli spazi del\nnemico.\n\nL'unità può spostarsi in uno spazio entro 4 spazi\ndall'unità (considerato come movimento di\ntrasferimento).\n\nConferisce【Sensibilità】,【Riflesso】e \"aumenta\ndi 10 la differenza di Vel necessaria al nemico per\neseguire un attacco doppio durante lo scontro\"\nall'unità e agli alleati entro 2 spazi dall'unità\nper 1 turno all'inizio della fase del giocatore o di\nquella nemica.\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto) e riduce di 15 il danno da\nattacchi del nemico durante lo scontro (escluse\nle abilità speciali con area d'effetto). Inoltre, se\nl'unità può eseguire un attacco doppio riducendo\ndi 10 la differenza di Vel necessaria all'unità per\neseguirlo (esclusi quelli garantiti o annullati),\nattiva【Doppio potente 100%】durante\nlo scontro.\n\n【Sensibilità】\nAtt/Vel/Dif/Res dell'unità aumentano di\nun valore pari al numero di tipi di Bonus,\nesclusi i bonus ai parametri, e di Penalità,\nescluse le penalità ai parametri, attivi sulla\nsquadra del giocatore e del nemico durante\nlo scontro (massimo 7).\n\n【Riflesso】\nRiduce di 7 il danno del primo attacco del\nnemico durante lo scontro (con \"primo attacco\"\nsi intende normalmente il primo colpo, mentre\nper gli effetti che conferiscono \"esegue due\nattacchi\", si intende il primo e il secondo colpo)\ne l'attacco successivo dell'unità infligge danni\naggiuntivi pari al totale dei danni ridotti del\nprimo attacco del nemico (derivante da qualsiasi\nfonte, incluse altre abilità; si azzera alla fine\ndello scontro). (Per 1 turno.)\n\n【Doppio potente 100%】\nAttiva un attacco doppio aggiuntivo subito\ndopo l'attacco doppio dell'unità e infligge\ndanni aggiuntivi pari al 100% del danno inflitto\ndall'attacco dell'unità (se l'unità non può\neseguire un attacco doppio, questo effetto\nsi attiva quando l'attacco doppio avrebbe\navuto luogo; questo effetto viene considerato\nun attacco doppio, quindi si applicano gli effetti\ncome \"riduce di X% i danni\", ma non gli effetti\nche impediscono gli attacchi doppi o gli effetti\n\"esegue due attacchi\"; non cumulabile;\nsi applica solo il valore più alto)."
+  },
+  {
+    "key": "MSID_H_草原の風呼びの弓_NOSKW",
+    "value": "$aAnticipa l'attivazione dell'abilità speciale\n(contatore -1). Efficace contro le unità volanti.\nL'unità può contrattaccare da qualunque distanza.\n\nL'unità può spostarsi attraverso gli spazi del\nnemico.\n\nL'unità può spostarsi in uno spazio entro 4 spazi\ndall'unità (considerato come movimento di\ntrasferimento).\n\nConferisce【Sensibilità】,【Riflesso】e \"aumenta\ndi 10 la differenza di Vel necessaria al nemico per\neseguire un attacco doppio durante lo scontro\"\nall'unità e agli alleati entro 2 spazi dall'unità\nper 1 turno all'inizio della fase del giocatore o di\nquella nemica.\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto) e riduce di 15 il danno da\nattacchi del nemico durante lo scontro (escluse\nle abilità speciali con area d'effetto). Inoltre, se\nl'unità può eseguire un attacco doppio riducendo\ndi 10 la differenza di Vel necessaria all'unità per\neseguirlo (esclusi quelli garantiti o annullati),\nattiva【Doppio potente 100%】durante\nlo scontro."
+  },
+  {
+    "key": "MSID_H_草原の風呼びの弓_SKWINFO",
+    "value": "【Sensibilità】\nMSKW_多感_補足短_Data_v1009b_saka\n【Riflesso】\nMSKW_反射_Data_v1009b_saka\n【Doppio potente 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_反射_Data_v1009b_saka",
+    "value": "Riduce di 7 il danno del primo attacco del\nnemico durante lo scontro (con \"primo attacco\"\nsi intende normalmente il primo colpo, mentre\nper gli effetti che conferiscono \"esegue due\nattacchi\", si intende il primo e il secondo colpo)\ne l'attacco successivo dell'unità infligge danni\naggiuntivi pari al totale dei danni ridotti del\nprimo attacco del nemico (derivante da qualsiasi\nfonte, incluse altre abilità; si azzera alla fine\ndello scontro). (Per 1 turno.)"
+  },
+  {
+    "key": "MSID_H_ハンターボレー",
+    "value": "Aumenta i danni del 70% dell'Att dell'unità\nall'attivazione dell'abilità speciale.\n\nRiduce del 40% il danno del primo attacco del\nnemico durante lo scontro (con \"primo attacco\" si\nintende normalmente il primo colpo, mentre per\ngli effetti che conferiscono \"esegue due attacchi\",\nsi intende il primo e il secondo colpo).\n\nSe è il primo scontro di ogni turno in cui l'unità\nattacca per prima e se il numero di spazi dallo\nspazio dell'unità allo spazio del nemico è\nminore o uguale a 2, l'unità esegue due attacchi\ndurante lo scontro, ma se l'unità può eseguire\nun attacco doppio, il danno da attacco dell'unità\nè calcolato all'80% (cumulabile con altri effetti\nche calcolano il danno all'X%, come\nDoppio potente)."
+  },
+  {
+    "key": "MSID_H_正真サカの掟",
+    "value": "$aConferisce【Legge di Sacae】\ne【Nega att. doppi】all'unità e agli alleati\nentro 2 spazi dall'unità per 1 turno all'inizio della\nfase del giocatore o di quella nemica.\n\nConferisce Att/Vel/Dif/Res +10 all'unità, l'unità\ninfligge +7 di danno (escluse le abilità speciali\ncon area d'effetto), riduce di 7 il danno da\nattacchi del nemico (escluse le abilità speciali\ncon area d'effetto) e disattiva le abilità di tutti\ni nemici (escluso il nemico che si affronta) durante\nlo scontro. Inoltre, se l'unità può eseguire\nun attacco doppio riducendo di 10 la differenza\ndi Vel necessaria all'unità per eseguirlo (esclusi\nquelli garantiti o annullati),\nattiva【Doppio potente 100%】durante lo scontro.\n\nSe l'unità si trova entro 3 spazi da un alleato con\nl'effetto【Legge di Sacae】attivo e se l'unità ha\npiù di 1 PS, sopravvive a un attacco letale\ndurante lo scontro e rimane con 1 PS (una volta\nper scontro; non cumulabile con effetti di abilità\nnon speciali che permettono all'unità di\nsopravvivere a un attacco letale e rimanere\ncon 1 PS).\n\n【Legge di Sacae】\nConferisce Att/Vel/Dif/Res +X moltiplicato per 2\nall'unità, l'unità infligge +X moltiplicato per 3 di\ndanno (escluse le abilità speciali con area\nd'effetto) e riduce di X moltiplicato per 3 il danno\nda attacchi del nemico (escluse le abilità speciali\ncon area d'effetto) durante lo scontro (il valore\ndi X è pari al numero di alleati sulla mappa con\nl'effetto Legge di Sacae attivo, unità inclusa;\nmassimo 3).\n\nSe l'unità attacca per prima,\ninfligge【Gloria condivisa+】al bersaglio e ai\nnemici entro 2 spazi dal bersaglio dopo lo scontro\ndurante le loro prossime azioni.\n\n【Nega att. doppi】\nSe l'unità ha Vel superiore rispetto al nemico,\nannulla gli effetti che garantiscono attacchi\ndoppi al nemico e quelli che impediscono\nattacchi doppi all'unità durante lo scontro.\n\n【Doppio potente 100%】\nAttiva un attacco doppio aggiuntivo subito\ndopo l'attacco doppio dell'unità e infligge\ndanni aggiuntivi pari al 100% del danno inflitto\ndall'attacco dell'unità (se l'unità non può\neseguire un attacco doppio, questo effetto\nsi attiva quando l'attacco doppio avrebbe\navuto luogo; questo effetto viene considerato\nun attacco doppio, quindi si applicano gli effetti\ncome \"riduce di X% i danni\", ma non gli effetti\nche impediscono gli attacchi doppi o gli effetti\n\"esegue due attacchi\"; non cumulabile;\nsi applica solo il valore più alto).\n\n【Gloria condivisa+】\nInfligge Att/Vel/Dif/Res -5 all'unità durante\nlo scontro e annulla gli effetti \"riduce del X%\ni danni\" delle abilità non speciali dell'unità\n(escluse quelle con area d'effetto).\n\nUna sola volta per turno in tutta la mappa, se\nil nemico attacca per primo e l'unità viene\nsconfitta durante lo scontro, conferisce\nun'ulteriore azione a quel nemico dopo\nlo scontro (questo effetto ha la priorità su\naltri effetti simili a eccezione di Gloria condivisa;\nse questo stato e Gloria condivisa sono attivi\nallo stesso tempo, si considerano entrambi\ncome attivati; altri effetti simili a eccezione di\nGloria condivisa vengono considerati come non\nattivati.)"
+  },
+  {
+    "key": "MSID_H_正真サカの掟_NOSKW",
+    "value": "$aConferisce【Legge di Sacae】\ne【Nega att. doppi】all'unità e agli alleati\nentro 2 spazi dall'unità per 1 turno all'inizio della\nfase del giocatore o di quella nemica.\n\nConferisce Att/Vel/Dif/Res +10 all'unità, l'unità\ninfligge +7 di danno (escluse le abilità speciali\ncon area d'effetto), riduce di 7 il danno da\nattacchi del nemico (escluse le abilità speciali\ncon area d'effetto) e disattiva le abilità di tutti\ni nemici (escluso il nemico che si affronta) durante\nlo scontro. Inoltre, se l'unità può eseguire\nun attacco doppio riducendo di 10 la differenza\ndi Vel necessaria all'unità per eseguirlo (esclusi\nquelli garantiti o annullati),\nattiva【Doppio potente 100%】durante lo scontro.\n\nSe l'unità si trova entro 3 spazi da un alleato con\nl'effetto【Legge di Sacae】attivo e se l'unità ha\npiù di 1 PS, sopravvive a un attacco letale\ndurante lo scontro e rimane con 1 PS (una volta\nper scontro; non cumulabile con effetti di abilità\nnon speciali che permettono all'unità di\nsopravvivere a un attacco letale e rimanere\ncon 1 PS)."
+  },
+  {
+    "key": "MSID_H_正真サカの掟_SKWINFO",
+    "value": "【Legge di Sacae】\nMSKW_サカの掟_Data_v1009b_saka\n【Nega att. doppi】\nMSKW_見切り・追撃効果_短_Data_v1009b_saka\n【Doppio potente 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_サカの掟_Data_v1009b_saka_SKWINFO",
+    "value": "【Gloria condivisa+】\nMSKW_戦果移譲・広域_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_サカの掟_Data_v1009b_saka",
+    "value": "Conferisce Att/Vel/Dif/Res +X moltiplicato per 2\nall'unità, l'unità infligge +X moltiplicato per 3 di\ndanno (escluse le abilità speciali con area\nd'effetto) e riduce di X moltiplicato per 3 il danno\nda attacchi del nemico (escluse le abilità speciali\ncon area d'effetto) durante lo scontro (il valore\ndi X è pari al numero di alleati sulla mappa con\nl'effetto Legge di Sacae attivo, unità inclusa;\nmassimo 3).\n\nSe l'unità attacca per prima,\ninfligge【Gloria condivisa+】al bersaglio e ai\nnemici entro 2 spazi dal bersaglio dopo lo scontro\ndurante le loro prossime azioni."
+  },
+  {
+    "key": "MSKW_見切り・追撃効果_短_Data_v1009b_saka",
+    "value": "Se l'unità ha Vel superiore rispetto al nemico,\nannulla gli effetti che garantiscono attacchi\ndoppi al nemico e quelli che impediscono\nattacchi doppi all'unità durante lo scontro."
+  },
+  {
+    "key": "MSID_H_凶鳥の一撃",
+    "value": "$aPermette l'uso di【Mobilità (２)】.\n\nInfligge Att/Vel/Dif -7 ai nemici più vicini e ai\nnemici entro 2 spazi da quei nemici durante\nle loro prossime azioni all'inizio del turno e dopo\nl'azione dell'unità (se Mobilità si attiva, dopo\nMobilità).\n\nSe l'unità attacca per prima o se【Bonus】è attivo\nsull'unità, conferisce Att/Vel/Dif +10 all'unità,\nl'unità infligge +X di danno (escluse le abilità\nspeciali con area d'effetto; il valore di X è pari\nal 60% del valore più alto tra il totale delle\npenalità attive sul bersaglio e quelle attive sui\nnemici entro 2 spazi dal bersaglio) e riduce di 7\nil danno del primo attacco del nemico durante\nlo scontro (con \"primo attacco\" si intende\nnormalmente il primo colpo, mentre per gli effetti\nche conferiscono \"esegue due attacchi\", si intende\nil primo e il secondo colpo).\n\n【Mobilità (２)】\nDopo un attacco, un'abilità di aiuto o\nla distruzione di una struttura, l'unità può\nspostarsi di ２ spazio/i.\n\n(Una volta per turno e non cumulabile.\nSi applica solo il valore più alto.)\n\n【Bonus】\nTutti gli effetti che durano \"per 1 turno\" o \"solo\nper 1 turno\". Compresi i bonus conferiti da\nabilità come Sprone o Incita ed effetti di\nstato positivi (movimenti extra o effetti\ntipo Dominio)."
+  },
+  {
+    "key": "MSID_H_凶鳥の一撃_NOSKW",
+    "value": "$aPermette l'uso di【Mobilità (２)】.\n\nInfligge Att/Vel/Dif -7 ai nemici più vicini e ai\nnemici entro 2 spazi da quei nemici durante\nle loro prossime azioni all'inizio del turno e dopo\nl'azione dell'unità (se Mobilità si attiva, dopo\nMobilità).\n\nSe l'unità attacca per prima o se【Bonus】è attivo\nsull'unità, conferisce Att/Vel/Dif +10 all'unità,\nl'unità infligge +X di danno (escluse le abilità\nspeciali con area d'effetto; il valore di X è pari\nal 60% del valore più alto tra il totale delle\npenalità attive sul bersaglio e quelle attive sui\nnemici entro 2 spazi dal bersaglio) e riduce di 7\nil danno del primo attacco del nemico durante\nlo scontro (con \"primo attacco\" si intende\nnormalmente il primo colpo, mentre per gli effetti\nche conferiscono \"esegue due attacchi\", si intende\nil primo e il secondo colpo)."
+  },
+  {
+    "key": "MSID_H_凶鳥の一撃_SKWINFO",
+    "value": "【Mobilità (２)】\nMSKW_再移動_補足短_２_Data_v1009b_saka\n【Bonus】\nMSKW_有利な状態_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_有利な状態_Data_v1009b_saka",
+    "value": "Tutti gli effetti che durano \"per 1 turno\" o \"solo\nper 1 turno\". Compresi i bonus conferiti da\nabilità come Sprone o Incita ed effetti di\nstato positivi (movimenti extra o effetti\ntipo Dominio)."
+  },
+  {
+    "key": "MSID_H_攻防一体の陣",
+    "value": "Infligge Att/Vel/Dif/Res -5 ai nemici in un'area\ndi 3 righe o 3 colonne con al centro l'unità,\ni bonus di quei nemici sono annullati e aumenta\ndi 10 la differenza di Vel necessaria al nemico per\neseguire un attacco doppio durante lo scontro.\n\nSe l'unità si trova entro 3 spazi da un alleato o se\nc'è un alleato sostenuto con livello di sostegno S+\nsulla mappa, infligge Att/Vel/Dif -5 al nemico,\nl'unità infligge danni aggiuntivi pari al 20% della\nVel dell'unità (escluse le abilità speciali con area\nd'effetto), riduce il danno da attacchi del nemico\ndi un valore pari al 20% della Vel dell'unità\n(escluse le abilità speciali con area d'effetto) e\nconferisce contatore -2 all'unità prima del\nprimo attacco del nemico durante lo scontro.\nInoltre, se l'abilità speciale dell'unità è pronta o\nsi è attivata prima o durante questo scontro,\nriduce il danno da attacchi del nemico fino a un\nmassimo di 1 durante lo scontro (una volta per\nscontro, escluse le abilità speciali con area\nd'effetto)."
+  },
+  {
+    "key": "MSID_H_牽制射撃・強化無効",
+    "value": "Infligge Att/Vel/Dif -5 ai nemici in un'area di\n3 righe o 3 colonne con al centro l'unità durante\nlo scontro.\n\nInfligge Att/Vel/Dif -4 al nemico, i bonus del\nnemico sono annullati, l'unità infligge +15 di\ndanno (escluse le abilità speciali con area\nd'effetto) e riduce di 15 il danno da attacchi del\nnemico durante lo scontro (escluse le abilità\nspeciali con area d'effetto)."
+  },
+  {
+    "key": "MSID_H_始鼓動・見切り",
+    "value": "Se il contatore dell'abilità speciale è al massimo,\nconferisce contatore -1 all'unità all'inizio del\nturno, all'inizio della fase nemica (tranne che\nin Duelli Evocat.) e dopo lo scontro.\n\nAtt/Vel/Dif/Res dell'unità aumentano di un valore\npari al valore massimo del contatore dell'unità\npiù 2, l'unità infligge +5 di danno (escluse\nle abilità speciali con area d'effetto) e riduce\ndi 5 il danno del primo attacco del nemico\ndurante lo scontro (con \"primo attacco\" si intende\nnormalmente il primo colpo, mentre per gli effetti\nche conferiscono \"esegue due attacchi\", si intende\nil primo e il secondo colpo). Inoltre, se l'unità ha\nVel superiore rispetto al nemico, annulla gli effetti\nche garantiscono attacchi doppi al nemico e quelli\nche impediscono attacchi doppi all'unità durante\nlo scontro."
+  },
+  {
+    "key": "MSID_H_双界リン2",
+    "value": "$aConferisce【Risonanza: lame】all'unità, agli\nalleati che vengono dagli stessi titoli da cui\nproviene l'unità e agli alleati con l'effetto\nLegge di Sacae attivo.\n\nPermette a un certo bersaglio di agire di nuovo e\npermette di nuovo l'uso di Mobilità se questa è\ngià stata attivata (se sulla mappa ci sono alleati\nche vengono dagli stessi titoli da cui proviene\nl'unità o alleati con l'effetto Legge di Sacae\nattivo, il bersaglio sarà l'alleato con i PS più alti\ntra quegli alleati che hanno già agito; se più\nbersagli soddisfano le condizioni, l'effetto non si\nattiva).\n\n【Risonanza: lame】\nConferisce Att/Vel +4 durante lo scontro\nper 1 turno."
+  },
+  {
+    "key": "MSID_H_双界リン2_NOSKW",
+    "value": "$aConferisce【Risonanza: lame】all'unità, agli\nalleati che vengono dagli stessi titoli da cui\nproviene l'unità e agli alleati con l'effetto\nLegge di Sacae attivo.\n\nPermette a un certo bersaglio di agire di nuovo e\npermette di nuovo l'uso di Mobilità se questa è\ngià stata attivata (se sulla mappa ci sono alleati\nche vengono dagli stessi titoli da cui proviene\nl'unità o alleati con l'effetto Legge di Sacae\nattivo, il bersaglio sarà l'alleato con i PS più alti\ntra quegli alleati che hanno già agito; se più\nbersagli soddisfano le condizioni, l'effetto non si\nattiva)."
+  },
+  {
+    "key": "MSID_H_双界リン2_SKWINFO",
+    "value": "【Risonanza: lame】\nMSKW_双界効果・刃_Data_v1009b_saka"
+  },
+  {
+    "key": "MSKW_双界効果・刃_Data_v1009b_saka",
+    "value": "Conferisce Att/Vel +4 durante lo scontro\nper 1 turno."
+  },
+  {
+    "key": "MID_CHAPTER_TITLE_CX127",
+    "value": "Appendice 128"
+  },
+  {
+    "key": "MID_CHAPTER_CX127",
+    "value": "Legame del vento"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1271",
+    "value": "Appendice 128-1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1272",
+    "value": "Appendice 128-2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1273",
+    "value": "Appendice 128-3"
+  },
+  {
+    "key": "MID_STAGE_X1271",
+    "value": "Onore sacaeno"
+  },
+  {
+    "key": "MID_STAGE_X1272",
+    "value": "L'orgoglio di un arciere"
+  },
+  {
+    "key": "MID_STAGE_X1273",
+    "value": "Anche nella lontananza..."
+  },
+  {
+    "key": "MID_CHAPTER_ST_CX064",
+    "value": "App. 127 e 128"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X0126",
+    "value": "Appendice 127"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X0127",
+    "value": "Appendice 128"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X1127",
+    "value": "App. 127 e 128"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PB328",
+    "value": "Le abilità: 328"
+  },
+  {
+    "key": "MID_STAGE_PB328",
+    "value": "Arcieri delle pianure"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PC157",
+    "value": "Veterani: 157"
+  },
+  {
+    "key": "MID_STAGE_PC157",
+    "value": "Donne formidabili"
+  }
+]

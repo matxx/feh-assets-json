@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_伝承レア",
+    "roman": "RARE_LEGEND01",
+    "face_name": "ch17_37_Rare_F_Legend01",
+    "face_name2": "ch17_37_Rare_F_Legend01",
+    "legendary": {
+      "duo_skill_id": null,
+      "bonus_effect": {
+        "hp": 3,
+        "atk": 0,
+        "spd": 0,
+        "def": 0,
+        "res": 4
+      },
+      "kind": 1,
+      "element": 3,
+      "bst": 220,
+      "pair_up": true,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1410,
+    "version_num": 1008,
+    "sort_value": 100500,
+    "origins": 4096,
+    "weapon_type": 17,
+    "tome_class": 0,
+    "move_type": 0,
+    "series": 12,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 138,
+    "refresher": false,
+    "base_stats": {
+      "hp": 17,
+      "atk": 12,
+      "spd": 7,
+      "def": 9,
+      "res": 9
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 80,
+      "spd": 50,
+      "def": 90,
+      "res": 75
+    },
+    "skills": [
+      [
+        "SID_火のブレス",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_火炎のブレス",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_攻撃魔防の竜眼1",
+        "SID_竜の逆鱗1",
+        "SID_守備魔防の信義1",
+        null,
+        null
+      ],
+      [
+        "SID_火炎のブレス",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_灼熱のブレス",
+        null,
+        "SID_氷点",
+        "SID_攻撃魔防の竜眼2",
+        "SID_竜の逆鱗2",
+        "SID_守備魔防の信義2",
+        null,
+        null
+      ],
+      [
+        "SID_灼熱のブレス",
+        null,
+        "SID_氷点",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_氷華",
+        "SID_攻撃魔防の竜眼3",
+        "SID_竜の逆鱗3",
+        "SID_守備魔防の信義3",
+        null,
+        null
+      ],
+      [
+        "SID_隠棲のブレス",
+        null,
+        "SID_氷点",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_宝杯の儀",
+        "SID_攻守魔の竜尾",
+        "SID_長距離ブレス",
+        "SID_守魔信念・治癒",
+        null,
+        null
+      ]
+    ]
+  }
+]

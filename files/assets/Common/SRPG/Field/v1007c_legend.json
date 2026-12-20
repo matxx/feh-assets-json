@@ -1,0 +1,46 @@
+[
+  {
+    "map_id": "T0225",
+    "wall": {
+      "kind": "デフォルト",
+      "filename": "Wallpattern.png"
+    },
+    "backdrop": {
+      "kind": "デフォルト",
+      "filename": "WavePattern.jpg"
+    },
+    "overlay": [
+      {
+        "kind": "靄",
+        "filename": "Fog.png"
+      },
+      {
+        "kind": "雲",
+        "filename": "CloudAdd.jpg"
+      }
+    ],
+    "anim": "ブレイブ_総選挙"
+  },
+  {
+    "map_id": "L0103",
+    "wall": {
+      "kind": "デフォルト",
+      "filename": "Wallpattern.png"
+    },
+    "backdrop": {
+      "kind": "デフォルト",
+      "filename": "WavePattern.jpg"
+    },
+    "overlay": [
+      {
+        "kind": "雲影",
+        "filename": "CloudShadow.png"
+      },
+      {
+        "kind": "デフォルト",
+        "filename": null
+      }
+    ],
+    "anim": "トラキア大橋"
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "key": "MDAID_旅先の年始の髪飾り",
+    "value": "Fronz. di Capodanno"
+  },
+  {
+    "key": "MDAID_H_旅先の年始の髪飾り",
+    "value": "La prova che due eroi hanno sconfitto\nun boss durante i loro viaggi insieme.\nÈ un ricordo delle avventure vissute."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_103",
+    "value": "Att/Vel/Dif/Res aumentano durante lo scontro\ndi un valore pari al numero di spazi tra\nla posizione di partenza e quella di arrivo\ndi chi ha attaccato per primo moltiplicato\nper 2 (massimo 8). (Per 1 turno.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_104",
+    "value": "$aLa Vel aumenta durante lo scontro di un valore\npari al numero di【Bonus】attivi sull'unità,\nesclusi i bonus ai parametri, +4 (massimo 8).\n(Per 1 turno.)\n\n【Bonus】\nTutti gli effetti che durano \"per 1 turno\" o \"solo\nper 1 turno\". Compresi i bonus conferiti da\nabilità come Sprone o Incita ed effetti di\nstato positivi (movimenti extra o effetti\ntipo Dominio)."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_104_NOSKW",
+    "value": "$aLa Vel aumenta durante lo scontro di un valore\npari al numero di【Bonus】attivi sull'unità,\nesclusi i bonus ai parametri, +4 (massimo 8).\n(Per 1 turno.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_104_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_有利な状態_Data_v1001b_ilia",
+    "value": "Tutti gli effetti che durano \"per 1 turno\" o \"solo\nper 1 turno\". Compresi i bonus conferiti da\nabilità come Sprone o Incita ed effetti di\nstato positivi (movimenti extra o effetti\ntipo Dominio)."
+  },
+  {
+    "key": "MID_ENHANCE_HELP_102",
+    "value": "Effetto che può attivare altri effetti delle abilità"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_103",
+    "value": "Att/Vel/Dif/Res aumentano del numero di spazi\n  attraversati da chi attacca per 2 (massimo 8)"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_104",
+    "value": "La Vel aumenta di un valore pari al numero di\n  bonus attivi sull'unità +4 (massimo 8)."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_TITLE",
+    "value": "Tre eroi"
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_A1",
+    "value": "Vinci"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_A1",
+    "value": "Sconfiggi un nemico."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_A2",
+    "value": "Vinci con Sully"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_A2",
+    "value": "Usa Sully per sconfiggere un nemico."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_A3",
+    "value": "Vinci con Miriel"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_A3",
+    "value": "Usa Miriel per sconfiggere un nemico."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_B1",
+    "value": "Batti nemici Liv 20+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_B1",
+    "value": "Sconfiggi un nemico di livello 20 o superiore\ncon Sully."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_B2",
+    "value": "Batti nemici Liv 20+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_B2",
+    "value": "Sconfiggi un nemico di livello 20 o superiore\ncon Miriel."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_B3",
+    "value": "Batti nemici Liv 20+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_B3",
+    "value": "Sconfiggi un nemico di livello 20 o superiore\ncon Emmeryn, l'Eletta gentile."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_C1",
+    "value": "Batti nemici Liv 35+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_C1",
+    "value": "Sconfiggi un nemico di livello 35 o superiore\ncon Sully."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_C2",
+    "value": "Batti nemici Liv 35+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_C2",
+    "value": "Sconfiggi un nemico di livello 35 o superiore\ncon Miriel."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_C3",
+    "value": "Batti nemici Liv 35+"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_C3",
+    "value": "Sconfiggi un nemico di livello 35 o superiore\ncon Emmeryn, l'Eletta gentile."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_TITLE",
+    "value": "Grandi battaglie"
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_A1",
+    "value": "Batti Chulainn"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO02_A1",
+    "value": "Vinci la Grande battaglia contro Chulainn,\nGuerriero invitto, con Sharena, la principessa di\nAskr, in squadra."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_A2",
+    "value": "Batti Chulainn"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO02_A2",
+    "value": "Vinci la Grande battaglia contro Chulainn,\nGuerriero invitto, alla difficoltà folle o superiore\ncon Chulainn, Guerriero invitto, in squadra."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_A3",
+    "value": "Batti Chulainn"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO02_A3",
+    "value": "Sconfiggi Chulainn, Guerriero invitto, di livello\n40 o più con Sharena, la principessa di Askr."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_A4",
+    "value": "Batti Chulainn"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO02_A4",
+    "value": "Batti Chulainn, Guerriero invitto, di livello 40 o\nsuperiore con Chulainn, Guerriero invitto."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_A5",
+    "value": "Batti Chulainn"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO02_A5",
+    "value": "Vinci la Grande battaglia contro Chulainn,\nGuerriero invitto, alla difficoltà folle o superiore\ncon una squadra di sole unità corazzate."
+  },
+  {
+    "key": "MID_MISSION_S202601JOURNEY01_TITLE",
+    "value": "Viaggio eroico"
+  },
+  {
+    "key": "MID_MISSION_S202601JOURNEY01_A1",
+    "value": "Completa Viaggio eroico"
+  },
+  {
+    "key": "MID_MISSION_H_S202601JOURNEY01_A1",
+    "value": "Completa il Viaggio eroico."
+  },
+  {
+    "key": "MID_MISSION_S202601JOURNEY01_A2",
+    "value": "Completa Viaggio eroico"
+  },
+  {
+    "key": "MID_MISSION_H_S202601JOURNEY01_A2",
+    "value": "Completa il Viaggio eroico."
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_TITLE",
+    "value": "Battaglia legame"
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_A1",
+    "value": "Vinci Battaglia legame"
+  },
+  {
+    "key": "MID_MISSION_H_S202601KIZUNA01_A1",
+    "value": "Vinci la Battaglia legame contro Nergal e\nUrsula con Anna, la comandante, in squadra."
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_A2",
+    "value": "Vinci Battaglia legame"
+  },
+  {
+    "key": "MID_MISSION_H_S202601KIZUNA01_A2",
+    "value": "Vinci la Battaglia legame contro Nergal e\nUrsula al livello di difficoltà folle o più con\nAlfonse, il principe di Askr, in squadra."
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_A3",
+    "value": "Batti Ursula"
+  },
+  {
+    "key": "MID_MISSION_H_S202601KIZUNA01_A3",
+    "value": "Batti Ursula, il Corvo Nero, di livello 40 o\nsuperiore con Anna, la comandante."
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_A4",
+    "value": "Batti Nergal"
+  },
+  {
+    "key": "MID_MISSION_H_S202601KIZUNA01_A4",
+    "value": "Batti Nergal di livello 40 o superiore con\nAlfonse, il principe di Askr"
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_A5",
+    "value": "Vinci Battaglia legame"
+  },
+  {
+    "key": "MID_MISSION_H_S202601KIZUNA01_A5",
+    "value": "Vinci la Battaglia legame contro Nergal e\nUrsula al livello di difficoltà folle o più con\nuna squadra di sole unità di fanteria."
+  },
+  {
+    "key": "MID_MISSION_S202601MJOLNIR02_TITLE",
+    "value": "Rombo di Mjölnir"
+  },
+  {
+    "key": "MID_MISSION_S202601MJOLNIR02_A1",
+    "value": "Vinci con avatar"
+  },
+  {
+    "key": "MID_MISSION_H_S202601MJOLNIR02_A1",
+    "value": "Sconfiggi un nemico con l'avatar in\nRombo di Mjölnir."
+  },
+  {
+    "key": "MID_MISSION_S202601MJOLNIR02_A2",
+    "value": "Vinci con avatar"
+  },
+  {
+    "key": "MID_MISSION_H_S202601MJOLNIR02_A2",
+    "value": "Sconfiggi un nemico con l'avatar in\nRombo di Mjölnir."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA03_DAILY_TITLE",
+    "value": "Prove Tempesta"
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA03_DAILY_A1",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA03_DAILY_A1",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA03_DAILY_A2",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA03_DAILY_A2",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA03_DAILY_A3",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA03_DAILY_A3",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA03_DAILY_A4",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA03_DAILY_A4",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA04_DAILY_TITLE",
+    "value": "Prove Tempesta"
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA04_DAILY_A1",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA04_DAILY_A1",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA04_DAILY_A2",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA04_DAILY_A2",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA04_DAILY_A3",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA04_DAILY_A3",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA04_DAILY_A4",
+    "value": "Completa prove"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA04_DAILY_A4",
+    "value": "Completa una delle mappe finali delle prove\nTempesta."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_TITLE",
+    "value": "Tessera Feh"
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A1",
+    "value": "Vinci"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A1",
+    "value": "Sconfiggi un nemico."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A2",
+    "value": "Vinci"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A2",
+    "value": "Sconfiggi un nemico."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A3",
+    "value": "Arena: vinci duelli"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A3",
+    "value": "Vinci duelli nell'arena a qualsiasi\nlivello di difficoltà."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A4",
+    "value": "Arena: vinci duelli"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A4",
+    "value": "Vinci duelli nell'arena a qualsiasi\nlivello di difficoltà."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A5",
+    "value": "Batti unità corazzate"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A5",
+    "value": "Sconfiggi un nemico corazzato."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A6",
+    "value": "Batti unità volanti"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A6",
+    "value": "Sconfiggi un nemico volante."
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P02_TITLE",
+    "value": "Basta timidezza"
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P02_A1",
+    "value": "Completa app. 120-1 folle"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202601STORY_P02_A1",
+    "value": "Completa l'app. 120, parte 1 alla difficoltà folle\ncon un'unità armata di lancia in squadra\n(le unità partner schierate usando Duo\nnon contano). Tutti e 4 gli alleati devono\nsopravvivere."
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P02_A2",
+    "value": "Completa app. 120-2 folle"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202601STORY_P02_A2",
+    "value": "Completa l'app. 120, parte 2 alla difficoltà folle\ncon un'unità armata di ascia in squadra\n(le unità partner schierate usando Duo\nnon contano). Tutti e 4 gli alleati devono\nsopravvivere."
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P02_A3",
+    "value": "Completa app. 120-3 folle"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202601STORY_P02_A3",
+    "value": "Completa l'app. 120, parte 3 alla difficoltà folle\ncon un'unità armata di spada in squadra\n(le unità partner schierate usando Duo\nnon contano). Tutti e 4 gli alleati devono\nsopravvivere."
+  },
+  {
+    "key": "MPID_双界ヒルダ",
+    "value": "Hilda"
+  },
+  {
+    "key": "MPID_SEARCH_双界ヒルダ",
+    "value": "Hilda"
+  },
+  {
+    "key": "MPID_イリアアクア",
+    "value": "Azura"
+  },
+  {
+    "key": "MPID_SEARCH_イリアアクア",
+    "value": "Azura"
+  },
+  {
+    "key": "MPID_イリアワユ",
+    "value": "Mia"
+  },
+  {
+    "key": "MPID_SEARCH_イリアワユ",
+    "value": "Mia"
+  },
+  {
+    "key": "MPID_イリアミネルバ",
+    "value": "Minerva"
+  },
+  {
+    "key": "MPID_SEARCH_イリアミネルバ",
+    "value": "Minerva"
+  },
+  {
+    "key": "MPID_HONOR_双界ヒルダ",
+    "value": "Il duo del cielo"
+  },
+  {
+    "key": "MPID_HONOR_イリアアクア",
+    "value": "La dama del blu"
+  },
+  {
+    "key": "MPID_HONOR_イリアワユ",
+    "value": "Sfidante apicale"
+  },
+  {
+    "key": "MPID_HONOR_イリアミネルバ",
+    "value": "Il volo stellare"
+  },
+  {
+    "key": "MPID_H_双界ヒルダ",
+    "value": "Hilda, svogliata figlia di una famiglia privilegiata,\ne Florina, da Ilia, scendono dal cielo in picchiata\nper partecipare alla festa di Ilia! Compaiono in\nFire Emblem: Three Houses/The Blazing Blade."
+  },
+  {
+    "key": "MPID_H_イリアアクア",
+    "value": "Una cantante cresciuta in Hoshido. Partecipa\nalla festa di Ilia, dove il suo canto risuona.\nCompare in Fire Emblem Fates."
+  },
+  {
+    "key": "MPID_H_イリアワユ",
+    "value": "Una spadaccina dei Mercenari di Greil. Cavalca\nun pegaso alla festa di Ilia, dove i mercenari si\nriuniscono. Compare in Fire Emblem:\nRadiant Dawn."
+  },
+  {
+    "key": "MPID_H_イリアミネルバ",
+    "value": "Principessa maggiore della Medonia. Torna a\ncavalcare un pegaso per partecipare alla festa\ndi Ilia, dove i mercenari si riuniscono. Compare\nin Fire Emblem: Mystery of the Emblem."
+  },
+  {
+    "key": "MPID_VOICE_双界ヒルダ",
+    "value": "Salli Saffioti + Julie Maddalena"
+  },
+  {
+    "key": "MPID_VOICE_イリアアクア",
+    "value": "Rena Strober"
+  },
+  {
+    "key": "MPID_VOICE_イリアワユ",
+    "value": "Anne Yatco"
+  },
+  {
+    "key": "MPID_VOICE_イリアミネルバ",
+    "value": "Cindy Robinson"
+  },
+  {
+    "key": "MPID_VOICE_ベルベットEX01",
+    "value": "Jessica Gee-George"
+  },
+  {
+    "key": "MPID_ILLUST_双界ヒルダ",
+    "value": "GomashioPonzu (ごましおポン酢)"
+  },
+  {
+    "key": "MPID_ILLUST_イリアアクア",
+    "value": "Saine (さいね)"
+  },
+  {
+    "key": "MPID_ILLUST_イリアワユ",
+    "value": "Mai Okuma (大熊まい)"
+  },
+  {
+    "key": "MPID_ILLUST_イリアミネルバ",
+    "value": "RIZ3"
+  },
+  {
+    "key": "MPID_ILLUST_ベルベットEX01",
+    "value": "GENKIENJIN / Trys Inc."
+  },
+  {
+    "key": "MPID_LEGEND_双界ヒルダ",
+    "value": "(Le abilità armoniche possono essere usate\ntoccando il relativo pulsante. Possono essere\nusate solo una volta per mappa. Non possono\nessere usate da unità schierate usando\nl'abilità Duo.)\n(Quando l'unità è dotata di un effetto o\nun'abilità che hanno uno Stile, le abilità Coppia\ne armoniche non possono essere usate mentre\nl'unità può agire, ma possono essere usate dopo\nl'azione dell'unità).\n\nEffetto risonante: Three Houses/\nThe Blazing Blade\nAumenta i punteggi in Scontri risonanti.\n(Trovi maggiori dettagli nei messaggi\ninformativi all'interno di Scontri risonanti.)"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1001b_ilia_01_双界ヒルダ",
+    "value": "Attaccano due volte e permettono agli\nalleati di fare lo stesso. Sconfiggono\ni nemici ignorando gli ostacoli!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1001b_ilia_01_イリアアクア",
+    "value": "Sostiene gli alleati e annienta i nemici\ncon tre attacchi consecutivi! Il suo\ncanto arriva a 2 spazi di distanza!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1001b_ilia_01_イリアワユ",
+    "value": "Aiuta gli alleati a deviare il danno\ndegli attacchi e potenzia i loro colpi\nsuccessivi! Punisce i nemici e si ritira!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1001b_ilia_01_イリアミネルバ",
+    "value": "Forte contro gli arcieri! Se sulla mappa\nha molti alleati volanti o con bastone,\nla sua abilità speciale è inarrestabile!"
+  },
+  {
+    "key": "MSID_イリアの長剣",
+    "value": "Spadone iliano"
+  },
+  {
+    "key": "MSID_SEARCH_イリアの長剣",
+    "value": "Spadone iliano"
+  },
+  {
+    "key": "MSID_イリアの長槍",
+    "value": "Picca iliana"
+  },
+  {
+    "key": "MSID_SEARCH_イリアの長槍",
+    "value": "Picca iliana"
+  },
+  {
+    "key": "MSID_イリアの戦斧",
+    "value": "Ascia iliana"
+  },
+  {
+    "key": "MSID_SEARCH_イリアの戦斧",
+    "value": "Ascia iliana"
+  },
+  {
+    "key": "MSID_武門の妹二人の剛弓",
+    "value": "Arco celeste"
+  },
+  {
+    "key": "MSID_SEARCH_武門の妹二人の剛弓",
+    "value": "Arco celeste"
+  },
+  {
+    "key": "MSID_うたうせいひつ",
+    "value": "Essenza melodica"
+  },
+  {
+    "key": "MSID_SEARCH_うたうせいひつ",
+    "value": "Essenza melodica"
+  },
+  {
+    "key": "MSID_ウィークショット",
+    "value": "Tiro debilitante"
+  },
+  {
+    "key": "MSID_SEARCH_ウィークショット",
+    "value": "Tiro debilitante"
+  },
+  {
+    "key": "MSID_真・赤い竜騎士",
+    "value": "Pilastro dragone"
+  },
+  {
+    "key": "MSID_SEARCH_真・赤い竜騎士",
+    "value": "Pilastro dragone"
+  },
+  {
+    "key": "MSID_攻撃速さの領空",
+    "value": "Spazio aereo A/V"
+  },
+  {
+    "key": "MSID_SEARCH_攻撃速さの領空",
+    "value": "Spazio aereo A/V"
+  },
+  {
+    "key": "MSID_蒼穹・鬼没",
+    "value": "Raffica blu"
+  },
+  {
+    "key": "MSID_SEARCH_蒼穹・鬼没",
+    "value": "Raffica blu"
+  },
+  {
+    "key": "MSID_速守十牽制・謀策",
+    "value": "Croce compl. V/D"
+  },
+  {
+    "key": "MSID_SEARCH_速守十牽制・謀策",
+    "value": "Croce compl. V/D"
+  },
+  {
+    "key": "MSID_H_イリアの長剣",
+    "value": "$aAnticipa l'attivazione dell'abilità speciale\n(contatore -1).\n\nQuando un'abilità compara la Vel di quest'unità\ncon quella di un'altra, durante l'analisi verrà\naggiunto +7 alla Vel reale di quest'unità.\n\nConferisce【Riflesso】,【Vera ispirazione】\ne【Schiva】all'unità e agli alleati entro 2 spazi\ndall'unità per 1 turno, all'inizio della fase del\ngiocatore o di quella nemica.\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto), riduce di 15 il danno da\nattacchi del nemico (escluse le abilità speciali\ncon area d'effetto), riduce ulteriormente di 15\nil danno da abilità speciali del nemico (escluse\nle abilità speciali con area d'effetto) e annulla\ngli effetti che infliggono \"contatore +X\" all'unità\ndurante lo scontro. Se l'unità può eseguire\nun attacco doppio riducendo di 10 la differenza\ndi Vel necessaria all'unità per eseguirlo (esclusi\nquelli garantiti o annullati), attiva\nla condizione【Doppio potente 100%】durante\nlo scontro.\n\n【Riflesso】\nRiduce di 7 il danno del primo attacco del\nnemico durante lo scontro (con \"primo attacco\"\nsi intende normalmente il primo colpo, mentre\nper gli effetti che conferiscono \"esegue due\nattacchi\", si intende il primo e il secondo colpo)\ne l'attacco successivo dell'unità infligge danni\naggiuntivi pari al totale dei danni ridotti del\nprimo attacco del nemico (derivante da qualsiasi\nfonte, incluse altre abilità; si azzera alla fine\ndello scontro). (Per 1 turno.)\n\n【Vera ispirazione】\nAtt/Vel/Dif/Res aumentano durante lo scontro\ndi un valore pari al numero di spazi tra\nla posizione di partenza e quella di arrivo\ndi chi ha attaccato per primo moltiplicato\nper 2 (massimo 8).\n\n【Schiva】\nSe l'unità ha Vel superiore rispetto al nemico,\nriduce il danno da attacchi durante lo scontro\ne da abilità speciali con area d'effetto (escluse\nquelle dei røkkr) di una percentuale pari alla\ndifferenza tra i parametri moltiplicata per 4\n(massimo 40%).\n\n【Doppio potente 100%】\nAttiva un attacco doppio aggiuntivo subito\ndopo l'attacco doppio dell'unità e infligge\ndanni aggiuntivi pari al 100% del danno inflitto\ndall'attacco dell'unità (se l'unità non può\neseguire un attacco doppio, questo effetto\nsi attiva quando l'attacco doppio avrebbe\navuto luogo; questo effetto viene considerato\nun attacco doppio, quindi si applicano gli effetti\ncome \"riduce di X% i danni\", ma non gli effetti\nche impediscono gli attacchi doppi o gli effetti\n\"esegue due attacchi\"; non cumulabile;\nsi applica solo il valore più alto)."
+  },
+  {
+    "key": "MSID_H_イリアの長剣_NOSKW",
+    "value": "$aAnticipa l'attivazione dell'abilità speciale\n(contatore -1).\n\nQuando un'abilità compara la Vel di quest'unità\ncon quella di un'altra, durante l'analisi verrà\naggiunto +7 alla Vel reale di quest'unità.\n\nConferisce【Riflesso】,【Vera ispirazione】\ne【Schiva】all'unità e agli alleati entro 2 spazi\ndall'unità per 1 turno, all'inizio della fase del\ngiocatore o di quella nemica.\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto), riduce di 15 il danno da\nattacchi del nemico (escluse le abilità speciali\ncon area d'effetto), riduce ulteriormente di 15\nil danno da abilità speciali del nemico (escluse\nle abilità speciali con area d'effetto) e annulla\ngli effetti che infliggono \"contatore +X\" all'unità\ndurante lo scontro. Se l'unità può eseguire\nun attacco doppio riducendo di 10 la differenza\ndi Vel necessaria all'unità per eseguirlo (esclusi\nquelli garantiti o annullati), attiva\nla condizione【Doppio potente 100%】durante\nlo scontro."
+  },
+  {
+    "key": "MSID_H_イリアの長剣_SKWINFO",
+    "value": "【Riflesso】\nMSKW_反射_Data_v1001b_ilia\n【Vera ispirazione】\nMSKW_真奮激_Data_v1001b_ilia\n【Schiva】\nMSKW_回避_短_Data_v1001b_ilia\n【Doppio potente 100%】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_反射_Data_v1001b_ilia",
+    "value": "Riduce di 7 il danno del primo attacco del\nnemico durante lo scontro (con \"primo attacco\"\nsi intende normalmente il primo colpo, mentre\nper gli effetti che conferiscono \"esegue due\nattacchi\", si intende il primo e il secondo colpo)\ne l'attacco successivo dell'unità infligge danni\naggiuntivi pari al totale dei danni ridotti del\nprimo attacco del nemico (derivante da qualsiasi\nfonte, incluse altre abilità; si azzera alla fine\ndello scontro). (Per 1 turno.)"
+  },
+  {
+    "key": "MSKW_真奮激_Data_v1001b_ilia",
+    "value": "Att/Vel/Dif/Res aumentano durante lo scontro\ndi un valore pari al numero di spazi tra\nla posizione di partenza e quella di arrivo\ndi chi ha attaccato per primo moltiplicato\nper 2 (massimo 8)."
+  },
+  {
+    "key": "MSKW_回避_短_Data_v1001b_ilia",
+    "value": "Se l'unità ha Vel superiore rispetto al nemico,\nriduce il danno da attacchi durante lo scontro\ne da abilità speciali con area d'effetto (escluse\nquelle dei røkkr) di una percentuale pari alla\ndifferenza tra i parametri moltiplicata per 4\n(massimo 40%)."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1001b_ilia",
+    "value": "Attiva un attacco doppio aggiuntivo subito\ndopo l'attacco doppio dell'unità e infligge\ndanni aggiuntivi pari al 100% del danno inflitto\ndall'attacco dell'unità (se l'unità non può\neseguire un attacco doppio, questo effetto\nsi attiva quando l'attacco doppio avrebbe\navuto luogo; questo effetto viene considerato\nun attacco doppio, quindi si applicano gli effetti\ncome \"riduce di X% i danni\", ma non gli effetti\nche impediscono gli attacchi doppi o gli effetti\n\"esegue due attacchi\"; non cumulabile;\nsi applica solo il valore più alto)."
+  },
+  {
+    "key": "MSID_H_イリアの長槍",
+    "value": "$aPermette l'uso di【Mobilità (dist. +1; max ４)】.\nConferisce Res +3.\n\nConferisce Att/Vel/Dif/Res +Z all'unità e agli\nalleati in un'area di 3 righe o 3 colonne con al\ncentro l'unità (per l'unità, il valore di Z è pari a\n15; per gli alleati, è pari a 5) e l'unità e quegli\nalleati infliggono +Y di danno (escluse le abilità\nspeciali con area d'effetto; per l'unità, il valore\ndi Y è pari a 25; per gli alleati, è pari a 10) durante\nlo scontro. Inoltre, se l'unità o l'alleato possono\neseguire un attacco doppio riducendo di 25\nla differenza di Vel necessaria all'unità o\nall'alleato per eseguirlo (esclusi quelli garantiti o\nannullati), attiva【Doppio potente X%】\ndurante lo scontro (se l'unità o l'alleato non\npossono eseguire un attacco doppio e attaccare\ndue volte, il valore di X è pari a 100; altrimenti, è\npari a 50).\n\nRiduce di 15 il danno da attacchi del\nnemico durante lo scontro (escluse le abilità\nspeciali con area d'effetto). Se l'unità attacca\nper prima, l'eventuale attacco doppio avrà luogo\nprima del prossimo attacco dell'avversario.\n\n【Mobilità (dist. +1; max ４)】\nDopo un attacco, abilità di aiuto o distruzione\ndi una struttura, l'unità può spostarsi di\nun numero di spazi pari al numero di spazi tra\nla posizione di partenza e quella di arrivo\ndell'unità prima di eseguire l'azione indicata\nin precedenza, più 1. (Massimo ４.)\n\n【Doppio potente X%】\nAttiva un attacco doppio aggiuntivo subito\ndopo l'attacco doppio dell'unità e infligge\ndanni aggiuntivi pari all'X% del danno inflitto\ndall'attacco dell'unità (se l'unità non può\neseguire un attacco doppio, questo effetto\nsi attiva quando l'attacco doppio avrebbe\navuto luogo; questo effetto viene considerato\nun attacco doppio, quindi si applicano gli effetti\ncome \"riduce di X% i danni\", ma non gli effetti\nche impediscono gli attacchi doppi o gli effetti\n\"esegue due attacchi\"; non cumulabile;\nsi applica solo il valore più alto)."
+  },
+  {
+    "key": "MSID_H_イリアの長槍_NOSKW",
+    "value": "$aPermette l'uso di【Mobilità (dist. +1; max ４)】.\nConferisce Res +3.\n\nConferisce Att/Vel/Dif/Res +Z all'unità e agli\nalleati in un'area di 3 righe o 3 colonne con al\ncentro l'unità (per l'unità, il valore di Z è pari a\n15; per gli alleati, è pari a 5) e l'unità e quegli\nalleati infliggono +Y di danno (escluse le abilità\nspeciali con area d'effetto; per l'unità, il valore\ndi Y è pari a 25; per gli alleati, è pari a 10) durante\nlo scontro. Inoltre, se l'unità o l'alleato possono\neseguire un attacco doppio riducendo di 25\nla differenza di Vel necessaria all'unità o\nall'alleato per eseguirlo (esclusi quelli garantiti o\nannullati), attiva【Doppio potente X%】\ndurante lo scontro (se l'unità o l'alleato non\npossono eseguire un attacco doppio e attaccare\ndue volte, il valore di X è pari a 100; altrimenti, è\npari a 50).\n\nRiduce di 15 il danno da attacchi del\nnemico durante lo scontro (escluse le abilità\nspeciali con area d'effetto). Se l'unità attacca\nper prima, l'eventuale attacco doppio avrà luogo\nprima del prossimo attacco dell'avversario."
+  },
+  {
+    "key": "MSID_H_イリアの長槍_SKWINFO",
+    "value": "【Mobilità (dist. +1; max ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1001b_ilia\n【Doppio potente X%】\nMSKW_神速追撃：ダメージ○％_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1001b_ilia",
+    "value": "Dopo un attacco, abilità di aiuto o distruzione\ndi una struttura, l'unità può spostarsi di\nun numero di spazi pari al numero di spazi tra\nla posizione di partenza e quella di arrivo\ndell'unità prima di eseguire l'azione indicata\nin precedenza, più 1. (Massimo ４.)"
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ○％_Data_v1001b_ilia",
+    "value": "Attiva un attacco doppio aggiuntivo subito\ndopo l'attacco doppio dell'unità e infligge\ndanni aggiuntivi pari all'X% del danno inflitto\ndall'attacco dell'unità (se l'unità non può\neseguire un attacco doppio, questo effetto\nsi attiva quando l'attacco doppio avrebbe\navuto luogo; questo effetto viene considerato\nun attacco doppio, quindi si applicano gli effetti\ncome \"riduce di X% i danni\", ma non gli effetti\nche impediscono gli attacchi doppi o gli effetti\n\"esegue due attacchi\"; non cumulabile;\nsi applica solo il valore più alto)."
+  },
+  {
+    "key": "MSID_H_イリアの戦斧",
+    "value": "$aPermette l'uso di【Mobilità (dist. +1; max ４)】.\nAnticipa l'attivazione dell'abilità speciale\n(contatore -1).\n\nInfligge Vel/Dif -7,【Congelamento】\ne【Sabotaggio】ai nemici più vicini e ai nemici\nentro 2 spazi da quei nemici durante le loro\nprossime azioni all'inizio del turno e dopo\nl'azione dell'unità (se Mobilità si attiva, dopo\nMobilità).\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto), riduce di 15 il danno da\nattacchi del nemico (escluse le abilità speciali\ncon area d'effetto) e riduce ulteriormente di 15\nil danno da abilità speciali del nemico durante\nlo scontro (escluse le abilità speciali con area\nd'effetto). Inoltre, quando si attiva l'abilità\nspeciale dell'unità, annulla gli effetti \"riduce di\nX% i danni\" delle abilità non speciali del nemico\n(escluse le abilità speciali con area d'effetto).\n\n【Mobilità (dist. +1; max ４)】\nDopo un attacco, abilità di aiuto o distruzione\ndi una struttura, l'unità può spostarsi di\nun numero di spazi pari al numero di spazi tra\nla posizione di partenza e quella di arrivo\ndell'unità prima di eseguire l'azione indicata\nin precedenza, più 1. (Massimo ４.)\n\n【Congelamento】\nAumenta di X la differenza di Vel necessaria\nall'unità per eseguire un attacco doppio e\ndiminuisce di X la differenza di Vel necessaria\nal nemico per eseguire un attacco doppio\ndurante lo scontro (se il nemico ha Dif superiore\nrispetto all'unità, il valore di X è pari a 10 più\nla differenza tra la Dif dell'unità e quella del\nnemico moltiplicata per 2; altrimenti, è pari\na 10).\n\n【Sabotaggio】\nAtt/Vel/Dif/Res dell'unità diminuiscono durante\nlo scontro di un valore pari alla più alta tra\nle penalità attive su ognuno di quei parametri\ndell'unità e degli alleati entro 2 spazi dall'unità.\nOgni parametro è calcolato singolarmente."
+  },
+  {
+    "key": "MSID_H_イリアの戦斧_NOSKW",
+    "value": "$aPermette l'uso di【Mobilità (dist. +1; max ４)】.\nAnticipa l'attivazione dell'abilità speciale\n(contatore -1).\n\nInfligge Vel/Dif -7,【Congelamento】\ne【Sabotaggio】ai nemici più vicini e ai nemici\nentro 2 spazi da quei nemici durante le loro\nprossime azioni all'inizio del turno e dopo\nl'azione dell'unità (se Mobilità si attiva, dopo\nMobilità).\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto), riduce di 15 il danno da\nattacchi del nemico (escluse le abilità speciali\ncon area d'effetto) e riduce ulteriormente di 15\nil danno da abilità speciali del nemico durante\nlo scontro (escluse le abilità speciali con area\nd'effetto). Inoltre, quando si attiva l'abilità\nspeciale dell'unità, annulla gli effetti \"riduce di\nX% i danni\" delle abilità non speciali del nemico\n(escluse le abilità speciali con area d'effetto)."
+  },
+  {
+    "key": "MSID_H_イリアの戦斧_SKWINFO",
+    "value": "【Mobilità (dist. +1; max ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1001b_ilia\n【Congelamento】\nMSKW_凍結_短_Data_v1001b_ilia\n【Sabotaggio】\nMSKW_混乱_短_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_凍結_短_Data_v1001b_ilia",
+    "value": "Aumenta di X la differenza di Vel necessaria\nall'unità per eseguire un attacco doppio e\ndiminuisce di X la differenza di Vel necessaria\nal nemico per eseguire un attacco doppio\ndurante lo scontro (se il nemico ha Dif superiore\nrispetto all'unità, il valore di X è pari a 10 più\nla differenza tra la Dif dell'unità e quella del\nnemico moltiplicata per 2; altrimenti, è pari\na 10)."
+  },
+  {
+    "key": "MSKW_混乱_短_Data_v1001b_ilia",
+    "value": "Att/Vel/Dif/Res dell'unità diminuiscono durante\nlo scontro di un valore pari alla più alta tra\nle penalità attive su ognuno di quei parametri\ndell'unità e degli alleati entro 2 spazi dall'unità.\nOgni parametro è calcolato singolarmente."
+  },
+  {
+    "key": "MSID_H_武門の妹二人の剛弓",
+    "value": "$aAnticipa l'attivazione dell'abilità speciale\n(contatore -1). Efficace contro le unità volanti.\n\nSe l'unità usa un'abilità Sprone o di aiuto al\nmovimento, conferisce【Persuasione】al\nbersaglio per 1 turno e conferisce un'altra azione\nall'unità (una sola volta per turno).\n\nSe l'unità usa un'abilità Sprone o di aiuto al\nmovimento su un alleato o viceversa, infligge\nAtt/Vel/Dif -7,【Fragilità】e【Panico】ai nemici\npiù vicini all'unità e all'alleato dopo\nlo spostamento e ai nemici entro 2 spazi da\nquei nemici durante le loro prossime azioni.\n\nGli alleati sulla mappa con【Persuasione】\ninfliggono +7 di danno durante lo scontro\n(escluse le abilità speciali con area d'effetto).\nSe Aiuto non si è attivato, quegli alleati eseguono\ndue attacchi durante lo scontro.\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto), conferisce contatore -1\nall'unità a ogni attacco (non cumulabile; si applica\nsolo il valore più alto) e riduce di 15 il danno da\nattacchi del nemico durante lo scontro (escluse\nle abilità speciali con area d'effetto). Se l'unità\nha Vel superiore rispetto al nemico o se l'unità\nnon è adiacente ad alcun alleato con\nl'effetto【Persuasione】attivo, l'unità esegue\ndue attacchi durante lo scontro.\n\n【Persuasione】\nConferisce uno stato che può attivare alcuni\neffetti delle abilità all'unità.\n\n【Fragilità】\nGli attacchi del nemico infliggono +10 danni.\n\n【Panico】\nI bonus dell'unità diventano penalità."
+  },
+  {
+    "key": "MSID_H_武門の妹二人の剛弓_NOSKW",
+    "value": "$aAnticipa l'attivazione dell'abilità speciale\n(contatore -1). Efficace contro le unità volanti.\n\nSe l'unità usa un'abilità Sprone o di aiuto al\nmovimento, conferisce【Persuasione】al\nbersaglio per 1 turno e conferisce un'altra azione\nall'unità (una sola volta per turno).\n\nSe l'unità usa un'abilità Sprone o di aiuto al\nmovimento su un alleato o viceversa, infligge\nAtt/Vel/Dif -7,【Fragilità】e【Panico】ai nemici\npiù vicini all'unità e all'alleato dopo\nlo spostamento e ai nemici entro 2 spazi da\nquei nemici durante le loro prossime azioni.\n\nGli alleati sulla mappa con【Persuasione】\ninfliggono +7 di danno durante lo scontro\n(escluse le abilità speciali con area d'effetto).\nSe Aiuto non si è attivato, quegli alleati eseguono\ndue attacchi durante lo scontro.\n\nConferisce Att/Vel/Dif/Res +15 all'unità, l'unità\ninfligge +25 di danno (escluse le abilità speciali\ncon area d'effetto), conferisce contatore -1\nall'unità a ogni attacco (non cumulabile; si applica\nsolo il valore più alto) e riduce di 15 il danno da\nattacchi del nemico durante lo scontro (escluse\nle abilità speciali con area d'effetto). Se l'unità\nha Vel superiore rispetto al nemico o se l'unità\nnon è adiacente ad alcun alleato con\nl'effetto【Persuasione】attivo, l'unità esegue\ndue attacchi durante lo scontro."
+  },
+  {
+    "key": "MSID_H_武門の妹二人の剛弓_SKWINFO",
+    "value": "【Persuasione】\nMSKW_おねだり_Data_v1001b_ilia\n【Fragilità】\nMSKW_弱点露呈_Data_v1001b_ilia\n【Panico】\nMSKW_パニック_短_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_おねだり_Data_v1001b_ilia",
+    "value": "Conferisce uno stato che può attivare alcuni\neffetti delle abilità all'unità."
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1001b_ilia",
+    "value": "Gli attacchi del nemico infliggono +10 danni."
+  },
+  {
+    "key": "MSKW_パニック_短_Data_v1001b_ilia",
+    "value": "I bonus dell'unità diventano penalità."
+  },
+  {
+    "key": "MSID_H_うたうせいひつ",
+    "value": "$aPermette al bersaglio di agire di nuovo e\npermette di nuovo l'uso di Mobilità al bersaglio\nalleato se questa è già stata attivata.\n\nConferisce【Dracosortilegio】e【Battito iniziale】\nall'unità e agli alleati entro 3 spazi dall'unità\nper 1 turno all'inizio della fase del giocatore\no di quella nemica.\n\nConferisce \"l'unità ha 1 spazio di movimento\nextra\" (solo per 1 turno; non cumulabile) ai\nbersagli alleati entro 3 spazi dall'unità all'inizio\ndel turno (se l'alleato sostenuto nella squadra\ndel giocatore non è un'unità a cavallo con 2 di\nRgg, il bersaglio sarà qualsiasi alleato sostenuto;\naltrimenti, sarà quello con l'Att più alto all'inizio\ndello scontro, esclusi l'unità e gli alleati a cavallo\ncon 2 di Rgg; con \"all'inizio dello scontro\" si\nescludono gli aumenti all'Att conferiti dopo che\nl'alleato è stato schierato, come effetti\nleggendari, mitici, eroi bonus,\nGrande talento ecc.).\n\n(Non può essere usato su alleati che hanno\nappreso le abilità Canto o Danza. Quest'abilità\nsi considera come Canto o Danza.)\n\n【Dracosortilegio】\nInfligge Att/Vel/Dif/Res -5 al nemico durante\nlo scontro e Att/Vel/Dif/Res del nemico\ndiminuiscono di un valore pari a 5 meno\nla penalità attiva su ciascuno di quei parametri\ndurante lo scontro per 1 turno (minimo 0; ogni\nparametro è calcolato singolarmente).\n\n【Battito iniziale】\nConferisce contatore -1 all'unità prima del\nsuo primo attacco durante lo scontro."
+  },
+  {
+    "key": "MSID_H_うたうせいひつ_NOSKW",
+    "value": "$aPermette al bersaglio di agire di nuovo e\npermette di nuovo l'uso di Mobilità al bersaglio\nalleato se questa è già stata attivata.\n\nConferisce【Dracosortilegio】e【Battito iniziale】\nall'unità e agli alleati entro 3 spazi dall'unità\nper 1 turno all'inizio della fase del giocatore\no di quella nemica.\n\nConferisce \"l'unità ha 1 spazio di movimento\nextra\" (solo per 1 turno; non cumulabile) ai\nbersagli alleati entro 3 spazi dall'unità all'inizio\ndel turno (se l'alleato sostenuto nella squadra\ndel giocatore non è un'unità a cavallo con 2 di\nRgg, il bersaglio sarà qualsiasi alleato sostenuto;\naltrimenti, sarà quello con l'Att più alto all'inizio\ndello scontro, esclusi l'unità e gli alleati a cavallo\ncon 2 di Rgg; con \"all'inizio dello scontro\" si\nescludono gli aumenti all'Att conferiti dopo che\nl'alleato è stato schierato, come effetti\nleggendari, mitici, eroi bonus,\nGrande talento ecc.).\n\n(Non può essere usato su alleati che hanno\nappreso le abilità Canto o Danza. Quest'abilità\nsi considera come Canto o Danza.)"
+  },
+  {
+    "key": "MSID_H_うたうせいひつ_SKWINFO",
+    "value": "【Dracosortilegio】\nMSKW_竜呪_Data_v1001b_ilia\n【Battito iniziale】\nMSKW_初撃の鼓動_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_竜呪_Data_v1001b_ilia",
+    "value": "Infligge Att/Vel/Dif/Res -5 al nemico durante\nlo scontro e Att/Vel/Dif/Res del nemico\ndiminuiscono di un valore pari a 5 meno\nla penalità attiva su ciascuno di quei parametri\ndurante lo scontro per 1 turno (minimo 0; ogni\nparametro è calcolato singolarmente)."
+  },
+  {
+    "key": "MSKW_初撃の鼓動_Data_v1001b_ilia",
+    "value": "Conferisce contatore -1 all'unità prima del\nsuo primo attacco durante lo scontro."
+  },
+  {
+    "key": "MSID_H_ウィークショット",
+    "value": "Aumenta i danni di un valore pari all'80% della\nVel o Dif dell'unità (il valore più alto)\nall'attivazione dell'abilità speciale.\n\nAtt/Dif del nemico diminuiscono di un valore pari\nalla più alta tra le penalità attive su ognuno di\nquei parametri del bersaglio e dei nemici entro\n2 spazi dal bersaglio (ogni parametro è calcolato\nsingolarmente) e riduce del 40% il danno del\nprimo attacco del nemico durante lo scontro\n(con \"primo attacco\" si intende normalmente\nil primo colpo, mentre per gli effetti che\nconferiscono \"esegue due attacchi\", si intende\nil primo e il secondo colpo)."
+  },
+  {
+    "key": "MSID_H_真・赤い竜騎士",
+    "value": "$aConferisce【Liberazione Att】,【Liberazione Vel】\ne \"annulla i bonus derivanti dall'effetto 'efficace\ncontro le unità volanti'\" all'unità e agli alleati\nentro 2 spazi dall'unità per 1 turno all'inizio\ndella fase del giocatore o di quella nemica.\n\nConferisce Att/Vel/Dif/Res +9 all'unità, l'unità\ninfligge +7 di danno (escluse le abilità speciali\ncon area d'effetto), riduce di 7 il danno da\nattacchi del nemico (escluse le abilità speciali con\narea d'effetto), infligge contatore +1 al nemico\na ogni attacco (non cumulabile; si applica solo\nil valore più alto) e conferisce contatore -X\nall'unità prima del suo primo attacco e del suo\nprimo attacco doppio durante lo scontro (il valore\ndi X è pari al numero di alleati volanti e con\nbastone sulla mappa, unità inclusa; massimo 3).\nRipristina 7 PS all'unità dopo lo scontro.\n\n【Liberazione Att】\nL'Att aumenta durante lo scontro di un valore\npari al numero di【Bonus】attivi sull'unità,\nesclusi i bonus ai parametri, +4 (massimo 8).\n\n【Liberazione Vel】\nLa Vel aumenta durante lo scontro di un valore\npari al numero di【Bonus】attivi sull'unità,\nesclusi i bonus ai parametri, più 4 (massimo 8).\n\n【Bonus】\nTutti gli effetti che durano \"per 1 turno\" o \"solo\nper 1 turno\". Compresi i bonus conferiti da\nabilità come Sprone o Incita ed effetti di\nstato positivi (movimenti extra o effetti\ntipo Dominio)."
+  },
+  {
+    "key": "MSID_H_真・赤い竜騎士_NOSKW",
+    "value": "$aConferisce【Liberazione Att】,【Liberazione Vel】\ne \"annulla i bonus derivanti dall'effetto 'efficace\ncontro le unità volanti'\" all'unità e agli alleati\nentro 2 spazi dall'unità per 1 turno all'inizio\ndella fase del giocatore o di quella nemica.\n\nConferisce Att/Vel/Dif/Res +9 all'unità, l'unità\ninfligge +7 di danno (escluse le abilità speciali\ncon area d'effetto), riduce di 7 il danno da\nattacchi del nemico (escluse le abilità speciali con\narea d'effetto), infligge contatore +1 al nemico\na ogni attacco (non cumulabile; si applica solo\nil valore più alto) e conferisce contatore -X\nall'unità prima del suo primo attacco e del suo\nprimo attacco doppio durante lo scontro (il valore\ndi X è pari al numero di alleati volanti e con\nbastone sulla mappa, unità inclusa; massimo 3).\nRipristina 7 PS all'unità dopo lo scontro."
+  },
+  {
+    "key": "MSID_H_真・赤い竜騎士_SKWINFO",
+    "value": "【Liberazione Att】\nMSKW_攻撃の解放_Data_v1001b_ilia\n【Liberazione Vel】\nMSKW_速さの解放_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_攻撃の解放_Data_v1001b_ilia_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_速さの解放_Data_v1001b_ilia_SKWINFO",
+    "value": "【Bonus】\nMSKW_有利な状態_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_攻撃の解放_Data_v1001b_ilia",
+    "value": "L'Att aumenta durante lo scontro di un valore\npari al numero di【Bonus】attivi sull'unità,\nesclusi i bonus ai parametri, +4 (massimo 8)."
+  },
+  {
+    "key": "MSKW_速さの解放_Data_v1001b_ilia",
+    "value": "La Vel aumenta durante lo scontro di un valore\npari al numero di【Bonus】attivi sull'unità,\nesclusi i bonus ai parametri, più 4 (massimo 8)."
+  },
+  {
+    "key": "MSID_H_攻撃速さの領空",
+    "value": "$aPermette l'uso di【Mobilità (２)】.\n\nSe l'unità attacca per prima o si trova entro\n3 spazi da un alleato, conferisce Att/Vel +10\nall'unità e l'unità infligge +X di danno durante\nlo scontro (escluse le abilità speciali con area\nd'effetto; se su uno spazio entro 2 spazi\ndall'unità o dal nemico è applicato l'effetto\nVena div., è un terreno difensivo, o costituisce\nun terreno impervio o impraticabile per le unità\neccetto quelle volanti, il valore di X è pari a 12;\naltrimenti, è pari a 7) e ripristina 7 PS all'unità\ndopo lo scontro.\n\n【Mobilità (２)】\nDopo un attacco, un'abilità di aiuto o\nla distruzione di una struttura, l'unità\npuò spostarsi di ２ spazio/i.\n\nL'unità si sposta in base al tipo di movimento.\nUna volta per turno. Non può attaccare né\naiutare. Non cumulabile; si applica solo il valore\npiù alto. Dopo lo spostamento, se un'abilità che\nconferisce un'altra azione si dovesse attivare\n(come Assalto impetuoso), Mobilità si attiverà\ndopo l'azione conferita. Il movimento base\ndell'unità non ha effetti su quello conferito.\nNon può trasferirsi (usando abilità come Ali di\npietà) a una distanza superiore al movimento\nconcesso normalmente da Mobilità."
+  },
+  {
+    "key": "MSID_H_攻撃速さの領空_NOSKW",
+    "value": "$aPermette l'uso di【Mobilità (２)】.\n\nSe l'unità attacca per prima o si trova entro\n3 spazi da un alleato, conferisce Att/Vel +10\nall'unità e l'unità infligge +X di danno durante\nlo scontro (escluse le abilità speciali con area\nd'effetto; se su uno spazio entro 2 spazi\ndall'unità o dal nemico è applicato l'effetto\nVena div., è un terreno difensivo, o costituisce\nun terreno impervio o impraticabile per le unità\neccetto quelle volanti, il valore di X è pari a 12;\naltrimenti, è pari a 7) e ripristina 7 PS all'unità\ndopo lo scontro."
+  },
+  {
+    "key": "MSID_H_攻撃速さの領空_SKWINFO",
+    "value": "【Mobilità (２)】\nMSKW_再移動_２_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_再移動_２_Data_v1001b_ilia",
+    "value": "Dopo un attacco, un'abilità di aiuto o\nla distruzione di una struttura, l'unità\npuò spostarsi di ２ spazio/i.\n\nL'unità si sposta in base al tipo di movimento.\nUna volta per turno. Non può attaccare né\naiutare. Non cumulabile; si applica solo il valore\npiù alto. Dopo lo spostamento, se un'abilità che\nconferisce un'altra azione si dovesse attivare\n(come Assalto impetuoso), Mobilità si attiverà\ndopo l'azione conferita. Il movimento base\ndell'unità non ha effetti su quello conferito.\nNon può trasferirsi (usando abilità come Ali di\npietà) a una distanza superiore al movimento\nconcesso normalmente da Mobilità."
+  },
+  {
+    "key": "MSID_H_蒼穹・鬼没",
+    "value": "$aPermette l'uso di【Mobilità (dist. +1; max ４)】.\n\nSe l'unità attacca per prima o se un alleato si\ntrova in un'area di 3 righe o 3 colonne con al\ncentro l'unità, conferisce Att/Vel +10 all'unità,\nl'unità infligge +X moltiplicato per 4 di danno\n(escluse le abilità speciali con area d'effetto) e\nriduce di X moltiplicato per 3 il danno del primo\nattacco del nemico durante lo scontro (con\n\"primo attacco\" si intende normalmente il primo\ncolpo, mentre per gli effetti che conferiscono\n\"esegue due attacchi\", si intende il primo e\nil secondo colpo; il valore di X è pari al numero\ndi alleati in un'area di 3 righe o 3 colonne con\nal centro l'unità; massimo 3).\n\n【Mobilità (dist. +1; max ４)】\nDopo un attacco, abilità di aiuto o distruzione\ndi una struttura, l'unità può spostarsi di\nun numero di spazi pari al numero di spazi\ntra la posizione di partenza e quella di arrivo\ndell'unità prima di eseguire l'azione indicata\nin precedenza, più 1. (Massimo ４.)\n\nL'unità si sposta in base al tipo di movimento.\nUna volta per turno. Non può attaccare né\naiutare. Non cumulabile; si applica solo il valore\npiù alto. Dopo lo spostamento, se un'abilità che\nconferisce un'altra azione si dovesse attivare\n(come Assalto impetuoso), Mobilità si attiverà\ndopo l'azione conferita. Il movimento base\ndell'unità non ha effetti su quello conferito.\nNon può trasferirsi (usando abilità come Ali di\npietà) a una distanza superiore al movimento\nconcesso normalmente da Mobilità."
+  },
+  {
+    "key": "MSID_H_蒼穹・鬼没_NOSKW",
+    "value": "$aPermette l'uso di【Mobilità (dist. +1; max ４)】.\n\nSe l'unità attacca per prima o se un alleato si\ntrova in un'area di 3 righe o 3 colonne con al\ncentro l'unità, conferisce Att/Vel +10 all'unità,\nl'unità infligge +X moltiplicato per 4 di danno\n(escluse le abilità speciali con area d'effetto) e\nriduce di X moltiplicato per 3 il danno del primo\nattacco del nemico durante lo scontro (con\n\"primo attacco\" si intende normalmente il primo\ncolpo, mentre per gli effetti che conferiscono\n\"esegue due attacchi\", si intende il primo e\nil secondo colpo; il valore di X è pari al numero\ndi alleati in un'area di 3 righe o 3 colonne con\nal centro l'unità; massimo 3)."
+  },
+  {
+    "key": "MSID_H_蒼穹・鬼没_SKWINFO",
+    "value": "【Mobilità (dist. +1; max ４)】\nMSKW_再移動（マス間の距離＋１）_４_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_４_Data_v1001b_ilia",
+    "value": "Dopo un attacco, abilità di aiuto o distruzione\ndi una struttura, l'unità può spostarsi di\nun numero di spazi pari al numero di spazi\ntra la posizione di partenza e quella di arrivo\ndell'unità prima di eseguire l'azione indicata\nin precedenza, più 1. (Massimo ４.)\n\nL'unità si sposta in base al tipo di movimento.\nUna volta per turno. Non può attaccare né\naiutare. Non cumulabile; si applica solo il valore\npiù alto. Dopo lo spostamento, se un'abilità che\nconferisce un'altra azione si dovesse attivare\n(come Assalto impetuoso), Mobilità si attiverà\ndopo l'azione conferita. Il movimento base\ndell'unità non ha effetti su quello conferito.\nNon può trasferirsi (usando abilità come Ali di\npietà) a una distanza superiore al movimento\nconcesso normalmente da Mobilità."
+  },
+  {
+    "key": "MSID_H_速守十牽制・謀策",
+    "value": "$aSe uno o più nemici si trovano in un'area di\n3 righe o 3 colonne con al centro l'unità e hanno\nRes inferiore rispetto a quella dell'unità più 5\nall'inizio della fase del giocatore o quella nemica,\ninfligge【Complotto】e【Fragilità】a quei nemici\ndurante le loro prossime azioni.\n\nInfligge Vel/Dif -4 ai nemici in un'area di\n3 righe o 3 colonne con al centro l'unità e quei\nnemici subiscono attacchi doppi durante\nlo scontro.\n\n【Complotto】\nAnnulla gli effetti di【Aumento bonus】,【Slealtà】\ne【Grande strategia】attivi sull'unità durante\nlo scontro per la sua prossima azione.\n\n【Fragilità】\nGli attacchi del nemico infliggono +10 danni.\n\n【Aumento bonus】\nConferisce un aumento ad Att/Vel/Dif/Res pari\nal bonus attivo su ogni parametro dell'unità\ndurante lo scontro per 1 turno. Ogni parametro\nè calcolato singolarmente.\n\n【Slealtà】\nL'unità infligge danni aggiuntivi pari alla somma\ndei bonus dell'unità per 1 turno.\n\n【Grande strategia】\nConferisce un aumento ad Att/Vel/Dif/Res durante\nlo scontro pari al valore della penalità attiva su\nogni parametro dell'unità, moltiplicato per 2, per\n1 turno. (Esempio: se l'unità ha una penalità di -7\nall'Att, conferisce Att +14, per un bonus netto di\n+7.) Ogni parametro è calcolato singolarmente.\nGli effetti negativi dell'unità \"durante la sua\nprossima azione\" resteranno attivi fino a che\nlo stato Grande strategia non sarà annullato."
+  },
+  {
+    "key": "MSID_H_速守十牽制・謀策_NOSKW",
+    "value": "$aSe uno o più nemici si trovano in un'area di\n3 righe o 3 colonne con al centro l'unità e hanno\nRes inferiore rispetto a quella dell'unità più 5\nall'inizio della fase del giocatore o quella nemica,\ninfligge【Complotto】e【Fragilità】a quei nemici\ndurante le loro prossime azioni.\n\nInfligge Vel/Dif -4 ai nemici in un'area di\n3 righe o 3 colonne con al centro l'unità e quei\nnemici subiscono attacchi doppi durante\nlo scontro."
+  },
+  {
+    "key": "MSID_H_速守十牽制・謀策_SKWINFO",
+    "value": "【Complotto】\nMSKW_謀策_Data_v1001b_ilia\n【Fragilità】\nMSKW_弱点露呈_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_謀策_Data_v1001b_ilia_SKWINFO",
+    "value": "【Aumento bonus】\nMSKW_強化増幅_Data_v1001b_ilia\n【Slealtà】\nMSKW_強化ダメージ＋_Data_v1001b_ilia\n【Grande strategia】\nMSKW_神軍師の策_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_謀策_Data_v1001b_ilia",
+    "value": "Annulla gli effetti di【Aumento bonus】,【Slealtà】\ne【Grande strategia】attivi sull'unità durante\nlo scontro per la sua prossima azione."
+  },
+  {
+    "key": "MSKW_強化増幅_Data_v1001b_ilia",
+    "value": "Conferisce un aumento ad Att/Vel/Dif/Res pari\nal bonus attivo su ogni parametro dell'unità\ndurante lo scontro per 1 turno. Ogni parametro\nè calcolato singolarmente."
+  },
+  {
+    "key": "MSKW_強化ダメージ＋_Data_v1001b_ilia",
+    "value": "L'unità infligge danni aggiuntivi pari alla somma\ndei bonus dell'unità per 1 turno."
+  },
+  {
+    "key": "MSKW_神軍師の策_Data_v1001b_ilia",
+    "value": "Conferisce un aumento ad Att/Vel/Dif/Res durante\nlo scontro pari al valore della penalità attiva su\nogni parametro dell'unità, moltiplicato per 2, per\n1 turno. (Esempio: se l'unità ha una penalità di -7\nall'Att, conferisce Att +14, per un bonus netto di\n+7.) Ogni parametro è calcolato singolarmente.\nGli effetti negativi dell'unità \"durante la sua\nprossima azione\" resteranno attivi fino a che\nlo stato Grande strategia non sarà annullato."
+  },
+  {
+    "key": "MSID_H_双界ヒルダ",
+    "value": "$aConferisce【Risonanza: lame】all'unità e agli\nalleati che vengono dagli stessi titoli da cui\nproviene l'unità.\n\nInfligge【Congelamento】e【Gloria condivisa+】\nai nemici più vicini e ai nemici entro 2 spazi da\nquei nemici durante le loro prossime azioni.\n\n【Risonanza: lame】\nConferisce Att/Vel +4 durante lo scontro\nper 1 turno.\n\n【Congelamento】\nAumenta di X la differenza di Vel necessaria\nall'unità per eseguire un attacco doppio e\ndiminuisce di X la differenza di Vel necessaria\nal nemico per eseguire un attacco doppio\ndurante lo scontro (se il nemico ha Dif superiore\nrispetto all'unità, il valore di X è pari a 10 più\nla differenza tra la Dif dell'unità e quella del\nnemico moltiplicata per 2; altrimenti, è pari\na 10).\n\n【Gloria condivisa+】\nInfligge Att/Vel/Dif/Res -5 all'unità durante\nlo scontro e annulla gli effetti \"riduce del X%\ni danni\" delle abilità non speciali dell'unità\n(escluse quelle con area d'effetto).\n\nUna sola volta per turno in tutta la mappa, se\nil nemico attacca per primo e l'unità viene\nsconfitta durante lo scontro, conferisce\nun'ulteriore azione a quel nemico dopo\nlo scontro (questo effetto ha la priorità su\naltri effetti simili a eccezione di Gloria condivisa;\nse questo stato e Gloria condivisa sono attivi\nallo stesso tempo, si considerano entrambi\ncome attivati; altri effetti simili a eccezione di\nGloria condivisa vengono considerati come non\nattivati.)"
+  },
+  {
+    "key": "MSID_H_双界ヒルダ_NOSKW",
+    "value": "$aConferisce【Risonanza: lame】all'unità e agli\nalleati che vengono dagli stessi titoli da cui\nproviene l'unità.\n\nInfligge【Congelamento】e【Gloria condivisa+】\nai nemici più vicini e ai nemici entro 2 spazi da\nquei nemici durante le loro prossime azioni."
+  },
+  {
+    "key": "MSID_H_双界ヒルダ_SKWINFO",
+    "value": "【Risonanza: lame】\nMSKW_双界効果・刃_Data_v1001b_ilia\n【Congelamento】\nMSKW_凍結_短_Data_v1001b_ilia\n【Gloria condivisa+】\nMSKW_戦果移譲・広域_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_双界効果・刃_Data_v1001b_ilia",
+    "value": "Conferisce Att/Vel +4 durante lo scontro\nper 1 turno."
+  },
+  {
+    "key": "MSKW_戦果移譲・広域_Data_v1001b_ilia",
+    "value": "Infligge Att/Vel/Dif/Res -5 all'unità durante\nlo scontro e annulla gli effetti \"riduce del X%\ni danni\" delle abilità non speciali dell'unità\n(escluse quelle con area d'effetto).\n\nUna sola volta per turno in tutta la mappa, se\nil nemico attacca per primo e l'unità viene\nsconfitta durante lo scontro, conferisce\nun'ulteriore azione a quel nemico dopo\nlo scontro (questo effetto ha la priorità su\naltri effetti simili a eccezione di Gloria condivisa;\nse questo stato e Gloria condivisa sono attivi\nallo stesso tempo, si considerano entrambi\ncome attivati; altri effetti simili a eccezione di\nGloria condivisa vengono considerati come non\nattivati.)"
+  },
+  {
+    "key": "MID_CHAPTER_TITLE_CX119",
+    "value": "Appendice 120"
+  },
+  {
+    "key": "MID_CHAPTER_CX119",
+    "value": "Basta timidezza"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1191",
+    "value": "Appendice 120-1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1192",
+    "value": "Appendice 120-2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1193",
+    "value": "Appendice 120-3"
+  },
+  {
+    "key": "MID_STAGE_X1191",
+    "value": "Vi presento la mia patria"
+  },
+  {
+    "key": "MID_STAGE_X1192",
+    "value": "Teneri ricordi"
+  },
+  {
+    "key": "MID_STAGE_X1193",
+    "value": "Una mano tesa"
+  },
+  {
+    "key": "MID_STAGE_HONOR_T0215",
+    "value": "Battaglia legame"
+  },
+  {
+    "key": "MID_STAGE_T0215",
+    "value": "M. e H."
+  },
+  {
+    "key": "MID_CHAPTER_ST_CX060",
+    "value": "App. 119 e 120"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X0118",
+    "value": "Appendice 119"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X0119",
+    "value": "Appendice 120"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X1119",
+    "value": "App. 119 e 120"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PB300",
+    "value": "Le abilità: 300"
+  },
+  {
+    "key": "MID_STAGE_PB300",
+    "value": "Le stelle del cielo di Ilia"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PC148",
+    "value": "Veterani: 148"
+  },
+  {
+    "key": "MID_STAGE_PC148",
+    "value": "Spiriti uniti"
+  }
+]

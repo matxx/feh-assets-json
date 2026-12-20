@@ -1,0 +1,93 @@
+[
+  {
+    "id_tag": "SB_0113",
+    "prerequisites": [
+      "S0205A",
+      "S0205B",
+      "S0205C"
+    ],
+    "prereq_count": 3,
+    "avail": {
+      "start": null,
+      "finish": null,
+      "avail_sec": -1,
+      "cycle_sec": -1
+    },
+    "sort_id": 112,
+    "scenario": {
+      "id_tag": "SB_0113",
+      "maps": {
+        "group_id": "SB_0113",
+        "map_ids": [
+          {
+            "map_id": "S7072C",
+            "rarity": 5,
+            "true_lv": 50,
+            "promotion_tier": 1,
+            "hp_factor": 130
+          },
+          {
+            "map_id": "S7082C",
+            "rarity": 5,
+            "true_lv": 50,
+            "promotion_tier": 1,
+            "hp_factor": 130
+          },
+          {
+            "map_id": "S7092C",
+            "rarity": 5,
+            "true_lv": 50,
+            "promotion_tier": 1,
+            "hp_factor": 130
+          },
+          {
+            "map_id": "S7102C",
+            "rarity": 5,
+            "true_lv": 50,
+            "promotion_tier": 1,
+            "hp_factor": 130
+          },
+          {
+            "map_id": "S7112C",
+            "rarity": 5,
+            "true_lv": 50,
+            "promotion_tier": 1,
+            "hp_factor": 130
+          }
+        ],
+        "map_count": 5,
+        "team_count": 5
+      },
+      "reward": [
+        {
+          "kind": 0,
+          "_type": "orb",
+          "count": 2
+        },
+        {
+          "kind": 14,
+          "_type": "sacred_seal",
+          "len": 26,
+          "id_tag": "SID_第113迷宮の覇者1"
+        }
+      ],
+      "payload_size": 104,
+      "keep_team": false,
+      "stamina": 20,
+      "difficulty": 2,
+      "stars": 5,
+      "lv": 40,
+      "true_lv": 50,
+      "enemy_weps": [
+        0,
+        2,
+        15,
+        17,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    }
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "key": "MDAID_旅先の年始の髪飾り",
+    "value": "Neujahrszierde"
+  },
+  {
+    "key": "MDAID_H_旅先の年始の髪飾り",
+    "value": "Beweis, dass zwei Helden auf ihren\ngemeinsamen Reisen einen Boss\nbezwangen. Dient als Souvenir."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_103",
+    "value": "Verleiht im Kampf Angr./Ges./Ver./Res. +X\n(X = Anzahl der Felder zwischen Anfangs- und\nEndposition des Kampfinitiators x2; max. 8).\n(Für 1 Zug.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_104",
+    "value": "$aGewährt im Kampf Bonus auf Ges. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8).\n(Für 1 Zug.)\n\n【Auftrieb】\nAlle Effekte, die \"für 1 Zug\" oder \"nur in diesem\nZug\" gelten. Beinhaltet Boni durch Fähigkeiten\nwie Sammeln/Verbessern und positive\nStatuseffekte (zusätzliche Bewegung oder\nEffekte wie \"Dominanz\")."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_104_NOSKW",
+    "value": "$aGewährt im Kampf Bonus auf Ges. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8).\n(Für 1 Zug.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_104_SKWINFO",
+    "value": "【Auftrieb】\nMSKW_有利な状態_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_有利な状態_Data_v1001b_ilia",
+    "value": "Alle Effekte, die \"für 1 Zug\" oder \"nur in diesem\nZug\" gelten. Beinhaltet Boni durch Fähigkeiten\nwie Sammeln/Verbessern und positive\nStatuseffekte (zusätzliche Bewegung oder\nEffekte wie \"Dominanz\")."
+  },
+  {
+    "key": "MID_ENHANCE_HELP_102",
+    "value": "Statuseffekt, der andere Fähigkeiteneffekte\n  auslösen kann"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_103",
+    "value": "Gewährt Bonus auf Angr./Ges./Ver./Res. =\n  Anzahl zurückgelegter Felder durch den\n  Angreifer x2 (max. 8)"
+  },
+  {
+    "key": "MID_ENHANCE_HELP_104",
+    "value": "Gewährt Bonus auf Ges. in Höhe der Anzahl\n  an Auftrieb-Effekten der Einheit +4 (max. 8)"
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_TITLE",
+    "value": "Drei Helden"
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_A1",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_A1",
+    "value": "Besiege einen Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_A2",
+    "value": "Sully greift an"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_A2",
+    "value": "Lass Sully Gegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_A3",
+    "value": "Miriel greift an"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_A3",
+    "value": "Lass Miriel Gegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_B1",
+    "value": "Gegner Lv. 20+ besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_B1",
+    "value": "Lass Sully Gegner besiegen, die Level 20 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_B2",
+    "value": "Gegner Lv. 20+ besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_B2",
+    "value": "Lass Miriel Gegner besiegen, die Level 20 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_B3",
+    "value": "Gegner Lv. 20+ besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_B3",
+    "value": "Lass Emmeryn: Sanfte Erhabene Gegner\nbesiegen, die Level 20 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_C1",
+    "value": "Gegner Lv. 35+ besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_C1",
+    "value": "Lass Sully Gegner besiegen, die Level 35 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_C2",
+    "value": "Gegner Lv. 35+ besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_C2",
+    "value": "Lass Miriel Gegner besiegen, die Level 35 oder\nhöher sind."
+  },
+  {
+    "key": "MID_MISSION_S202601CHARA01_C3",
+    "value": "Gegner Lv. 35+ besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601CHARA01_C3",
+    "value": "Lass Emmeryn: Sanfte Erhabene Gegner\nbesiegen, die Level 35 oder höher sind."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_TITLE",
+    "value": "Große Heldenkämpfe"
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_A1",
+    "value": "Chulainn besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO02_A1",
+    "value": "Gewinne den Großen Heldenkampf gegen\nChulainn: Der Unbesiegte mit Sharena:\nAskra. Prinzessin im Team."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_A2",
+    "value": "Chulainn besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO02_A2",
+    "value": "Gewinne den Großen Heldenkampf gegen\nChulainn: Der Unbesiegte auf Extrem oder\nhöher mit Chulainn: Der Unbesiegte im Team."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_A3",
+    "value": "Chulainn besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO02_A3",
+    "value": "Besiege Chulainn: Der Unbesiegte, der Level 40\noder höher ist, mit Sharena: Askra. Prinzessin."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_A4",
+    "value": "Chulainn besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO02_A4",
+    "value": "Besiege Chulainn: Der Unbesiegte, der Level 40\noder höher ist, mit Chulainn: Der Unbesiegte."
+  },
+  {
+    "key": "MID_MISSION_S202601HERO02_A5",
+    "value": "Chulainn besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601HERO02_A5",
+    "value": "Gewinne den Großen Heldenkampf gegen\nChulainn: Der Unbesiegte auf Extrem oder\nhöher nur mit gepanzerten Einheiten."
+  },
+  {
+    "key": "MID_MISSION_S202601JOURNEY01_TITLE",
+    "value": "Heldenreise"
+  },
+  {
+    "key": "MID_MISSION_S202601JOURNEY01_A1",
+    "value": "Heldenreise bewältigen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601JOURNEY01_A1",
+    "value": "Bewältige die Heldenreise."
+  },
+  {
+    "key": "MID_MISSION_S202601JOURNEY01_A2",
+    "value": "Heldenreise bewältigen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601JOURNEY01_A2",
+    "value": "Bewältige die Heldenreise."
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_TITLE",
+    "value": "Treue-Heldenkampf"
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_A1",
+    "value": "Treue-Heldenkampf"
+  },
+  {
+    "key": "MID_MISSION_H_S202601KIZUNA01_A1",
+    "value": "Gewinne den Treue-Heldenkampf gegen\nNergal & Ursula mit Kommandantin Anna\nim Team."
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_A2",
+    "value": "Treue-Heldenkampf"
+  },
+  {
+    "key": "MID_MISSION_H_S202601KIZUNA01_A2",
+    "value": "Gewinne den Treue-Heldenkampf gegen\nNergal & Ursula auf Extrem oder höher\nmit Alfonse: Prinz von Askr im Team."
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_A3",
+    "value": "Ursula besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601KIZUNA01_A3",
+    "value": "Besiege Ursula: Dunkle Krähe, die Level 40\noder höher ist, mit Kommandantin Anna."
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_A4",
+    "value": "Nergal besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601KIZUNA01_A4",
+    "value": "Besiege Nergal, der Level 40 oder höher ist,\nmit Alfonse: Prinz von Askr."
+  },
+  {
+    "key": "MID_MISSION_S202601KIZUNA01_A5",
+    "value": "Treue-Heldenkampf"
+  },
+  {
+    "key": "MID_MISSION_H_S202601KIZUNA01_A5",
+    "value": "Gewinne den Treue-Heldenkampf gegen\nNergal & Ursula auf Extrem oder höher\nnur mit Infanterieeinheiten."
+  },
+  {
+    "key": "MID_MISSION_S202601MJOLNIR02_TITLE",
+    "value": "Mjölnirs Schlag"
+  },
+  {
+    "key": "MID_MISSION_S202601MJOLNIR02_A1",
+    "value": "Avatar greift an"
+  },
+  {
+    "key": "MID_MISSION_H_S202601MJOLNIR02_A1",
+    "value": "Lass deinen Avatar in Mjölnirs Schlag\neinen Gegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601MJOLNIR02_A2",
+    "value": "Avatar greift an"
+  },
+  {
+    "key": "MID_MISSION_H_S202601MJOLNIR02_A2",
+    "value": "Lass deinen Avatar in Mjölnirs Schlag\nGegner besiegen."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA03_DAILY_TITLE",
+    "value": "Sturmprüfung"
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA03_DAILY_A1",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA03_DAILY_A1",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA03_DAILY_A2",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA03_DAILY_A2",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA03_DAILY_A3",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA03_DAILY_A3",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA03_DAILY_A4",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA03_DAILY_A4",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA04_DAILY_TITLE",
+    "value": "Sturmprüfung"
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA04_DAILY_A1",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA04_DAILY_A1",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA04_DAILY_A2",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA04_DAILY_A2",
+    "value": "Bewältige eine der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA04_DAILY_A3",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA04_DAILY_A3",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601SENKA04_DAILY_A4",
+    "value": "Prüfung abschließen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SENKA04_DAILY_A4",
+    "value": "Bewältige einige der letzten\nKarten der Sturmprüfung."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_TITLE",
+    "value": "Feh-Pass"
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A1",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A1",
+    "value": "Besiege Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A2",
+    "value": "Gegner besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A2",
+    "value": "Besiege Gegner."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A3",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A3",
+    "value": "Gewinne ein Arenaduell eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A4",
+    "value": "Gewinne Arenaduelle"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A4",
+    "value": "Gewinne Arenaduelle eines\nbeliebigen Schwierigkeitsgrads."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A5",
+    "value": "Gepanzerten besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A5",
+    "value": "Besiege eine gepanzerte Einheit."
+  },
+  {
+    "key": "MID_MISSION_S202601SUBSC02_A6",
+    "value": "Flieger besiegen"
+  },
+  {
+    "key": "MID_MISSION_H_S202601SUBSC02_A6",
+    "value": "Besiege eine Flugeinheit."
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P02_TITLE",
+    "value": "Zaghafte Ritterin"
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P02_A1",
+    "value": "Nebenq. 120 Tl. 1 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202601STORY_P02_A1",
+    "value": "Bewältige Nebenquest 120: Teil 1 auf Extrem\nmit einem Lanzenkämpfer im Team. (Über\n\"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P02_A2",
+    "value": "Nebenq. 120 Tl. 2 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202601STORY_P02_A2",
+    "value": "Bewältige Nebenquest 120: Teil 2 auf Extrem\nmit einem Axtkämpfer im Team. (Über \"Kombi\"\nals Helfer entsandte Verbündete zählen nicht.)\nAlle vier Verbündeten müssen überleben."
+  },
+  {
+    "key": "MID_MISSION_W_S202601STORY_P02_A3",
+    "value": "Nebenq. 120 Tl. 3 - Extrem"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202601STORY_P02_A3",
+    "value": "Bewältige Nebenquest 120: Teil 3 auf Extrem\nmit einem Schwertkämpfer im Team. (Über\n\"Kombi\" als Helfer entsandte Verbündete\nzählen nicht.) Alle vier Verbündeten müssen\nüberleben."
+  },
+  {
+    "key": "MPID_双界ヒルダ",
+    "value": "Hilda"
+  },
+  {
+    "key": "MPID_SEARCH_双界ヒルダ",
+    "value": "Hilda"
+  },
+  {
+    "key": "MPID_イリアアクア",
+    "value": "Azura"
+  },
+  {
+    "key": "MPID_SEARCH_イリアアクア",
+    "value": "Azura"
+  },
+  {
+    "key": "MPID_イリアワユ",
+    "value": "Mia"
+  },
+  {
+    "key": "MPID_SEARCH_イリアワユ",
+    "value": "Mia"
+  },
+  {
+    "key": "MPID_イリアミネルバ",
+    "value": "Minerva"
+  },
+  {
+    "key": "MPID_SEARCH_イリアミネルバ",
+    "value": "Minerva"
+  },
+  {
+    "key": "MPID_HONOR_双界ヒルダ",
+    "value": "Himmelsschwingen"
+  },
+  {
+    "key": "MPID_HONOR_イリアアクア",
+    "value": "Herrin der Himmel"
+  },
+  {
+    "key": "MPID_HONOR_イリアワユ",
+    "value": "Streiterin am Zenit"
+  },
+  {
+    "key": "MPID_HONOR_イリアミネルバ",
+    "value": "Jenseits der Sterne"
+  },
+  {
+    "key": "MPID_H_双界ヒルダ",
+    "value": "Hilda, die arbeitsscheue Tochter einer wohl-\nhabenden Adelsfamilie, und Florina aus Ilia\nfliegen herbei, um am Ilia-Fest teilzunehmen!\nErscheinen in Fire Emblem: Three Houses /\nFire Emblem: The Blazing Blade."
+  },
+  {
+    "key": "MPID_H_イリアアクア",
+    "value": "Eine Skaldin, die in Hoshido aufgewachsen ist.\nSie nimmt am Ilia-Fest teil und erfüllt den\nHimmel mit ihrem Gesang.\nErscheint in Fire Emblem Fates."
+  },
+  {
+    "key": "MPID_H_イリアワユ",
+    "value": "Eine Schwertkämpferin und ein Mitglied von\nGreils Söldnern. Zusammen mit vielen anderen\nSöldnern besucht sie das Ilia-Fest, an dem sie\nauf dem Rücken eines Pegasus teilnimmt.\nErscheint in Fire Emblem: Radiant Dawn."
+  },
+  {
+    "key": "MPID_H_イリアミネルバ",
+    "value": "Älteste Prinzessin von Medon. Auf dem Ilia-Fest,\ndas Söldner von überallher anzieht, reitet sie\nzum ersten Mal seit langer Zeit auf einem\nPegasus. Erscheint in\nFire Emblem: Mystery of the Emblem."
+  },
+  {
+    "key": "MPID_VOICE_双界ヒルダ",
+    "value": "Salli Saffioti + Julie Maddalena"
+  },
+  {
+    "key": "MPID_VOICE_イリアアクア",
+    "value": "Rena Strober"
+  },
+  {
+    "key": "MPID_VOICE_イリアワユ",
+    "value": "Anne Yatco"
+  },
+  {
+    "key": "MPID_VOICE_イリアミネルバ",
+    "value": "Cindy Robinson"
+  },
+  {
+    "key": "MPID_VOICE_ベルベットEX01",
+    "value": "Jessica Gee-George"
+  },
+  {
+    "key": "MPID_ILLUST_双界ヒルダ",
+    "value": "GomashioPonzu (ごましおポン酢)"
+  },
+  {
+    "key": "MPID_ILLUST_イリアアクア",
+    "value": "Saine (さいね)"
+  },
+  {
+    "key": "MPID_ILLUST_イリアワユ",
+    "value": "Mai Okuma (大熊まい)"
+  },
+  {
+    "key": "MPID_ILLUST_イリアミネルバ",
+    "value": "RIZ3"
+  },
+  {
+    "key": "MPID_ILLUST_ベルベットEX01",
+    "value": "GENKIENJIN / Trys Inc."
+  },
+  {
+    "key": "MPID_LEGEND_双界ヒルダ",
+    "value": "(Harmoniefäh. durch Tippen auf Harmonie-\nSymbol verwendbar. Diese Fähigkeit ist nur 1 x\npro Karte verwendbar. Nicht von Einh. verwend-\nbar, die über \"Kombi\" entsandt wurden.)\n(Wenn die Einheit durch einen Status oder eine\nFähigkeit über einen Stil verfügt, kann sie keine\nFähigkeiten wie Heldenduo-Fähigkeiten oder\nHarmoniefähigkeiten verwenden, solange sie\neine Aktion ausführen kann; diese Fähigkeiten\nkönnen verwendet werden, nachdem die Einheit\nagiert hat.)\n\nHarmonieeffekt: Three Houses /\nThe Blazing Blade\nErhöht Punkte in Resonanzkämpfen. (Weitere\nEinzelheiten findest du in den Hilfenachrichten\nbei den Resonanzkämpfen.)"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1001b_ilia_01_双界ヒルダ",
+    "value": "Sie können 2-mal angreifen und dies\nauch ihren Verbündeten ermöglichen.\nSie schenken Hindernissen keine\nBeachtung und besiegen Gegner!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1001b_ilia_01_イリアアクア",
+    "value": "Ihr Lied hat eine Reichweite von\n2 Feldern. Sie unterstützt Verbün-\ndete und schlägt Gegner mit drei\naufeinanderfolgenden Angriffen!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1001b_ilia_01_イリアワユ",
+    "value": "Verleiht ihren Verbündeten die Macht,\nAngriffe abzulenken, und stärkt deren\nnächsten Schläge. Schadet Gegnern\nund bringt sich in Sicherheit!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1001b_ilia_01_イリアミネルバ",
+    "value": "Bietet Bogenschützen die Stirn! Wird\nsie von vielen verbündeten Flugeinhei-\nten oder solchen mit Stab begleitet, ist\nihr Spezialangriff erbarmungslos."
+  },
+  {
+    "key": "MSID_イリアの長剣",
+    "value": "Ilia-Langschwert"
+  },
+  {
+    "key": "MSID_SEARCH_イリアの長剣",
+    "value": "Ilia-Langschwert"
+  },
+  {
+    "key": "MSID_イリアの長槍",
+    "value": "Ilia-Großlanze"
+  },
+  {
+    "key": "MSID_SEARCH_イリアの長槍",
+    "value": "Ilia-Großlanze"
+  },
+  {
+    "key": "MSID_イリアの戦斧",
+    "value": "Ilia-Axt"
+  },
+  {
+    "key": "MSID_SEARCH_イリアの戦斧",
+    "value": "Ilia-Axt"
+  },
+  {
+    "key": "MSID_武門の妹二人の剛弓",
+    "value": "Himml. Bogen"
+  },
+  {
+    "key": "MSID_SEARCH_武門の妹二人の剛弓",
+    "value": "Himml. Bogen"
+  },
+  {
+    "key": "MSID_うたうせいひつ",
+    "value": "Klangvolle Essenz"
+  },
+  {
+    "key": "MSID_SEARCH_うたうせいひつ",
+    "value": "Klangvolle Essenz"
+  },
+  {
+    "key": "MSID_ウィークショット",
+    "value": "Schwindschuss"
+  },
+  {
+    "key": "MSID_SEARCH_ウィークショット",
+    "value": "Schwindschuss"
+  },
+  {
+    "key": "MSID_真・赤い竜騎士",
+    "value": "Dragonerwall"
+  },
+  {
+    "key": "MSID_SEARCH_真・赤い竜騎士",
+    "value": "Dragonerwall"
+  },
+  {
+    "key": "MSID_攻撃速さの領空",
+    "value": "A/G-Luftraum"
+  },
+  {
+    "key": "MSID_SEARCH_攻撃速さの領空",
+    "value": "A/G-Luftraum"
+  },
+  {
+    "key": "MSID_蒼穹・鬼没",
+    "value": "Blaue-Himmel-Bö"
+  },
+  {
+    "key": "MSID_SEARCH_蒼穹・鬼没",
+    "value": "Blaue-Himmel-Bo"
+  },
+  {
+    "key": "MSID_速守十牽制・謀策",
+    "value": "G/V Kreuz: Trick"
+  },
+  {
+    "key": "MSID_SEARCH_速守十牽制・謀策",
+    "value": "G/V Kreuz: Trick"
+  },
+  {
+    "key": "MSID_H_イリアの長剣",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nWenn eine Fähigkeit den Ges.-Wert der Einheit\nmit dem eines Gegners oder eines Verbündeten\nvergleicht, wird er als der tatsächliche Wert +7\ngezählt.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit【Reflex】,【Ausweichen】\nund【Wahrlich beflügelt】für 1 Zug.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 15 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung),\nder Schaden durch gegnerische Spezialangriffe\nwird erneut um 15 verringert (ausgenommen\nSpezialangriffe mit Flächenwirkung) und Effekte,\ndie der Einheit \"Erholungszeit wird um X zurück-\ngesetzt\" zufügen, werden im Kampf aufgehoben.\nKönnte die Einheit durch die Verringerung des für\ndie Ausführung eines Folgeangriffs nötigen Ges.-\nWertunterschieds um 10 einen Folgeangriff aus-\nführen (garantierte oder verhinderte Folgeangriffe\nausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst.\n\n【Reflex】\nDer Schaden durch den ersten Angriff des Geg-\nners wird im Kampf um 7 verringert (normaler-\nweise bezieht sich \"erster Angriff\" auf den ersten\nSchlag; bei Effekten, die \"Einheit greift 2-mal an\"\ngewähren, sind der erste und zweite Schlag ge-\nmeint) und der nächste Angriff der Einheit fügt\nzusätzlichen Schaden in Höhe des Gesamtwerts\ndes beim ersten Angriff des Gegners reduzierten\nSchadens zu (auch durch andere Fähigkeiten;\nwird am Ende des Kampfes zurückgesetzt).\n(Für 1 Zug.)\n\n【Ausweichen】\nIst Ges. der Einheit höher als Ges. des Gegners,\nwird der erlittene Schaden durch Angriffe im\nKampf und Spezialangriffe mit Flächenwirkung\n(außer Spezialangriffe mit Flächenwirkung von\nRøkkr) um X % verringert (X = Wertunter-\nschied x 4, max. 40).\n\n【Wahrlich beflügelt】\nVerleiht im Kampf Angr./Ges./Ver./Res. +X\n(X = Anzahl der Felder zwischen Anfangs- und\nEndposition des Kampfinitiators x2; max. 8).\n\n【Kräftiger Folgeangriff 100 %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_イリアの長剣_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nWenn eine Fähigkeit den Ges.-Wert der Einheit\nmit dem eines Gegners oder eines Verbündeten\nvergleicht, wird er als der tatsächliche Wert +7\ngezählt.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit【Reflex】,【Ausweichen】\nund【Wahrlich beflügelt】für 1 Zug.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 15 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung),\nder Schaden durch gegnerische Spezialangriffe\nwird erneut um 15 verringert (ausgenommen\nSpezialangriffe mit Flächenwirkung) und Effekte,\ndie der Einheit \"Erholungszeit wird um X zurück-\ngesetzt\" zufügen, werden im Kampf aufgehoben.\nKönnte die Einheit durch die Verringerung des für\ndie Ausführung eines Folgeangriffs nötigen Ges.-\nWertunterschieds um 10 einen Folgeangriff aus-\nführen (garantierte oder verhinderte Folgeangriffe\nausgenommen), wird im Kampf\n【Kräftiger Folgeangriff 100 %】ausgelöst."
+  },
+  {
+    "key": "MSID_H_イリアの長剣_SKWINFO",
+    "value": "【Reflex】\nMSKW_反射_Data_v1001b_ilia\n【Ausweichen】\nMSKW_回避_短_Data_v1001b_ilia\n【Wahrlich beflügelt】\nMSKW_真奮激_Data_v1001b_ilia\n【Kräftiger Folgeangriff 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_反射_Data_v1001b_ilia",
+    "value": "Der Schaden durch den ersten Angriff des Geg-\nners wird im Kampf um 7 verringert (normaler-\nweise bezieht sich \"erster Angriff\" auf den ersten\nSchlag; bei Effekten, die \"Einheit greift 2-mal an\"\ngewähren, sind der erste und zweite Schlag ge-\nmeint) und der nächste Angriff der Einheit fügt\nzusätzlichen Schaden in Höhe des Gesamtwerts\ndes beim ersten Angriff des Gegners reduzierten\nSchadens zu (auch durch andere Fähigkeiten;\nwird am Ende des Kampfes zurückgesetzt).\n(Für 1 Zug.)"
+  },
+  {
+    "key": "MSKW_回避_短_Data_v1001b_ilia",
+    "value": "Ist Ges. der Einheit höher als Ges. des Gegners,\nwird der erlittene Schaden durch Angriffe im\nKampf und Spezialangriffe mit Flächenwirkung\n(außer Spezialangriffe mit Flächenwirkung von\nRøkkr) um X % verringert (X = Wertunter-\nschied x 4, max. 40)."
+  },
+  {
+    "key": "MSKW_真奮激_Data_v1001b_ilia",
+    "value": "Verleiht im Kampf Angr./Ges./Ver./Res. +X\n(X = Anzahl der Felder zwischen Anfangs- und\nEndposition des Kampfinitiators x2; max. 8)."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1001b_ilia",
+    "value": "Löst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von\n100 % ihres normalen Angriffsschadens zu.\n(Kann die Einheit keinen Folgeangriff ausführen,\nwird dieser Effekt ausgelöst, wenn der Standard-\nFolgeangr. ausgelöst werden würde. Dieser Effekt\nwird als Folgeangr. gewertet, wodurch Effekte\nwie \"der Schaden wird um X % verringert\" weiter-\nhin gelten. Effekte, die Folgeangr. verhindern\noder \"Einh. greift 2-mal an\" gewähren, haben\njedoch keine Wirkung. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_イリアの長槍",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\nVerleiht Res. +3.\n\nDie Einheit und Verbündete innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit erhalten Angr./\nGes./Ver./Res. +Z (Einheit: Z = 15; Verbündete:\nZ = 5) und sie fügen im Kampf +Y Schaden zu\n(ausgenommen Spezialangriffe mit Flächenwir-\nkung; Einheit: Y = 25; Verbündete: Y = 10). Könn-\nte die Einheit oder der Verbündete zudem durch\ndie Verringerung des für die Ausführung eines\nFolgeangriffs nötigen Ges.-Wertunterschieds\num 25 einen Folgeangriff ausführen (garantierte\noder verhinderte Folgeangriffe ausgenommen),\nwird im Kampf【Kräftiger Folgeangriff X %】\nausgelöst (kann die Einheit oder der Verbündete\nkeinen Folgeangriff auslösen und nicht 2-mal\nangreifen, gilt: X = 100; ansonsten gilt: X = 50).\n\nDer Schaden durch gegnerische Angriffe wird im\nKampf um 15 verringert (ausgenommen Spezial-\nangriffe mit Flächenwirkung). Initiiert die Einheit\nden Kampf, kann sie vor dem nächsten Angriff\ndes Gegners einen Folgeangriff ausführen.\n\n【2. Schritt (Entf. +1; Max. ４)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit X Felder weit bewegen (X = Anzahl\nan Feldern zwischen Anfangs- und Endposition\nder Einheit vor ihrer Aktion +1; max. ４).\n\n【Kräftiger Folgeangriff X %】\nLöst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von X %\nihres normalen Angriffsschadens zu. (Kann die\nEinheit keinen Folgeangriff ausführen, wird dieser\nEffekt ausgelöst, wenn der Standard-Folgeangr.\nausgelöst werden würde. Dieser Effekt wird als\nFolgeangr. gewertet, wodurch Effekte wie \"der\nSchaden wird um X % verringert\" weiterhin gelten.\nEffekte, die Folgeangr. verhindern oder \"Einh.\ngreift 2-mal an\" gewähren, haben jedoch keine\nWirkung. Bei mehreren ähnlichen Effekten wird\nnur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_イリアの長槍_NOSKW",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\nVerleiht Res. +3.\n\nDie Einheit und Verbündete innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit erhalten Angr./\nGes./Ver./Res. +Z (Einheit: Z = 15; Verbündete:\nZ = 5) und sie fügen im Kampf +Y Schaden zu\n(ausgenommen Spezialangriffe mit Flächenwir-\nkung; Einheit: Y = 25; Verbündete: Y = 10). Könn-\nte die Einheit oder der Verbündete zudem durch\ndie Verringerung des für die Ausführung eines\nFolgeangriffs nötigen Ges.-Wertunterschieds\num 25 einen Folgeangriff ausführen (garantierte\noder verhinderte Folgeangriffe ausgenommen),\nwird im Kampf【Kräftiger Folgeangriff X %】\nausgelöst (kann die Einheit oder der Verbündete\nkeinen Folgeangriff auslösen und nicht 2-mal\nangreifen, gilt: X = 100; ansonsten gilt: X = 50).\n\nDer Schaden durch gegnerische Angriffe wird im\nKampf um 15 verringert (ausgenommen Spezial-\nangriffe mit Flächenwirkung). Initiiert die Einheit\nden Kampf, kann sie vor dem nächsten Angriff\ndes Gegners einen Folgeangriff ausführen."
+  },
+  {
+    "key": "MSID_H_イリアの長槍_SKWINFO",
+    "value": "【2. Schritt (Entf. +1; Max. ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1001b_ilia\n【Kräftiger Folgeangriff X %】\nMSKW_神速追撃：ダメージ○％_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1001b_ilia",
+    "value": "Nach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit X Felder weit bewegen (X = Anzahl\nan Feldern zwischen Anfangs- und Endposition\nder Einheit vor ihrer Aktion +1; max. ４)."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ○％_Data_v1001b_ilia",
+    "value": "Löst umgehend nach dem Standard-Folgeangriff\nder Einheit einen zusätzl. Folgeangriff aus und\ndie Einheit fügt zusätzl. Schaden in Höhe von X %\nihres normalen Angriffsschadens zu. (Kann die\nEinheit keinen Folgeangriff ausführen, wird dieser\nEffekt ausgelöst, wenn der Standard-Folgeangr.\nausgelöst werden würde. Dieser Effekt wird als\nFolgeangr. gewertet, wodurch Effekte wie \"der\nSchaden wird um X % verringert\" weiterhin gelten.\nEffekte, die Folgeangr. verhindern oder \"Einh.\ngreift 2-mal an\" gewähren, haben jedoch keine\nWirkung. Bei mehreren ähnlichen Effekten wird\nnur der höchste angewandt.)"
+  },
+  {
+    "key": "MSID_H_イリアの戦斧",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\nBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nGegner mit der geringsten Entfernung sowie\nGegner im Umkreis von 2 Feldern dieser Gegner\nerleiden zu Beginn des Zuges und nach der Ak-\ntion der Einheit (wird 2. Schritt ausgelöst, nach\n2. Schritt) bis nach ihren nächsten Aktionen\n【Gefroren】,【Sabotage】und Ges./Ver. -7.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 15 reduziert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund der Schaden durch gegnerische Spezialan-\ngriffe wird erneut um 15 reduziert (ausgenommen\nSpezialangriffe mit Flächenwirkung). Wird zudem\nder Spezialangriff der Einheit ausgelöst, werden\nEffekte von Nicht-Spezialfähigkeiten des Gegners\naufgehoben, bei denen Folgendes gilt: \"Schaden\nwird um X % verringert\" (ausgenommen Spezial-\nangriffe mit Flächenwirkung).\n\n【2. Schritt (Entf. +1; Max. ４)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit X Felder weit bewegen (X = Anzahl\nan Feldern zwischen Anfangs- und Endposition\nder Einheit vor ihrer Aktion +1; max. ４).\n\n【Gefroren】\nDer Ges.-Unterschied, der nötig ist, damit die\nEinheit Folgeangriffe ausführen kann, wird um\nX erhöht und der Ges.-Unterschied, der nötig ist,\ndamit der Gegner Folgeangriffe ausführen kann,\nwird im Kampf um X verringert (ist Ver. des\nGegners > Ver. der Einheit, gilt: X = 10 + Wert-\nunterschied zwischen Ver.-Werten x2; ansonsten\ngilt: X = 10).\n\n【Sabotage】\nDie Einheit erleidet im Kampf Angr./Ges./Ver./\nRes. -X (X = höchste Werteverringerung auf\nden jeweiligen Wert der Einheit oder von Ver-\nbündeten im Umkreis von 2 Feldern der Einheit).\nJeder Werteabzug wird einzeln berechnet."
+  },
+  {
+    "key": "MSID_H_イリアの戦斧_NOSKW",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\nBeschleunigt Spezialangriffe (Erholungszeit -1).\n\nGegner mit der geringsten Entfernung sowie\nGegner im Umkreis von 2 Feldern dieser Gegner\nerleiden zu Beginn des Zuges und nach der Ak-\ntion der Einheit (wird 2. Schritt ausgelöst, nach\n2. Schritt) bis nach ihren nächsten Aktionen\n【Gefroren】,【Sabotage】und Ges./Ver. -7.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt +25 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 15 reduziert (aus-\ngenommen Spezialangriffe mit Flächenwirkung)\nund der Schaden durch gegnerische Spezialan-\ngriffe wird erneut um 15 reduziert (ausgenommen\nSpezialangriffe mit Flächenwirkung). Wird zudem\nder Spezialangriff der Einheit ausgelöst, werden\nEffekte von Nicht-Spezialfähigkeiten des Gegners\naufgehoben, bei denen Folgendes gilt: \"Schaden\nwird um X % verringert\" (ausgenommen Spezial-\nangriffe mit Flächenwirkung)."
+  },
+  {
+    "key": "MSID_H_イリアの戦斧_SKWINFO",
+    "value": "【2. Schritt (Entf. +1; Max. ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1001b_ilia\n【Gefroren】\nMSKW_凍結_短_Data_v1001b_ilia\n【Sabotage】\nMSKW_混乱_短_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_凍結_短_Data_v1001b_ilia",
+    "value": "Der Ges.-Unterschied, der nötig ist, damit die\nEinheit Folgeangriffe ausführen kann, wird um\nX erhöht und der Ges.-Unterschied, der nötig ist,\ndamit der Gegner Folgeangriffe ausführen kann,\nwird im Kampf um X verringert (ist Ver. des\nGegners > Ver. der Einheit, gilt: X = 10 + Wert-\nunterschied zwischen Ver.-Werten x2; ansonsten\ngilt: X = 10)."
+  },
+  {
+    "key": "MSKW_混乱_短_Data_v1001b_ilia",
+    "value": "Die Einheit erleidet im Kampf Angr./Ges./Ver./\nRes. -X (X = höchste Werteverringerung auf\nden jeweiligen Wert der Einheit oder von Ver-\nbündeten im Umkreis von 2 Feldern der Einheit).\nJeder Werteabzug wird einzeln berechnet."
+  },
+  {
+    "key": "MSID_H_武門の妹二人の剛弓",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Flugeinheiten.\n\nVerwendet die Einheit eine Sammeln- oder\nBeistehfähigkeit, erhält das Ziel für 1 Zug\n【Ermutigung】und die Einheit erhält eine\nweitere Aktion (1-mal pro Zug).\n\nVerwendet die Einheit eine Sammeln- oder Bei-\nstehfähigkeit bzw. wirkt eine solche auf sie, erlei-\nden nach der Bewegung der Einheit bzw. des ver-\nbündeten Anwenders Gegner mit der geringsten\nEntfernung zu Einheit und verbündetem Ziel bzw.\nEinheit und verbündetem Anwender der Beisteh-\nfähigkeit und Gegner im Umkreis von 2 Feldern\ndieser Gegner bis nach ihren nächsten Aktionen\n【Schutzlos】,【Panik】und\nAngr./Ges./Ver. -7.\n\nVerbündete auf der Karte, auf die ein\n【Ermutigung】-Effekt wirkt, fügen im Kampf +7\nSchaden zu (ausgenommen Spezialangriffe mit\nFlächenwirkung). Wurde Schutz nicht ausgelöst,\ngreifen diese Verbündeten im Kampf 2-mal an.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt im Kampf +25 Schaden zu (ausgenommen\nSpezialangriffe mit Flächenwirkung), ihre Erho-\nlungszeit wird pro Angriff um 1 beschleunigt (bei\nmehreren ähnlichen Effekten wird nur der höchste\nangewandt) und der Schaden durch gegnerische\nAngriffe wird im Kampf um 15 verringert (ausge-\nnommen Spezialangriffe mit Flächenwirkung).\nIst Ges. der Einheit > Ges. des Gegners oder\nhat sie keine benachbarten Verbündeten, auf die\nein【Ermutigung】-Effekt wirkt, greift sie im\nKampf 2-mal an.\n\n【Ermutigung】\nGewährt einen Status, der bei der Einheit\nbestimmte Fähigkeiteneffekte auslösen kann.\n\n【Schutzlos】\nGegnerische Angriffe fügen +10 Schaden zu.\n\n【Panik】\nBoni der Einheit werden ins Gegenteil\numgewandelt."
+  },
+  {
+    "key": "MSID_H_武門の妹二人の剛弓_NOSKW",
+    "value": "$aBeschleunigt Spezialangriffe (Erholungszeit -1).\nEffektiv gegen Flugeinheiten.\n\nVerwendet die Einheit eine Sammeln- oder\nBeistehfähigkeit, erhält das Ziel für 1 Zug\n【Ermutigung】und die Einheit erhält eine\nweitere Aktion (1-mal pro Zug).\n\nVerwendet die Einheit eine Sammeln- oder Bei-\nstehfähigkeit bzw. wirkt eine solche auf sie, erlei-\nden nach der Bewegung der Einheit bzw. des ver-\nbündeten Anwenders Gegner mit der geringsten\nEntfernung zu Einheit und verbündetem Ziel bzw.\nEinheit und verbündetem Anwender der Beisteh-\nfähigkeit und Gegner im Umkreis von 2 Feldern\ndieser Gegner bis nach ihren nächsten Aktionen\n【Schutzlos】,【Panik】und\nAngr./Ges./Ver. -7.\n\nVerbündete auf der Karte, auf die ein\n【Ermutigung】-Effekt wirkt, fügen im Kampf +7\nSchaden zu (ausgenommen Spezialangriffe mit\nFlächenwirkung). Wurde Schutz nicht ausgelöst,\ngreifen diese Verbündeten im Kampf 2-mal an.\n\nDie Einheit erhält Angr./Ges./Ver./Res. +15, sie\nfügt im Kampf +25 Schaden zu (ausgenommen\nSpezialangriffe mit Flächenwirkung), ihre Erho-\nlungszeit wird pro Angriff um 1 beschleunigt (bei\nmehreren ähnlichen Effekten wird nur der höchste\nangewandt) und der Schaden durch gegnerische\nAngriffe wird im Kampf um 15 verringert (ausge-\nnommen Spezialangriffe mit Flächenwirkung).\nIst Ges. der Einheit > Ges. des Gegners oder\nhat sie keine benachbarten Verbündeten, auf die\nein【Ermutigung】-Effekt wirkt, greift sie im\nKampf 2-mal an."
+  },
+  {
+    "key": "MSID_H_武門の妹二人の剛弓_SKWINFO",
+    "value": "【Ermutigung】\nMSKW_おねだり_Data_v1001b_ilia\n【Schutzlos】\nMSKW_弱点露呈_Data_v1001b_ilia\n【Panik】\nMSKW_パニック_短_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_おねだり_Data_v1001b_ilia",
+    "value": "Gewährt einen Status, der bei der Einheit\nbestimmte Fähigkeiteneffekte auslösen kann."
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1001b_ilia",
+    "value": "Gegnerische Angriffe fügen +10 Schaden zu."
+  },
+  {
+    "key": "MSKW_パニック_短_Data_v1001b_ilia",
+    "value": "Boni der Einheit werden ins Gegenteil\numgewandelt."
+  },
+  {
+    "key": "MSID_H_うたうせいひつ",
+    "value": "$aErmöglicht dem verbündeten Ziel eine weitere\nAktion. Wurde durch das verbündete Ziel bereits\n2. Schritt ausgelöst, wird es erneut gewährt.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n3 Feldern der Einheit【Drachenfluch】und\n【Vorsorge-Puls】für 1 Zug.\n\nZu Beginn des Zuges erhalten verbündete Ziele\nim Umkreis von 3 Feldern der Einheit \"Einheit\nkann sich 1 zusätzliches Feld bewegen\" (nur in\ndiesem Zug, nicht kombinierbar; ist ein Unter-\nstützungspartner, der keine berittene Einheit mit\nRw. = 2 ist, im Team des Spielers, bezieht sich\nder Effekt auf den Unterstützungspartner; an-\ndernfalls bezieht er sich auf den Verbündeten\nmit dem höchsten Angr.-Wert zu Beginn des\nKampfes im Umkreis von 2 Feldern der Einheit,\nausgenommen Einheit und berittene Verbündete\nmit Rw. = 2; \"zu Beginn des Kampfes\" grenzt jeg-\nliche Angr.-Boni aus, die nach dem Entsenden des\nVerbündeten gewährt werden, wie etwa Legen-\ndäre Effekte, Mythische Effekte, Bonushelden,\nGroßes Talent etc.).\n\n(Kann nicht auf Verbündete, die Singen oder\nTanzen beherrschen, angewandt werden; diese\nFähigkeit wird als Singen oder Tanzen behandelt.)\n\n【Drachenfluch】\nDer Gegner erleidet im Kampf Angr./Ges./Ver./\nRes. -5 und jeder dieser Werte wird im Kampf\nzusätzlich für 1 Zug um X verringert (X = 5 - ak-\ntuell gültige Werteverringerungen auf jeden die-\nser Statuswerte; mind. 0; jeder Werteabzug wird\neinzeln berechnet).\n\n【Vorsorge-Puls】\nDie Erholungszeit der Einheit wird vor ihrem\nersten Angriff im Kampf um 1 beschleunigt."
+  },
+  {
+    "key": "MSID_H_うたうせいひつ_NOSKW",
+    "value": "$aErmöglicht dem verbündeten Ziel eine weitere\nAktion. Wurde durch das verbündete Ziel bereits\n2. Schritt ausgelöst, wird es erneut gewährt.\n\nZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n3 Feldern der Einheit【Drachenfluch】und\n【Vorsorge-Puls】für 1 Zug.\n\nZu Beginn des Zuges erhalten verbündete Ziele\nim Umkreis von 3 Feldern der Einheit \"Einheit\nkann sich 1 zusätzliches Feld bewegen\" (nur in\ndiesem Zug, nicht kombinierbar; ist ein Unter-\nstützungspartner, der keine berittene Einheit mit\nRw. = 2 ist, im Team des Spielers, bezieht sich\nder Effekt auf den Unterstützungspartner; an-\ndernfalls bezieht er sich auf den Verbündeten\nmit dem höchsten Angr.-Wert zu Beginn des\nKampfes im Umkreis von 2 Feldern der Einheit,\nausgenommen Einheit und berittene Verbündete\nmit Rw. = 2; \"zu Beginn des Kampfes\" grenzt jeg-\nliche Angr.-Boni aus, die nach dem Entsenden des\nVerbündeten gewährt werden, wie etwa Legen-\ndäre Effekte, Mythische Effekte, Bonushelden,\nGroßes Talent etc.).\n\n(Kann nicht auf Verbündete, die Singen oder\nTanzen beherrschen, angewandt werden; diese\nFähigkeit wird als Singen oder Tanzen behandelt.)"
+  },
+  {
+    "key": "MSID_H_うたうせいひつ_SKWINFO",
+    "value": "【Drachenfluch】\nMSKW_竜呪_Data_v1001b_ilia\n【Vorsorge-Puls】\nMSKW_初撃の鼓動_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_竜呪_Data_v1001b_ilia",
+    "value": "Der Gegner erleidet im Kampf Angr./Ges./Ver./\nRes. -5 und jeder dieser Werte wird im Kampf\nzusätzlich für 1 Zug um X verringert (X = 5 - ak-\ntuell gültige Werteverringerungen auf jeden die-\nser Statuswerte; mind. 0; jeder Werteabzug wird\neinzeln berechnet)."
+  },
+  {
+    "key": "MSKW_初撃の鼓動_Data_v1001b_ilia",
+    "value": "Die Erholungszeit der Einheit wird vor ihrem\nersten Angriff im Kampf um 1 beschleunigt."
+  },
+  {
+    "key": "MSID_H_ウィークショット",
+    "value": "Wird der Spezialangriff ausgelöst, wird der\nSchaden um 80 % des Ges.- oder Ver.-Werts\nder Einheit erhöht (höherer Wert gilt).\n\nDer Gegner erleidet Angr./Ver. -X (X = höchste\nWerteverringerung auf den jeweiligen Wert des\nZiels oder von Gegnern im Umkreis von 2 Feldern\ndes Ziels; jeder Werteabzug wird einzeln berech-\nnet) und der Schaden durch den ersten Angriff\ndes Gegners wird im Kampf um 40 % verringert\n(normalerweise bezieht sich \"erster Angriff\" auf\nden ersten Schlag; bei Effekten, die \"Einheit greift\n2-mal an\" gewähren, sind der erste und zweite\nSchlag gemeint)."
+  },
+  {
+    "key": "MSID_H_真・赤い竜騎士",
+    "value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug\n【Angr.-Befreiung】,【Ges.-Befreiung】und\n\"hebt 'Effektiv gegen Flugeinheiten'-Boni auf\".\n\nDie Einheit erhält Angr./Ges./Ver./Res. +9, sie\nfügt +7 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 7 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung),\ndie Erholungszeit des Gegners wird pro Angriff\nim Kampf um 1 zurückgesetzt (bei mehreren\nähnlichen Effekten wird nur der höchste ange-\nwandt) und die Erholungszeit der Einheit wird\nvor ihrem ersten Angriff und vor ihrem ersten\nFolgeangriff im Kampf um X beschleunigt (X =\nAnzahl an verbündeten Flugeinheiten und Ver-\nbündeten mit Stab auf der Karte, inkl. Einheit;\nmax. 3). Nach dem Kampf werden bei der Einheit\n7 KP wiederhergestellt.\n\n【Angr.-Befreiung】\nGewährt im Kampf Bonus auf Angr. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8).\n\n【Ges.-Befreiung】\nGewährt im Kampf Bonus auf Ges. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8).\n\n【Auftrieb】\nAlle Effekte, die \"für 1 Zug\" oder \"nur in diesem\nZug\" gelten. Beinhaltet Boni durch Fähigkeiten\nwie Sammeln/Verbessern und positive\nStatuseffekte (zusätzliche Bewegung oder\nEffekte wie \"Dominanz\")."
+  },
+  {
+    "key": "MSID_H_真・赤い竜騎士_NOSKW",
+    "value": "$aZu Beginn der Spieler- oder Gegnerphase erhal-\nten die Einheit und Verbündete im Umkreis von\n2 Feldern der Einheit für 1 Zug\n【Angr.-Befreiung】,【Ges.-Befreiung】und\n\"hebt 'Effektiv gegen Flugeinheiten'-Boni auf\".\n\nDie Einheit erhält Angr./Ges./Ver./Res. +9, sie\nfügt +7 Schaden zu (ausgenommen Spezialan-\ngriffe mit Flächenwirkung), der Schaden durch\ngegnerische Angriffe wird um 7 verringert (aus-\ngenommen Spezialangriffe mit Flächenwirkung),\ndie Erholungszeit des Gegners wird pro Angriff\nim Kampf um 1 zurückgesetzt (bei mehreren\nähnlichen Effekten wird nur der höchste ange-\nwandt) und die Erholungszeit der Einheit wird\nvor ihrem ersten Angriff und vor ihrem ersten\nFolgeangriff im Kampf um X beschleunigt (X =\nAnzahl an verbündeten Flugeinheiten und Ver-\nbündeten mit Stab auf der Karte, inkl. Einheit;\nmax. 3). Nach dem Kampf werden bei der Einheit\n7 KP wiederhergestellt."
+  },
+  {
+    "key": "MSID_H_真・赤い竜騎士_SKWINFO",
+    "value": "【Angr.-Befreiung】\nMSKW_攻撃の解放_Data_v1001b_ilia\n【Ges.-Befreiung】\nMSKW_速さの解放_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_攻撃の解放_Data_v1001b_ilia_SKWINFO",
+    "value": "【Auftrieb】\nMSKW_有利な状態_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_速さの解放_Data_v1001b_ilia_SKWINFO",
+    "value": "【Auftrieb】\nMSKW_有利な状態_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_攻撃の解放_Data_v1001b_ilia",
+    "value": "Gewährt im Kampf Bonus auf Angr. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8)."
+  },
+  {
+    "key": "MSKW_速さの解放_Data_v1001b_ilia",
+    "value": "Gewährt im Kampf Bonus auf Ges. in Höhe der\nAnzahl an【Auftrieb】-Effekten, die auf die\nEinheit wirken, ausgenommen Werteboni, +4\n(max. 8)."
+  },
+  {
+    "key": "MSID_H_攻撃速さの領空",
+    "value": "$aGewährt【2. Schritt (２)】.\n\nInitiiert die Einheit den Kampf oder befindet sie\nsich im Umkreis von 3 Feldern eines Verbündeten,\nerhält sie Angr./Ges. +10, sie fügt im Kampf +X\nSchaden zu (ausgenommen Spezialangriffe mit\nFlächenwirkung; wirkt auf ein Feld im Umkreis\nvon 2 Feldern der Einheit oder des Gegners ein\nGöttliche Ader-Effekt, handelt es sich bei einem\ndieser Felder um ein Verteidigungsgebiet oder\nzählt eines dieser Felder für Einheiten, außer\nFlugeinheiten, als schwieriges oder unpassier-\nbares Gelände, gilt: X = 12; ansonsten gilt: X = 7)\nund nach dem Kampf werden bei der Einheit\n7 KP wiederhergestellt.\n\n【2. Schritt (２)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit ２ Feld(er) bewegen.\n\n(Einheit bewegt sich je nach Bewegungstyp und\nkann keine Angriffe oder Beistehfähigkeiten mehr\nausführen. 1x pro Zug. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt. Hat\ndie Einheit sich bewegt und wird eine Fähigkeit\nausgelöst, die eine weitere Aktion gewährt (wie\nWirbelwind), wird 2. Schritt nach der gewährten\nAktion ausgelöst. Die Basisbewegung der Einheit\nhat keinen Einfluss auf die gewährte Bewegung.\nKann sich mit Fähigkeiten wie Gnadenflügel\nnicht weiter teleportieren, als sie sich mit\n2. Schritt bewegen könnte.)"
+  },
+  {
+    "key": "MSID_H_攻撃速さの領空_NOSKW",
+    "value": "$aGewährt【2. Schritt (２)】.\n\nInitiiert die Einheit den Kampf oder befindet sie\nsich im Umkreis von 3 Feldern eines Verbündeten,\nerhält sie Angr./Ges. +10, sie fügt im Kampf +X\nSchaden zu (ausgenommen Spezialangriffe mit\nFlächenwirkung; wirkt auf ein Feld im Umkreis\nvon 2 Feldern der Einheit oder des Gegners ein\nGöttliche Ader-Effekt, handelt es sich bei einem\ndieser Felder um ein Verteidigungsgebiet oder\nzählt eines dieser Felder für Einheiten, außer\nFlugeinheiten, als schwieriges oder unpassier-\nbares Gelände, gilt: X = 12; ansonsten gilt: X = 7)\nund nach dem Kampf werden bei der Einheit\n7 KP wiederhergestellt."
+  },
+  {
+    "key": "MSID_H_攻撃速さの領空_SKWINFO",
+    "value": "【2. Schritt (２)】\nMSKW_再移動_２_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_再移動_２_Data_v1001b_ilia",
+    "value": "Nach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit ２ Feld(er) bewegen.\n\n(Einheit bewegt sich je nach Bewegungstyp und\nkann keine Angriffe oder Beistehfähigkeiten mehr\nausführen. 1x pro Zug. Bei mehreren ähnlichen\nEffekten wird nur der höchste angewandt. Hat\ndie Einheit sich bewegt und wird eine Fähigkeit\nausgelöst, die eine weitere Aktion gewährt (wie\nWirbelwind), wird 2. Schritt nach der gewährten\nAktion ausgelöst. Die Basisbewegung der Einheit\nhat keinen Einfluss auf die gewährte Bewegung.\nKann sich mit Fähigkeiten wie Gnadenflügel\nnicht weiter teleportieren, als sie sich mit\n2. Schritt bewegen könnte.)"
+  },
+  {
+    "key": "MSID_H_蒼穹・鬼没",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\n\nInitiiert die Einheit den Kampf oder befindet sich\nein Verbündeter innerhalb von 3 Spalten oder\n3 Reihen um die Einheit, erhält die Einheit Angr./\nGes. +10, sie fügt +X x4 Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung) und der\nSchaden durch den ersten Angriff des Gegners\nwird im Kampf um X x3 verringert (normalerweise\nbezieht sich \"erster Angriff\" auf den ersten Schlag;\nbei Effekten, die \"Einheit greift 2-mal an\" gewäh-\nren, sind der erste und zweite Schlag gemeint;\nX = Anzahl an Verbündeten innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit; max. 3).\n\n【2. Schritt (Entf. +1; Max. ４)】\nNach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit X Felder weit bewegen (X = Anzahl\nan Feldern zwischen Anfangs- und Endposition\nder Einheit vor ihrer Aktion +1; max. ４).\n\n(Einheit bewegt sich entsprechend ihres\nBewegungstyps. 1-mal pro Zug. Kann keine\nAngriffe oder Beistehfähigkeiten ausführen. Bei\nmehreren ähnlichen Effekten wird nur der\nhöchste angewandt. Hat die Einheit sich\nbewegt und wird eine Fähigkeit ausgelöst, die\neine weitere Aktion gewährt (wie Wirbelwind),\nwird 2. Schritt nach der gewährten Aktion\nausgelöst. Die Basisbewegung der Einheit hat\nkeinen Einfluss auf die gewährte Bewegung.\nKann sich mit Fähigkeiten wie Gnadenflügel\nnicht weiter teleportieren, als sie sich mit\n2. Schritt bewegen könnte.)"
+  },
+  {
+    "key": "MSID_H_蒼穹・鬼没_NOSKW",
+    "value": "$aGewährt【2. Schritt (Entf. +1; Max. ４)】.\n\nInitiiert die Einheit den Kampf oder befindet sich\nein Verbündeter innerhalb von 3 Spalten oder\n3 Reihen um die Einheit, erhält die Einheit Angr./\nGes. +10, sie fügt +X x4 Schaden zu (ausgenom-\nmen Spezialangriffe mit Flächenwirkung) und der\nSchaden durch den ersten Angriff des Gegners\nwird im Kampf um X x3 verringert (normalerweise\nbezieht sich \"erster Angriff\" auf den ersten Schlag;\nbei Effekten, die \"Einheit greift 2-mal an\" gewäh-\nren, sind der erste und zweite Schlag gemeint;\nX = Anzahl an Verbündeten innerhalb von 3 Rei-\nhen oder 3 Spalten um die Einheit; max. 3)."
+  },
+  {
+    "key": "MSID_H_蒼穹・鬼没_SKWINFO",
+    "value": "【2. Schritt (Entf. +1; Max. ４)】\nMSKW_再移動（マス間の距離＋１）_４_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_４_Data_v1001b_ilia",
+    "value": "Nach einem Angriff, einer Beistehfähigkeit oder\nnach der Zerstörung eines Objektes kann sich\ndie Einheit X Felder weit bewegen (X = Anzahl\nan Feldern zwischen Anfangs- und Endposition\nder Einheit vor ihrer Aktion +1; max. ４).\n\n(Einheit bewegt sich entsprechend ihres\nBewegungstyps. 1-mal pro Zug. Kann keine\nAngriffe oder Beistehfähigkeiten ausführen. Bei\nmehreren ähnlichen Effekten wird nur der\nhöchste angewandt. Hat die Einheit sich\nbewegt und wird eine Fähigkeit ausgelöst, die\neine weitere Aktion gewährt (wie Wirbelwind),\nwird 2. Schritt nach der gewährten Aktion\nausgelöst. Die Basisbewegung der Einheit hat\nkeinen Einfluss auf die gewährte Bewegung.\nKann sich mit Fähigkeiten wie Gnadenflügel\nnicht weiter teleportieren, als sie sich mit\n2. Schritt bewegen könnte.)"
+  },
+  {
+    "key": "MSID_H_速守十牽制・謀策",
+    "value": "$aGegner, die sich zu Beginn der Spieler- oder\nGegnerphase innerhalb von 3 Reihen oder\n3 Spalten um die Einheit befinden und deren\nRes.-Wert < Res.-Wert der Einheit +5 ist, erlei-\nden bis nach ihren nächsten Aktionen\n【Trick】und【Schutzlos】.\n\nGegner innerhalb von 3 Reihen oder 3 Spalten\num die Einheit erleiden Ges./Ver. -4 sowie im\nKampf garantierte Folgeangriffe.\n\n【Trick】\nNeutralisiert bis nach der nächsten Aktion der\nEinheit【Bonus-Doppler】,【Verrat】 und\n【Große Strategie】-Effekte, die im Kampf auf die\nEinheit wirken.\n\n【Schutzlos】\nGegnerische Angriffe fügen +10 Schaden zu.\n\n【Bonus-Doppler】\nGewährt im Kampf Bonus auf\nAngr./Ges./Ver./Res. = aktueller Bonus\nauf jeden Statuswert der Einheit für 1 Zug.\nJeder Wertebonus wird einzeln berechnet.\n\n【Verrat】\nDie Einheit verursacht für 1 Zug zusätzlichen\nSchaden in Höhe der gesamten Boni der\nEinheit.\n\n【Große Strategie】\nErhöht Angr./Ges./Ver./Res. im Kampf für 1 Zug\num die aktuelle Verringerung der jeweiligen Werte\nder Einheit × 2. (Beispiel: Ist Angr. der Einheit um\n7 verringert, erhält sie Angr. +14, sodass sie\ninsgesamt Angr. +7 hat.)\nJeder Wertebonus wird einzeln berechnet.\n\nNegative Statuseffekte der Einheit, die \"bis\nnach der nächsten Aktion\" gelten, bleiben aktiv,\nbis dieser Status (Große Strategie) neutralisiert\nwird."
+  },
+  {
+    "key": "MSID_H_速守十牽制・謀策_NOSKW",
+    "value": "$aGegner, die sich zu Beginn der Spieler- oder\nGegnerphase innerhalb von 3 Reihen oder\n3 Spalten um die Einheit befinden und deren\nRes.-Wert < Res.-Wert der Einheit +5 ist, erlei-\nden bis nach ihren nächsten Aktionen\n【Trick】und【Schutzlos】.\n\nGegner innerhalb von 3 Reihen oder 3 Spalten\num die Einheit erleiden Ges./Ver. -4 sowie im\nKampf garantierte Folgeangriffe."
+  },
+  {
+    "key": "MSID_H_速守十牽制・謀策_SKWINFO",
+    "value": "【Trick】\nMSKW_謀策_Data_v1001b_ilia\n【Schutzlos】\nMSKW_弱点露呈_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_謀策_Data_v1001b_ilia_SKWINFO",
+    "value": "【Bonus-Doppler】\nMSKW_強化増幅_Data_v1001b_ilia\n【Verrat】\nMSKW_強化ダメージ＋_Data_v1001b_ilia\n【Große Strategie】\nMSKW_神軍師の策_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_謀策_Data_v1001b_ilia",
+    "value": "Neutralisiert bis nach der nächsten Aktion der\nEinheit【Bonus-Doppler】,【Verrat】 und\n【Große Strategie】-Effekte, die im Kampf auf die\nEinheit wirken."
+  },
+  {
+    "key": "MSKW_強化増幅_Data_v1001b_ilia",
+    "value": "Gewährt im Kampf Bonus auf\nAngr./Ges./Ver./Res. = aktueller Bonus\nauf jeden Statuswert der Einheit für 1 Zug.\nJeder Wertebonus wird einzeln berechnet."
+  },
+  {
+    "key": "MSKW_強化ダメージ＋_Data_v1001b_ilia",
+    "value": "Die Einheit verursacht für 1 Zug zusätzlichen\nSchaden in Höhe der gesamten Boni der\nEinheit."
+  },
+  {
+    "key": "MSKW_神軍師の策_Data_v1001b_ilia",
+    "value": "Erhöht Angr./Ges./Ver./Res. im Kampf für 1 Zug\num die aktuelle Verringerung der jeweiligen Werte\nder Einheit × 2. (Beispiel: Ist Angr. der Einheit um\n7 verringert, erhält sie Angr. +14, sodass sie\ninsgesamt Angr. +7 hat.)\nJeder Wertebonus wird einzeln berechnet.\n\nNegative Statuseffekte der Einheit, die \"bis\nnach der nächsten Aktion\" gelten, bleiben aktiv,\nbis dieser Status (Große Strategie) neutralisiert\nwird."
+  },
+  {
+    "key": "MSID_H_双界ヒルダ",
+    "value": "$aVerleiht der Einheit und Verbündeten aus\ndenselben Spielen wie die Einheit\n【Resonanz: Klingen】.\n\nDie Gegner mit der geringsten Entfernung sowie\njeder Gegner im Umkreis von 2 Feldern dieser\nGegner erleiden bis nach ihren nächsten Aktionen\n【Gefroren】und【Geteilte Ausbeute+】.\n\n【Resonanz: Klingen】\nVerleiht Angr./Ges. +4 im Kampf für 1 Zug.\n\n【Gefroren】\nDer Ges.-Unterschied, der nötig ist, damit die\nEinheit Folgeangriffe ausführen kann, wird um\nX erhöht und der Ges.-Unterschied, der nötig ist,\ndamit der Gegner Folgeangriffe ausführen kann,\nwird im Kampf um X verringert (ist Ver. des\nGegners > Ver. der Einheit, gilt: X = 10 + Wert-\nunterschied zwischen Ver.-Werten x2; ansonsten\ngilt: X = 10).\n\n【Geteilte Ausbeute+】\nDie Einheit erleidet im Kampf Angr./Ges./Ver./\nRes. -5 und durch Nicht-Spezialfähigkeiten der\nEinheit ausgelöste \"Schaden wird um X % ver-\nringert\"-Effekte werden aufgehoben (ausgenom-\nmen Spezialangriffe mit Flächenwirkung).\n\nFolgendes gilt für die gesamte Karte einmal pro\nZug: Initiiert der Gegner den Kampf und wird die\nEinheit im Kampf besiegt, erhält dieser Gegner\nnach dem Kampf eine weitere Aktion (dieser Ef-\nfekt hat Vorrang vor anderen ähnlichen Effekten\nbis auf Geteilte Ausbeute; sind dieser Status und\nGeteilte Ausbeute zur gleichen Zeit aktiv, gelten\nsie beide als ausgelöst; ähnliche Effekte bis auf\nGeteilte Ausbeute gelten als nicht ausgelöst)."
+  },
+  {
+    "key": "MSID_H_双界ヒルダ_NOSKW",
+    "value": "$aVerleiht der Einheit und Verbündeten aus\ndenselben Spielen wie die Einheit\n【Resonanz: Klingen】.\n\nDie Gegner mit der geringsten Entfernung sowie\njeder Gegner im Umkreis von 2 Feldern dieser\nGegner erleiden bis nach ihren nächsten Aktionen\n【Gefroren】und【Geteilte Ausbeute+】."
+  },
+  {
+    "key": "MSID_H_双界ヒルダ_SKWINFO",
+    "value": "【Resonanz: Klingen】\nMSKW_双界効果・刃_Data_v1001b_ilia\n【Gefroren】\nMSKW_凍結_短_Data_v1001b_ilia\n【Geteilte Ausbeute+】\nMSKW_戦果移譲・広域_Data_v1001b_ilia"
+  },
+  {
+    "key": "MSKW_双界効果・刃_Data_v1001b_ilia",
+    "value": "Verleiht Angr./Ges. +4 im Kampf für 1 Zug."
+  },
+  {
+    "key": "MSKW_戦果移譲・広域_Data_v1001b_ilia",
+    "value": "Die Einheit erleidet im Kampf Angr./Ges./Ver./\nRes. -5 und durch Nicht-Spezialfähigkeiten der\nEinheit ausgelöste \"Schaden wird um X % ver-\nringert\"-Effekte werden aufgehoben (ausgenom-\nmen Spezialangriffe mit Flächenwirkung).\n\nFolgendes gilt für die gesamte Karte einmal pro\nZug: Initiiert der Gegner den Kampf und wird die\nEinheit im Kampf besiegt, erhält dieser Gegner\nnach dem Kampf eine weitere Aktion (dieser Ef-\nfekt hat Vorrang vor anderen ähnlichen Effekten\nbis auf Geteilte Ausbeute; sind dieser Status und\nGeteilte Ausbeute zur gleichen Zeit aktiv, gelten\nsie beide als ausgelöst; ähnliche Effekte bis auf\nGeteilte Ausbeute gelten als nicht ausgelöst)."
+  },
+  {
+    "key": "MID_CHAPTER_TITLE_CX119",
+    "value": "Nebenquest 120"
+  },
+  {
+    "key": "MID_CHAPTER_CX119",
+    "value": "Zaghafte Ritterin"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1191",
+    "value": "Nebenq. 120: 1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1192",
+    "value": "Nebenq. 120: 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1193",
+    "value": "Nebenq. 120: 3"
+  },
+  {
+    "key": "MID_STAGE_X1191",
+    "value": "Das ist meine Heimat"
+  },
+  {
+    "key": "MID_STAGE_X1192",
+    "value": "Schöne Erinnerungen"
+  },
+  {
+    "key": "MID_STAGE_X1193",
+    "value": "Eine hilfreiche Hand"
+  },
+  {
+    "key": "MID_STAGE_HONOR_T0215",
+    "value": "Treue-Heldenkampf"
+  },
+  {
+    "key": "MID_STAGE_T0215",
+    "value": "M & H"
+  },
+  {
+    "key": "MID_CHAPTER_ST_CX060",
+    "value": "Nebenq. 119+120"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X0118",
+    "value": "Nebenquest 119"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X0119",
+    "value": "Nebenquest 120"
+  },
+  {
+    "key": "MID_STAGE_TITLE_ST_X1119",
+    "value": "Nq. 119+120"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PB300",
+    "value": "Fähigkeiten 300"
+  },
+  {
+    "key": "MID_STAGE_PB300",
+    "value": "Himmelssterne von Ilia"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PC148",
+    "value": "Großmeister 148"
+  },
+  {
+    "key": "MID_STAGE_PC148",
+    "value": "Bündnis im Geiste"
+  }
+]

@@ -1,0 +1,978 @@
+[
+  {
+    "key": "MID_CHAIN_ARENA_HELP_DIALOG_10_v1010",
+    "value": "-Retirada táctica-\nCuatro veces por cada cadena\nde victorias, puedes regresar\na la pantalla anterior sin perder\ntu puntuación ni la cadena\nde victorias. Si reinicias\ntu cadena, se restablecerán\nlas retiradas tácticas."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_119",
+    "value": "$aLa unidad obtiene Ata, Vel, Def y Res + 5 e inflige\n10 puntos de daño adicionales en combate\n(sin contar las habilidades especiales con área\nde efecto). Si la unidad inicia el ataque, permite\nusar【Cadencia】contra cualquier rival situado\nen un radio de X casillas de esta tras el\nenfrentamiento, donde X equivale al alcance\nde la unidad + 1 (no lo permite después\nde usar【Cadencia】;【Cadencia】solo puede\nactivarse por este efecto 1 vez por turno\npara todo el mapa).\n(Hasta el final del turno.)\n\n【Cadencia】\nTras el combate iniciado por la unidad (después\nde que los efectos de las habilidades que se\nactivan tras el enfrentamiento se hayan activado;\nantes de que Movilidad y las habilidades que\nse activan tras la acción se hayan activado;\nse anulan las penalizaciones que permanecen\nactivas durante la acción de la unidad), esta\npuede volver a atacar al enemigo 1 vez desde\nuna distancia específica, independientemente\nde su alcance.\n\nLa unidad sufre un contrataque si se cumple una\nde las condiciones siguientes: si el rival puede\ncontratacar independientemente del alcance\nde la unidad; si el alcance de la unidad es igual\nal del enemigo; o si el alcance del rival es igual\na la distancia entre la unidad y dicho enemigo.\nEl alcance del efecto de esta habilidad se\nconsidera equivalente al alcance del arma\nde la unidad. La casilla de la unidad antes\nde moverse y el movimiento restante del que\ndispone se mantienen igual que lo indicado por\nla habilidad antes de Cadencia. La unidad\nno se puede mover, utilizar un estilo o atacar\nestructuras; la unidad no puede activar\nhabilidades especiales con área de efecto\ny se anulan los efectos que alteran el movimiento\ntras el combate. Si la unidad usa Cadencia\nen un enemigo que se encuentre dentro del\nalcance de otro efecto de Cadencia, se considera\nque esta habilidad ya se ha activado (incluyendo\nel efecto previo; solo se aplica el valor más\nalto; no acumulable; no se activa en Peones\nde Loki o si sufre el efecto de Trampa vidente o\nde una trampa en asaltos etéreos; solo se activa\n1 vez por turno, y únicamente para el batallón\ndel jugador, en los Duelos de invocadores)."
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_119_NOSKW",
+    "value": "$aLa unidad obtiene Ata, Vel, Def y Res + 5 e inflige\n10 puntos de daño adicionales en combate\n(sin contar las habilidades especiales con área\nde efecto). Si la unidad inicia el ataque, permite\nusar【Cadencia】contra cualquier rival situado\nen un radio de X casillas de esta tras el\nenfrentamiento, donde X equivale al alcance\nde la unidad + 1 (no lo permite después\nde usar【Cadencia】;【Cadencia】solo puede\nactivarse por este efecto 1 vez por turno\npara todo el mapa).\n(Hasta el final del turno.)"
+  },
+  {
+    "key": "MID_ENHANCE_FORMAL_HELP_119_SKWINFO",
+    "value": "【Cadencia】\nMSKW_再攻撃_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_再攻撃_Data_v1010a_halloween",
+    "value": "Tras el combate iniciado por la unidad (después\nde que los efectos de las habilidades que se\nactivan tras el enfrentamiento se hayan activado;\nantes de que Movilidad y las habilidades que\nse activan tras la acción se hayan activado;\nse anulan las penalizaciones que permanecen\nactivas durante la acción de la unidad), esta\npuede volver a atacar al enemigo 1 vez desde\nuna distancia específica, independientemente\nde su alcance.\n\nLa unidad sufre un contrataque si se cumple una\nde las condiciones siguientes: si el rival puede\ncontratacar independientemente del alcance\nde la unidad; si el alcance de la unidad es igual\nal del enemigo; o si el alcance del rival es igual\na la distancia entre la unidad y dicho enemigo.\nEl alcance del efecto de esta habilidad se\nconsidera equivalente al alcance del arma\nde la unidad. La casilla de la unidad antes\nde moverse y el movimiento restante del que\ndispone se mantienen igual que lo indicado por\nla habilidad antes de Cadencia. La unidad\nno se puede mover, utilizar un estilo o atacar\nestructuras; la unidad no puede activar\nhabilidades especiales con área de efecto\ny se anulan los efectos que alteran el movimiento\ntras el combate. Si la unidad usa Cadencia\nen un enemigo que se encuentre dentro del\nalcance de otro efecto de Cadencia, se considera\nque esta habilidad ya se ha activado (incluyendo\nel efecto previo; solo se aplica el valor más\nalto; no acumulable; no se activa en Peones\nde Loki o si sufre el efecto de Trampa vidente o\nde una trampa en asaltos etéreos; solo se activa\n1 vez por turno, y únicamente para el batallón\ndel jugador, en los Duelos de invocadores)."
+  },
+  {
+    "key": "MID_ENHANCE_HELP_119",
+    "value": "Permite usar Cadencia contra rivales cercanos\n(1 vez por turno para todo el mapa)."
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_TITLE",
+    "value": "Grandes batallas"
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_A1",
+    "value": "Derrotar a Gromell"
+  },
+  {
+    "key": "MID_MISSION_H_S202610HERO01_A1",
+    "value": "Gana la gran batalla contra Gromell, General\ndel rayo, con Alfonse, Príncipe de Askr,\nen tu batallón."
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_A2",
+    "value": "Gromell contra Gromell"
+  },
+  {
+    "key": "MID_MISSION_H_S202610HERO01_A2",
+    "value": "Gana la gran batalla contra Gromell, General\ndel rayo, en modo extremo o superior con\nGromell, General del rayo, en tu batallón."
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_A3",
+    "value": "Derrotar a Gromell: Alfonse"
+  },
+  {
+    "key": "MID_MISSION_H_S202610HERO01_A3",
+    "value": "Con Alfonse, Príncipe de Askr, derrota\na Gromell, General del rayo, en su versión\nde nivel 40 o superior."
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_A4",
+    "value": "Derrotar a Gromell: 40+"
+  },
+  {
+    "key": "MID_MISSION_H_S202610HERO01_A4",
+    "value": "Con Gromell, General del rayo, derrota\na Gromell, General del rayo, en su versión\nde nivel 40 o superior."
+  },
+  {
+    "key": "MID_MISSION_S202610HERO01_A5",
+    "value": "Derrotar a Gromell: cab."
+  },
+  {
+    "key": "MID_MISSION_H_S202610HERO01_A5",
+    "value": "Gana la gran batalla contra Gromell, General\ndel rayo, en modo extremo o superior\ncon un batallón de unidades de caballería."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA01_DAILY_TITLE",
+    "value": "La Tormenta"
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA01_DAILY_A1",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA01_DAILY_A1",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA01_DAILY_A2",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA01_DAILY_A2",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA01_DAILY_A3",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA01_DAILY_A3",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA01_DAILY_A4",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA01_DAILY_A4",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA02_DAILY_TITLE",
+    "value": "La Tormenta"
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA02_DAILY_A1",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA02_DAILY_A1",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA02_DAILY_A2",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA02_DAILY_A2",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA02_DAILY_A3",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA02_DAILY_A3",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202610SENKA02_DAILY_A4",
+    "value": "Superar mapa"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SENKA02_DAILY_A4",
+    "value": "Supera uno de los mapas finales\nde la Tormenta."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_TITLE",
+    "value": "Pase de Feh"
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A1",
+    "value": "Vencer enemigos"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A1",
+    "value": "Vence a un enemigo."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A2",
+    "value": "Vencer enemigos"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A2",
+    "value": "Vence a un enemigo."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A3",
+    "value": "Vencer enemigos"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A3",
+    "value": "Vence a un enemigo."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A4",
+    "value": "Gladiador"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A4",
+    "value": "Vence a rivales de cualquier\nnivel de dificultad en el coliseo."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A5",
+    "value": "Gladiador"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A5",
+    "value": "Vence a rivales de cualquier\nnivel de dificultad en el coliseo."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A6",
+    "value": "Objetivo: acorazados"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A6",
+    "value": "Vence a enemigos acorazados."
+  },
+  {
+    "key": "MID_MISSION_S202610SUBSC01_A7",
+    "value": "Objetivo: aéreos"
+  },
+  {
+    "key": "MID_MISSION_H_S202610SUBSC01_A7",
+    "value": "Vence a enemigos aéreos."
+  },
+  {
+    "key": "MID_MISSION_W_S202610STORY_P01_TITLE",
+    "value": "¿Truco o trato?"
+  },
+  {
+    "key": "MID_MISSION_W_S202610STORY_P01_A1",
+    "value": "Desvío 129 - 1 / Extremo"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202610STORY_P01_A1",
+    "value": "Supera la 1.ª parte del desvío 129 en modo\nextremo con 4 unidades, incluyendo un\nlancero, en tu batallón y sin sufrir bajas.\n(Las unidades de apoyo no cuentan.)"
+  },
+  {
+    "key": "MID_MISSION_W_S202610STORY_P01_A2",
+    "value": "Desvío 129 - 2 / Extremo"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202610STORY_P01_A2",
+    "value": "Supera la 2.ª parte del desvío 129 en modo\nextremo con 4 unidades, incluyendo una\ncon hacha, en tu batallón y sin sufrir bajas.\n(Las unidades de apoyo no cuentan.)"
+  },
+  {
+    "key": "MID_MISSION_W_S202610STORY_P01_A3",
+    "value": "Desvío 129 - 3 / Extremo"
+  },
+  {
+    "key": "MID_MISSION_H_W_S202610STORY_P01_A3",
+    "value": "Supera la 3.ª parte del desvío 129 en modo\nextremo con 4 unidades, incluyendo un\nespadachín, en tu batallón y sin sufrir bajas.\n(Las unidades de apoyo no cuentan.)"
+  },
+  {
+    "key": "MID_MUSIC_NAME_BGM_MNS_FEL_01",
+    "value": "El mundo de las bestias"
+  },
+  {
+    "key": "MID_MUSIC_NAME_BGM_MNS_FE18_02",
+    "value": "Muchedumbre en Dagsion"
+  },
+  {
+    "key": "MPID_比翼クルト",
+    "value": "Kurt"
+  },
+  {
+    "key": "MPID_SEARCH_比翼クルト",
+    "value": "Kurt"
+  },
+  {
+    "key": "MPID_ローゼ",
+    "value": "Rose"
+  },
+  {
+    "key": "MPID_SEARCH_ローゼ",
+    "value": "Rose"
+  },
+  {
+    "key": "MPID_魔器ハロシア",
+    "value": "Shea"
+  },
+  {
+    "key": "MPID_SEARCH_魔器ハロシア",
+    "value": "Shea"
+  },
+  {
+    "key": "MPID_ハロゴルドマリー",
+    "value": "Goldmary"
+  },
+  {
+    "key": "MPID_SEARCH_ハロゴルドマリー",
+    "value": "Goldmary"
+  },
+  {
+    "key": "MPID_ハロヤナフ",
+    "value": "Janaff"
+  },
+  {
+    "key": "MPID_SEARCH_ハロヤナフ",
+    "value": "Janaff"
+  },
+  {
+    "key": "MEID_グルヴェイグ2",
+    "value": "Gullveig"
+  },
+  {
+    "key": "MPID_HONOR_比翼クルト",
+    "value": "Anhelos de luz"
+  },
+  {
+    "key": "MPID_HONOR_魔器ハロシア",
+    "value": "Guía de la cosecha"
+  },
+  {
+    "key": "MPID_HONOR_ハロゴルドマリー",
+    "value": "Demonio adorable"
+  },
+  {
+    "key": "MPID_HONOR_ハロヤナフ",
+    "value": "Truco o garra"
+  },
+  {
+    "key": "MEID_HONOR_グルヴェイグ2",
+    "value": "Profetisa renacida"
+  },
+  {
+    "key": "MPID_H_比翼クルト",
+    "value": "Kurt, príncipe de Ast, y Rose, princesa de Holtz.\nCogidos de la mano, ofrecen su gratitud\npor las bendiciones de la tierra. Aparecen\nen Fire Emblem Shadows."
+  },
+  {
+    "key": "MPID_H_魔器ハロシア",
+    "value": "Vasalla de corazón puro de la diosa de la luz,\nNaga. Se dedica en cuerpo y alma a intentar\nque el festival de la cosecha de Askr sea todo\nun éxito. Aparece en Fire Emblem Shadows."
+  },
+  {
+    "key": "MPID_H_ハロゴルドマリー",
+    "value": "Caballero de Elusia y vasalla de la princesa\nHortensia. Le encanta presumir de su nuevo\ndisfraz. Aparece en Fire Emblem Engage."
+  },
+  {
+    "key": "MPID_H_ハロヤナフ",
+    "value": "La mano derecha del rey Tibarn de Phoenicis.\nNo aparta su vista de halcón de las festividades.\nAparece en Fire Emblem: Radiant Dawn."
+  },
+  {
+    "key": "MEID_H_グルヴェイグ2",
+    "value": "La profetisa de oro ha vuelto a conseguir\nun cuerpo gracias al Aurr. Ayuda a Seiðr\ncon la búsqueda de su hija."
+  },
+  {
+    "key": "MPID_VOICE_比翼クルト",
+    "value": "Brittany Lauda + Elsie Lovelock"
+  },
+  {
+    "key": "MPID_VOICE_魔器ハロシア",
+    "value": "Kana Shimanuki"
+  },
+  {
+    "key": "MPID_VOICE_ハロゴルドマリー",
+    "value": "Maureen Price"
+  },
+  {
+    "key": "MPID_VOICE_ハロヤナフ",
+    "value": "Kevin Andrew Rivera"
+  },
+  {
+    "key": "MEID_VOICE_グルヴェイグ2",
+    "value": "Alice Himora"
+  },
+  {
+    "key": "MPID_VOICE_伝承ロイEX01",
+    "value": "Ray Chase"
+  },
+  {
+    "key": "MPID_ILLUST_比翼クルト",
+    "value": "HACCAN"
+  },
+  {
+    "key": "MPID_ILLUST_魔器ハロシア",
+    "value": "Asao Urata (うらたあさお)"
+  },
+  {
+    "key": "MPID_ILLUST_ハロゴルドマリー",
+    "value": "ecu (えく)"
+  },
+  {
+    "key": "MPID_ILLUST_ハロヤナフ",
+    "value": "Kita Senri (北千里)"
+  },
+  {
+    "key": "MEID_ILLUST_グルヴェイグ2",
+    "value": "Yoshiku (四々九)"
+  },
+  {
+    "key": "MPID_ILLUST_伝承ロイEX01",
+    "value": "Kasahara"
+  },
+  {
+    "key": "MPID_LEGEND_比翼クルト",
+    "value": "(Las habilidades dobles se pueden usar una vez\npor mapa tocando el botón correspondiente. Las\nunidades desplegadas con Agrupar no cuentan.)\n(Si una unidad cuenta con un estado o una\nhabilidad que le permita usar un estilo, no podrá\nusar habilidades dobles o armonizadas mientras\ntodavía pueda realizar una acción, y sí podrá\nusarlas después de que la unidad haya actuado.)\n\nEfecto estándar 1: Lid\nSi la unidad tiene rareza 5 ★, nivel 40 y la suma\nde sus atributos es inferior a 225, dicha suma\nse considerará 225 en modos como el coliseo.\n(Aparecerán rivales que otorgan más puntos. La\nsuma de atributos no contempla las bonificaciones\npor combinar héroes o por habilidades.)"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_01_比翼クルト",
+    "value": "Utilizan Fuego de Ennea EX desde\nposiciones seguras para derrotar\na 3 enemigos. ¡Cubren el campo\nde batalla de llameante resolución!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_01_魔器ハロシア",
+    "value": "¡Puede atacar a enemigos situados\na 2 casillas y contratacar a cualquier\ndistancia! Bloquea el avance\nde los rivales con hielo."
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_01_ハロゴルドマリー",
+    "value": "¡Encandila al rival con su belleza e\nimpide que se activen sus habilidades\nespeciales! Asesta 3 ataques,\nincluyendo su habilidad especial."
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_01_ハロヤナフ",
+    "value": "Inspecciona el campo de batalla para\nproteger a sus aliados de los efectos\nde Pugna. ¡Aumenta su Vel y ataca\n3 veces seguidas!"
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_09_紋章アイク",
+    "value": "¡Resiste los primeros ataques del rival\ny, luego, sacude el campo de batalla\ncon Gran Éter! Usa su estilo para\natacar a enemigos lejanos."
+  },
+  {
+    "key": "MID_TIPS_Summon_v1010a_halloween_10_伝承リュール女",
+    "value": "¡Ataca 5 veces y aprovecha su\nhabilidad especial! Derrota enemigos\ny se mueve de inmediato a posiciones\nseguras."
+  },
+  {
+    "key": "MSID_第111迷宮の覇者1",
+    "value": "As del asalto DG 1"
+  },
+  {
+    "key": "MSID_SEARCH_第111迷宮の覇者1",
+    "value": "As del asalto DG 1"
+  },
+  {
+    "key": "MSID_第111迷宮の覇者2",
+    "value": "As del asalto DG 2"
+  },
+  {
+    "key": "MSID_SEARCH_第111迷宮の覇者2",
+    "value": "As del asalto DG 2"
+  },
+  {
+    "key": "MSID_第111迷宮の覇者3",
+    "value": "As del asalto DG 3"
+  },
+  {
+    "key": "MSID_SEARCH_第111迷宮の覇者3",
+    "value": "As del asalto DG 3"
+  },
+  {
+    "key": "MSID_イザークの黒剣",
+    "value": "Marca de Isaach"
+  },
+  {
+    "key": "MSID_SEARCH_イザークの黒剣",
+    "value": "Marca de Isaach"
+  },
+  {
+    "key": "MSID_自称怪盗の暗器",
+    "value": "Daga experta"
+  },
+  {
+    "key": "MSID_SEARCH_自称怪盗の暗器",
+    "value": "Daga experta"
+  },
+  {
+    "key": "MSID_覇克・天空・紋",
+    "value": "Gran Éter E"
+  },
+  {
+    "key": "MSID_SEARCH_覇克・天空・紋",
+    "value": "Gran Eter E"
+  },
+  {
+    "key": "MSID_神竜破・承",
+    "value": "Ráfaga dragón II"
+  },
+  {
+    "key": "MSID_SEARCH_神竜破・承",
+    "value": "Rafaga dragon II"
+  },
+  {
+    "key": "MSID_獣人王子王女の佳肴",
+    "value": "Delicias reales"
+  },
+  {
+    "key": "MSID_SEARCH_獣人王子王女の佳肴",
+    "value": "Delicias reales"
+  },
+  {
+    "key": "MSID_魔器・収穫祭の灯火",
+    "value": "Lámpara arcana"
+  },
+  {
+    "key": "MSID_SEARCH_魔器・収穫祭の灯火",
+    "value": "Lampara arcana"
+  },
+  {
+    "key": "MSID_収穫祭の飴の大鎌",
+    "value": "Guadaña dulce"
+  },
+  {
+    "key": "MSID_SEARCH_収穫祭の飴の大鎌",
+    "value": "Guadana dulce"
+  },
+  {
+    "key": "MSID_見守る千里眼の嘴爪",
+    "value": "Garra de guardián"
+  },
+  {
+    "key": "MSID_SEARCH_見守る千里眼の嘴爪",
+    "value": "Garra de guardian"
+  },
+  {
+    "key": "MSID_再来の魔女の聖具",
+    "value": "Profetisa revivida"
+  },
+  {
+    "key": "MSID_SEARCH_再来の魔女の聖具",
+    "value": "Profetisa revivida"
+  },
+  {
+    "key": "MSID_竜の氷茨",
+    "value": "Espina glacial"
+  },
+  {
+    "key": "MSID_SEARCH_竜の氷茨",
+    "value": "Espina glacial"
+  },
+  {
+    "key": "MSID_ナーガ様のために",
+    "value": "Eterna Naga"
+  },
+  {
+    "key": "MSID_SEARCH_ナーガ様のために",
+    "value": "Eterna Naga"
+  },
+  {
+    "key": "MSID_攻速無欠・攻め立て",
+    "value": "Arremetida rauda"
+  },
+  {
+    "key": "MSID_SEARCH_攻速無欠・攻め立て",
+    "value": "Arremetida rauda"
+  },
+  {
+    "key": "MSID_助走・緑への分断",
+    "value": "Inercia esmeralda"
+  },
+  {
+    "key": "MSID_SEARCH_助走・緑への分断",
+    "value": "Inercia esmeralda"
+  },
+  {
+    "key": "MSID_いつか必ず祖国を",
+    "value": "Promesa patria"
+  },
+  {
+    "key": "MSID_SEARCH_いつか必ず祖国を",
+    "value": "Promesa patria"
+  },
+  {
+    "key": "MSID_蒼炎の勇者の剣R",
+    "value": "Ragnell Emblema"
+  },
+  {
+    "key": "MSID_SEARCH_蒼炎の勇者の剣R",
+    "value": "Ragnell Emblema"
+  },
+  {
+    "key": "MSID_H_第111迷宮の覇者1",
+    "value": "Otorga PV + 4 y Ata y Vel + 2."
+  },
+  {
+    "key": "MSID_H_第111迷宮の覇者2",
+    "value": "Otorga PV + 5 y Ata y Vel + 3."
+  },
+  {
+    "key": "MSID_H_第111迷宮の覇者3",
+    "value": "Otorga PV + 6 y Ata y Vel + 4."
+  },
+  {
+    "key": "MSID_H_イザークの黒剣",
+    "value": "$aLa unidad ataca 2 veces independientemente\nde quién inicie el ataque.\n\nLa unidad obtiene Ata, Vel, Def y Res + 5,\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se reduce en 15 puntos\nadicionales el daño de las habilidades especiales\ndel rival en combate (sin contar las habilidades\nespeciales con área de efecto).\n\nSi el rival inicia el ataque, se activa el efecto\nsiguiente al determinar el triángulo de armas:\nsi el rival cuenta como tipo azul, la unidad cuenta\ncomo verde —si el número de casillas existentes\nentre la de la unidad y la del rival (incluyendo\nla de dicho rival) es ≤ 3, este efecto se activará\nhasta en 2 enfrentamientos por turno;\nde lo contrario, se podrá activar un número\nilimitado de veces; no acumulable con efectos\nsimilares; cuando se activa este efecto, se\nconsidera que los efectos similares otorgados\na la unidad también se han activado, y viceversa;\nsin efecto frente a los efectos que se activan\nsegún el tipo, como por ejemplo, \"si la unidad\nse enfrenta a un rival de tipo verde\"—.\n\nSi el rival inicia el ataque, anula los efectos que\naumentan o reducen los atributos junto con\nla ventaja de arma (Triadepto) en la unidad\ny dicho rival.\n\nLa unidad puede usar el【Estilo】siguiente:\n―――― Estilo Triángulo de armas: verde ――――\nAl determinar el triángulo de armas, la unidad\ncuenta como verde (sin efecto frente a los\nefectos que se activan según el tipo, como\npor ejemplo, \"si la unidad se enfrenta a un rival\nde tipo verde\"). Este estilo solo se puede usar\n1 vez por turno.\n――――――――――――――――――――\n\n【Estilo】\nCambia de estilo tocando el botón \"Estilo\"\nen la parte inferior de la pantalla.\n\nEl estilo de una unidad solo se activa cuando\nesta actúa. El uso de Estilo se desactiva cuando\nla unidad se despliega con Agrupar o cuando\nesté equipada con varias habilidades que\ntengan un estilo."
+  },
+  {
+    "key": "MSID_H_イザークの黒剣_NOSKW",
+    "value": "$aLa unidad ataca 2 veces independientemente\nde quién inicie el ataque.\n\nLa unidad obtiene Ata, Vel, Def y Res + 5,\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se reduce en 15 puntos\nadicionales el daño de las habilidades especiales\ndel rival en combate (sin contar las habilidades\nespeciales con área de efecto).\n\nSi el rival inicia el ataque, se activa el efecto\nsiguiente al determinar el triángulo de armas:\nsi el rival cuenta como tipo azul, la unidad cuenta\ncomo verde —si el número de casillas existentes\nentre la de la unidad y la del rival (incluyendo\nla de dicho rival) es ≤ 3, este efecto se activará\nhasta en 2 enfrentamientos por turno;\nde lo contrario, se podrá activar un número\nilimitado de veces; no acumulable con efectos\nsimilares; cuando se activa este efecto, se\nconsidera que los efectos similares otorgados\na la unidad también se han activado, y viceversa;\nsin efecto frente a los efectos que se activan\nsegún el tipo, como por ejemplo, \"si la unidad\nse enfrenta a un rival de tipo verde\"—.\n\nSi el rival inicia el ataque, anula los efectos que\naumentan o reducen los atributos junto con\nla ventaja de arma (Triadepto) en la unidad\ny dicho rival.\n\nLa unidad puede usar el【Estilo】siguiente:\n―――― Estilo Triángulo de armas: verde ――――\nAl determinar el triángulo de armas, la unidad\ncuenta como verde (sin efecto frente a los\nefectos que se activan según el tipo, como\npor ejemplo, \"si la unidad se enfrenta a un rival\nde tipo verde\"). Este estilo solo se puede usar\n1 vez por turno.\n――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_イザークの黒剣_SKWINFO",
+    "value": "【Estilo】\nMSKW_スタイル_短_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_スタイル_短_Data_v1010a_halloween",
+    "value": "Cambia de estilo tocando el botón \"Estilo\"\nen la parte inferior de la pantalla.\n\nEl estilo de una unidad solo se activa cuando\nesta actúa. El uso de Estilo se desactiva cuando\nla unidad se despliega con Agrupar o cuando\nesté equipada con varias habilidades que\ntengan un estilo."
+  },
+  {
+    "key": "MSID_H_自称怪盗の暗器",
+    "value": "$aAl inicio del turno, y hasta que concluya su\npróxima acción, los enemigos más cercanos\na la unidad y los situados en un radio de 2 casillas\nde estos sufren Vel y Def - 7, así como los\nefectos【Exposición】y【Sabotaje】tras actuar\nla unidad (si usa Movilidad, después de haberla\nusado ya).\n\nLa unidad obtiene Ata, Vel, Def y Res + 5, se\nreduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se anulan los efectos que\ngarantizan un ataque doble de los enemigos\ny los que impiden que sea la unidad quien ejecute\nuno en combate.\n\nEfecto:【Daga (7)】\n\n【Exposición】\nLos ataques del enemigo infligen 10 puntos\nde daño adicional.\n\n【Sabotaje】\nInflige una penalización en combate al Ata, Vel\nDef y Res de la unidad igual a la penalización más\nalta de cada atributo entre los aliados situados\nen un radio de dos casillas de la propia unidad.\nCada penalización se calcula por separado.\n\n【Daga (7)】\nTras un ataque, si la unidad actúa, inflige\nDef y Res - 7 al rival y a todos los enemigos\nen un radio de dos casillas a su alrededor\nen su próxima acción."
+  },
+  {
+    "key": "MSID_H_自称怪盗の暗器_NOSKW",
+    "value": "$aAl inicio del turno, y hasta que concluya su\npróxima acción, los enemigos más cercanos\na la unidad y los situados en un radio de 2 casillas\nde estos sufren Vel y Def - 7, así como los\nefectos【Exposición】y【Sabotaje】tras actuar\nla unidad (si usa Movilidad, después de haberla\nusado ya).\n\nLa unidad obtiene Ata, Vel, Def y Res + 5, se\nreduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se anulan los efectos que\ngarantizan un ataque doble de los enemigos\ny los que impiden que sea la unidad quien ejecute\nuno en combate.\n\nEfecto:【Daga (7)】"
+  },
+  {
+    "key": "MSID_H_自称怪盗の暗器_SKWINFO",
+    "value": "【Exposición】\nMSKW_弱点露呈_Data_v1010a_halloween\n【Sabotaje】\nMSKW_混乱_短_Data_v1010a_halloween\n【Daga (7)】\nMSKW_暗器_7_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_弱点露呈_Data_v1010a_halloween",
+    "value": "Los ataques del enemigo infligen 10 puntos\nde daño adicional."
+  },
+  {
+    "key": "MSKW_混乱_短_Data_v1010a_halloween",
+    "value": "Inflige una penalización en combate al Ata, Vel\nDef y Res de la unidad igual a la penalización más\nalta de cada atributo entre los aliados situados\nen un radio de dos casillas de la propia unidad.\nCada penalización se calcula por separado."
+  },
+  {
+    "key": "MSKW_暗器_7_Data_v1010a_halloween",
+    "value": "Tras un ataque, si la unidad actúa, inflige\nDef y Res - 7 al rival y a todos los enemigos\nen un radio de dos casillas a su alrededor\nen su próxima acción."
+  },
+  {
+    "key": "MSID_H_蒼炎の勇者の剣R",
+    "value": "Los aliados situados en una cruz de 3 columnas\ny 3 filas respecto a la unidad obtienen Ata, Vel,\nDef y Res + 5 en combate.\n\nLa unidad y los aliados situados en una cruz\nde 3 columnas y 3 filas respecto a esta obtienen\n- 1 a la cuenta atrás antes de su primer ataque\ndurante el enfrentamiento y, además, cuando\nse activa la habilidad especial de la unidad\no dichos aliados, se anulan los efectos de las\nhabilidades no especiales del rival que reducen\nel daño porcentualmente en combate (sin contar\nlas habilidades especiales con área de efecto).\n\nLa unidad inflige 25 puntos de daño adicionales\n(sin contar las habilidades especiales con área\nde efecto), se reduce en 15 puntos el daño\nde los ataques enemigos (incluso al ocasionar\ndaño con una habilidad especial con área\nde efecto; sin contar las efectuadas por Sombras)\ny se reduce en 15 puntos adicionales el daño\nde las habilidades especiales del rival durante\nel enfrentamiento (incluso al ocasionar daño\ncon una habilidad especial con área de efecto;\nsin contar las efectuadas por Sombras)."
+  },
+  {
+    "key": "MSID_H_神竜の体術R",
+    "value": "$aPermite contratacar independientemente\nde lo lejos que esté el enemigo.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Inspiración divina】y \"se anulan las\nbonificaciones del enemigo en combate\".\n\nLa unidad inflige 25 puntos de daño adicionales\ndurante el enfrentamiento (sin contar las\nhabilidades especiales con área de efecto).\n\n【Inspiración divina】\nEl Ata, Vel, Def y Res de la unidad aumentan\nen una cuantía equivalente a X × 3 en combate,\ndonde X equivale al número de aliados situados\nen un radio de 3 casillas de la unidad que\ncuenten con el efecto Inspiración divina\n(excluyendo a la unidad; máx.: 2). Además,\ndurante el enfrentamiento, la unidad obtiene\n- X a su cuenta atrás antes del primer ataque\ndel rival y recupera X × 4 PV tras atacar\na su rival en combate."
+  },
+  {
+    "key": "MSID_H_神竜の体術R_NOSKW",
+    "value": "$aPermite contratacar independientemente\nde lo lejos que esté el enemigo.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Inspiración divina】y \"se anulan las\nbonificaciones del enemigo en combate\".\n\nLa unidad inflige 25 puntos de daño adicionales\ndurante el enfrentamiento (sin contar las\nhabilidades especiales con área de efecto)."
+  },
+  {
+    "key": "MSID_H_神竜の体術R_SKWINFO",
+    "value": "【Inspiración divina】\nMSKW_神竜の結束_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_神竜の結束_Data_v1010a_halloween",
+    "value": "El Ata, Vel, Def y Res de la unidad aumentan\nen una cuantía equivalente a X × 3 en combate,\ndonde X equivale al número de aliados situados\nen un radio de 3 casillas de la unidad que\ncuenten con el efecto Inspiración divina\n(excluyendo a la unidad; máx.: 2). Además,\ndurante el enfrentamiento, la unidad obtiene\n- X a su cuenta atrás antes del primer ataque\ndel rival y recupera X × 4 PV tras atacar\na su rival en combate."
+  },
+  {
+    "key": "MSID_H_夏陰の霊杖R",
+    "value": "$aSi la unidad usa habilidades de potenciar\natributos o de apoyo de desplazamiento sobre\nun aliado, otorga el efecto【Persuasión】a dicho\naliado hasta el final del turno y la unidad\ndisfrutará de una acción adicional\n(solo 1 vez por turno).\n\nLos aliados en el mapa con el efecto【Persuasión】\nactivo infligen 7 puntos de daño adicionales\nen combate (sin contar las habilidades especiales\ncon área de efecto). Si Protección no se activa,\ndichos aliados atacan 2 veces durante\nel enfrentamiento.\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\ninflige 25 puntos de daño adicionales en combate\n(sin contar las habilidades especiales con área\nde efecto) y, además, si la Vel de la unidad\nsupera la Vel del rival, o si no hay aliados con\nel efecto【Persuasión】activo adyacentes\na la unidad, esta ataca 2 veces durante\nel enfrentamiento.\n\n【Persuasión】\nOtorga un estado que puede activar ciertos\nefectos de habilidades en la unidad."
+  },
+  {
+    "key": "MSID_H_夏陰の霊杖R_NOSKW",
+    "value": "$aSi la unidad usa habilidades de potenciar\natributos o de apoyo de desplazamiento sobre\nun aliado, otorga el efecto【Persuasión】a dicho\naliado hasta el final del turno y la unidad\ndisfrutará de una acción adicional\n(solo 1 vez por turno).\n\nLos aliados en el mapa con el efecto【Persuasión】\nactivo infligen 7 puntos de daño adicionales\nen combate (sin contar las habilidades especiales\ncon área de efecto). Si Protección no se activa,\ndichos aliados atacan 2 veces durante\nel enfrentamiento.\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\ninflige 25 puntos de daño adicionales en combate\n(sin contar las habilidades especiales con área\nde efecto) y, además, si la Vel de la unidad\nsupera la Vel del rival, o si no hay aliados con\nel efecto【Persuasión】activo adyacentes\na la unidad, esta ataca 2 veces durante\nel enfrentamiento."
+  },
+  {
+    "key": "MSID_H_夏陰の霊杖R_SKWINFO",
+    "value": "【Persuasión】\nMSKW_おねだり_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_おねだり_Data_v1010a_halloween",
+    "value": "Otorga un estado que puede activar ciertos\nefectos de habilidades en la unidad."
+  },
+  {
+    "key": "MSID_H_芽生えし心の竜石R",
+    "value": "$aAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nDef y Res + 6 y los efectos【Dracomaleficio】\ny【Regeneración】.\n\nLa unidad obtiene Ata, Vel, Def y Res + 5, inflige\n25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny obtiene - 2 a la cuenta atrás antes del primer\nataque del rival en combate.\n\n【Dracomaleficio】\nInflige Ata, Vel, Def y Res - 5 al enemigo en\ncombate y una penalización a cada uno de\ndichos atributos igual a 5 - la penalización actual\nde cada uno de ellos durante el enfrentamiento\nhasta el final del turno (mín.: 0; cada penalización\nse aplica por separado).\n\n【Regeneración】\nHasta el final del turno, se reduce el efecto\nde【Heridas profundas】en la unidad en un 50 %\nen combate y la unidad recupera un 40 %\nde sus PV máximos cuando empieza\nsu enfrentamiento (se activa tras los efectos\nque infligen daño cuando empieza el combate;\nsolo se aplica el valor más alto; no acumulable).\n\n【Heridas profundas】\nNo se pueden curar los PV de la unidad en su\nsiguiente acción."
+  },
+  {
+    "key": "MSID_H_芽生えし心の竜石R_NOSKW",
+    "value": "$aAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nDef y Res + 6 y los efectos【Dracomaleficio】\ny【Regeneración】.\n\nLa unidad obtiene Ata, Vel, Def y Res + 5, inflige\n25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny obtiene - 2 a la cuenta atrás antes del primer\nataque del rival en combate."
+  },
+  {
+    "key": "MSID_H_芽生えし心の竜石R_SKWINFO",
+    "value": "【Dracomaleficio】\nMSKW_竜呪_Data_v1010a_halloween\n【Regeneración】\nMSKW_治癒_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_治癒_Data_v1010a_halloween_SKWINFO",
+    "value": "【Heridas profundas】\nMSKW_回復不可_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_竜呪_Data_v1010a_halloween",
+    "value": "Inflige Ata, Vel, Def y Res - 5 al enemigo en\ncombate y una penalización a cada uno de\ndichos atributos igual a 5 - la penalización actual\nde cada uno de ellos durante el enfrentamiento\nhasta el final del turno (mín.: 0; cada penalización\nse aplica por separado)."
+  },
+  {
+    "key": "MSKW_治癒_Data_v1010a_halloween",
+    "value": "Hasta el final del turno, se reduce el efecto\nde【Heridas profundas】en la unidad en un 50 %\nen combate y la unidad recupera un 40 %\nde sus PV máximos cuando empieza\nsu enfrentamiento (se activa tras los efectos\nque infligen daño cuando empieza el combate;\nsolo se aplica el valor más alto; no acumulable)."
+  },
+  {
+    "key": "MSKW_回復不可_Data_v1010a_halloween",
+    "value": "No se pueden curar los PV de la unidad en su\nsiguiente acción."
+  },
+  {
+    "key": "MSID_H_武人の鉄剣R",
+    "value": "$aAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 3 casillas de esta obtienen, durante 1 turno,\nAta y Vel + 6 y los efectos【Muro】y【Unión】.\n\nSi la unidad o los aliados situados en un radio\nde 3 casillas de esta tienen bonificaciones de Ata,\nVel, Def o Res tras activarse las habilidades\nde inicio del turno o, al defender en los asaltos\netéreos, tras activarse las habilidades de inicio\ndel turno al inicio del primer turno del enemigo,\notorga, durante 1 turno, + 3 puntos adicionales\na cada atributo correspondiente de la unidad\ny de dichos aliados (máx.: 10; cada mejora\nse aplica por separado).\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se reduce en 15 puntos\nadicionales el daño de las habilidades especiales\ndel rival en combate (sin contar las habilidades\nespeciales con área de efecto).\n\n【Muro】\nLos enemigos con un alcance de 1 no se podrán\ndesplazar por las casillas adyacentes a la unidad\n(sin efecto frente a la habilidad Pasar). Los\nenemigos con un alcance de 2 no se podrán\ndesplazar por un radio de dos casillas de la\nunidad (sin efecto frente a la habilidad Pasar).\n\n【Unión】\nLa unidad obtiene Ata, Vel, Def y Res + X\nen combate, donde X equivale al número\nde aliados en el mapa con el efecto Unión\nactivo × 2 (incluyendo a la unidad; máx.: 8).\n\nSi la unidad usa habilidades de potenciar\natributos o de apoyo de desplazamiento\nsobre un aliado, o viceversa, otorga el efecto\nUnión a dicho aliado hasta el final del turno.\n\nSi la unidad inicia el ataque, los aliados\nsituados en un radio de 3 casillas de esta\nobtienen, hasta el final del turno, el efecto\nUnión tras el enfrentamiento.\n\nSi un aliado situado en un radio de 3 casillas\nde la unidad inicia el ataque, obtiene, hasta\nel final del turno, el efecto Unión tras\nsu combate."
+  },
+  {
+    "key": "MSID_H_武人の鉄剣R_NOSKW",
+    "value": "$aAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 3 casillas de esta obtienen, durante 1 turno,\nAta y Vel + 6 y los efectos【Muro】y【Unión】.\n\nSi la unidad o los aliados situados en un radio\nde 3 casillas de esta tienen bonificaciones de Ata,\nVel, Def o Res tras activarse las habilidades\nde inicio del turno o, al defender en los asaltos\netéreos, tras activarse las habilidades de inicio\ndel turno al inicio del primer turno del enemigo,\notorga, durante 1 turno, + 3 puntos adicionales\na cada atributo correspondiente de la unidad\ny de dichos aliados (máx.: 10; cada mejora\nse aplica por separado).\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se reduce en 15 puntos\nadicionales el daño de las habilidades especiales\ndel rival en combate (sin contar las habilidades\nespeciales con área de efecto)."
+  },
+  {
+    "key": "MSID_H_武人の鉄剣R_SKWINFO",
+    "value": "【Muro】\nMSKW_防壁_短_Data_v1010a_halloween\n【Unión】\nMSKW_団結_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_防壁_短_Data_v1010a_halloween",
+    "value": "Los enemigos con un alcance de 1 no se podrán\ndesplazar por las casillas adyacentes a la unidad\n(sin efecto frente a la habilidad Pasar). Los\nenemigos con un alcance de 2 no se podrán\ndesplazar por un radio de dos casillas de la\nunidad (sin efecto frente a la habilidad Pasar)."
+  },
+  {
+    "key": "MSKW_団結_Data_v1010a_halloween",
+    "value": "La unidad obtiene Ata, Vel, Def y Res + X\nen combate, donde X equivale al número\nde aliados en el mapa con el efecto Unión\nactivo × 2 (incluyendo a la unidad; máx.: 8).\n\nSi la unidad usa habilidades de potenciar\natributos o de apoyo de desplazamiento\nsobre un aliado, o viceversa, otorga el efecto\nUnión a dicho aliado hasta el final del turno.\n\nSi la unidad inicia el ataque, los aliados\nsituados en un radio de 3 casillas de esta\nobtienen, hasta el final del turno, el efecto\nUnión tras el enfrentamiento.\n\nSi un aliado situado en un radio de 3 casillas\nde la unidad inicia el ataque, obtiene, hasta\nel final del turno, el efecto Unión tras\nsu combate."
+  },
+  {
+    "key": "MSID_H_イザークの黒剣R",
+    "value": "La unidad y los aliados situados en una cruz\nde 3 columnas y 3 filas respecto a esta obtienen\nAta, Vel, Def y Res + X (donde X equivale a 10\npara la unidad y a 5 para los aliados), - 1 a la\ncuenta atrás por cada ataque (solo se aplica\nel valor más alto; no acumulable) y, si el rival\ncuenta con habilidades que no sean especiales\ny que reduzcan el daño porcentualmente,\nel efecto de dichas habilidades disminuye\na la mitad en combate (sin contar las habilidades\nespeciales con área de efecto).\n\nLa unidad inflige 25 puntos de daño adicionales\ndurante el enfrentamiento (sin contar las\nhabilidades especiales con área de efecto)."
+  },
+  {
+    "key": "MSID_H_自称怪盗の暗器R",
+    "value": "La unidad obtiene Ata, Vel, Def y Res + 10, así\ncomo una bonificación adicional a su Ata, Vel,\nDef y Res + X, inflige Ata, Vel, Def y Res - X\nal rival —donde X equivale a la bonificación\nactual de cada atributo del rival (cada mejora\ny penalización se calcula por separado)—,\ny la unidad inflige 25 puntos de daño\nadicionales en combate (sin contar las\nhabilidades especiales con área de efecto)."
+  },
+  {
+    "key": "MSID_H_覇克・天空・紋",
+    "value": "$aCuando se ejecuta la habilidad especial, aumenta\nel daño en una cuantía equivalente al X % del Ata\nde la unidad, donde X equivale al número\nde veces que ha atacado el rival durante\neste combate × 10 + 50.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Héroe resplandeciente】,\n【Liberación Ata】y【Liberación Def】.\n\nSi la unidad inicia el ataque, el enemigo ataca\nprimero. Si el rival puede ejecutar un ataque\ndoble, este atacará 2 veces de manera inmediata\nantes del siguiente ataque de la unidad si es\nposible durante el enfrentamiento.\n\nSe reduce el daño de los ataques enemigos\nen un 40 %, pero, si la unidad sufre ataques\nconsecutivos, a partir del segundo, se reduce\nel daño de los ataques enemigos en un 70 %\nen combate (sin contar las habilidades especiales\ncon área de efecto).\n\nLa unidad obtiene - Z a su cuenta atrás después\nde que esta habilidad especial se haya activado\npor primera vez en cada enfrentamiento —donde\nZ equivale al número de veces que ha atacado\nel rival en este combate + 1— y, además,\nsi se activa esta habilidad especial durante el\nenfrentamiento, inflige 5 puntos de daño y + 1\na la cuenta atrás a los enemigos situados en una\ncruz de 3 columnas y 3 filas respecto a la unidad\n(no puede superar el valor máximo de la cuenta\natrás del enemigo). Asimismo, la unidad recupera\nY PV tras el combate, donde Y equivale al número\nde enemigos situados en una cruz de 3 columnas\ny 3 filas respecto a la unidad × 5 + 10 (máx.:\n50 % de los PV máximos de la unidad).\n\n【Héroe resplandeciente】\nPermite contratacar independientemente\nde lo lejos que esté el enemigo.\n\nLa unidad obtiene Ata, Vel, Def y Res + 5 y se\nreduce en 10 puntos el daño que inflige el primer\nataque del enemigo en combate (\"primer ataque\"\nsuele referirse solo al primer golpe; en cambio,\ncon efectos que otorgan \"la unidad ataca\n2 veces\", se refiere al primero y al segundo).\nAdemás, cuando se ejecuta la habilidad especial,\nla unidad inflige una cantidad de daño adicional\nequivalente al valor máximo de su cuenta\natrás × 4 (sin contar las habilidades\nespeciales con área de efecto).\n\n【Liberación Ata】\nEl Ata de la unidad aumenta en combate\nen una cuantía equivalente a 4 + el número\nde efectos de bonificación activos en la unidad\n(máx.: 8; sin contar las bonificaciones\na los atributos).\n\n【Liberación Def】\nLa Def de la unidad aumenta en combate\nen una cuantía equivalente a 4 + el número\nde efectos de bonificación activos en la unidad\n(máx.: 8; sin contar las bonificaciones\na los atributos)."
+  },
+  {
+    "key": "MSID_H_覇克・天空・紋_NOSKW",
+    "value": "$aCuando se ejecuta la habilidad especial, aumenta\nel daño en una cuantía equivalente al X % del Ata\nde la unidad, donde X equivale al número\nde veces que ha atacado el rival durante\neste combate × 10 + 50.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Héroe resplandeciente】,\n【Liberación Ata】y【Liberación Def】.\n\nSi la unidad inicia el ataque, el enemigo ataca\nprimero. Si el rival puede ejecutar un ataque\ndoble, este atacará 2 veces de manera inmediata\nantes del siguiente ataque de la unidad si es\nposible durante el enfrentamiento.\n\nSe reduce el daño de los ataques enemigos\nen un 40 %, pero, si la unidad sufre ataques\nconsecutivos, a partir del segundo, se reduce\nel daño de los ataques enemigos en un 70 %\nen combate (sin contar las habilidades especiales\ncon área de efecto).\n\nLa unidad obtiene - Z a su cuenta atrás después\nde que esta habilidad especial se haya activado\npor primera vez en cada enfrentamiento —donde\nZ equivale al número de veces que ha atacado\nel rival en este combate + 1— y, además,\nsi se activa esta habilidad especial durante el\nenfrentamiento, inflige 5 puntos de daño y + 1\na la cuenta atrás a los enemigos situados en una\ncruz de 3 columnas y 3 filas respecto a la unidad\n(no puede superar el valor máximo de la cuenta\natrás del enemigo). Asimismo, la unidad recupera\nY PV tras el combate, donde Y equivale al número\nde enemigos situados en una cruz de 3 columnas\ny 3 filas respecto a la unidad × 5 + 10 (máx.:\n50 % de los PV máximos de la unidad)."
+  },
+  {
+    "key": "MSID_H_覇克・天空・紋_SKWINFO",
+    "value": "【Héroe resplandeciente】\nMSKW_蒼炎の勇者_Data_v1010a_halloween\n【Liberación Ata】\nMSKW_攻撃の解放_短_Data_v1010a_halloween\n【Liberación Def】\nMSKW_守備の解放_短_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_蒼炎の勇者_Data_v1010a_halloween",
+    "value": "Permite contratacar independientemente\nde lo lejos que esté el enemigo.\n\nLa unidad obtiene Ata, Vel, Def y Res + 5 y se\nreduce en 10 puntos el daño que inflige el primer\nataque del enemigo en combate (\"primer ataque\"\nsuele referirse solo al primer golpe; en cambio,\ncon efectos que otorgan \"la unidad ataca\n2 veces\", se refiere al primero y al segundo).\nAdemás, cuando se ejecuta la habilidad especial,\nla unidad inflige una cantidad de daño adicional\nequivalente al valor máximo de su cuenta\natrás × 4 (sin contar las habilidades\nespeciales con área de efecto)."
+  },
+  {
+    "key": "MSKW_攻撃の解放_短_Data_v1010a_halloween",
+    "value": "El Ata de la unidad aumenta en combate\nen una cuantía equivalente a 4 + el número\nde efectos de bonificación activos en la unidad\n(máx.: 8; sin contar las bonificaciones\na los atributos)."
+  },
+  {
+    "key": "MSKW_守備の解放_短_Data_v1010a_halloween",
+    "value": "La Def de la unidad aumenta en combate\nen una cuantía equivalente a 4 + el número\nde efectos de bonificación activos en la unidad\n(máx.: 8; sin contar las bonificaciones\na los atributos)."
+  },
+  {
+    "key": "MSID_H_神竜破・承",
+    "value": "$aCuando se ejecuta la habilidad especial, la unidad\naumenta el daño en una cuantía equivalente\nal 60 % de su Vel.\n\nAl inicio del turno, la unidad y los aliados con\nlos que comparta una relación de apoyo podrán\nmoverse 1 casilla más (solo ese turno;\nno acumulable).\n\nAl inicio del turno del jugador o, al defender\nen los asaltos etéreos, al inicio del primer turno\ndel enemigo, si no hay aliados en el mapa\ncon los que la unidad comparta una relación\nde apoyo, otorga los efectos【Vínculo】y \"la\nunidad podrá moverse 1 casilla más\" (solo ese\nturno; no acumulable) a los aliados con el valor\nde Ata más alto al inicio de la batalla (\"al inicio\nde la batalla\" excluye los aumentos de Ata\notorgados tras desplegar a dichos aliados,\ncomo los efectos míticos o legendarios, héroes\nde temporada, Gran talento, etc.).\n\nCuando se activa la habilidad especial de la\nunidad, de los aliados con los que comparta\nuna relación de apoyo y de cualquier aliado\ncon el efecto【Vínculo】activo, se anulan los\nefectos de las habilidades no especiales del rival\nque reducen el daño porcentualmente\nen combate (sin contar las habilidades\nespeciales con área de efecto).\n\nSe reduce en un 40 % el daño de los ataques\nenemigos durante el enfrentamiento a los aliados\ncon los que la unidad comparta una relación\nde apoyo y a los aliados con el efecto【Vínculo】\nactivo (sin contar las habilidades especiales\ncon área de efecto; se considera equivalente\nal efecto de reducción de daño de una habilidad\nespecial; este efecto se activa solo 1 vez por\nturno si el rival inicia el ataque y el número\nde casillas existentes entre la de dichos aliados\ny la del rival —incluyendo la de dicho rival—\nes ≤ 3; este efecto se puede activar múltiples\nveces si los aliados inician el ataque, o si el rival\ninicia el ataque y el número de casillas existentes\nentre la de dichos aliados y la del rival\n—incluyendo la de dicho rival— es ≥ 4).\n\nSe reduce en un 40 % el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto), se anulan los efectos que\naceleran la cuenta atrás del enemigo y los que\nretrasan la de la unidad en combate y, además,\nsi la unidad puede realizar un ataque doble\nal reducirse en 10 puntos la diferencia de Vel\nnecesaria para ejecutarlo (sin contar los ataques\ndobles que se han garantizado o impedido), se\nactiva【Ataque incesante 100 %】durante\nel enfrentamiento.\n\n【Vínculo】\nOtorga un estado que puede activar los efectos\nde determinadas habilidades de la unidad\nhasta el final del turno.\n\n【Ataque incesante 100 %】\nInmediatamente después de ejecutar un ataque\ndoble, la unidad realiza otro ataque adicional\ne inflige un 100 % de su daño normal\n(si la unidad no puede ejecutar un ataque doble,\neste efecto se activa en el momento en el que\nel segundo ataque hubiera tenido lugar; este\nefecto se considera un ataque doble, así que\nlos efectos que reducen el daño en combate\nse siguen aplicando, pero se ignoran los que\nimpiden los ataques dobles o que se ataque\ndos veces; solo se aplica el valor más alto;\nno acumulable)."
+  },
+  {
+    "key": "MSID_H_神竜破・承_NOSKW",
+    "value": "$aCuando se ejecuta la habilidad especial, la unidad\naumenta el daño en una cuantía equivalente\nal 60 % de su Vel.\n\nAl inicio del turno, la unidad y los aliados con\nlos que comparta una relación de apoyo podrán\nmoverse 1 casilla más (solo ese turno;\nno acumulable).\n\nAl inicio del turno del jugador o, al defender\nen los asaltos etéreos, al inicio del primer turno\ndel enemigo, si no hay aliados en el mapa\ncon los que la unidad comparta una relación\nde apoyo, otorga los efectos【Vínculo】y \"la\nunidad podrá moverse 1 casilla más\" (solo ese\nturno; no acumulable) a los aliados con el valor\nde Ata más alto al inicio de la batalla (\"al inicio\nde la batalla\" excluye los aumentos de Ata\notorgados tras desplegar a dichos aliados,\ncomo los efectos míticos o legendarios, héroes\nde temporada, Gran talento, etc.).\n\nCuando se activa la habilidad especial de la\nunidad, de los aliados con los que comparta\nuna relación de apoyo y de cualquier aliado\ncon el efecto【Vínculo】activo, se anulan los\nefectos de las habilidades no especiales del rival\nque reducen el daño porcentualmente\nen combate (sin contar las habilidades\nespeciales con área de efecto).\n\nSe reduce en un 40 % el daño de los ataques\nenemigos durante el enfrentamiento a los aliados\ncon los que la unidad comparta una relación\nde apoyo y a los aliados con el efecto【Vínculo】\nactivo (sin contar las habilidades especiales\ncon área de efecto; se considera equivalente\nal efecto de reducción de daño de una habilidad\nespecial; este efecto se activa solo 1 vez por\nturno si el rival inicia el ataque y el número\nde casillas existentes entre la de dichos aliados\ny la del rival —incluyendo la de dicho rival—\nes ≤ 3; este efecto se puede activar múltiples\nveces si los aliados inician el ataque, o si el rival\ninicia el ataque y el número de casillas existentes\nentre la de dichos aliados y la del rival\n—incluyendo la de dicho rival— es ≥ 4).\n\nSe reduce en un 40 % el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto), se anulan los efectos que\naceleran la cuenta atrás del enemigo y los que\nretrasan la de la unidad en combate y, además,\nsi la unidad puede realizar un ataque doble\nal reducirse en 10 puntos la diferencia de Vel\nnecesaria para ejecutarlo (sin contar los ataques\ndobles que se han garantizado o impedido), se\nactiva【Ataque incesante 100 %】durante\nel enfrentamiento."
+  },
+  {
+    "key": "MSID_H_神竜破・承_SKWINFO",
+    "value": "【Vínculo】\nMSKW_縁_Data_v1010a_halloween\n【Ataque incesante 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_縁_Data_v1010a_halloween",
+    "value": "Otorga un estado que puede activar los efectos\nde determinadas habilidades de la unidad\nhasta el final del turno."
+  },
+  {
+    "key": "MSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween",
+    "value": "Inmediatamente después de ejecutar un ataque\ndoble, la unidad realiza otro ataque adicional\ne inflige un 100 % de su daño normal\n(si la unidad no puede ejecutar un ataque doble,\neste efecto se activa en el momento en el que\nel segundo ataque hubiera tenido lugar; este\nefecto se considera un ataque doble, así que\nlos efectos que reducen el daño en combate\nse siguen aplicando, pero se ignoran los que\nimpiden los ataques dobles o que se ataque\ndos veces; solo se aplica el valor más alto;\nno acumulable)."
+  },
+  {
+    "key": "MSID_H_獣人王子王女の佳肴",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\nAl inicio del turno, y hasta que concluya\nsu próxima acción, los enemigos más cercanos\na la unidad y los situados en un radio de 2 casillas\nde estos sufren los efectos【Grillete de Vel】,\n【Grillete de Res】y【Discordia】tras actuar\nla unidad (si usa Movilidad, después de haberla\nusado ya).\n\nLa unidad obtiene Ata, Vel, Def y Res + 15,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny se reduce en 15 puntos el daño de los ataques\nenemigos en combate (sin contar las habilidades\nespeciales con área de efecto).\n\nSi la unidad inicia el ataque, se activan\nlos siguientes efectos tras el enfrentamiento\n(excepto después de usar【Cadencia】):\nlos enemigos situados en un radio de 3 columnas\ny 3 filas respecto al objetivo sufren los efectos\n【Grillete de Vel】,【Grillete de Res】y【Discordia】\nen su próxima acción; aplica, hasta el final del\nturno, Vena divina: llama a las casillas situadas\nen un radio de 3 columnas y 3 filas respecto\nal objetivo; y permite usar el efecto【Cadencia】\nen enemigos situados en un radio de 3 columnas\ny 3 filas respecto al objetivo (1 vez por turno).\n\nLa unidad puede usar el estilo siguiente:\n―――――― Estilo Fuego de Ennea EX ――――――\nLa unidad puede atacar a enemigos situados\nen un radio de 6 casillas a su alrededor y en una\ncruz de 3 columnas y 3 filas respecto a ella\nindependientemente del alcance de la unidad.\n\nLa unidad sufre un contrataque si se cumple una\nde las condiciones siguientes: si el rival es una\nunidad acorazada con un alcance de 2; si el\nrival puede contratacar independientemente\ndel alcance de la unidad; o si el alcance del rival\nes igual a la distancia entre la unidad y dicho\nenemigo.\n\nLa unidad no se puede mover o atacar\nestructuras, se anulan los efectos que alteran\nel movimiento tras el combate, la unidad no\npuede activar habilidades especiales con área\nde efecto y el movimiento restante otorgado\npor Movilidad se considera 0. El alcance del\nefecto de esta habilidad se considera 2. Este\nestilo solo se puede usar 1 vez por turno.\n――――――――――――――――――――――――――\n\n【Grillete de Vel】\nInflige una penalización en combate a la Vel\nde la unidad igual al número de efectos\nde penalización activos en ella + 4\n(máx.: 8; sin contar las penalizaciones\na los atributos).\n\n【Grillete de Res】\nInflige una penalización en combate a la Res\nde la unidad igual al número de efectos\nde penalización activos en ella + 4 (máx.: 8;\nsin contar las penalizaciones a los atributos).\n\n【Discordia】\nInflige Ata, Vel, Def y Res - X a la unidad\nen combate, donde X equivale a 2 + el número\nde aliados situados en un radio de dos casillas\nde la unidad (hasta un máximo de 5).\n\n【Cadencia】\nTras el combate iniciado por la unidad (después\nde que los efectos de las habilidades que se\nactivan tras el enfrentamiento se hayan activado;\nantes de que Movilidad y las habilidades que\nse activan tras la acción se hayan activado;\nse anulan las penalizaciones que permanecen\nactivas durante la acción de la unidad), esta\npuede volver a atacar al enemigo 1 vez desde\nuna distancia específica, independientemente\nde su alcance.\n\nLa unidad sufre un contrataque si se cumple una\nde las condiciones siguientes: si el rival puede\ncontratacar independientemente del alcance\nde la unidad; si el alcance de la unidad es igual\nal del enemigo; o si el alcance del rival es igual\na la distancia entre la unidad y dicho enemigo.\nEl alcance del efecto de esta habilidad se\nconsidera equivalente al alcance del arma\nde la unidad. La casilla de la unidad antes\nde moverse y el movimiento restante del que\ndispone se mantienen igual que lo indicado por\nla habilidad antes de Cadencia. La unidad\nno se puede mover, utilizar un estilo o atacar\nestructuras; la unidad no puede activar\nhabilidades especiales con área de efecto\ny se anulan los efectos que alteran el movimiento\ntras el combate. Si la unidad usa Cadencia\nen un enemigo que se encuentre dentro del\nalcance de otro efecto de Cadencia, se considera\nque esta habilidad ya se ha activado (incluyendo\nel efecto previo; solo se aplica el valor más\nalto; no acumulable; no se activa en Peones\nde Loki o si sufre el efecto de Trampa vidente o\nde una trampa en asaltos etéreos; solo se activa\n1 vez por turno, y únicamente para el batallón\ndel jugador, en los Duelos de invocadores)."
+  },
+  {
+    "key": "MSID_H_獣人王子王女の佳肴_NOSKW",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\nAl inicio del turno, y hasta que concluya\nsu próxima acción, los enemigos más cercanos\na la unidad y los situados en un radio de 2 casillas\nde estos sufren los efectos【Grillete de Vel】,\n【Grillete de Res】y【Discordia】tras actuar\nla unidad (si usa Movilidad, después de haberla\nusado ya).\n\nLa unidad obtiene Ata, Vel, Def y Res + 15,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny se reduce en 15 puntos el daño de los ataques\nenemigos en combate (sin contar las habilidades\nespeciales con área de efecto).\n\nSi la unidad inicia el ataque, se activan\nlos siguientes efectos tras el enfrentamiento\n(excepto después de usar【Cadencia】):\nlos enemigos situados en un radio de 3 columnas\ny 3 filas respecto al objetivo sufren los efectos\n【Grillete de Vel】,【Grillete de Res】y【Discordia】\nen su próxima acción; aplica, hasta el final del\nturno, Vena divina: llama a las casillas situadas\nen un radio de 3 columnas y 3 filas respecto\nal objetivo; y permite usar el efecto【Cadencia】\nen enemigos situados en un radio de 3 columnas\ny 3 filas respecto al objetivo (1 vez por turno).\n\nLa unidad puede usar el estilo siguiente:\n―――――― Estilo Fuego de Ennea EX ――――――\nLa unidad puede atacar a enemigos situados\nen un radio de 6 casillas a su alrededor y en una\ncruz de 3 columnas y 3 filas respecto a ella\nindependientemente del alcance de la unidad.\n\nLa unidad sufre un contrataque si se cumple una\nde las condiciones siguientes: si el rival es una\nunidad acorazada con un alcance de 2; si el\nrival puede contratacar independientemente\ndel alcance de la unidad; o si el alcance del rival\nes igual a la distancia entre la unidad y dicho\nenemigo.\n\nLa unidad no se puede mover o atacar\nestructuras, se anulan los efectos que alteran\nel movimiento tras el combate, la unidad no\npuede activar habilidades especiales con área\nde efecto y el movimiento restante otorgado\npor Movilidad se considera 0. El alcance del\nefecto de esta habilidad se considera 2. Este\nestilo solo se puede usar 1 vez por turno.\n――――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_獣人王子王女の佳肴_SKWINFO",
+    "value": "【Grillete de Vel】\nMSKW_速さの枷_短_Data_v1010a_halloween\n【Grillete de Res】\nMSKW_魔防の枷_短_Data_v1010a_halloween\n【Discordia】\nMSKW_不和_短_Data_v1010a_halloween\n【Cadencia】\nMSKW_再攻撃_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_速さの枷_短_Data_v1010a_halloween",
+    "value": "Inflige una penalización en combate a la Vel\nde la unidad igual al número de efectos\nde penalización activos en ella + 4\n(máx.: 8; sin contar las penalizaciones\na los atributos)."
+  },
+  {
+    "key": "MSKW_魔防の枷_短_Data_v1010a_halloween",
+    "value": "Inflige una penalización en combate a la Res\nde la unidad igual al número de efectos\nde penalización activos en ella + 4 (máx.: 8;\nsin contar las penalizaciones a los atributos)."
+  },
+  {
+    "key": "MSKW_不和_短_Data_v1010a_halloween",
+    "value": "Inflige Ata, Vel, Def y Res - X a la unidad\nen combate, donde X equivale a 2 + el número\nde aliados situados en un radio de dos casillas\nde la unidad (hasta un máximo de 5)."
+  },
+  {
+    "key": "MSID_H_魔器・収穫祭の灯火",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás. Permite contratacar\nindependientemente de lo lejos que esté\nel enemigo. Contra enemigos con alcance de 2,\nel daño se calcula a partir de su Def o Res\n(la que tenga el valor más bajo).\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nVel y Res + 6 y los efectos【Empatía】y \"- 1 a la\ncuenta atrás por cada ataque en combate (solo\nse aplica el valor más alto; no acumulable)\".\n\nLa unidad obtiene Ata, Vel, Def y Res + 16,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto),\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto), se reduce en 15 puntos\nadicionales el daño de las habilidades especiales\ndel rival durante el enfrentamiento (sin contar\nlas habilidades especiales con área de efecto).\nAdemás, la unidad recupera 10 PV tras\nel combate.\n\nLa unidad puede usar el【Estilo de arcana】\nsiguiente:\n―――――― Estilo Lámpara arcana ――――――\nLa unidad puede atacar a enemigos situados\na 2 casillas respecto a ella (no puede atacar\na rivales adyacentes).\n\nLa unidad inflige 10 puntos de daño adicionales\ndurante el enfrentamiento (sin contar\nlas habilidades especiales con área de efecto).\n\nNo podrá desplazarse por un radio de 2 casillas\ndel rival que haya activado el efecto Muro (sin\nefecto frente a la habilidad Pasar). La unidad\nsufre un contrataque si se cumple una de las\ncondiciones siguientes: si el rival es una unidad\nacorazada con un alcance de 1; si el rival puede\ncontratacar independientemente del alcance\nde la unidad; o si el alcance del rival es igual\na la distancia entre la unidad y dicho enemigo.\n\nSe anulan los efectos que alteran el movimiento\ntras el combate. El alcance del efecto de esta\nhabilidad se considera 1. Este estilo solo\nse puede usar 1 vez por turno.\n―――――――――――――――――――――――――\n\n【Empatía】\nEl Ata, Vel, Def y Res de la unidad aumentan\nen una cuantía equivalente al número de tipos\nde efectos de bonificación y penalización\nactivos en el batallón del jugador y del rival en\ncombate (máx.: 7; sin contar las bonificaciones\ny las penalizaciones a los atributos).\n\n【Estilo de arcana】\nCambia de estilo tocando el botón \"Estilo\"\nen la parte inferior de la pantalla.\n\nEl estilo de una unidad solo se activa cuando\nesta actúa. El estilo de esta arma arcana\nse desactiva cuando la unidad se despliega\ncon Agrupar o cuando esté equipada con\nhabilidades (sin contar los efectos de estado)\nque puedan activar otros estilos (en su lugar,\nse podrán activar los estilos de dichas\nhabilidades)."
+  },
+  {
+    "key": "MSID_H_魔器・収穫祭の灯火_NOSKW",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás. Permite contratacar\nindependientemente de lo lejos que esté\nel enemigo. Contra enemigos con alcance de 2,\nel daño se calcula a partir de su Def o Res\n(la que tenga el valor más bajo).\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nVel y Res + 6 y los efectos【Empatía】y \"- 1 a la\ncuenta atrás por cada ataque en combate (solo\nse aplica el valor más alto; no acumulable)\".\n\nLa unidad obtiene Ata, Vel, Def y Res + 16,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto),\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto), se reduce en 15 puntos\nadicionales el daño de las habilidades especiales\ndel rival durante el enfrentamiento (sin contar\nlas habilidades especiales con área de efecto).\nAdemás, la unidad recupera 10 PV tras\nel combate.\n\nLa unidad puede usar el【Estilo de arcana】\nsiguiente:\n―――――― Estilo Lámpara arcana ――――――\nLa unidad puede atacar a enemigos situados\na 2 casillas respecto a ella (no puede atacar\na rivales adyacentes).\n\nLa unidad inflige 10 puntos de daño adicionales\ndurante el enfrentamiento (sin contar\nlas habilidades especiales con área de efecto).\n\nNo podrá desplazarse por un radio de 2 casillas\ndel rival que haya activado el efecto Muro (sin\nefecto frente a la habilidad Pasar). La unidad\nsufre un contrataque si se cumple una de las\ncondiciones siguientes: si el rival es una unidad\nacorazada con un alcance de 1; si el rival puede\ncontratacar independientemente del alcance\nde la unidad; o si el alcance del rival es igual\na la distancia entre la unidad y dicho enemigo.\n\nSe anulan los efectos que alteran el movimiento\ntras el combate. El alcance del efecto de esta\nhabilidad se considera 1. Este estilo solo\nse puede usar 1 vez por turno.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_魔器・収穫祭の灯火_SKWINFO",
+    "value": "【Empatía】\nMSKW_多感_補足短_Data_v1010a_halloween\n【Estilo de arcana】\nMSKW_スタイル・魔器_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_多感_補足短_Data_v1010a_halloween",
+    "value": "El Ata, Vel, Def y Res de la unidad aumentan\nen una cuantía equivalente al número de tipos\nde efectos de bonificación y penalización\nactivos en el batallón del jugador y del rival en\ncombate (máx.: 7; sin contar las bonificaciones\ny las penalizaciones a los atributos)."
+  },
+  {
+    "key": "MSKW_スタイル・魔器_Data_v1010a_halloween",
+    "value": "Cambia de estilo tocando el botón \"Estilo\"\nen la parte inferior de la pantalla.\n\nEl estilo de una unidad solo se activa cuando\nesta actúa. El estilo de esta arma arcana\nse desactiva cuando la unidad se despliega\ncon Agrupar o cuando esté equipada con\nhabilidades (sin contar los efectos de estado)\nque puedan activar otros estilos (en su lugar,\nse podrán activar los estilos de dichas\nhabilidades)."
+  },
+  {
+    "key": "MSID_H_収穫祭の飴の大鎌",
+    "value": "$aPermite usar【Movilidad (Dist. +1; Máximo: ４)】.\nFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\nLos enemigos situados en una cruz de 3 columnas\ny 3 filas respecto a la unidad sufren Ata, Vel, Def\ny Res - X × 5, se anulan sus bonificaciones en\ncombate y, además, si las habilidades especiales\nde dichos enemigos pueden activarse al atacar\nestos, se inflige + X a su cuenta atrás antes de\nsus primeros ataques durante el enfrentamiento\n(no puede superar el valor máximo de la cuenta\natrás del rival; si el rival tiene Def ≥ Res al inicio\ndel combate, X = 2; de lo contrario, X = 1).\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto),\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se reduce en 15 puntos\nadicionales el daño de las habilidades especiales\ndel rival durante el enfrentamiento (sin contar\nlas habilidades especiales con área de efecto).\nSi la unidad puede realizar un ataque doble\nal reducirse en 10 puntos la diferencia de Vel\nnecesaria para ejecutarlo (sin contar los ataques\ndobles que se han garantizado o impedido),\nse activa【Ataque incesante 100 %】en combate.\n\n【Movilidad (Dist. +1; Máximo: ４)】\nDespués de atacar, usar una habilidad de apoyo\no destruir una estructura, la unidad puede\nmoverse un número de casillas igual a las que\nhubiera entre su posición inicial y final antes\nde realizar dicha acción + 1 (máx.: ４).\n\n【Ataque incesante 100 %】\nInmediatamente después de ejecutar un ataque\ndoble, la unidad realiza otro ataque adicional\ne inflige un 100 % de su daño normal\n(si la unidad no puede ejecutar un ataque doble,\neste efecto se activa en el momento en el que\nel segundo ataque hubiera tenido lugar; este\nefecto se considera un ataque doble, así que\nlos efectos que reducen el daño en combate\nse siguen aplicando, pero se ignoran los que\nimpiden los ataques dobles o que se ataque\ndos veces; solo se aplica el valor más alto;\nno acumulable)."
+  },
+  {
+    "key": "MSID_H_収穫祭の飴の大鎌_NOSKW",
+    "value": "$aPermite usar【Movilidad (Dist. +1; Máximo: ４)】.\nFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\nLos enemigos situados en una cruz de 3 columnas\ny 3 filas respecto a la unidad sufren Ata, Vel, Def\ny Res - X × 5, se anulan sus bonificaciones en\ncombate y, además, si las habilidades especiales\nde dichos enemigos pueden activarse al atacar\nestos, se inflige + X a su cuenta atrás antes de\nsus primeros ataques durante el enfrentamiento\n(no puede superar el valor máximo de la cuenta\natrás del rival; si el rival tiene Def ≥ Res al inicio\ndel combate, X = 2; de lo contrario, X = 1).\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\ninflige 25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto),\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y se reduce en 15 puntos\nadicionales el daño de las habilidades especiales\ndel rival durante el enfrentamiento (sin contar\nlas habilidades especiales con área de efecto).\nSi la unidad puede realizar un ataque doble\nal reducirse en 10 puntos la diferencia de Vel\nnecesaria para ejecutarlo (sin contar los ataques\ndobles que se han garantizado o impedido),\nse activa【Ataque incesante 100 %】en combate."
+  },
+  {
+    "key": "MSID_H_収穫祭の飴の大鎌_SKWINFO",
+    "value": "【Movilidad (Dist. +1; Máximo: ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1010a_halloween\n【Ataque incesante 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1010a_halloween",
+    "value": "Después de atacar, usar una habilidad de apoyo\no destruir una estructura, la unidad puede\nmoverse un número de casillas igual a las que\nhubiera entre su posición inicial y final antes\nde realizar dicha acción + 1 (máx.: ４)."
+  },
+  {
+    "key": "MSID_H_見守る千里眼の嘴爪",
+    "value": "$aPermite usar【Movilidad (Dist. +1; Máximo: ４)】.\nFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\n【Pugna】no afecta a la unidad y los aliados\nsituados en una cruz de 3 columnas y 3 filas\nrespecto a esta (excepto cuando se despliegan\ncomo pareja con Agrupar).\n\nLa unidad y los aliados situados en una cruz\nde 3 columnas y 3 filas respecto a esta obtienen\nAta, Vel, Def y Res + X (donde X equivale a 15\npara la unidad y a 5 para los aliados) y, si el rival\ncuenta con habilidades que no sean especiales\ny que reduzcan el daño porcentualmente, el\nefecto de dichas habilidades disminuye a la mitad\nen combate (sin contar las habilidades especiales\ncon área de efecto). Además, si la Vel de la\nunidad o dichos aliados supera la Vel del\nenemigo, se anulan los efectos que garantizan\nun ataque doble de los enemigos y los que\nimpiden que sean la unidad o dichos aliados\nquienes ejecuten uno durante el enfrentamiento.\n\nLa unidad inflige 25 puntos de daño adicionales\n(sin contar las habilidades especiales con área\nde efecto), se reduce en 15 puntos el daño de\nlos ataques enemigos (sin contar las habilidades\nespeciales con área de efecto) y se reduce\nen 15 puntos adicionales el daño de las\nhabilidades especiales del rival en combate\n(sin contar las habilidades especiales con área\nde efecto). Si la unidad puede realizar un ataque\ndoble al reducirse en 10 puntos la diferencia\nde Vel necesaria para ejecutarlo (sin contar\nlos ataques dobles que se han garantizado\no impedido), se activa【Ataque incesante 100 %】\ndurante el enfrentamiento.\n\nAl inicio del turno, si solo hay aliados dragones\no bestias adyacentes, o si no hay ningún aliado\nadyacente, la unidad se transforma (de lo\ncontrario, vuelve a su forma original). Si se\ntransforma, obtiene Ata + 2 y podrá moverse\n1 casilla más (solo ese turno; no acumulable).\n\n【Movilidad (Dist. +1; Máximo: ４)】\nDespués de atacar, usar una habilidad de apoyo\no destruir una estructura, la unidad puede\nmoverse un número de casillas igual a las que\nhubiera entre su posición inicial y final antes\nde realizar dicha acción + 1 (máx.: ４).\n\n【Pugna】\nAnula las habilidades de todos los aliados\nen combate, excepto las de la unidad.\n\n【Ataque incesante 100 %】\nInmediatamente después de ejecutar un ataque\ndoble, la unidad realiza otro ataque adicional\ne inflige un 100 % de su daño normal\n(si la unidad no puede ejecutar un ataque doble,\neste efecto se activa en el momento en el que\nel segundo ataque hubiera tenido lugar; este\nefecto se considera un ataque doble, así que\nlos efectos que reducen el daño en combate\nse siguen aplicando, pero se ignoran los que\nimpiden los ataques dobles o que se ataque\ndos veces; solo se aplica el valor más alto;\nno acumulable)."
+  },
+  {
+    "key": "MSID_H_見守る千里眼の嘴爪_NOSKW",
+    "value": "$aPermite usar【Movilidad (Dist. +1; Máximo: ４)】.\nFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\n【Pugna】no afecta a la unidad y los aliados\nsituados en una cruz de 3 columnas y 3 filas\nrespecto a esta (excepto cuando se despliegan\ncomo pareja con Agrupar).\n\nLa unidad y los aliados situados en una cruz\nde 3 columnas y 3 filas respecto a esta obtienen\nAta, Vel, Def y Res + X (donde X equivale a 15\npara la unidad y a 5 para los aliados) y, si el rival\ncuenta con habilidades que no sean especiales\ny que reduzcan el daño porcentualmente, el\nefecto de dichas habilidades disminuye a la mitad\nen combate (sin contar las habilidades especiales\ncon área de efecto). Además, si la Vel de la\nunidad o dichos aliados supera la Vel del\nenemigo, se anulan los efectos que garantizan\nun ataque doble de los enemigos y los que\nimpiden que sean la unidad o dichos aliados\nquienes ejecuten uno durante el enfrentamiento.\n\nLa unidad inflige 25 puntos de daño adicionales\n(sin contar las habilidades especiales con área\nde efecto), se reduce en 15 puntos el daño de\nlos ataques enemigos (sin contar las habilidades\nespeciales con área de efecto) y se reduce\nen 15 puntos adicionales el daño de las\nhabilidades especiales del rival en combate\n(sin contar las habilidades especiales con área\nde efecto). Si la unidad puede realizar un ataque\ndoble al reducirse en 10 puntos la diferencia\nde Vel necesaria para ejecutarlo (sin contar\nlos ataques dobles que se han garantizado\no impedido), se activa【Ataque incesante 100 %】\ndurante el enfrentamiento.\n\nAl inicio del turno, si solo hay aliados dragones\no bestias adyacentes, o si no hay ningún aliado\nadyacente, la unidad se transforma (de lo\ncontrario, vuelve a su forma original). Si se\ntransforma, obtiene Ata + 2 y podrá moverse\n1 casilla más (solo ese turno; no acumulable)."
+  },
+  {
+    "key": "MSID_H_見守る千里眼の嘴爪_SKWINFO",
+    "value": "【Movilidad (Dist. +1; Máximo: ４)】\nMSKW_再移動（マス間の距離＋１）_補足短_４_Data_v1010a_halloween\n【Pugna】\nMSKW_暗闘_短_Data_v1010a_halloween\n【Ataque incesante 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_暗闘_短_Data_v1010a_halloween",
+    "value": "Anula las habilidades de todos los aliados\nen combate, excepto las de la unidad."
+  },
+  {
+    "key": "MSID_H_再来の魔女の聖具",
+    "value": "$aPermite usar Movilidad (Dist.; Máx.: 3; Mín.: 1).\nFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Dilatación del tiempo】,\n【Pulso preventivo】y【Ataque doble nulo】.\n\nLa unidad obtiene Ata, Vel, Def y Res + 15, inflige\n25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny se reduce en 15 puntos el daño de los ataques\nenemigos en combate (sin contar las habilidades\nespeciales con área de efecto). Si la unidad\npuede realizar un ataque doble al reducirse\nen 10 puntos la diferencia de Vel necesaria para\nejecutarlo (sin contar los ataques dobles que\nse han garantizado o impedido), se activa\n【Ataque incesante 100 %】durante\nel enfrentamiento.\n\n【Dilatación del tiempo】\nLa unidad obtiene Ata, Vel, Def y Res + 5 e inflige\n10 puntos de daño adicionales en combate\n(sin contar las habilidades especiales con área\nde efecto). Si la unidad inicia el ataque, permite\nusar【Cadencia】contra cualquier rival situado\nen un radio de X casillas de esta tras el\nenfrentamiento, donde X equivale al alcance\nde la unidad + 1 (no lo permite después\nde usar【Cadencia】;【Cadencia】solo puede\nactivarse por este efecto 1 vez por turno\npara todo el mapa).\n\n【Pulso preventivo】\nLa unidad obtiene - 1 a la cuenta atrás antes\nde su primer ataque en combate.\n\n【Ataque doble nulo】\nSi la Vel de la unidad supera la del rival,\nse anulan los efectos que garantizan un ataque\ndoble de los enemigos y los que impiden\nque sea la unidad quien ejecute uno en combate.\n\n【Ataque incesante 100 %】\nInmediatamente después de ejecutar un ataque\ndoble, la unidad realiza otro ataque adicional\ne inflige un 100 % de su daño normal\n(si la unidad no puede ejecutar un ataque doble,\neste efecto se activa en el momento en el que\nel segundo ataque hubiera tenido lugar; este\nefecto se considera un ataque doble, así que\nlos efectos que reducen el daño en combate\nse siguen aplicando, pero se ignoran los que\nimpiden los ataques dobles o que se ataque\ndos veces; solo se aplica el valor más alto;\nno acumulable).\n\n【Cadencia】\nTras el combate iniciado por la unidad (después\nde que los efectos de las habilidades que se\nactivan tras el enfrentamiento se hayan activado;\nantes de que Movilidad y las habilidades que\nse activan tras la acción se hayan activado;\nse anulan las penalizaciones que permanecen\nactivas durante la acción de la unidad), esta\npuede volver a atacar al enemigo 1 vez desde\nuna distancia específica, independientemente\nde su alcance.\n\nLa unidad sufre un contrataque si se cumple una\nde las condiciones siguientes: si el rival puede\ncontratacar independientemente del alcance\nde la unidad; si el alcance de la unidad es igual\nal del enemigo; o si el alcance del rival es igual\na la distancia entre la unidad y dicho enemigo.\nEl alcance del efecto de esta habilidad se\nconsidera equivalente al alcance del arma\nde la unidad. La casilla de la unidad antes\nde moverse y el movimiento restante del que\ndispone se mantienen igual que lo indicado por\nla habilidad antes de Cadencia. La unidad\nno se puede mover, utilizar un estilo o atacar\nestructuras; la unidad no puede activar\nhabilidades especiales con área de efecto\ny se anulan los efectos que alteran el movimiento\ntras el combate. Si la unidad usa Cadencia\nen un enemigo que se encuentre dentro del\nalcance de otro efecto de Cadencia, se considera\nque esta habilidad ya se ha activado (incluyendo\nel efecto previo; solo se aplica el valor más\nalto; no acumulable; no se activa en Peones\nde Loki o si sufre el efecto de Trampa vidente o\nde una trampa en asaltos etéreos; solo se activa\n1 vez por turno, y únicamente para el batallón\ndel jugador, en los Duelos de invocadores)."
+  },
+  {
+    "key": "MSID_H_再来の魔女の聖具_NOSKW",
+    "value": "$aPermite usar Movilidad (Dist.; Máx.: 3; Mín.: 1).\nFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Dilatación del tiempo】,\n【Pulso preventivo】y【Ataque doble nulo】.\n\nLa unidad obtiene Ata, Vel, Def y Res + 15, inflige\n25 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny se reduce en 15 puntos el daño de los ataques\nenemigos en combate (sin contar las habilidades\nespeciales con área de efecto). Si la unidad\npuede realizar un ataque doble al reducirse\nen 10 puntos la diferencia de Vel necesaria para\nejecutarlo (sin contar los ataques dobles que\nse han garantizado o impedido), se activa\n【Ataque incesante 100 %】durante\nel enfrentamiento."
+  },
+  {
+    "key": "MSID_H_再来の魔女の聖具_SKWINFO",
+    "value": "【Dilatación del tiempo】\nMSKW_時の加速_Data_v1010a_halloween\n【Pulso preventivo】\nMSKW_初撃の鼓動_Data_v1010a_halloween\n【Ataque doble nulo】\nMSKW_見切り・追撃効果_短_Data_v1010a_halloween\n【Ataque incesante 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_時の加速_Data_v1010a_halloween_SKWINFO",
+    "value": "【Cadencia】\nMSKW_再攻撃_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_時の加速_Data_v1010a_halloween",
+    "value": "La unidad obtiene Ata, Vel, Def y Res + 5 e inflige\n10 puntos de daño adicionales en combate\n(sin contar las habilidades especiales con área\nde efecto). Si la unidad inicia el ataque, permite\nusar【Cadencia】contra cualquier rival situado\nen un radio de X casillas de esta tras el\nenfrentamiento, donde X equivale al alcance\nde la unidad + 1 (no lo permite después\nde usar【Cadencia】;【Cadencia】solo puede\nactivarse por este efecto 1 vez por turno\npara todo el mapa)."
+  },
+  {
+    "key": "MSKW_初撃の鼓動_Data_v1010a_halloween",
+    "value": "La unidad obtiene - 1 a la cuenta atrás antes\nde su primer ataque en combate."
+  },
+  {
+    "key": "MSKW_見切り・追撃効果_短_Data_v1010a_halloween",
+    "value": "Si la Vel de la unidad supera la del rival,\nse anulan los efectos que garantizan un ataque\ndoble de los enemigos y los que impiden\nque sea la unidad quien ejecute uno en combate."
+  },
+  {
+    "key": "MSID_H_竜の氷茨",
+    "value": "Cuando se ejecuta la habilidad especial,\nla unidad aumenta el daño en una cuantía\nequivalente a su Res.\n\nSe reduce en un 40 % el daño de los ataques\nenemigos (2 veces por combate; sin contar\nlas habilidades especiales con área de efecto)\ny el siguiente ataque de la unidad inflige, como\ndaño adicional, un 40 % del daño infligido por el\nprimer ataque del enemigo sin contar reducciones\ndurante el enfrentamiento (el efecto se reinicia\nal final del combate; solo se aplica el valor más\nalto; no acumulable)."
+  },
+  {
+    "key": "MSID_H_ナーガ様のために",
+    "value": "$aAnula las bonificaciones de eficacia contra\nlas unidades aéreas.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Dracomaleficio】y \"se anulan las\npenalizaciones de la unidad en combate\".\n\nAl inicio del turno del rival (excepto en Peones\nde Loki), si no hay ningún efecto de Vena divina\nrelacionado con el hielo (como hielo o témpano)\naplicado por la unidad o los aliados, aplica,\ndurante 1 turno,【Vena divina: hielo】a las casillas\nsituadas a 2 casillas de distancia de los rivales\nque tengan menos Res de entre los más cercanos\na la unidad (sin contar las casillas ocupadas por\nun rival, el terreno que se pueda destruir que no\nsea Vena divina y las casillas de teletransporte\nde dominios rivales).\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\ninflige 7 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto),\nse reduce en 7 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y la unidad obtiene - 2\na la cuenta atrás antes del primer ataque\ndel rival durante el enfrentamiento. Si la unidad\npuede realizar un ataque doble al reducirse\nen 10 puntos la diferencia de Vel necesaria para\nejecutarlo (sin contar los ataques dobles que\nse han garantizado o impedido), se activa\n【Ataque incesante 100 %】en combate.\n\n【Dracomaleficio】\nInflige Ata, Vel, Def y Res - 5 al enemigo en\ncombate y una penalización a cada uno de\ndichos atributos igual a 5 - la penalización actual\nde cada uno de ellos durante el enfrentamiento\nhasta el final del turno (mín.: 0; cada penalización\nse aplica por separado).\n\n【Vena divina: hielo】\nAplica los siguientes estados a la casilla:\nlos rivales tratan la casilla como infranqueable\nmientras el estado permanezca activo, pero\neste se puede destruir (tiene 1 PV). Los aliados\npueden moverse a la casilla y ocuparla. Si un\naliado ocupa una casilla con el estado Vena\ndivina: hielo, los ataques cuyo objetivo sea dicha\ncasilla dañarán al aliado en lugar de destruir\nla Vena divina: hielo. (Los efectos de Vena divina\nno se acumulan. Sustituye todo efecto de Vena\ndivina anterior. Los efectos de Vena divina\naplicados de manera simultánea se anulan\nentre sí. No cuenta como terreno defensivo.\nNo se activa en Peones de Loki.)\n\n【Ataque incesante 100 %】\nInmediatamente después de ejecutar un ataque\ndoble, la unidad realiza otro ataque adicional\ne inflige un 100 % de su daño normal\n(si la unidad no puede ejecutar un ataque doble,\neste efecto se activa en el momento en el que\nel segundo ataque hubiera tenido lugar; este\nefecto se considera un ataque doble, así que\nlos efectos que reducen el daño en combate\nse siguen aplicando, pero se ignoran los que\nimpiden los ataques dobles o que se ataque\ndos veces; solo se aplica el valor más alto;\nno acumulable)."
+  },
+  {
+    "key": "MSID_H_ナーガ様のために_NOSKW",
+    "value": "$aAnula las bonificaciones de eficacia contra\nlas unidades aéreas.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Dracomaleficio】y \"se anulan las\npenalizaciones de la unidad en combate\".\n\nAl inicio del turno del rival (excepto en Peones\nde Loki), si no hay ningún efecto de Vena divina\nrelacionado con el hielo (como hielo o témpano)\naplicado por la unidad o los aliados, aplica,\ndurante 1 turno,【Vena divina: hielo】a las casillas\nsituadas a 2 casillas de distancia de los rivales\nque tengan menos Res de entre los más cercanos\na la unidad (sin contar las casillas ocupadas por\nun rival, el terreno que se pueda destruir que no\nsea Vena divina y las casillas de teletransporte\nde dominios rivales).\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\ninflige 7 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto),\nse reduce en 7 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto) y la unidad obtiene - 2\na la cuenta atrás antes del primer ataque\ndel rival durante el enfrentamiento. Si la unidad\npuede realizar un ataque doble al reducirse\nen 10 puntos la diferencia de Vel necesaria para\nejecutarlo (sin contar los ataques dobles que\nse han garantizado o impedido), se activa\n【Ataque incesante 100 %】en combate."
+  },
+  {
+    "key": "MSID_H_ナーガ様のために_SKWINFO",
+    "value": "【Dracomaleficio】\nMSKW_竜呪_Data_v1010a_halloween\n【Vena divina: hielo】\nMSKW_天脈・氷_Data_v1010a_halloween\n【Ataque incesante 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_天脈・氷_Data_v1010a_halloween",
+    "value": "Aplica los siguientes estados a la casilla:\nlos rivales tratan la casilla como infranqueable\nmientras el estado permanezca activo, pero\neste se puede destruir (tiene 1 PV). Los aliados\npueden moverse a la casilla y ocuparla. Si un\naliado ocupa una casilla con el estado Vena\ndivina: hielo, los ataques cuyo objetivo sea dicha\ncasilla dañarán al aliado en lugar de destruir\nla Vena divina: hielo. (Los efectos de Vena divina\nno se acumulan. Sustituye todo efecto de Vena\ndivina anterior. Los efectos de Vena divina\naplicados de manera simultánea se anulan\nentre sí. No cuenta como terreno defensivo.\nNo se activa en Peones de Loki.)"
+  },
+  {
+    "key": "MSID_H_攻速無欠・攻め立て",
+    "value": "Al inicio del combate, si la unidad tiene\nPV ≥ 25 %, o si se encuentra en un radio\nde 3 casillas de un aliado, obtiene Ata y Vel + 9,\ninflige 7 puntos de daño adicionales (sin contar\nlas habilidades especiales con área de efecto)\ny se reduce en 7 puntos el daño que inflige\nel primer ataque del enemigo durante el\nenfrentamiento (\"primer ataque\" suele referirse\nsolo al primer golpe; en cambio, con efectos\nque otorgan \"la unidad ataca 2 veces\", se refiere\nal primero y al segundo). Además, si la Vel\nde la unidad supera la Vel del rival, se anulan\nlos efectos que garantizan un ataque doble\nde los enemigos y los efectos que impiden que\nsea la unidad quien ejecute uno en combate.\n\nAl inicio del enfrentamiento, si la unidad tiene\nPV ≥ 25 % y se encuentra en un radio de\n3 casillas de un aliado, obtiene una bonificación\nadicional de Ata y Vel + 3 en combate.\n\nAl inicio del enfrentamiento, si la unidad tiene\nPV ≥ 25 %, o si se encuentra en un radio\nde 3 casillas de un aliado, si la unidad inicia\nel ataque, atacará 2 veces de manera\ninmediata si es posible."
+  },
+  {
+    "key": "MSID_H_助走・緑への分断",
+    "value": "Inflige Vel, Def y Res - 4 al rival, la unidad\ninflige X puntos de daño adicionales —donde X\nequivale al número de casillas existentes entre\nla posición inicial y la final de quien haya iniciado\nel ataque × 5 (máx.: 20; incluso al ocasionar daño\ncon una habilidad especial con área de efecto;\nsin contar las efectuadas por Sombras)— y se\nreduce en 10 puntos el daño de los ataques\nenemigos en combate (sin contar las habilidades\nespeciales con área de efecto).\n\nSi la unidad inicia el ataque tras moverse a otra\ncasilla, se activa uno de los siguientes efectos\nen función de la habilidad especial equipada\npor la unidad: si tiene equipada una habilidad\nespecial con área de efecto, - X a la cuenta\natrás de la unidad antes de que se active\nla habilidad especial antes del enfrentamiento\n(sin contar las efectuadas por Sombras); si tiene\nequipada una habilidad especial que se activa\nal atacar (sin contar las habilidades especiales\ncon área de efecto), - X a su cuenta atrás antes\nde su primer ataque en combate (si el número\nde casillas existente entre la posición inicial\ny la final es ≥ 3, X = 2; de lo contrario, X = 1).\n\nSi la unidad inicia el ataque contra un rival de\ntipo verde, se anulan las habilidades de todos\nlos enemigos, excepto las del propio rival al que\nse enfrenta la unidad.\n\nSi la unidad inicia el ataque, anula las habilidades\nde todos los enemigos de tipo verde durante\nel enfrentamiento, excepto las del propio rival\nal que se enfrenta."
+  },
+  {
+    "key": "MSID_H_いつか必ず祖国を",
+    "value": "$aSi una habilidad compara el atributo de Res\nde esta unidad con el de otra, esta unidad recibe\nRes + 5 a efectos del cálculo.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Liberación Ata】,【Liberación Vel】y\n\"se anulan las bonificaciones del enemigo\nen combate\".\n\nLa unidad obtiene Ata, Vel, Def y Res + 5, inflige\n7 puntos de daño adicionales (sin contar las\nhabilidades especiales con área de efecto), se\nanulan los efectos que infligen + X a la cuenta\natrás de la unidad y esta obtiene - 2 a la cuenta\natrás antes de su primer ataque doble\ndurante el enfrentamiento. Si la unidad puede\nrealizar un ataque doble al reducirse en 10 puntos\nla diferencia de Vel necesaria para ejecutarlo\n(sin contar los ataques dobles que se han\ngarantizado o impedido), se activa\n【Ataque incesante 100 %】en combate.\n\n【Liberación Ata】\nEl Ata de la unidad aumenta en combate\nen una cuantía equivalente a 4 + el número\nde efectos de bonificación activos en la unidad\n(máx.: 8; sin contar las bonificaciones\na los atributos).\n\n【Liberación Vel】\nLa Vel de la unidad aumenta en combate\nen una cuantía equivalente a 4 + el número\nde efectos de bonificación activos en la unidad\n(máx.: 8; sin contar las bonificaciones\na los atributos).\n\n【Ataque incesante 100 %】\nInmediatamente después de ejecutar un ataque\ndoble, la unidad realiza otro ataque adicional\ne inflige un 100 % de su daño normal\n(si la unidad no puede ejecutar un ataque doble,\neste efecto se activa en el momento en el que\nel segundo ataque hubiera tenido lugar; este\nefecto se considera un ataque doble, así que\nlos efectos que reducen el daño en combate\nse siguen aplicando, pero se ignoran los que\nimpiden los ataques dobles o que se ataque\ndos veces; solo se aplica el valor más alto;\nno acumulable)."
+  },
+  {
+    "key": "MSID_H_いつか必ず祖国を_NOSKW",
+    "value": "$aSi una habilidad compara el atributo de Res\nde esta unidad con el de otra, esta unidad recibe\nRes + 5 a efectos del cálculo.\n\nAl inicio del turno del jugador o del turno del rival,\nla unidad y los aliados situados en un radio\nde 2 casillas de esta obtienen, durante 1 turno,\nlos efectos【Liberación Ata】,【Liberación Vel】y\n\"se anulan las bonificaciones del enemigo\nen combate\".\n\nLa unidad obtiene Ata, Vel, Def y Res + 5, inflige\n7 puntos de daño adicionales (sin contar las\nhabilidades especiales con área de efecto), se\nanulan los efectos que infligen + X a la cuenta\natrás de la unidad y esta obtiene - 2 a la cuenta\natrás antes de su primer ataque doble\ndurante el enfrentamiento. Si la unidad puede\nrealizar un ataque doble al reducirse en 10 puntos\nla diferencia de Vel necesaria para ejecutarlo\n(sin contar los ataques dobles que se han\ngarantizado o impedido), se activa\n【Ataque incesante 100 %】en combate."
+  },
+  {
+    "key": "MSID_H_いつか必ず祖国を_SKWINFO",
+    "value": "【Liberación Ata】\nMSKW_攻撃の解放_短_Data_v1010a_halloween\n【Liberación Vel】\nMSKW_速さの解放_短_Data_v1010a_halloween\n【Ataque incesante 100 %】\nMSKW_神速追撃：ダメージ定数％_100_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_速さの解放_短_Data_v1010a_halloween",
+    "value": "La Vel de la unidad aumenta en combate\nen una cuantía equivalente a 4 + el número\nde efectos de bonificación activos en la unidad\n(máx.: 8; sin contar las bonificaciones\na los atributos)."
+  },
+  {
+    "key": "MSID_H_比翼クルト",
+    "value": "La unidad obtiene una acción adicional y, si\nMovilidad ya se ha activado, permite volver\na usarla. Si la unidad tiene su habilidad de arma\nexclusiva equipada y ha utilizado su estilo, podrá\nvolver a usarlo (solo si la unidad ya ha entrado\nen combate en el turno actual)."
+  },
+  {
+    "key": "MSID_H_蒼炎の勇者の剣改",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás. Otorga Vel + 15.\n\nPermite contratacar independientemente\nde lo lejos que esté el enemigo.\n\nLa unidad obtiene Ata + 16, el rival sufre\nAta - 16 y se anulan las penalizaciones de la\nunidad, así como los efectos que impiden que\nla unidad contrataque y los que infligen + X\na su cuenta atrás, en combate.\n\nLa unidad puede usar el【Estilo】siguiente:\n―――――― Estilo Ragnell Emblema ――――――\nLa unidad puede atacar a enemigos situados\na 2 casillas respecto a ella (no puede atacar\na rivales adyacentes).\n\nLa unidad inflige 10 puntos de daño adicionales\ndurante el enfrentamiento (sin contar las\nhabilidades especiales con área de efecto).\n\nNo podrá desplazarse por un radio de 2 casillas\ndel rival que haya activado el efecto Muro (sin\nefecto frente a la habilidad Pasar). La unidad\nsufre un contrataque si se cumple una de las\ncondiciones siguientes: si el rival es una unidad\nacorazada con un alcance de 1; si el rival puede\ncontratacar independientemente del alcance\nde la unidad; o si el alcance del rival es igual\na la distancia entre la unidad y dicho enemigo.\n\nSe anulan los efectos que alteran el movimiento\ntras el combate. El alcance del efecto de esta\nhabilidad se considera 1. Este estilo solo\nse puede usar 1 vez por turno.\n―――――――――――――――――――――――――\n\n【Estilo】\nCambia de estilo tocando el botón \"Estilo\"\nen la parte inferior de la pantalla.\n\nEl estilo de una unidad solo se activa cuando\nesta actúa. El uso de Estilo se desactiva cuando\nla unidad se despliega con Agrupar o cuando\nesté equipada con varias habilidades que\ntengan un estilo."
+  },
+  {
+    "key": "MSID_H_蒼炎の勇者の剣改_NOSKW",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás. Otorga Vel + 15.\n\nPermite contratacar independientemente\nde lo lejos que esté el enemigo.\n\nLa unidad obtiene Ata + 16, el rival sufre\nAta - 16 y se anulan las penalizaciones de la\nunidad, así como los efectos que impiden que\nla unidad contrataque y los que infligen + X\na su cuenta atrás, en combate.\n\nLa unidad puede usar el【Estilo】siguiente:\n―――――― Estilo Ragnell Emblema ――――――\nLa unidad puede atacar a enemigos situados\na 2 casillas respecto a ella (no puede atacar\na rivales adyacentes).\n\nLa unidad inflige 10 puntos de daño adicionales\ndurante el enfrentamiento (sin contar las\nhabilidades especiales con área de efecto).\n\nNo podrá desplazarse por un radio de 2 casillas\ndel rival que haya activado el efecto Muro (sin\nefecto frente a la habilidad Pasar). La unidad\nsufre un contrataque si se cumple una de las\ncondiciones siguientes: si el rival es una unidad\nacorazada con un alcance de 1; si el rival puede\ncontratacar independientemente del alcance\nde la unidad; o si el alcance del rival es igual\na la distancia entre la unidad y dicho enemigo.\n\nSe anulan los efectos que alteran el movimiento\ntras el combate. El alcance del efecto de esta\nhabilidad se considera 1. Este estilo solo\nse puede usar 1 vez por turno.\n―――――――――――――――――――――――――"
+  },
+  {
+    "key": "MSID_H_蒼炎の勇者の剣改_SKWINFO",
+    "value": "【Estilo】\nMSKW_スタイル_短_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSID_H_神竜の体術改",
+    "value": "Facilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás. La unidad ataca 2 veces\nindependientemente de quién inicie el ataque.\n\nContra enemigos con alcance de 2, el daño\nse calcula a partir de su Def o Res (la que tenga\nel valor más bajo).\n\nSe reduce en un 80 % el daño de las habilidades\nespeciales con área de efecto (sin contar las\nefectuadas por Sombras).\n\nLa unidad obtiene Ata, Vel, Def y Res + 15,\nse reduce en un 40 % el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto), se reduce en 15 puntos\nel daño de los ataques enemigos (incluso\nal ocasionar daño con una habilidad especial\ncon área de efecto; sin contar las efectuadas\npor Sombras), se reduce en 15 puntos\nadicionales el daño de las habilidades especiales\ndel rival (incluso al ocasionar daño con una\nhabilidad especial con área de efecto; sin contar\nlas efectuadas por Sombras) y aumenta\nen 10 puntos la diferencia de Vel necesaria\npara que el rival ejecute un ataque doble\nen combate."
+  },
+  {
+    "key": "MSID_H_夏陰の霊杖改",
+    "value": "$aPermite usar【Movilidad (２)】.\n\nFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás (el valor máximo de la\ncuenta atrás no puede reducirse a menos de 1).\n\nLos ataques con bastón infligirán el mismo\ndaño que otras armas.\n\nLa unidad y los aliados situados en una cruz\nde 3 columnas y 3 filas respecto a esta obtienen\nAta, Vel, Def y Res + 6 y - 1 a la cuenta atrás\npor cada ataque en combate (solo se aplica\nel valor más alto; no acumulable) y, además,\nsi la Vel de la unidad o de dichos aliados supera\nla Vel del rival, se anulan los efectos que\ngarantizan un ataque doble de los enemigos\ny los que impiden que sean la unidad o dichos\naliados quienes ejecuten uno durante\nel enfrentamiento.\n\nSe reduce en 15 puntos el daño de los ataques\nenemigos en combate (sin contar las habilidades\nespeciales con área de efecto).\n\n【Movilidad (２)】\nLa unidad puede desplazarse ２ casilla(s)\ndespués de atacar, usar una habilidad de apoyo\no destruir una estructura.\n\n(Solo una vez por turno. Solo se aplica el valor\nmás alto. No acumulable.)"
+  },
+  {
+    "key": "MSID_H_夏陰の霊杖改_NOSKW",
+    "value": "$aPermite usar【Movilidad (２)】.\n\nFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás (el valor máximo de la\ncuenta atrás no puede reducirse a menos de 1).\n\nLos ataques con bastón infligirán el mismo\ndaño que otras armas.\n\nLa unidad y los aliados situados en una cruz\nde 3 columnas y 3 filas respecto a esta obtienen\nAta, Vel, Def y Res + 6 y - 1 a la cuenta atrás\npor cada ataque en combate (solo se aplica\nel valor más alto; no acumulable) y, además,\nsi la Vel de la unidad o de dichos aliados supera\nla Vel del rival, se anulan los efectos que\ngarantizan un ataque doble de los enemigos\ny los que impiden que sean la unidad o dichos\naliados quienes ejecuten uno durante\nel enfrentamiento.\n\nSe reduce en 15 puntos el daño de los ataques\nenemigos en combate (sin contar las habilidades\nespeciales con área de efecto)."
+  },
+  {
+    "key": "MSID_H_夏陰の霊杖改_SKWINFO",
+    "value": "【Movilidad (２)】\nMSKW_再移動_補足短_２_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_再移動_補足短_２_Data_v1010a_halloween",
+    "value": "La unidad puede desplazarse ２ casilla(s)\ndespués de atacar, usar una habilidad de apoyo\no destruir una estructura.\n\n(Solo una vez por turno. Solo se aplica el valor\nmás alto. No acumulable.)"
+  },
+  {
+    "key": "MSID_H_芽生えし心の竜石改",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\nEficaz contra unidades acorazadas. Anula\nlas bonificaciones de eficacia contra las unidades\nacorazadas. Contra enemigos con alcance de 2,\nel daño se calcula a partir de su Def o Res\n(la que tenga el valor más bajo).\n\nLa unidad no puede sufrir ninguna【Penalización】\n(excepto cuando se despliega como pareja\ncon Agrupar).\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto), se reduce en 15 puntos\nadicionales el daño de las habilidades especiales\ndel rival (sin contar las habilidades especiales\ncon área de efecto) y el rival no podrá\nejecutar un ataque doble en combate.\n\n【Penalización】\nComprende todos los efectos que se infligen\n\"al rival en su próxima acción\". Incluye las\npenalizaciones de habilidades como Pánico\no Reducir y los efectos negativos, como\nlas restricciones de desplazamiento o de\ncontrataque y los efectos de habilidades\ncomo Triadepto o Cancelar."
+  },
+  {
+    "key": "MSID_H_芽生えし心の竜石改_NOSKW",
+    "value": "$aFacilita la ejecución de habilidades especiales:\n- 1 a la cuenta atrás.\n\nEficaz contra unidades acorazadas. Anula\nlas bonificaciones de eficacia contra las unidades\nacorazadas. Contra enemigos con alcance de 2,\nel daño se calcula a partir de su Def o Res\n(la que tenga el valor más bajo).\n\nLa unidad no puede sufrir ninguna【Penalización】\n(excepto cuando se despliega como pareja\ncon Agrupar).\n\nLa unidad obtiene Ata, Vel, Def y Res + 10,\nse reduce en 15 puntos el daño de los ataques\nenemigos (sin contar las habilidades especiales\ncon área de efecto), se reduce en 15 puntos\nadicionales el daño de las habilidades especiales\ndel rival (sin contar las habilidades especiales\ncon área de efecto) y el rival no podrá\nejecutar un ataque doble en combate."
+  },
+  {
+    "key": "MSID_H_芽生えし心の竜石改_SKWINFO",
+    "value": "【Penalización】\nMSKW_不利な状態異常_Data_v1010a_halloween"
+  },
+  {
+    "key": "MSKW_不利な状態異常_Data_v1010a_halloween",
+    "value": "Comprende todos los efectos que se infligen\n\"al rival en su próxima acción\". Incluye las\npenalizaciones de habilidades como Pánico\no Reducir y los efectos negativos, como\nlas restricciones de desplazamiento o de\ncontrataque y los efectos de habilidades\ncomo Triadepto o Cancelar."
+  },
+  {
+    "key": "MSID_H_武人の鉄剣改",
+    "value": "Otorga Ata + 3.\n\nLa unidad obtiene Ata, Vel, Def y Res + 5\ny una bonificación a su Ata, Vel, Def y Res\nequivalente a la más alta de cada atributo\nentre los de la unidad y los aliados situados\nen un radio de 3 casillas de esta (cada mejora\nse aplica por separado), inflige 25 puntos\nde daño adicionales (sin contar las habilidades\nespeciales con área de efecto) e inflige + 1\na la cuenta atrás del rival por cada ataque\nen combate (solo se aplica el valor más alto;\nno acumulable). Además, la unidad recupera\n10 PV tras el enfrentamiento."
+  },
+  {
+    "key": "MID_CHAPTER_TITLE_CX128",
+    "value": "Desvío 129"
+  },
+  {
+    "key": "MID_CHAPTER_CX128",
+    "value": "¿Truco o trato?"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1281",
+    "value": "Desvío 129 - 1"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1282",
+    "value": "Desvío 129 - 2"
+  },
+  {
+    "key": "MID_STAGE_TITLE_X1283",
+    "value": "Desvío 129 - 3"
+  },
+  {
+    "key": "MID_STAGE_X1281",
+    "value": "Dos futuros"
+  },
+  {
+    "key": "MID_STAGE_X1282",
+    "value": "¿La tribu dragón?"
+  },
+  {
+    "key": "MID_STAGE_X1283",
+    "value": "Cualquiera traerá sonrisas"
+  },
+  {
+    "key": "MID_STAGE_TITLE_SB_0111",
+    "value": "111.º asalto"
+  },
+  {
+    "key": "MID_STAGE_TITLE_PB330",
+    "value": "Habilidades 330"
+  },
+  {
+    "key": "MID_STAGE_PB330",
+    "value": "Festival luminoso"
+  }
+]
