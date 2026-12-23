@@ -23,6 +23,9 @@ json/files/assets/Common/SRPG/Person/200101_seisen.json valid
 ...
 ```
 
+`validate.sh` checks every dump of `files/assets` with the current schemas (it needs Node.js); the
+`Validate schemas` workflow runs it on every push.
+
 Every type has its own subdirectory of versioned JSON schemas. The `0-current`
 schemas track the most current struct definitions, reference other `0-current`
 schemas only, and can be used alone to validate dumps on the `master` branch.
