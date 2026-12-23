@@ -9,8 +9,8 @@
 		"required": [
 			"id_tag",
 			"roman",
-			"face_name",
-			"face_name2",
+			"face_folder",
+			"unit_folder",
 			"legendary",
 			"dragonflowers",
 			"timestamp",
@@ -38,15 +38,15 @@
 				"description": "Identifier of the Hero used in certain file names (e.g. quote files).",
 				"type": "string"
 			},
-			"face_name": {
-				"description": "Directory name for the Hero's sprites under assets/Common/Face and assets/Common/Unit.",
+			"face_folder": {
+				"description": "Folder of the Hero's portraits under assets/Common/Face (face_name until Book X). The Resplendent portraits are in <face_folder>EX01.",
 				"type": [
 					"string",
 					"null"
 				]
 			},
-			"face_name2": {
-				"description": "Identical to face_name. Purpose unknown.",
+			"unit_folder": {
+				"description": "Folder of the Hero's map sprites under assets/Common/Unit (face_name2 until Book X). Same as face_folder, except for the few units that share the portrait of another one.",
 				"type": [
 					"string",
 					"null"

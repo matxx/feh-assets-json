@@ -22,6 +22,8 @@ order and raw enum values. Since Book VIII, a few fields have our own name:
 
 | Format | Field | Until Book VII |
 | --- | --- | --- |
+| `SRPG/Enemy`, `SRPG/Person` | `face_folder` (since Book XI): folder of the portraits in `Common/Face/` (the Resplendent ones are in `<face_folder>EX01/`) | `face_name` |
+| `SRPG/Enemy`, `SRPG/Person` | `unit_folder` (since Book XI): folder of the map sprites in `Common/Unit/`; same as `face_folder`, except for the 3 units that share the portrait of another one | `face_name2` |
 | `SRPG/IdolTower` | `passive_filter_mode`: limits on the passive skills of the enemies (1: none, 2: minimum SP, 3: minimum SP and version) | `passive_count` |
 | `SRPG/SequentialTrialBind` | `keep_team`: the team is kept between the maps (Chain Challenge), or changes at each map (Squad Assault) | `_unknown1` |
 | `SRPG/SequentialTrialMainStory`, `SRPG/SequentialTrialSideStory` | `keep_team`, as above | not dumped |
