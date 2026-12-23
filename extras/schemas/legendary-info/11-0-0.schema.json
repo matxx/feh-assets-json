@@ -1,0 +1,40 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://hertzdevil.github.io/feh-assets-json/schemas/legendary-info/11-0-0#",
+	"description": "Extra properties for a Legendary / Mythic / Duo Hero.",
+	"type": "object",
+	"required": [
+		"duo_skill_id",
+		"bonus_effect",
+		"kind",
+		"element",
+		"bst",
+		"pair_up"
+	],
+	"properties": {
+		"duo_skill_id": {
+			"description": "Internal string identifier of the Hero's Duo skill.",
+			"type": ["string", "null"]
+		},
+		"bonus_effect": {
+			"description": "Bonus stats granted to blessed allies when this Legendary / Mythic effect is active.",
+			"$ref": "../stats-tuple/1-0-0#"
+		},
+		"kind": {
+			"description": "Kind of special Hero: 1 Legendary / Mythic, 2 Duo, 3 Harmonized, 4 Ascended, 5 Rearmed, 6 Attuned, 7 Emblem, 8 Aided, 9 Entwined, 10 Chosen, 11 Vista. Up to 2 until Version 3.10, more kinds since.",
+			"enum": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+		},
+		"element": {
+			"description": "The active season of this Legendary / Mythic effect.",
+			"$ref": "../uint8/1-0-0#"
+		},
+		"bst": {
+			"description": "Stat total used by the Hero in modes like Arena.",
+			"$ref": "../uint8/1-0-0#"
+		},
+		"pair_up": {
+			"description": "Whether the Hero supports Pair Up outside Allegiance Battles.",
+			"type": "boolean"
+		}
+	}
+}

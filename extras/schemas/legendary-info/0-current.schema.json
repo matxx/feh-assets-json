@@ -21,8 +21,8 @@
 			"$ref": "../stats-tuple/0-current#"
 		},
 		"kind": {
-			"description": "1 for Legendary / Mythic Heroes, 2 for Duo Heroes.",
-			"enum": [0, 1, 2]
+			"description": "Kind of special Hero: 1 Legendary / Mythic, 2 Duo, 3 Harmonized, 4 Ascended, 5 Rearmed, 6 Attuned, 7 Emblem, 8 Aided, 9 Entwined, 10 Chosen, 11 Vista. Up to 2 until Version 3.10, more kinds since.",
+			"enum": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 		},
 		"element": {
 			"description": "The active season of this Legendary / Mythic effect.",

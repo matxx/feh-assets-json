@@ -15,13 +15,14 @@
 			"dragonflowers",
 			"timestamp",
 			"id_num",
+			"version_num",
 			"sort_value",
 			"origins",
 			"weapon_type",
 			"tome_class",
 			"move_type",
 			"series",
-			"regular_hero",
+			"random_pool",
 			"permanent_hero",
 			"base_vector_id",
 			"refresher",
@@ -59,7 +60,7 @@
 						"type": "null"
 					},
 					{
-						"$ref": "../legendary-info/3-10-0#"
+						"$ref": "../legendary-info/11-0-0#"
 					}
 				]
 			},
@@ -75,8 +76,8 @@
 						"$ref": "../uint32/1-0-0#"
 					},
 					"costs": {
-						"description": "The Dragonflower costs for this Hero. Should have the same number of items as `max_count`.",
-						"type": "array",
+						"description": "The Dragonflower costs for this Hero. Should have the same number of items as `max_count`. Null for the blank Hero (PID_無し).",
+						"type": ["array", "null"],
 						"items": {
 							"$ref": "../uint32/1-0-0#"
 						}
@@ -94,6 +95,10 @@
 			"id_num": {
 				"description": "Unique numeric index of the Hero. Third and last sort key when sorting Heroes by Origin.",
 				"$ref": "../uint32/1-0-0#"
+			},
+			"version_num": {
+				"description": "Version of the game the Hero was added in, major × 100 + minor (e.g. 1100 for Version 11.0). Named book_num until Version 6.0.",
+				"$ref": "../uint16/1-0-0#"
 			},
 			"sort_value": {
 				"description": "Second sort key when sorting Heroes by Origin.",
@@ -119,9 +124,9 @@
 				"description": "The game series from which the Hero originates. First sort key when sorting Heroes by Origin.",
 				"$ref": "../uint8/1-0-0#"
 			},
-			"regular_hero": {
-				"description": "Whether the Hero is available for random unit generation.",
-				"type": "boolean"
+			"random_pool": {
+				"description": "Random unit pool of the Hero: 0 = not in random pools, 1 = regular random units, 2 = seasonal(?) random units. Named regular_hero (boolean) until August 2022.",
+				"$ref": "../uint8/1-0-0#"
 			},
 			"permanent_hero": {
 				"description": "Whether the Hero cannot be sent home, used in Skill Inheritance, or converted into Combat Manuals.",
@@ -149,10 +154,10 @@
 				"minItems": 5,
 				"maxItems": 5,
 				"items": {
-					"description": "List of default and unlockable skills for a given rarity. First 6 skills are default, the remaining 8 are unlockable.",
+					"description": "List of default and unlockable skills for a given rarity. First 6 skills are default, the remaining 9 are unlockable (14 skills in HertzDevil's dumps, 15 from Book VIII).",
 					"type": "array",
-					"minItems": 14,
-					"maxItems": 14,
+					"minItems": 15,
+					"maxItems": 15,
 					"items": {
 						"type": [
 							"string",
