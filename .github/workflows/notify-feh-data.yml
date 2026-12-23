@@ -1,0 +1,19 @@
+name: Notify feh-data
+
+on: push
+
+permissions: {}
+
+jobs:
+  dispatch:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send repository_dispatch to feh-data
+        run: |
+          gh api repos/matxx/feh-data/dispatches \
+            -f event_type=feh-assets-json-updated \
+            -f "client_payload[ref]=${{ github.ref_name }}" \
+            -f "client_payload[sha]=${{ github.sha }}"
+        env:
+          GH_TOKEN: ${{ secrets.FEH_DATA_DISPATCH_TOKEN }}
