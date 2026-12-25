@@ -1,0 +1,148 @@
+[
+  {
+    "id_tag": "PID_紋章カミラ",
+    "roman": "CAMILLA_EMBLEM01",
+    "face_folder": "ch05_28_Camilla_F_Emblem01",
+    "unit_folder": "ch05_28_Camilla_F_Emblem01",
+    "legendary": {
+      "duo_skill_id": "SID_紋章カミラ",
+      "bonus_effect": {
+        "hp": 0,
+        "atk": 0,
+        "spd": 0,
+        "def": 0,
+        "res": 0
+      },
+      "kind": 7,
+      "element": 0,
+      "bst": 0,
+      "pair_up": false,
+      "ae_extra": false,
+      "ae_reinforcement": false
+    },
+    "dragonflowers": {
+      "max_count": 5,
+      "costs": [
+        40,
+        80,
+        120,
+        160,
+        200
+      ]
+    },
+    "timestamp": null,
+    "id_num": 1447,
+    "version_num": 1100,
+    "sort_value": 500500,
+    "origins": 18432,
+    "weapon_type": 2,
+    "tome_class": 0,
+    "move_type": 3,
+    "series": 11,
+    "random_pool": 0,
+    "permanent_hero": false,
+    "base_vector_id": 254,
+    "refresher": false,
+    "base_stats": {
+      "hp": 17,
+      "atk": 10,
+      "spd": 9,
+      "def": 11,
+      "res": 5
+    },
+    "growth_rates": {
+      "hp": 50,
+      "atk": 85,
+      "spd": 90,
+      "def": 80,
+      "res": 35
+    },
+    "skills": [
+      [
+        "SID_鉄の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "SID_鋼の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_攻撃速さの機先1",
+        "SID_後始末1",
+        "SID_速さの紋章1",
+        null,
+        null
+      ],
+      [
+        "SID_鋼の斧",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_銀の斧",
+        null,
+        "SID_砕火",
+        "SID_攻撃速さの機先2",
+        "SID_後始末2",
+        "SID_攻撃速さの紋章1",
+        null,
+        null
+      ],
+      [
+        "SID_銀の斧",
+        null,
+        "SID_砕火",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_爆火",
+        "SID_攻撃速さの機先3",
+        "SID_後始末3",
+        "SID_攻撃速さの紋章2",
+        null,
+        null
+      ],
+      [
+        "SID_暗き妖艶の斧",
+        null,
+        "SID_砕火",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "SID_暗夜爆砕陣",
+        "SID_見下す者・滑空",
+        "SID_後始末4",
+        "SID_攻速十紋章・見切り",
+        null,
+        null
+      ]
+    ]
+  }
+]
