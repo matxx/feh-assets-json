@@ -2,6 +2,7 @@ name: Notify feh-data
 
 on:
   push:
+    branches: ['**'] # no tags: GitHub ignores `paths` for them
     paths: ['files/**'] # the game data, not the docs, schemas or workflows
 
 permissions: {}
