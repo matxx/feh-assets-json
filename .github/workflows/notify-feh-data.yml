@@ -1,0 +1,24 @@
+name: Notify feh-data
+
+on:
+  push:
+    branches: ['**'] # no tags: GitHub ignores `paths` for them
+    paths: ['files/**'] # the game data, not the docs, schemas or workflows
+
+permissions: {}
+
+jobs:
+  dispatch:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send repository_dispatch to feh-data
+        run: |
+          gh api repos/matxx/feh-data/dispatches \
+            -f event_type=feh-assets-json-updated \
+            -f "client_payload[ref]=${{ github.ref_name }}" \
+            -f "client_payload[sha]=${{ github.sha }}" \
+            -f "client_payload[message]=$COMMIT_MESSAGE"
+        env:
+          GH_TOKEN: ${{ secrets.FEH_DATA_DISPATCH_TOKEN }}
+          COMMIT_MESSAGE: ${{ github.event.head_commit.message }} # reused by feh-data for its own commit
