@@ -39,15 +39,15 @@ with same or lower version numbers.
 # Types for JSON files
 
 * `captain-skill-definition`: Validates
-  `files/assets/Common/SRPG/RealTimePvP/CaptainSkill/*.bin`.
-* `combat-manual-list`: Validates `files/assets/Common/StockShop/*.bin`.
-* `enemy-definition`: Validates `files/assets/Common/SRPG/Enemy/*.bin`.
-* `hero-definition`: Validates `files/assets/Common/SRPG/Person/*.bin`.
+  `files/assets/Common/SRPG/RealTimePvP/CaptainSkill/*.json`.
+* `combat-manual-list`: Validates `files/assets/Common/StockShop/*.json`.
+* `enemy-definition`: Validates `files/assets/Common/SRPG/Enemy/*.json`.
+* `hero-definition`: Validates `files/assets/Common/SRPG/Person/*.json`.
 * `resplendent-hero-definition`: Validates
-  `files/assets/Common/SubscriptionCostume/*.bin`.
-* `skill-definition`: Validates `files/assets/Common/SRPG/Skill/*.bin`.
+  `files/assets/Common/SubscriptionCostume/*.json`.
+* `skill-definition`: Validates `files/assets/Common/SRPG/Skill/*.json`.
 * `weapon-refine-definition`: Validates
-  `files/assets/Common/SRPG/WeaponRefine/*.bin`.
+  `files/assets/Common/SRPG/WeaponRefine/*.json`.
 
 The `11-0-0` schemas of `captain-skill-definition`, `enemy-definition`,
 `skill-definition` and `weapon-refine-definition` are their first ones: these
