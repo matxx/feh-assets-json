@@ -9,8 +9,11 @@ TYPES=(
   'captain-skill-definition:../../files/assets/Common/SRPG/RealTimePvP/CaptainSkill/*.json'
   'combat-manual-list:../../files/assets/Common/StockShop/*.json'
   'enemy-definition:../../files/assets/Common/SRPG/Enemy/*.json'
+  'forgeable-seal-list:../../files/assets/Common/SRPG/SkillAccessoryCreatable/*.json'
   'hero-definition:../../files/assets/Common/SRPG/Person/*.json'
+  'map-definition:../../files/assets/Common/SRPGMap/*.json'
   'resplendent-hero-definition:../../files/assets/Common/SubscriptionCostume/*.json'
+  'sacred-seal-definition:../../files/assets/Common/SRPG/SkillAccessory/*.json'
   'skill-definition:../../files/assets/Common/SRPG/Skill/*.json'
   'weapon-refine-definition:../../files/assets/Common/SRPG/WeaponRefine/*.json'
 )

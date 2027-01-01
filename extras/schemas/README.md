@@ -42,14 +42,20 @@ with same or lower version numbers.
   `files/assets/Common/SRPG/RealTimePvP/CaptainSkill/*.json`.
 * `combat-manual-list`: Validates `files/assets/Common/StockShop/*.json`.
 * `enemy-definition`: Validates `files/assets/Common/SRPG/Enemy/*.json`.
+* `forgeable-seal-list`: Validates
+  `files/assets/Common/SRPG/SkillAccessoryCreatable/*.json`.
 * `hero-definition`: Validates `files/assets/Common/SRPG/Person/*.json`.
+* `map-definition`: Validates `files/assets/Common/SRPGMap/*.json`.
 * `resplendent-hero-definition`: Validates
   `files/assets/Common/SubscriptionCostume/*.json`.
+* `sacred-seal-definition`: Validates
+  `files/assets/Common/SRPG/SkillAccessory/*.json`.
 * `skill-definition`: Validates `files/assets/Common/SRPG/Skill/*.json`.
 * `weapon-refine-definition`: Validates
   `files/assets/Common/SRPG/WeaponRefine/*.json`.
 
 The `11-0-0` schemas of `captain-skill-definition`, `enemy-definition`,
+`forgeable-seal-list`, `map-definition`, `sacred-seal-definition`,
 `skill-definition` and `weapon-refine-definition` are their first ones: these
 types may not have changed since an older version, which was not checked.
 

@@ -1,0 +1,252 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://hertzdevil.github.io/feh-assets-json/schemas/map-definition/0-current#",
+	"description": "A single map, under assets/Common/SRPGMap.",
+	"type": "object",
+	"required": [
+		"highest_score",
+		"field",
+		"player_pos",
+		"units",
+		"player_count",
+		"unit_count",
+		"turns_to_win",
+		"last_enemy_phase",
+		"turns_to_defend"
+	],
+	"properties": {
+		"highest_score": {
+			"description": "Purpose unknown.",
+			"$ref": "../uint32/0-current#"
+		},
+		"field": {
+			"description": "Terrain of the map.",
+			"type": "object",
+			"required": [
+				"id",
+				"width",
+				"height",
+				"base_terrain",
+				"terrain"
+			],
+			"properties": {
+				"id": {
+					"description": "Identifier of the background of the map, which several maps may share. Most of them have an entry in assets/Common/SRPG/Field.",
+					"type": "string"
+				},
+				"width": {
+					"description": "Number of columns.",
+					"$ref": "../uint32/0-current#"
+				},
+				"height": {
+					"description": "Number of rows.",
+					"$ref": "../uint32/0-current#"
+				},
+				"base_terrain": {
+					"description": "Look of the ground: 0 normal, 1 inside, 2 desert, 3 sunset, 4 snow, or -1 if not set.",
+					"$ref": "../int8/0-current#"
+				},
+				"terrain": {
+					"description": "Rows of the map, from the bottom. Should have `height` items of `width` terrain indices. Indexes assets/Common/SRPG/Terrain.json.",
+					"type": "array",
+					"items": {
+						"type": "array",
+						"items": {
+							"$ref": "../uint8/0-current#"
+						}
+					}
+				}
+			}
+		},
+		"player_pos": {
+			"description": "Starting positions of the player's units. Should have `player_count` items.",
+			"type": "array",
+			"items": {
+				"type": "object",
+				"required": [
+					"x",
+					"y"
+				],
+				"properties": {
+					"x": {
+						"description": "Column, from 0 on the left.",
+						"$ref": "../uint16/0-current#"
+					},
+					"y": {
+						"description": "Row, from 0 at the bottom.",
+						"$ref": "../uint16/0-current#"
+					}
+				}
+			}
+		},
+		"units": {
+			"description": "Units of the map. Should have `unit_count` items.",
+			"type": "array",
+			"items": {
+				"description": "A single unit.",
+				"type": "object",
+				"required": [
+					"id_tag",
+					"skills",
+					"accessory",
+					"pos",
+					"rarity",
+					"lv",
+					"cooldown_count",
+					"max_cooldown_count",
+					"stats",
+					"start_turn",
+					"movement_group",
+					"movement_delay",
+					"break_terrain",
+					"tether",
+					"true_lv",
+					"is_enemy",
+					"spawn_check",
+					"spawn_count",
+					"spawn_turns",
+					"spawn_target_remain",
+					"spawn_target_kills"
+				],
+				"properties": {
+					"id_tag": {
+						"description": "Internal string identifier of the Hero or the enemy.",
+						"type": "string",
+						"pattern": "^[PE]ID_"
+					},
+					"skills": {
+						"description": "Skills of the unit: Weapon, Assist, Special, Passive A, B, C and X, Sacred Seal. Null for an empty slot. There is no Passive X before Version 7.10.",
+						"type": "array",
+						"minItems": 8,
+						"maxItems": 8,
+						"items": {
+							"type": [
+								"string",
+								"null"
+							],
+							"pattern": "^SID_"
+						}
+					},
+					"accessory": {
+						"description": "Internal string identifier of the accessory worn by the unit.",
+						"type": [
+							"string",
+							"null"
+						],
+						"pattern": "^DAID_"
+					},
+					"pos": {
+						"description": "Starting position of the unit.",
+						"type": "object",
+						"required": [
+							"x",
+							"y"
+						],
+						"properties": {
+							"x": {
+								"description": "Column, from 0 on the left.",
+								"$ref": "../uint16/0-current#"
+							},
+							"y": {
+								"description": "Row, from 0 at the bottom.",
+								"$ref": "../uint16/0-current#"
+							}
+						}
+					},
+					"rarity": {
+						"description": "Rarity of the unit.",
+						"$ref": "../uint8/0-current#"
+					},
+					"lv": {
+						"description": "Level of the unit, as displayed.",
+						"$ref": "../uint8/0-current#"
+					},
+					"cooldown_count": {
+						"description": "Initial cooldown of the Special skill, or -1 for the default one.",
+						"$ref": "../int8/0-current#"
+					},
+					"max_cooldown_count": {
+						"description": "Maximum cooldown of the Special skill, or -1 for the default one. Always -1 so far.",
+						"$ref": "../int8/0-current#"
+					},
+					"stats": {
+						"description": "Stats of the unit, without its skills.",
+						"$ref": "../stats-tuple/0-current#"
+					},
+					"start_turn": {
+						"description": "Turn since which the unit moves, or -1. Exact purpose unconfirmed.",
+						"$ref": "../int8/0-current#"
+					},
+					"movement_group": {
+						"description": "Group of units which start to move together, or -1. Exact purpose unconfirmed.",
+						"$ref": "../int8/0-current#"
+					},
+					"movement_delay": {
+						"description": "Delay before the unit moves once its group has started to, or -1. Exact purpose unconfirmed.",
+						"$ref": "../int8/0-current#"
+					},
+					"break_terrain": {
+						"description": "Whether the unit tries to break obstacles.",
+						"type": "boolean"
+					},
+					"tether": {
+						"description": "Whether the unit returns to its starting position.",
+						"type": "boolean"
+					},
+					"true_lv": {
+						"description": "Level used to compute the stats of the unit.",
+						"$ref": "../uint8/0-current#"
+					},
+					"is_enemy": {
+						"description": "Whether the unit is an enemy, and not an ally.",
+						"type": "boolean"
+					},
+					"spawn_check": {
+						"description": "Internal string identifier of the unit checked by spawn_target_remain and spawn_target_kills.",
+						"type": [
+							"string",
+							"null"
+						],
+						"pattern": "^[PE]ID_"
+					},
+					"spawn_count": {
+						"description": "Number of times the unit comes as a reinforcement, or -1 if it is present from the start.",
+						"$ref": "../int8/0-current#"
+					},
+					"spawn_turns": {
+						"description": "Turn at the end of which the reinforcement comes (1 for the start of turn 2), or -1.",
+						"$ref": "../int8/0-current#"
+					},
+					"spawn_target_remain": {
+						"description": "Number of remaining units at or below which the reinforcement comes, or -1.",
+						"$ref": "../int8/0-current#"
+					},
+					"spawn_target_kills": {
+						"description": "Number of defeated units from which the reinforcement comes, or -1.",
+						"$ref": "../int8/0-current#"
+					}
+				}
+			}
+		},
+		"player_count": {
+			"description": "Number of units of the player.",
+			"$ref": "../uint32/0-current#"
+		},
+		"unit_count": {
+			"description": "Number of units of the map.",
+			"$ref": "../uint32/0-current#"
+		},
+		"turns_to_win": {
+			"description": "Number of turns in which the map must be won, 0 if unlimited.",
+			"$ref": "../uint8/0-current#"
+		},
+		"last_enemy_phase": {
+			"description": "Whether the last enemy phase is played before the end of the map.",
+			"type": "boolean"
+		},
+		"turns_to_defend": {
+			"description": "Number of turns the player must survive, 0 if none.",
+			"$ref": "../uint8/0-current#"
+		}
+	}
+}
