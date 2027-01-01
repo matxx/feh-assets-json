@@ -23,8 +23,9 @@ json/files/assets/Common/SRPG/Person/200101_seisen.json valid
 ...
 ```
 
-`validate.sh` checks every dump of `files/assets` with the current schemas (it needs Node.js); the
-`Validate schemas` workflow runs it on every push.
+`validate.sh` checks the dumps of the types listed below with their current
+schemas (it needs Node.js); the `Validate schemas` workflow runs it on every
+push. The other dumps of `files/assets` have no schema.
 
 Every type has its own subdirectory of versioned JSON schemas. The `0-current`
 schemas track the most current struct definitions, reference other `0-current`
@@ -37,10 +38,20 @@ with same or lower version numbers.
 
 # Types for JSON files
 
+* `captain-skill-definition`: Validates
+  `files/assets/Common/SRPG/RealTimePvP/CaptainSkill/*.bin`.
 * `combat-manual-list`: Validates `files/assets/Common/StockShop/*.bin`.
+* `enemy-definition`: Validates `files/assets/Common/SRPG/Enemy/*.bin`.
 * `hero-definition`: Validates `files/assets/Common/SRPG/Person/*.bin`.
 * `resplendent-hero-definition`: Validates
   `files/assets/Common/SubscriptionCostume/*.bin`.
+* `skill-definition`: Validates `files/assets/Common/SRPG/Skill/*.bin`.
+* `weapon-refine-definition`: Validates
+  `files/assets/Common/SRPG/WeaponRefine/*.bin`.
+
+The `11-0-0` schemas of `captain-skill-definition`, `enemy-definition`,
+`skill-definition` and `weapon-refine-definition` are their first ones: these
+types may not have changed since an older version, which was not checked.
 
 # Types for auxiliary data
 

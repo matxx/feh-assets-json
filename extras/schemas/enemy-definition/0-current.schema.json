@@ -1,0 +1,140 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://hertzdevil.github.io/feh-assets-json/schemas/enemy-definition/0-current#",
+	"description": "A list of enemies under assets/Common/SRPG/Enemy.",
+	"type": "array",
+	"items": {
+		"description": "Definition for a single enemy.",
+		"type": "object",
+		"required": [
+			"id_tag",
+			"roman",
+			"face_folder",
+			"unit_folder",
+			"top_weapon",
+			"assist1",
+			"assist2",
+			"_unknown1",
+			"timestamp",
+			"id_num",
+			"is_npc",
+			"weapon_type",
+			"tome_class",
+			"move_type",
+			"random_allowed",
+			"is_boss",
+			"refresher",
+			"is_enemy",
+			"base_stats",
+			"growth_rates"
+		],
+		"properties": {
+			"id_tag": {
+				"description": "Internal string identifier of the enemy.",
+				"type": "string",
+				"pattern": "^EID_"
+			},
+			"roman": {
+				"description": "Identifier of the enemy used in certain file names (e.g. quote files).",
+				"type": "string"
+			},
+			"face_folder": {
+				"description": "Folder of the enemy's portraits under assets/Common/Face (face_name until Book X).",
+				"type": [
+					"string",
+					"null"
+				]
+			},
+			"unit_folder": {
+				"description": "Folder of the enemy's map sprites under assets/Common/Unit (face_name2 until Book X).",
+				"type": [
+					"string",
+					"null"
+				]
+			},
+			"top_weapon": {
+				"description": "Weapon of the enemy, if it has its own.",
+				"type": [
+					"string",
+					"null"
+				],
+				"pattern": "^SID_"
+			},
+			"assist1": {
+				"description": "First Assist skill of the enemy.",
+				"type": [
+					"string",
+					"null"
+				],
+				"pattern": "^SID_"
+			},
+			"assist2": {
+				"description": "Second Assist skill of the enemy.",
+				"type": [
+					"string",
+					"null"
+				],
+				"pattern": "^SID_"
+			},
+			"_unknown1": {
+				"description": "Always null so far. Purpose unknown.",
+				"type": [
+					"string",
+					"null"
+				]
+			},
+			"timestamp": {
+				"description": "The date-time since which the enemy is available for random unit generation. Always null so far.",
+				"type": [
+					"string",
+					"null"
+				],
+				"format": "date-time"
+			},
+			"id_num": {
+				"description": "Unique numeric index of the enemy.",
+				"$ref": "../uint32/0-current#"
+			},
+			"is_npc": {
+				"description": "Whether the unit represents the player (Kiran and the avatars). Also set on the blank enemy (EID_無し).",
+				"type": "boolean"
+			},
+			"weapon_type": {
+				"description": "Weapon type index of the enemy. Indexes assets/Common/SRPG/Weapon.json.",
+				"$ref": "../uint8/0-current#"
+			},
+			"tome_class": {
+				"description": "The tome element of the enemy.",
+				"$ref": "../uint8/0-current#"
+			},
+			"move_type": {
+				"description": "Move type index of the enemy. Indexes assets/Common/SRPG/Move.json.",
+				"$ref": "../uint8/0-current#"
+			},
+			"random_allowed": {
+				"description": "Whether the enemy is available for random unit generation.",
+				"type": "boolean"
+			},
+			"is_boss": {
+				"description": "Whether the enemy is a boss.",
+				"type": "boolean"
+			},
+			"refresher": {
+				"description": "Whether the enemy can use a skill like Sing or Dance.",
+				"type": "boolean"
+			},
+			"is_enemy": {
+				"description": "Whether the unit is an enemy. False for the avatars.",
+				"type": "boolean"
+			},
+			"base_stats": {
+				"description": "Base stats at 3* Lv. 1.",
+				"$ref": "../stats-tuple/0-current#"
+			},
+			"growth_rates": {
+				"description": "Growth rates at 3* in percentages.",
+				"$ref": "../stats-tuple/0-current#"
+			}
+		}
+	}
+}

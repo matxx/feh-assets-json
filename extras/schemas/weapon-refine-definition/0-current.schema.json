@@ -1,0 +1,77 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://hertzdevil.github.io/feh-assets-json/schemas/weapon-refine-definition/0-current#",
+	"description": "A list of weapon refinements under assets/Common/SRPG/WeaponRefine.",
+	"type": "array",
+	"items": {
+		"description": "A single weapon refinement.",
+		"type": "object",
+		"required": [
+			"orig",
+			"refined",
+			"use",
+			"give"
+		],
+		"properties": {
+			"orig": {
+				"description": "The weapon to refine.",
+				"type": "string",
+				"pattern": "^SID_"
+			},
+			"refined": {
+				"description": "The weapon obtained.",
+				"type": "string",
+				"pattern": "^SID_"
+			},
+			"use": {
+				"description": "Resources consumed, besides SP.",
+				"type": "array",
+				"minItems": 2,
+				"maxItems": 2,
+				"items": {
+					"type": "object",
+					"required": [
+						"res_type",
+						"count"
+					],
+					"properties": {
+						"res_type": {
+							"description": "0 none, 1 Arena Medal, 2 Refining Stone, 3 Divine Dew.",
+							"enum": [
+								0,
+								1,
+								2,
+								3
+							]
+						},
+						"count": {
+							"$ref": "../uint16/0-current#"
+						}
+					}
+				}
+			},
+			"give": {
+				"description": "Resource obtained in exchange, if any.",
+				"type": "object",
+				"required": [
+					"res_type",
+					"count"
+				],
+				"properties": {
+					"res_type": {
+						"description": "0 none, 1 Arena Medal, 2 Refining Stone, 3 Divine Dew.",
+						"enum": [
+							0,
+							1,
+							2,
+							3
+						]
+					},
+					"count": {
+						"$ref": "../uint16/0-current#"
+					}
+				}
+			}
+		}
+	}
+}

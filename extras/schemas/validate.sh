@@ -6,9 +6,13 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 TYPES=(
+  'captain-skill-definition:../../files/assets/Common/SRPG/RealTimePvP/CaptainSkill/*.json'
   'combat-manual-list:../../files/assets/Common/StockShop/*.json'
+  'enemy-definition:../../files/assets/Common/SRPG/Enemy/*.json'
   'hero-definition:../../files/assets/Common/SRPG/Person/*.json'
   'resplendent-hero-definition:../../files/assets/Common/SubscriptionCostume/*.json'
+  'skill-definition:../../files/assets/Common/SRPG/Skill/*.json'
+  'weapon-refine-definition:../../files/assets/Common/SRPG/WeaponRefine/*.json'
 )
 
 status=0
