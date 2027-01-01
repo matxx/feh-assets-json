@@ -136,6 +136,8 @@ The `extras/` directory contains other useful files:
       * [ ] `Config/*.bin`
       * [ ] `Rule/*.bin`
     * [x] `Person/*.bin`
+    * [ ] `RealTimePvP/`
+      * [x] `CaptainSkill/*.bin`
     * [ ] `SequentialMap/*.bin`
     * [x] `SequentialTrialBind/*.bin`
     * [x] `SequentialTrialMainStory/*.bin`
