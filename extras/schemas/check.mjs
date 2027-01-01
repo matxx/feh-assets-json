@@ -80,10 +80,13 @@ function* unknownFields(value, node, at = '') {
         yield* unknownFields(item, { schema: schema.items, folder }, `${at}[]`)
   } else {
     for (const [key, child] of Object.entries(value)) {
-      const property = schema.properties?.[key]
       const field = at ? `${at}.${key}` : key
-      if (!property) yield field
-      else yield* unknownFields(child, { schema: property, folder }, field)
+      // not `schema.properties[key]` alone: it also finds `constructor`, `toString`...
+      if (!Object.hasOwn(schema.properties ?? {}, key)) yield field
+      else {
+        const property = schema.properties[key]
+        yield* unknownFields(child, { schema: property, folder }, field)
+      }
     }
   }
 }
