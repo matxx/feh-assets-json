@@ -27,6 +27,13 @@ json/files/assets/Common/SRPG/Person/200101_seisen.json valid
 schemas (it needs Node.js); the `Validate schemas` workflow runs it on every
 push. The other dumps of `files/assets` have no schema.
 
+It then runs `check.mjs`, for what the schemas do not tell:
+
+* the fields which are not in the schema of their type;
+* the fields which do not agree with each other: the number of costs of the
+  Dragonflowers, of compile targets of the Combat Manuals, of units and starting
+  positions of the maps, the size of their terrain, and the positions outside it.
+
 Every type has its own subdirectory of versioned JSON schemas. The `0-current`
 schemas track the most current struct definitions, reference other `0-current`
 schemas only, and can be used alone to validate dumps on the `master` branch.

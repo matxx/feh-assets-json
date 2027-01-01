@@ -30,4 +30,6 @@ for entry in "${TYPES[@]}"; do
   npx -y -p ajv-cli@5 -p ajv-formats@3 ajv validate --spec=draft7 --strict=false -c ajv-formats --all-errors \
     --errors=line -s "$type/0-current.schema.json" "${refs[@]}" -d "$data" || status=1
 done
+echo '== fields without schema, and fields which do not agree with each other'
+node check.mjs "${TYPES[@]}" || status=1
 exit $status
