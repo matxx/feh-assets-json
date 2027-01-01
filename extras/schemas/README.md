@@ -23,8 +23,16 @@ json/files/assets/Common/SRPG/Person/200101_seisen.json valid
 ...
 ```
 
-`validate.sh` checks every dump of `files/assets` with the current schemas (it needs Node.js); the
-`Validate schemas` workflow runs it on every push.
+`validate.sh` checks the dumps of the types listed below with their current
+schemas (it needs Node.js); the `Validate schemas` workflow runs it on every
+push. The other dumps of `files/assets` have no schema.
+
+It then runs `check.mjs`, for what the schemas do not tell:
+
+* the fields which are not in the schema of their type;
+* the fields which do not agree with each other: the number of costs of the
+  Dragonflowers, of compile targets of the Combat Manuals, of units and starting
+  positions of the maps, the size of their terrain, and the positions outside it.
 
 Every type has its own subdirectory of versioned JSON schemas. The `0-current`
 schemas track the most current struct definitions, reference other `0-current`
@@ -37,10 +45,26 @@ with same or lower version numbers.
 
 # Types for JSON files
 
-* `combat-manual-list`: Validates `files/assets/Common/StockShop/*.bin`.
-* `hero-definition`: Validates `files/assets/Common/SRPG/Person/*.bin`.
+* `captain-skill-definition`: Validates
+  `files/assets/Common/SRPG/RealTimePvP/CaptainSkill/*.json`.
+* `combat-manual-list`: Validates `files/assets/Common/StockShop/*.json`.
+* `enemy-definition`: Validates `files/assets/Common/SRPG/Enemy/*.json`.
+* `forgeable-seal-list`: Validates
+  `files/assets/Common/SRPG/SkillAccessoryCreatable/*.json`.
+* `hero-definition`: Validates `files/assets/Common/SRPG/Person/*.json`.
+* `map-definition`: Validates `files/assets/Common/SRPGMap/*.json`.
 * `resplendent-hero-definition`: Validates
-  `files/assets/Common/SubscriptionCostume/*.bin`.
+  `files/assets/Common/SubscriptionCostume/*.json`.
+* `sacred-seal-definition`: Validates
+  `files/assets/Common/SRPG/SkillAccessory/*.json`.
+* `skill-definition`: Validates `files/assets/Common/SRPG/Skill/*.json`.
+* `weapon-refine-definition`: Validates
+  `files/assets/Common/SRPG/WeaponRefine/*.json`.
+
+The `11-0-0` schemas of `captain-skill-definition`, `enemy-definition`,
+`forgeable-seal-list`, `map-definition`, `sacred-seal-definition`,
+`skill-definition` and `weapon-refine-definition` are their first ones: these
+types may not have changed since an older version, which was not checked.
 
 # Types for auxiliary data
 

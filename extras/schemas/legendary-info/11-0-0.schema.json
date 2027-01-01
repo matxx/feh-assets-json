@@ -9,7 +9,9 @@
 		"kind",
 		"element",
 		"bst",
-		"pair_up"
+		"pair_up",
+		"ae_extra",
+		"ae_reinforcement"
 	],
 	"properties": {
 		"duo_skill_id": {
@@ -34,6 +36,14 @@
 		},
 		"pair_up": {
 			"description": "Whether the Hero supports Pair Up outside Allegiance Battles.",
+			"type": "boolean"
+		},
+		"ae_extra": {
+			"description": "Whether the Mythic Hero gives an additional unit slot in Aether Raids. In the dumps since Book V.",
+			"type": "boolean"
+		},
+		"ae_reinforcement": {
+			"description": "Whether the Mythic Hero is a reinforcement in Aether Raids. ae_extra is also true for these Heroes. Introduced in Book IX.",
 			"type": "boolean"
 		}
 	}

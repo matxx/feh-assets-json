@@ -1,0 +1,490 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://hertzdevil.github.io/feh-assets-json/schemas/skill-definition/11-0-0#",
+	"description": "A list of skills under assets/Common/SRPG/Skill.",
+	"type": "array",
+	"items": {
+		"description": "Definition for a single skill.",
+		"type": "object",
+		"required": [
+			"id_tag",
+			"refine_base",
+			"name_id",
+			"desc_id",
+			"refine_id",
+			"beast_effect_id",
+			"prerequisites",
+			"next_skill",
+			"sprites",
+			"stats",
+			"class_params",
+			"combat_buffs",
+			"skill_params3",
+			"skill_params",
+			"skill_params2",
+			"refine_stats",
+			"id_num",
+			"sort_id",
+			"icon_id",
+			"wep_equip",
+			"mov_equip",
+			"sp_cost",
+			"category",
+			"tome_class",
+			"exclusive",
+			"enemy_only",
+			"range",
+			"might",
+			"cooldown_count",
+			"assist_cd",
+			"healing",
+			"skill_range",
+			"score",
+			"promotion_tier",
+			"promotion_rarity",
+			"refined",
+			"refine_sort_id",
+			"wep_effective",
+			"mov_effective",
+			"wep_shield",
+			"mov_shield",
+			"wep_eff_weakness",
+			"mov_eff_weakness",
+			"wep_weakness",
+			"mov_weakness",
+			"wep_adaptive",
+			"mov_adaptive",
+			"unknown2",
+			"unknown3",
+			"unknown4",
+			"unknown5",
+			"timing_id",
+			"ability_id",
+			"limit1_id",
+			"limit1_params",
+			"limit2_id",
+			"limit2_params",
+			"target_wep",
+			"target_mov",
+			"passive_next",
+			"timestamp",
+			"random_allowed",
+			"min_lv",
+			"max_lv",
+			"tt_inherit_base",
+			"random_mode",
+			"limit3_id",
+			"limit3_params",
+			"range_shape",
+			"target_either",
+			"distant_counter",
+			"canto_range",
+			"pathfinder_range",
+			"arcane_weapon",
+			"unknown1",
+			"seers_snare_avail",
+			"refresher",
+			"unknown7",
+			"unknown8",
+			"unknown9",
+			"unknown10"
+		],
+		"properties": {
+			"id_tag": {
+				"description": "Internal string identifier of the skill.",
+				"type": "string",
+				"pattern": "^SID_"
+			},
+			"refine_base": {
+				"description": "The unrefined weapon, if this skill is a refined weapon.",
+				"type": [
+					"string",
+					"null"
+				],
+				"pattern": "^SID_"
+			},
+			"name_id": {
+				"description": "Identifier of the message holding the name of the skill.",
+				"type": "string",
+				"pattern": "^MSID_"
+			},
+			"desc_id": {
+				"description": "Identifier of the message holding the description of the skill.",
+				"type": "string",
+				"pattern": "^MSID_H_"
+			},
+			"refine_id": {
+				"description": "The skill holding the additional effect of a refined weapon.",
+				"type": [
+					"string",
+					"null"
+				],
+				"pattern": "^SID_"
+			},
+			"beast_effect_id": {
+				"description": "The skill holding the effect of a beast weapon when the unit is transformed.",
+				"type": [
+					"string",
+					"null"
+				],
+				"pattern": "^SID_"
+			},
+			"prerequisites": {
+				"description": "Skills of which one must be learned first.",
+				"type": "array",
+				"minItems": 2,
+				"maxItems": 2,
+				"items": {
+					"type": [
+						"string",
+						"null"
+					],
+					"pattern": "^SID_"
+				}
+			},
+			"next_skill": {
+				"description": "The skill this one is promoted to on enemy units, if any. See promotion_tier and promotion_rarity.",
+				"type": [
+					"string",
+					"null"
+				],
+				"pattern": "^SID_"
+			},
+			"sprites": {
+				"description": "Names of the weapon sprites, then of the effect sprites.",
+				"type": "array",
+				"minItems": 4,
+				"maxItems": 4,
+				"items": {
+					"type": [
+						"string",
+						"null"
+					]
+				}
+			},
+			"stats": {
+				"description": "Permanent stat bonuses, without the might of a weapon.",
+				"$ref": "../stats-tuple/1-0-0#"
+			},
+			"class_params": {
+				"description": "Additional parameters, whose meaning depends on the skill. Used by weapon classes like staves, daggers, breaths and beasts.",
+				"$ref": "../stats-tuple/1-0-0#"
+			},
+			"combat_buffs": {
+				"description": "Stat bonuses during combat for some values of ability_id, parameters of the ability for the others.",
+				"$ref": "../stats-tuple/1-0-0#"
+			},
+			"skill_params3": {
+				"description": "Parameters of ability_id. Added after Version 7.9.",
+				"$ref": "../stats-tuple/1-0-0#"
+			},
+			"skill_params": {
+				"description": "Parameters of ability_id.",
+				"$ref": "../stats-tuple/1-0-0#"
+			},
+			"skill_params2": {
+				"description": "Parameters of ability_id.",
+				"$ref": "../stats-tuple/1-0-0#"
+			},
+			"refine_stats": {
+				"description": "Stat bonuses of a refined weapon.",
+				"$ref": "../stats-tuple/1-0-0#"
+			},
+			"id_num": {
+				"description": "Internal numeric identifier of the skill.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"sort_id": {
+				"description": "Sort key of the skill.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"icon_id": {
+				"description": "Position of the icon on the assets/Common/UI/Skill_Passive<n>.png sheets, which hold 13 x 13 icons each.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"wep_equip": {
+				"description": "Bitvector of weapon types (bit n: index n of assets/Common/SRPG/Weapon.json) that can equip the skill.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"mov_equip": {
+				"description": "Bitvector of move types (bit n: index n of assets/Common/SRPG/Move.json) that can equip the skill.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"sp_cost": {
+				"description": "SP required to learn the skill, before the surcharge of inherited skills.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"category": {
+				"description": "0 Weapon, 1 Assist, 2 Special, 3 Passive A, 4 Passive B, 5 Passive C, 6 Passive X, 7 Sacred Seal, 8 effect of a refined weapon, 9 effect of a transformed beast or Duo / Harmonized skill, 10 Emblem effect.",
+				"enum": [
+					0,
+					1,
+					2,
+					3,
+					4,
+					5,
+					6,
+					7,
+					8,
+					9,
+					10
+				]
+			},
+			"tome_class": {
+				"description": "Tome element of a magic weapon.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"exclusive": {
+				"description": "Whether the skill cannot be inherited.",
+				"type": "boolean"
+			},
+			"enemy_only": {
+				"description": "Whether the skill can only be used by enemy units.",
+				"type": "boolean"
+			},
+			"range": {
+				"description": "Range of a weapon or an Assist skill.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"might": {
+				"description": "Might of a weapon.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"cooldown_count": {
+				"description": "Cooldown of a Special skill, or change of the cooldown of the Special skill made by the other skills.",
+				"$ref": "../int8/1-0-0#"
+			},
+			"assist_cd": {
+				"description": "Purpose unknown. Always the same as healing so far.",
+				"type": "boolean"
+			},
+			"healing": {
+				"description": "Whether the Assist skill restores HP.",
+				"type": "boolean"
+			},
+			"skill_range": {
+				"description": "Distance reached by the effect of the skill. See range_shape.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"score": {
+				"description": "Score of the skill. Purpose unknown.",
+				"$ref": "../uint16/1-0-0#"
+			},
+			"promotion_tier": {
+				"description": "Number of times the skill can be promoted on enemy units.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"promotion_rarity": {
+				"description": "Minimum rarity of the enemy units on which the skill can be promoted.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"refined": {
+				"description": "Whether the skill is a refined weapon.",
+				"type": "boolean"
+			},
+			"refine_sort_id": {
+				"description": "Kind of refinement: 1 and 2 for the additional effects, 11 to 14 and 21 to 24 for the same with Atk / Spd / Def / Res, 101 to 104 for Atk / Spd / Def / Res alone. 0 for the other skills.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"wep_effective": {
+				"description": "Bitvector of weapon types (bit n: index n of assets/Common/SRPG/Weapon.json) the skill is effective against.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"mov_effective": {
+				"description": "Bitvector of move types (bit n: index n of assets/Common/SRPG/Move.json) the skill is effective against.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"wep_shield": {
+				"description": "Bitvector of weapon types (bit n: index n of assets/Common/SRPG/Weapon.json) whose weakness is neutralized.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"mov_shield": {
+				"description": "Bitvector of move types (bit n: index n of assets/Common/SRPG/Move.json) whose weakness is neutralized.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"wep_eff_weakness": {
+				"description": "Bitvector of weapon types (bit n: index n of assets/Common/SRPG/Weapon.json): the unit takes effective damage from what is effective against them.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"mov_eff_weakness": {
+				"description": "Bitvector of move types (bit n: index n of assets/Common/SRPG/Move.json): the unit takes effective damage from what is effective against them.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"wep_weakness": {
+				"description": "Bitvector of weapon types (bit n: index n of assets/Common/SRPG/Weapon.json) which deal effective damage to the unit.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"mov_weakness": {
+				"description": "Bitvector of move types (bit n: index n of assets/Common/SRPG/Move.json) which deal effective damage to the unit.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"wep_adaptive": {
+				"description": "Bitvector of weapon types (bit n: index n of assets/Common/SRPG/Weapon.json) against which damage is calculated with the lower of Def and Res.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"mov_adaptive": {
+				"description": "Bitvector of move types (bit n: index n of assets/Common/SRPG/Move.json) against which damage is calculated with the lower of Def and Res.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"unknown2": {
+				"description": "Bitvector. Purpose unknown. Added after Version 7.9.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"unknown3": {
+				"description": "Bitvector. Purpose unknown. Added after Version 7.9.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"unknown4": {
+				"description": "Bitvector. Purpose unknown. Added after Version 7.9.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"unknown5": {
+				"description": "Bitvector. Purpose unknown. Added after Version 7.9.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"timing_id": {
+				"description": "When the skill acts. See assets/Common/SRPG/SkillTiming.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"ability_id": {
+				"description": "What the skill does. See assets/Common/SRPG/SkillAbility.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"limit1_id": {
+				"description": "First condition of the skill, 0 if none. See assets/Common/SRPG/SkillLimit.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"limit1_params": {
+				"description": "Parameters of limit1_id.",
+				"type": "array",
+				"minItems": 2,
+				"maxItems": 2,
+				"items": {
+					"$ref": "../int16/1-0-0#"
+				}
+			},
+			"limit2_id": {
+				"description": "Second condition of the skill, 0 if none.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"limit2_params": {
+				"description": "Parameters of limit2_id.",
+				"type": "array",
+				"minItems": 2,
+				"maxItems": 2,
+				"items": {
+					"$ref": "../int16/1-0-0#"
+				}
+			},
+			"target_wep": {
+				"description": "Bitvector of weapon types (bit n: index n of assets/Common/SRPG/Weapon.json) affected by the skill.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"target_mov": {
+				"description": "Bitvector of move types (bit n: index n of assets/Common/SRPG/Move.json) affected by the skill.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"passive_next": {
+				"description": "The upper tier of a passive skill.",
+				"type": [
+					"string",
+					"null"
+				],
+				"pattern": "^SID_"
+			},
+			"timestamp": {
+				"description": "The date-time since which the skill is available for random units (always available if this field is null).",
+				"type": [
+					"string",
+					"null"
+				],
+				"format": "date-time"
+			},
+			"random_allowed": {
+				"description": "Whether random units can have the skill: 0 if not, 10 or 20 otherwise.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"min_lv": {
+				"description": "Minimum level of the random units that can have the skill.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"max_lv": {
+				"description": "Maximum level of the random units that can have the skill, 0 if none.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"tt_inherit_base": {
+				"description": "Probably about the random units of the Training Tower. Exact purpose unknown.",
+				"type": "boolean"
+			},
+			"random_mode": {
+				"description": "Probably how random units can have the skill: 0, 1 or 2 so far.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"limit3_id": {
+				"description": "Third condition of the skill, 0 if none.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"limit3_params": {
+				"description": "Parameters of limit3_id.",
+				"type": "array",
+				"minItems": 2,
+				"maxItems": 2,
+				"items": {
+					"$ref": "../int16/1-0-0#"
+				}
+			},
+			"range_shape": {
+				"description": "Shape of the area reached by the skill. See skill_range.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"target_either": {
+				"description": "Whether the skill affects the units matching target_wep or target_mov, instead of both.",
+				"type": "boolean"
+			},
+			"distant_counter": {
+				"description": "Bitvector. 1: the unit can counterattack regardless of distance; the other bits are unknown.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"canto_range": {
+				"description": "Distance of the Canto granted by the skill. The negative values and those from 100 are computed ones.",
+				"$ref": "../int8/1-0-0#"
+			},
+			"pathfinder_range": {
+				"description": "Distance of the Pathfinder effect.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"arcane_weapon": {
+				"description": "Whether the skill is an Arcane weapon.",
+				"type": "boolean"
+			},
+			"unknown1": {
+				"description": "Purpose unknown.",
+				"type": "boolean"
+			},
+			"seers_snare_avail": {
+				"description": "Whether the skill is available in Seer's Snare.",
+				"type": "boolean"
+			},
+			"refresher": {
+				"description": "Whether the skill grants another action, like Sing or Dance. Added after Version 7.9.",
+				"type": "boolean"
+			},
+			"unknown7": {
+				"description": "Bitvector. Purpose unknown. Added after Version 7.9.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"unknown8": {
+				"description": "Bitvector. Purpose unknown. Added after Version 7.9.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"unknown9": {
+				"description": "Bitvector. Purpose unknown. Added after Version 7.9.",
+				"$ref": "../uint8/1-0-0#"
+			},
+			"unknown10": {
+				"description": "Always 0 so far. Purpose unknown. Added after Version 7.9.",
+				"$ref": "../uint32/1-0-0#"
+			}
+		}
+	}
+}

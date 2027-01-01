@@ -1,0 +1,20 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://hertzdevil.github.io/feh-assets-json/schemas/forgeable-seal-list/0-current#",
+	"description": "A list of Sacred Seals that can be forged, under assets/Common/SRPG/SkillAccessoryCreatable.",
+	"type": "array",
+	"items": {
+		"description": "A single Sacred Seal.",
+		"type": "object",
+		"required": [
+			"id_tag"
+		],
+		"properties": {
+			"id_tag": {
+				"description": "Internal string identifier of the Sacred Seal.",
+				"type": "string",
+				"pattern": "^SID_"
+			}
+		}
+	}
+}

@@ -1,0 +1,63 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://hertzdevil.github.io/feh-assets-json/schemas/sacred-seal-definition/0-current#",
+	"description": "A list of Sacred Seals under assets/Common/SRPG/SkillAccessory.",
+	"type": "array",
+	"items": {
+		"description": "Definition for a single Sacred Seal.",
+		"type": "object",
+		"required": [
+			"id_tag",
+			"next_seal",
+			"prev_seal",
+			"ss_coin",
+			"ss_badge_type",
+			"ss_badge",
+			"ss_great_badge"
+		],
+		"properties": {
+			"id_tag": {
+				"description": "Internal string identifier of the Sacred Seal. Identifies a skill of assets/Common/SRPG/Skill.",
+				"type": "string",
+				"pattern": "^SID_"
+			},
+			"next_seal": {
+				"description": "The upper tier of the Sacred Seal.",
+				"type": [
+					"string",
+					"null"
+				],
+				"pattern": "^SID_"
+			},
+			"prev_seal": {
+				"description": "The lower tier of the Sacred Seal.",
+				"type": [
+					"string",
+					"null"
+				],
+				"pattern": "^SID_"
+			},
+			"ss_coin": {
+				"description": "Number of Sacred Coins required to forge or enhance the Sacred Seal.",
+				"$ref": "../uint16/0-current#"
+			},
+			"ss_badge_type": {
+				"description": "Color of the badges: 0 Scarlet, 1 Azure, 2 Verdant, 3 Transparent.",
+				"enum": [
+					0,
+					1,
+					2,
+					3
+				]
+			},
+			"ss_badge": {
+				"description": "Number of Badges required.",
+				"$ref": "../uint16/0-current#"
+			},
+			"ss_great_badge": {
+				"description": "Number of Great Badges required.",
+				"$ref": "../uint16/0-current#"
+			}
+		}
+	}
+}

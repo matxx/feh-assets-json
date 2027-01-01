@@ -1,0 +1,93 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"$id": "https://hertzdevil.github.io/feh-assets-json/schemas/captain-skill-definition/11-0-0#",
+	"description": "A list of Summoner Duels captain skills under assets/Common/SRPG/RealTimePvP/CaptainSkill.",
+	"type": "array",
+	"items": {
+		"description": "Definition for a single captain skill.",
+		"type": "object",
+		"required": [
+			"id_tag",
+			"effects",
+			"id_num",
+			"unknown1",
+			"icon_id"
+		],
+		"properties": {
+			"id_tag": {
+				"description": "Internal string identifier of the captain skill. The messages MID_REALTIME_PVP_SKILL_<id_tag> and MID_REALTIME_PVP_SKILL_H_<id_tag> hold its name and its description.",
+				"type": "string"
+			},
+			"effects": {
+				"description": "Effects of the captain skill.",
+				"type": "array",
+				"minItems": 2,
+				"maxItems": 2,
+				"items": {
+					"type": "object",
+					"required": [
+						"skill_params",
+						"turns",
+						"effect_id",
+						"unknown1",
+						"target",
+						"range_shape",
+						"range",
+						"unknown2",
+						"unknown3"
+					],
+					"properties": {
+						"skill_params": {
+							"description": "Parameters, whose meaning depends on effect_id.",
+							"$ref": "../stats-tuple/1-0-0#"
+						},
+						"turns": {
+							"description": "Bitvector of the turns when the effect happens (bit n: turn n), or -1 if it does not depend on the turn.",
+							"$ref": "../int32/1-0-0#"
+						},
+						"effect_id": {
+							"description": "What the effect does, 0 if unused. Not related to the ability_id of the other skills.",
+							"$ref": "../uint16/1-0-0#"
+						},
+						"unknown1": {
+							"description": "Purpose unknown.",
+							"$ref": "../uint8/1-0-0#"
+						},
+						"target": {
+							"description": "0 captain or not set, 1 captain and allies, 2 allies, 3 foes, 4 foes around the captain and the other unit of an Assist skill.",
+							"$ref": "../uint8/1-0-0#"
+						},
+						"range_shape": {
+							"description": "2 for cardinal directions, 0 otherwise.",
+							"$ref": "../uint8/1-0-0#"
+						},
+						"range": {
+							"description": "Distance from the captain reached by the effect.",
+							"$ref": "../uint8/1-0-0#"
+						},
+						"unknown2": {
+							"description": "Purpose unknown.",
+							"$ref": "../uint8/1-0-0#"
+						},
+						"unknown3": {
+							"description": "Purpose unknown.",
+							"$ref": "../uint8/1-0-0#"
+						}
+					}
+				}
+			},
+			"id_num": {
+				"description": "Internal numeric identifier of the captain skill.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"unknown1": {
+				"description": "Purpose unknown.",
+				"$ref": "../uint32/1-0-0#"
+			},
+			"icon_id": {
+				"description": "Position of the icon on the assets/Common/UI/RealTimePvP/Skill_Captain<n>.png sheets, which hold 13 x 13 icons each.",
+				"$ref": "../uint32/1-0-0#"
+			}
+		}
+	}
+}

@@ -60,6 +60,10 @@
 					}
 				}
 			},
+			"target_count": {
+				"description": "Number of compile targets.",
+				"$ref": "../uint32/0-current#"
+			},
 			"is_permanent": {
 				"description": "True for Normal Combat Manuals, false for Limited-Time.",
 				"type": "boolean"
